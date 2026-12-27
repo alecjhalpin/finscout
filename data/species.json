@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "version": "2026.12.27-3",
+ "version": "2026.12.27-4",
  "dataClass": "production",
  "editorialNotes": [
   "Drafted by an AI from the cited pages; needs review by a fisheries biologist.",
@@ -676,6 +676,336 @@
    "authority": "Virginia Institute of Marine Science",
    "officialURL": "https://www.vims.edu/research/units/programs/multispecies_fisheries_research/speciesofinterest/atlantic-menhaden.php",
    "title": "Atlantic menhaden",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "ctdeep-shiner",
+   "jurisdictionID": null,
+   "authority": "Connecticut DEEP",
+   "officialURL": "https://portal.ct.gov/DEEP/Fishing/Freshwater/Freshwater-Fishes-of-Connecticut/Golden-Shiner",
+   "title": "Golden Shiner",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "ctdeep-pike",
+   "jurisdictionID": null,
+   "authority": "Connecticut DEEP",
+   "officialURL": "https://portal.ct.gov/DEEP/Fishing/Freshwater/Freshwater-Fishes-of-Connecticut/Northern-Pike",
+   "title": "Northern Pike",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "ctdeep-goldfish",
+   "jurisdictionID": null,
+   "authority": "Connecticut DEEP",
+   "officialURL": "https://portal.ct.gov/DEEP/Fishing/Freshwater/Freshwater-Fishes-of-Connecticut/Goldfish",
+   "title": "Goldfish",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "vdwr-musky",
+   "jurisdictionID": null,
+   "authority": "Virginia DWR",
+   "officialURL": "https://dwr.virginia.gov/wildlife/fish/muskellunge/",
+   "title": "Muskellunge",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "vdwr-sauger",
+   "jurisdictionID": null,
+   "authority": "Virginia DWR",
+   "officialURL": "https://dwr.virginia.gov/wildlife/fish/sauger/",
+   "title": "Sauger",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "flmnh-dollar",
+   "jurisdictionID": null,
+   "authority": "Florida Museum of Natural History",
+   "officialURL": "https://www.floridamuseum.ufl.edu/discover-fish/florida-fishes-gallery/dollar-sunfish/",
+   "title": "Dollar Sunfish",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "flmnh-mudsun",
+   "jurisdictionID": null,
+   "authority": "Florida Museum of Natural History",
+   "officialURL": "https://www.floridamuseum.ufl.edu/discover-fish/florida-fishes-gallery/mud-sunfish",
+   "title": "Mud Sunfish",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "flmnh-flgar",
+   "jurisdictionID": null,
+   "authority": "Florida Museum of Natural History",
+   "officialURL": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/florida-gar",
+   "title": "Florida Gar",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "usgs-bluetilapia",
+   "jurisdictionID": null,
+   "authority": "US Geological Survey",
+   "officialURL": "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=463",
+   "title": "Blue Tilapia",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "usgs-bighead",
+   "jurisdictionID": null,
+   "authority": "US Geological Survey",
+   "officialURL": "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=551",
+   "title": "Bighead Carp",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "fwc-gulfking",
+   "jurisdictionID": null,
+   "authority": "Florida Fish and Wildlife Conservation Commission",
+   "officialURL": "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/gulf-kingfish/",
+   "title": "Gulf Kingfish",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "fwc-blackfin",
+   "jurisdictionID": null,
+   "authority": "Florida Fish and Wildlife Conservation Commission",
+   "officialURL": "https://myfwc.com/wildlifehabitats/profiles/saltwater/tuna/blackfin-tuna/",
+   "title": "Blackfin Tuna",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "fwc-redporgy",
+   "jurisdictionID": null,
+   "authority": "Florida Fish and Wildlife Conservation Commission",
+   "officialURL": "https://myfwc.com/wildlifehabitats/profiles/saltwater/porgy/red-porgy/",
+   "title": "Red Porgy",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "fwc-whitegrunt",
+   "jurisdictionID": null,
+   "authority": "Florida Fish and Wildlife Conservation Commission",
+   "officialURL": "https://myfwc.com/wildlifehabitats/profiles/saltwater/grunt/white-grunt/",
+   "title": "White Grunt",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T03:05:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "fwc-bonefish",
+   "jurisdictionID": null,
+   "authority": "Florida Fish and Wildlife Conservation Commission",
+   "officialURL": "https://myfwc.com/wildlifehabitats/profiles/saltwater/bonefish/",
+   "title": "Bonefish",
    "section": null,
    "revision": null,
    "effectiveStart": null,
@@ -3281,6 +3611,10 @@
      "distinguishing": "Grass carp has no barbels and a short dorsal fin."
     },
     {
+     "taxonID": "itis-163350",
+     "distinguishing": "Can be confused with Goldfish: heavy, rounded body with large scales."
+    },
+    {
      "taxonID": "itis-163955",
      "distinguishing": "Can be confused with Smallmouth Buffalo: grey to black, high-arched back."
     }
@@ -3491,15 +3825,20 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Eyes low and far forward, pointing downward",
+    "Dark blotches on the sides",
+    "Large toothless mouth with a jutting lower jaw",
+    "Scaleless head"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-163691",
-     "distinguishing": "Silver carp is a close relative; report either one."
+     "distinguishing": "Bighead carp has dark blotches on its sides, which silver carp lacks."
     }
    ],
    "typicalLength": null,
-   "habitat": "Not detected in Georgia waters as of the state's page",
+   "habitat": "Large rivers",
    "range": null,
    "handlingNotes": null,
    "statuses": [
@@ -3534,6 +3873,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "usgs-bighead",
     "wrd-ans",
     "inat-open-data"
    ]
@@ -3553,10 +3893,23 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
-   "lookAlikes": [],
-   "typicalLength": null,
-   "habitat": null,
+   "idClues": [
+    "Heavy, rounded body with large scales",
+    "No barbels at the mouth",
+    "Long dorsal fin with a thick barbed spine at the front"
+   ],
+   "lookAlikes": [
+    {
+     "taxonID": "itis-163344",
+     "distinguishing": "Common carp has barbels at the mouth and a slimmer body."
+    }
+   ],
+   "typicalLength": {
+    "minInches": 8.0,
+    "maxInches": 12.0,
+    "note": "From the cited source. Not a legal size."
+   },
+   "habitat": "Slow, weedy ponds and streams",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -3584,6 +3937,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "ctdeep-goldfish",
     "inat-open-data"
    ]
   },
@@ -4065,15 +4419,24 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Long body with a pointed, toothy snout",
+    "Irregular round black spots on the head, body and fins",
+    "No bony scales on the throat",
+    "Eye to gill-cover edge is less than two-thirds of the snout length"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-161095",
-     "distinguishing": "Spotted gar is a very similar relative."
+     "distinguishing": "In spotted gar the distance from the front of the eye to the back of the gill cover is more than two-thirds of the snout length. In Florida gar it is less."
     }
    ],
-   "typicalLength": null,
-   "habitat": null,
+   "typicalLength": {
+    "minInches": 13.0,
+    "maxInches": 34.0,
+    "note": "From the cited source. Not a legal size."
+   },
+   "habitat": "Lowland streams, canals and lakes with mud or sand bottoms",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -4091,6 +4454,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "flmnh-flgar",
     "inat-open-data"
    ]
   },
@@ -4123,11 +4487,11 @@
     },
     {
      "taxonID": "itis-162139",
-     "distinguishing": "Can be confused with Northern Pike; compare both profiles."
+     "distinguishing": "Can be confused with Northern Pike: small light spots on a dark background in adults."
     },
     {
      "taxonID": "itis-162144",
-     "distinguishing": "Can be confused with Muskellunge; compare both profiles."
+     "distinguishing": "Can be confused with Muskellunge: very long body with the dorsal fin close to the tail."
     }
    ],
    "typicalLength": null,
@@ -4268,7 +4632,12 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Small light spots on a dark background in adults",
+    "Cheek fully scaled but lower half of the gill cover unscaled",
+    "Dark bar under the eye faint or missing",
+    "Long snout"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-162143",
@@ -4279,8 +4648,12 @@
      "distinguishing": "Muskellunge is a larger relative."
     }
    ],
-   "typicalLength": null,
-   "habitat": null,
+   "typicalLength": {
+    "minInches": 18.0,
+    "maxInches": 30.0,
+    "note": "From the cited source. Not a legal size."
+   },
+   "habitat": "Quiet, weedy areas of larger lakes and streams",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -4308,6 +4681,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "ctdeep-pike",
     "inat-open-data"
    ]
   },
@@ -4328,7 +4702,12 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Very long body with the dorsal fin close to the tail",
+    "Long, duck-like mouth",
+    "Sides may show faint vertical bars, spots or blotches",
+    "Olive to dark gray back"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-162139",
@@ -4340,7 +4719,7 @@
     }
    ],
    "typicalLength": null,
-   "habitat": null,
+   "habitat": "Cool, clear, weedy lakes and long river pools near fallen trees",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -4378,6 +4757,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "vdwr-musky",
     "inat-open-data"
    ]
   },
@@ -5662,7 +6042,11 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Black ear flap slants upward and has a white margin",
+    "Wavy blue lines on the cheek and gill cover",
+    "Red streak along the lateral line"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-168153",
@@ -5670,7 +6054,7 @@
     }
    ],
    "typicalLength": null,
-   "habitat": null,
+   "habitat": "Pools of creeks and small to medium rivers, and swamps",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -5708,6 +6092,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "flmnh-dollar",
     "inat-open-data"
    ]
   },
@@ -6013,10 +6398,14 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Rounded tail fin",
+    "Three or four parallel dark stripes across the side of the head",
+    "Large eye, short snout and large mouth"
+   ],
    "lookAlikes": [],
    "typicalLength": null,
-   "habitat": null,
+   "habitat": "Swamps, sloughs, lakes and slow backwaters near plants",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -6054,6 +6443,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "flmnh-mudsun",
     "inat-open-data"
    ]
   },
@@ -6376,15 +6766,24 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Two separate dorsal fins, the spiny one with distinct spots",
+    "Bold dark saddles or slanting blotches",
+    "Prominent canine teeth",
+    "White margin along the lower tail lobe"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-650173",
      "distinguishing": "Walleye has no spots on the dorsal fin and a white tip on the lower tail lobe."
     }
    ],
-   "typicalLength": null,
-   "habitat": null,
+   "typicalLength": {
+    "minInches": null,
+    "maxInches": 18.0,
+    "note": "From the cited source. Not a legal size."
+   },
+   "habitat": "Large rivers, lakes and reservoirs, often deep and around wood or rock",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -6422,6 +6821,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "vdwr-sauger",
     "ereg-id",
     "inat-open-data"
    ]
@@ -6510,8 +6910,17 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
-   "lookAlikes": [],
+   "idClues": [
+    "Distinct dark stripes on the tail fin",
+    "Dark grey or black margin on the dorsal fin",
+    "Breeding males reddish"
+   ],
+   "lookAlikes": [
+    {
+     "taxonID": "itis-553308",
+     "distinguishing": "Blue tilapia has no distinct tail stripes and a reddish dorsal margin."
+    }
+   ],
    "typicalLength": null,
    "habitat": null,
    "range": null,
@@ -6551,6 +6960,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "usgs-bluetilapia",
     "inat-open-data"
    ]
   },
@@ -6569,8 +6979,18 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
-   "lookAlikes": [],
+   "idClues": [
+    "No distinct bands or stripes on the tail fin",
+    "Reddish margin on the dorsal fin",
+    "Breeding males metallic blue",
+    "One nostril on each side and a lateral line in two parts, as in other cichlids"
+   ],
+   "lookAlikes": [
+    {
+     "taxonID": "itis-553310",
+     "distinguishing": "Nile tilapia has distinct dark stripes on the tail fin and a dark grey or black dorsal margin."
+    }
+   ],
    "typicalLength": null,
    "habitat": null,
    "range": null,
@@ -6590,6 +7010,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "usgs-bluetilapia",
     "inat-open-data"
    ]
   },
@@ -6932,10 +7353,19 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Deep-bodied with a forked tail",
+    "Lateral line curves downward",
+    "Scaleless fleshy keel between the pelvic fins and the anus",
+    "Adults brassy gold with orange or reddish pelvic fins"
+   ],
    "lookAlikes": [],
-   "typicalLength": null,
-   "habitat": null,
+   "typicalLength": {
+    "minInches": 3.0,
+    "maxInches": 9.0,
+    "note": "From the cited source. Not a legal size."
+   },
+   "habitat": "Weedy lakes and ponds and slow backwaters",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -6973,6 +7403,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "ctdeep-shiner",
     "inat-open-data"
    ]
   },
@@ -8876,15 +9307,24 @@
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Pinkish-silver with many tiny blue spots",
+    "Yellow around the eye and snout",
+    "Round rear nostril, where other porgies have a slit",
+    "Rounded head"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-168909",
      "distinguishing": "Vermilion snapper is streamlined with a large red eye."
     }
    ],
-   "typicalLength": null,
-   "habitat": null,
+   "typicalLength": {
+    "minInches": null,
+    "maxInches": 36.0,
+    "note": "From the cited source. Not a legal size."
+   },
+   "habitat": "Rocky or sandy bottoms",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -8922,6 +9362,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "fwc-redporgy",
     "inat-open-data"
    ]
   },
@@ -9184,7 +9625,7 @@
     },
     {
      "taxonID": "itis-169207",
-     "distinguishing": "Can be confused with Red Porgy; compare both profiles."
+     "distinguishing": "Can be confused with Red Porgy: pinkish-silver with many tiny blue spots."
     }
    ],
    "typicalLength": null,
@@ -9769,15 +10210,27 @@
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Silvery body with no dark marks",
+    "Blackish tip on the tail",
+    "Barbel on the lower jaw"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-169274",
-     "distinguishing": "Southern kingfish has faint dusky bars and is very similar."
+     "distinguishing": "Southern kingfish has no blackish tail tip."
+    },
+    {
+     "taxonID": "itis-169276",
+     "distinguishing": "Northern kingfish has a dark V above the pectoral fin."
     }
    ],
-   "typicalLength": null,
-   "habitat": null,
+   "typicalLength": {
+    "minInches": null,
+    "maxInches": 18.0,
+    "note": "From the cited source. Not a legal size."
+   },
+   "habitat": "Coastal waters, common in the surf along beaches",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -9815,6 +10268,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "fwc-gulfking",
     "inat-open-data"
    ]
   },
@@ -9845,6 +10299,10 @@
     {
      "taxonID": "itis-169274",
      "distinguishing": "Southern kingfish is lighter and lacks the long dorsal spine."
+    },
+    {
+     "taxonID": "itis-169275",
+     "distinguishing": "Can be confused with Gulf Kingfish: silvery body with no dark marks."
     }
    ],
    "typicalLength": null,
@@ -9970,6 +10428,10 @@
     {
      "taxonID": "itis-161116",
      "distinguishing": "Tarpon is a close relative with very large scales and a long trailing dorsal ray."
+    },
+    {
+     "taxonID": "itis-161121",
+     "distinguishing": "Can be confused with Bonefish: long snout overhanging the lower jaw."
     }
    ],
    "typicalLength": null,
@@ -10030,10 +10492,20 @@
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
-   "lookAlikes": [],
+   "idClues": [
+    "Long snout overhanging the lower jaw",
+    "Silvery, slender, rounded body with a bluish or greenish back",
+    "Dark streaks on the upper body",
+    "Black shading on the tips of the dorsal and tail fins"
+   ],
+   "lookAlikes": [
+    {
+     "taxonID": "itis-161111",
+     "distinguishing": "Ladyfish has its mouth at the very front of the head, not under a snout."
+    }
+   ],
    "typicalLength": null,
-   "habitat": null,
+   "habitat": "Shallow inshore flats, usually over seagrass",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -10061,6 +10533,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "fwc-bonefish",
     "inat-open-data"
    ]
   },
@@ -10589,10 +11062,19 @@
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Narrow horizontal blue stripes on the head",
+    "Light bluish-gray body with bronze or yellow",
+    "Large red mouth",
+    "Black blotch on the cheek edge"
+   ],
    "lookAlikes": [],
-   "typicalLength": null,
-   "habitat": null,
+   "typicalLength": {
+    "minInches": null,
+    "maxInches": 18.0,
+    "note": "From the cited source. Not a legal size."
+   },
+   "habitat": "Coastal to offshore waters; young fish inshore",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -10630,6 +11112,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "fwc-whitegrunt",
     "inat-open-data"
    ]
   },
@@ -11046,19 +11529,27 @@
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Second dorsal and anal fins not elongated",
+    "Bronze stripe along the sides",
+    "Dusky second dorsal fin and dark finlets edged in white"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-172423",
-     "distinguishing": "Yellowfin has long yellow second dorsal and anal fins when large."
+     "distinguishing": "Yellowfin tuna has elongated second dorsal and anal fins."
     },
     {
      "taxonID": "itis-172402",
      "distinguishing": "Little tunny has wavy back lines and spots below the pectoral fin."
     }
    ],
-   "typicalLength": null,
-   "habitat": null,
+   "typicalLength": {
+    "minInches": null,
+    "maxInches": 28.0,
+    "note": "From the cited source. Not a legal size."
+   },
+   "habitat": "Coastal to offshore waters",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -11086,6 +11577,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "fwc-blackfin",
     "inat-open-data"
    ]
   },

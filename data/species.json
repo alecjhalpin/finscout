@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "version": "2026.12.27-4",
+ "version": "2026.12.27-5",
  "dataClass": "production",
  "editorialNotes": [
   "Drafted by an AI from the cited pages; needs review by a fisheries biologist.",
   "Aliases include common angler names that the cited pages do not list. They are for search only.",
   "An empty idClues list means no citable source was found, not that the fish has no distinguishing features.",
   "Status entries are for reference and are not rules.",
-  "Photos are iNaturalist community-identified (research grade) observations, then checked by an AI for a clear view. No fisheries expert has confirmed them."
+  "Most photos are iNaturalist community-identified (research grade) observations, then checked by an AI for a clear view. No fisheries expert has confirmed them."
  ],
  "sources": [
   {
@@ -21,7 +21,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -43,7 +43,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -65,7 +65,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -87,7 +87,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -109,7 +109,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -131,7 +131,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -153,7 +153,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -175,7 +175,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -185,28 +185,6 @@
    "contentHash": null,
    "reviewStatus": "pendingReview",
    "notes": null
-  },
-  {
-   "id": "wrd-protected",
-   "jurisdictionID": "us-ga",
-   "authority": "Georgia DNR, Wildlife Resources Division",
-   "officialURL": "https://georgiawildlife.com/sites/default/files/wrd/pdf/WCS/protected%20species%20list_WebVersion_2.pdf",
-   "title": "Protected species list, updated 2026-08-10",
-   "section": null,
-   "revision": null,
-   "effectiveStart": null,
-   "effectiveEnd": null,
-   "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
-   "lastReviewedAt": null,
-   "reviewer": null,
-   "refreshBy": null,
-   "updateIntervalDays": null,
-   "ingestionMethod": "automated reading, restated in own words",
-   "rights": "Facts restated in our own words; no text or images copied. The document describes proposed additions, removals and status changes; confirm which are in force",
-   "contentHash": null,
-   "reviewStatus": "pendingReview",
-   "notes": "The document describes proposed additions, removals and status changes; confirm which are in force"
   },
   {
    "id": "crd-limits",
@@ -219,7 +197,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -241,7 +219,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -263,7 +241,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -285,7 +263,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -307,7 +285,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -329,7 +307,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -351,7 +329,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -373,7 +351,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -395,7 +373,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -417,7 +395,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -439,7 +417,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -461,7 +439,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -483,7 +461,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -505,7 +483,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -527,7 +505,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -549,7 +527,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -571,7 +549,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -593,7 +571,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -615,7 +593,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -637,7 +615,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -659,7 +637,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -681,7 +659,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -703,7 +681,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -725,7 +703,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -747,7 +725,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -769,7 +747,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -791,7 +769,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -813,7 +791,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -835,7 +813,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -857,7 +835,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -879,7 +857,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -901,7 +879,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -923,7 +901,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -945,7 +923,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -967,7 +945,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -989,7 +967,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1011,7 +989,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1033,7 +1011,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1055,7 +1033,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1077,7 +1055,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1087,6 +1065,512 @@
    "contentHash": null,
    "reviewStatus": "pendingReview",
    "notes": null
+  },
+  {
+   "id": "wrd-brief",
+   "jurisdictionID": "us-ga",
+   "authority": "Georgia DNR, Wildlife Resources Division",
+   "officialURL": "https://georgiawildlife.com/sites/default/files/wrd/pdf/regulations/Brief%20materials%20submitted%20to%20the%20Board%20of%20Natural%20Resources%2C%20August%2025%2C%202026.pdf",
+   "title": "Board briefing on rule 391-4-10-.09, 2026-08-25",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied. Pages A-28 to A-30 show the rule in force with proposed changes struck through or underlined",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": "Pages A-28 to A-30 show the rule in force with proposed changes struck through or underlined"
+  },
+  {
+   "id": "wrd-psl",
+   "jurisdictionID": "us-ga",
+   "authority": "Georgia DNR, Wildlife Resources Division",
+   "officialURL": "https://georgiawildlife.com/protectedspecieslist",
+   "title": "Georgia Protected Species List: Proposed Updates",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied. Read 2026-12-27. Says the changes are expected to be recommended for approval in 2027",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": "Read 2026-12-27. Says the changes are expected to be recommended for approval in 2027"
+  },
+  {
+   "id": "wrd-lakesturgeon",
+   "jurisdictionID": "us-ga",
+   "authority": "Georgia DNR, Wildlife Resources Division",
+   "officialURL": "https://georgiawildlife.com/lake-sturgeon-reintroduction-program",
+   "title": "Lake Sturgeon Reintroduction to the Coosa River Basin",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "fws-robust",
+   "jurisdictionID": null,
+   "authority": "US Fish and Wildlife Service",
+   "officialURL": "https://www.fws.gov/species/robust-redhorse-moxostoma-robustum",
+   "title": "Robust Redhorse",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied. Lip shape read through a search summary; reviewer should check",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": "Lip shape read through a search summary; reviewer should check"
+  },
+  {
+   "id": "sc-notchlip",
+   "jurisdictionID": null,
+   "authority": "South Carolina DNR",
+   "officialURL": "https://www.dnr.sc.gov/swap/supplemental/freshwaterfish/notchlipredhorse2015.pdf",
+   "title": "Notchlip Redhorse",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied. Read through a search summary; the page did not open on 2026-12-27. Reviewer should check",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": "Read through a search summary; the page did not open on 2026-12-27. Reviewer should check"
+  },
+  {
+   "id": "mdc-quillback",
+   "jurisdictionID": null,
+   "authority": "Missouri Department of Conservation",
+   "officialURL": "https://mdc.mo.gov/discover-nature/field-guide/quillback",
+   "title": "Quillback",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "mdc-creekchub",
+   "jurisdictionID": null,
+   "authority": "Missouri Department of Conservation",
+   "officialURL": "https://mdc.mo.gov/discover-nature/field-guide/creek-chub",
+   "title": "Creek Chub",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "al-redspotted",
+   "jurisdictionID": null,
+   "authority": "Alabama Department of Conservation",
+   "officialURL": "https://outdooralabama.com/bream/redspotted-sunfish",
+   "title": "Redspotted Sunfish",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "al-lakesturgeon",
+   "jurisdictionID": null,
+   "authority": "Alabama Department of Conservation",
+   "officialURL": "https://outdooralabama.com/sturgeon/lake-sturgeon",
+   "title": "Lake Sturgeon",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "fwc-silverseatrout",
+   "jurisdictionID": null,
+   "authority": "Florida Fish and Wildlife Conservation Commission",
+   "officialURL": "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/silver-seatrout/",
+   "title": "Silver Seatrout",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "vims-cutlassfish",
+   "jurisdictionID": null,
+   "authority": "Virginia Institute of Marine Science",
+   "officialURL": "https://www.vims.edu/research/units/programs/multispecies_fisheries_research/speciesofinterest/atlantic-cutlassfish.php",
+   "title": "Atlantic Cutlassfish",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "fao-sandtigers",
+   "jurisdictionID": null,
+   "authority": "Food and Agriculture Organization of the UN",
+   "officialURL": "https://www.fao.org/4/y4160e/y4160e30.pdf",
+   "title": "Western Central Atlantic guide: sand tiger sharks",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "fao-carcharhinids",
+   "jurisdictionID": null,
+   "authority": "Food and Agriculture Organization of the UN",
+   "officialURL": "https://www.fao.org/4/ad123e/ad123e25.pdf",
+   "title": "Sharks of the World (1984): requiem sharks",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "flmnh-pompanodolphin",
+   "jurisdictionID": null,
+   "authority": "Florida Museum of Natural History",
+   "officialURL": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/pompano-dolphin/",
+   "title": "Pompano Dolphin",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "flmnh-galapagos",
+   "jurisdictionID": null,
+   "authority": "Florida Museum of Natural History",
+   "officialURL": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/galapagos-shark/",
+   "title": "Galapagos Shark",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "flmnh-sevengill",
+   "jurisdictionID": null,
+   "authority": "Florida Museum of Natural History",
+   "officialURL": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/sharpnose-sevengill-shark/",
+   "title": "Sharpnose Sevengill Shark",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "flmnh-bluntsixgill",
+   "jurisdictionID": null,
+   "authority": "Florida Museum of Natural History",
+   "officialURL": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bluntnose-sixgill-shark",
+   "title": "Bluntnose Sixgill Shark",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "flmnh-bigeyesixgill",
+   "jurisdictionID": null,
+   "authority": "Florida Museum of Natural History",
+   "officialURL": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bigeye-sixgill-shark/",
+   "title": "Bigeye Sixgill Shark",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "flmnh-bluntstingray",
+   "jurisdictionID": null,
+   "authority": "Florida Museum of Natural History",
+   "officialURL": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bluntnose-stingray/",
+   "title": "Bluntnose Stingray",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "noaa-manta",
+   "jurisdictionID": null,
+   "authority": "NOAA Fisheries",
+   "officialURL": "https://www.fisheries.noaa.gov/species/giant-manta-ray",
+   "title": "Giant Manta Ray",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied.",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "noaa-grace",
+   "jurisdictionID": null,
+   "authority": "NOAA Fisheries",
+   "officialURL": "https://spo.nmfs.noaa.gov/sites/default/files/legacy-pdfs/tr153.pdf",
+   "title": "Field Guide to Requiem Sharks, NOAA Technical Report NMFS 153",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied. The report says its contents are not copyrighted",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": "The report says its contents are not copyrighted"
+  },
+  {
+   "id": "commons",
+   "jurisdictionID": null,
+   "authority": "Wikimedia Commons",
+   "officialURL": "https://commons.wikimedia.org/",
+   "title": "Wikimedia Commons",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied. Per-image licence recorded on each image",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": "Per-image licence recorded on each image"
+  },
+  {
+   "id": "ku-fish",
+   "jurisdictionID": null,
+   "authority": "University of Kansas Biodiversity Institute",
+   "officialURL": "https://www.gbif.org/",
+   "title": "Fish collection images through GBIF",
+   "section": null,
+   "revision": null,
+   "effectiveStart": null,
+   "effectiveEnd": null,
+   "publishedDate": null,
+   "retrievedAt": "2026-12-27T05:00:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": null,
+   "updateIntervalDays": null,
+   "ingestionMethod": "automated reading, restated in own words",
+   "rights": "Facts restated in our own words; no text or images copied. CC BY 4.0",
+   "contentHash": null,
+   "reviewStatus": "pendingReview",
+   "notes": "CC BY 4.0"
   },
   {
    "id": "noaa-shortnose",
@@ -1099,7 +1583,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1121,7 +1605,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1143,7 +1627,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1165,7 +1649,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1187,7 +1671,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1209,7 +1693,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1231,7 +1715,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1253,7 +1737,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1275,7 +1759,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1297,7 +1781,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1319,7 +1803,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1341,7 +1825,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1363,7 +1847,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1385,7 +1869,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1407,7 +1891,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1429,7 +1913,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1451,7 +1935,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1473,7 +1957,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1495,7 +1979,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1517,7 +2001,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1539,7 +2023,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1561,7 +2045,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -1583,7 +2067,7 @@
    "effectiveStart": null,
    "effectiveEnd": null,
    "publishedDate": null,
-   "retrievedAt": "2026-12-27T03:05:00Z",
+   "retrievedAt": "2026-12-27T05:00:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": null,
@@ -2076,15 +2560,8 @@
    },
    "habitat": "Chattahoochee, Flint and Ocmulgee rivers",
    "range": null,
-   "handlingNotes": "May be protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
-   "statuses": [
-    {
-     "jurisdictionID": "us-ga",
-     "status": "protected",
-     "sourceID": "wrd-protected",
-     "note": "Listed as Rare on a state list dated 2026-08-10 that includes proposed changes. Confirm what is in force."
-    }
-   ],
+   "handlingNotes": "Proposed for state protection. Do not rely on a photo to identify it, and check with Georgia DNR.",
+   "statuses": [],
    "images": [
     {
      "file": "images/micropterus-cataractae-744956912.jpg",
@@ -2101,9 +2578,10 @@
     "itis",
     "wrd-id",
     "ereg-id",
-    "inat-open-data",
-    "wrd-protected"
-   ]
+    "wrd-psl",
+    "inat-open-data"
+   ],
+   "taxonNote": "Georgia DNR has proposed listing this fish as Rare. The proposal was not in force on 2026-12-27 and is expected to go to the Board for approval in 2027."
   },
   {
    "id": "itis-168164",
@@ -2142,13 +2620,13 @@
    },
    "habitat": null,
    "range": null,
-   "handlingNotes": "May be protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
+   "handlingNotes": "Protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
    "statuses": [
     {
      "jurisdictionID": "us-ga",
      "status": "protected",
-     "sourceID": "wrd-protected",
-     "note": "Listed as Rare on a state list dated 2026-08-10 that includes proposed changes. Confirm what is in force."
+     "sourceID": "wrd-brief",
+     "note": "Listed as Rare in Georgia rule 391-4-10-.09, in force on 2026-12-27."
     }
    ],
    "images": [
@@ -2177,7 +2655,7 @@
     "itis",
     "wrd-id",
     "inat-open-data",
-    "wrd-protected"
+    "wrd-brief"
    ]
   },
   {
@@ -2215,15 +2693,8 @@
    },
    "habitat": null,
    "range": null,
-   "handlingNotes": "May be protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
-   "statuses": [
-    {
-     "jurisdictionID": "us-ga",
-     "status": "protected",
-     "sourceID": "wrd-protected",
-     "note": "Listed as Rare on a state list dated 2026-08-10 that includes proposed changes. Confirm what is in force."
-    }
-   ],
+   "handlingNotes": "Proposed for state protection. Do not rely on a photo to identify it, and check with Georgia DNR.",
+   "statuses": [],
    "images": [
     {
      "file": "images/micropterus-tallapoosae-353899104.jpg",
@@ -2249,9 +2720,10 @@
    "sourceIDs": [
     "itis",
     "wrd-id",
-    "inat-open-data",
-    "wrd-protected"
-   ]
+    "wrd-psl",
+    "inat-open-data"
+   ],
+   "taxonNote": "Georgia DNR has proposed listing this fish as Rare. The proposal was not in force on 2026-12-27 and is expected to go to the Board for approval in 2027."
   },
   {
    "id": "itis-1159341",
@@ -2293,15 +2765,8 @@
    },
    "habitat": null,
    "range": null,
-   "handlingNotes": "May be protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
-   "statuses": [
-    {
-     "jurisdictionID": "us-ga",
-     "status": "protected",
-     "sourceID": "wrd-protected",
-     "note": "Listed as Endangered on a state list dated 2026-08-10 that includes proposed changes. Confirm what is in force."
-    }
-   ],
+   "handlingNotes": "Proposed for state protection. Do not rely on a photo to identify it, and check with Georgia DNR.",
+   "statuses": [],
    "images": [
     {
      "file": "images/micropterus-chattahoochae-598895554.jpg",
@@ -2317,9 +2782,10 @@
    "sourceIDs": [
     "itis",
     "wrd-id",
-    "inat-open-data",
-    "wrd-protected"
-   ]
+    "wrd-psl",
+    "inat-open-data"
+   ],
+   "taxonNote": "Georgia DNR has proposed listing this fish as Endangered. The proposal was not in force on 2026-12-27 and is expected to go to the Board for approval in 2027."
   },
   {
    "id": "finscout-micropterus-calliurus",
@@ -2359,15 +2825,8 @@
    },
    "habitat": null,
    "range": null,
-   "handlingNotes": "May be protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
-   "statuses": [
-    {
-     "jurisdictionID": "us-ga",
-     "status": "protected",
-     "sourceID": "wrd-protected",
-     "note": "Listed as Endangered on a state list dated 2026-08-10 that includes proposed changes. Confirm what is in force."
-    }
-   ],
+   "handlingNotes": "Proposed for state protection. Do not rely on a photo to identify it, and check with Georgia DNR.",
+   "statuses": [],
    "images": [
     {
      "file": "images/micropterus-calliurus-355362218.jpg",
@@ -2383,10 +2842,10 @@
    "sourceIDs": [
     "itis",
     "wrd-id",
-    "inat-open-data",
-    "wrd-protected"
+    "wrd-psl",
+    "inat-open-data"
    ],
-   "taxonNote": "No ITIS record as of 2026-12-27; recently described species."
+   "taxonNote": "No ITIS record as of 2026-12-27; recently described species. Georgia DNR has proposed listing this fish as Endangered. The proposal was not in force on 2026-12-27 and is expected to go to the Board for approval in 2027."
   },
   {
    "id": "finscout-micropterus-pucpuggy",
@@ -2426,15 +2885,8 @@
    },
    "habitat": null,
    "range": null,
-   "handlingNotes": "May be protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
-   "statuses": [
-    {
-     "jurisdictionID": "us-ga",
-     "status": "protected",
-     "sourceID": "wrd-protected",
-     "note": "Listed as Threatened on a state list dated 2026-08-10 that includes proposed changes. Confirm what is in force."
-    }
-   ],
+   "handlingNotes": "Proposed for state protection. Do not rely on a photo to identify it, and check with Georgia DNR.",
+   "statuses": [],
    "images": [
     {
      "file": "images/micropterus-pucpuggy-382675431.jpg",
@@ -2460,10 +2912,10 @@
    "sourceIDs": [
     "itis",
     "wrd-id",
-    "inat-open-data",
-    "wrd-protected"
+    "wrd-psl",
+    "inat-open-data"
    ],
-   "taxonNote": "No ITIS record as of 2026-12-27; recently described species."
+   "taxonNote": "No ITIS record as of 2026-12-27; recently described species. Georgia DNR has proposed listing this fish as Threatened. The proposal was not in force on 2026-12-27 and is expected to go to the Board for approval in 2027."
   },
   {
    "id": "itis-167682",
@@ -3343,20 +3795,20 @@
    "typicalLength": null,
    "habitat": null,
    "range": null,
-   "handlingNotes": "May be protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
+   "handlingNotes": "Protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
    "statuses": [
     {
      "jurisdictionID": "us-ga",
      "status": "protected",
-     "sourceID": "wrd-protected",
-     "note": "Listed as Threatened on a state list dated 2026-08-10 that includes proposed changes. Confirm what is in force."
+     "sourceID": "wrd-brief",
+     "note": "Listed as Rare in Georgia rule 391-4-10-.09, in force on 2026-12-27. A 2026 proposal would raise it to Threatened."
     }
    ],
    "images": [],
    "sourceIDs": [
     "itis",
     "flmnh-spottedbh",
-    "wrd-protected"
+    "wrd-brief"
    ]
   },
   {
@@ -5176,7 +5628,12 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Deep, thick, silvery body with a long, sickle-shaped dorsal fin",
+    "No nipple-like bump on the lower lip",
+    "Mouth does not reach back past the front of the eye",
+    "Whitish lower fins"
+   ],
    "lookAlikes": [],
    "typicalLength": null,
    "habitat": null,
@@ -5217,6 +5674,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "mdc-quillback",
     "inat-open-data"
    ]
   },
@@ -5228,40 +5686,63 @@
    "commonNames": [
     "Robust Redhorse"
    ],
-   "aliases": [],
+   "aliases": [
+    "Smallfin Redhorse"
+   ],
    "synonyms": [],
    "family": "Catostomidae",
    "familyCommonName": "Suckers",
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Heavy body with a bronze back and sides",
+    "Scattered dark blotches along the middle of the side and a faint stripe",
+    "Young fish have a bright red tail edge that fades with age",
+    "Large molar-like throat teeth"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-201946",
-     "distinguishing": "Other redhorses are close relatives; this species is protected, so do not rely on a photo."
+     "distinguishing": "Notchlip redhorse is less stout and has a V-shaped rear edge to the lower lip; it is nearly straight in the robust redhorse. This species is protected, so do not rely on a photo."
     },
     {
      "taxonID": "itis-163959",
      "distinguishing": "Spotted sucker has rows of dark spots."
     }
    ],
-   "typicalLength": null,
-   "habitat": null,
+   "typicalLength": {
+    "minInches": null,
+    "maxInches": 31.0,
+    "note": "From the cited source. Not a legal size."
+   },
+   "habitat": "Large rivers of the South Atlantic slope, including the Altamaha and Savannah",
    "range": null,
-   "handlingNotes": "May be protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
+   "handlingNotes": "Protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
    "statuses": [
     {
      "jurisdictionID": "us-ga",
      "status": "protected",
-     "sourceID": "wrd-protected",
-     "note": "Listed as Endangered on a state list dated 2026-08-10 that includes proposed changes. Confirm what is in force."
+     "sourceID": "wrd-brief",
+     "note": "Listed as Endangered in Georgia rule 391-4-10-.09, in force on 2026-12-27."
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "images/moxostoma-robustum-fws.jpg",
+     "caption": "Robust Redhorse",
+     "creator": "Brian Gratwicke",
+     "licence": "CC-BY-2.0",
+     "licenceURL": "https://creativecommons.org/licenses/by/2.0/",
+     "sourceURL": "https://www.fws.gov/media/robust-redhorse-0",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": false
+    }
+   ],
    "sourceIDs": [
     "itis",
-    "wrd-protected"
+    "fws-robust",
+    "wrd-brief"
    ]
   },
   {
@@ -5279,14 +5760,21 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "V-shaped rear edge to the lower lip",
+    "Straight or slightly hollowed dorsal fin edge"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-163945",
-     "distinguishing": "The robust redhorse is protected; do not rely on a photo."
+     "distinguishing": "The robust redhorse is stouter and its lower lip has a nearly straight rear edge. It is protected, so do not rely on a photo."
     }
    ],
-   "typicalLength": null,
+   "typicalLength": {
+    "minInches": 14.0,
+    "maxInches": 18.0,
+    "note": "From the cited source. Not a legal size."
+   },
    "habitat": null,
    "range": null,
    "handlingNotes": null,
@@ -5315,6 +5803,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "sc-notchlip",
     "inat-open-data"
    ]
   },
@@ -5888,21 +6377,31 @@
    "commonNames": [
     "Redspotted Sunfish"
    ],
-   "aliases": [],
+   "aliases": [
+    "Stumpknocker"
+   ],
    "synonyms": [],
    "family": "Centrarchidae",
    "familyCommonName": "Sunfishes",
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Orange spots along the sides of breeding males, without the black spots of the spotted sunfish",
+    "Small mouth that does not reach the front of the eye",
+    "Short, rounded pectoral fin"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-168155",
-     "distinguishing": "Spotted sunfish has rows of small black spots."
+     "distinguishing": "Spotted sunfish has black spots along its sides. The two interbreed in the upper Coosa River in Georgia, so some fish cannot be told apart."
     }
    ],
-   "typicalLength": null,
+   "typicalLength": {
+    "minInches": 6.0,
+    "maxInches": 8.0,
+    "note": "From the cited source. Not a legal size."
+   },
    "habitat": null,
    "range": null,
    "handlingNotes": null,
@@ -5941,6 +6440,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "al-redspotted",
     "inat-open-data"
    ]
   },
@@ -7049,13 +7549,13 @@
    },
    "habitat": "Large coastal rivers and estuaries",
    "range": null,
-   "handlingNotes": "May be protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
+   "handlingNotes": "Protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
    "statuses": [
     {
      "jurisdictionID": "us-ga",
      "status": "protected",
-     "sourceID": "wrd-protected",
-     "note": "Listed as Endangered on a state list dated 2026-08-10 that includes proposed changes. Confirm what is in force."
+     "sourceID": "wrd-brief",
+     "note": "Listed as Endangered in Georgia rule 391-4-10-.09, in force on 2026-12-27."
     }
    ],
    "images": [
@@ -7075,7 +7575,7 @@
     "noaa-shortnose",
     "sc-fw-guide",
     "inat-open-data",
-    "wrd-protected"
+    "wrd-brief"
    ]
   },
   {
@@ -7106,19 +7606,19 @@
     },
     {
      "taxonID": "itis-161071",
-     "distinguishing": "Can be confused with Lake Sturgeon; compare both profiles."
+     "distinguishing": "Can be confused with Lake Sturgeon: rounded snout."
     }
    ],
    "typicalLength": null,
    "habitat": "Large coastal rivers and the sea; may exceed 8 ft",
    "range": null,
-   "handlingNotes": "May be protected in Georgia. Do not rely on a photo to identify it, and check with Georgia DNR.",
+   "handlingNotes": "Proposed for state protection. Do not rely on a photo to identify it, and check with Georgia DNR.",
    "statuses": [
     {
      "jurisdictionID": "us-ga",
      "status": "protected",
-     "sourceID": "wrd-protected",
-     "note": "Listed as Endangered on a state list dated 2026-08-10 that includes proposed changes. Confirm what is in force."
+     "sourceID": "crd-limits",
+     "note": "Georgia Coastal Resources Division allows no harvest."
     }
    ],
    "images": [
@@ -7147,9 +7647,11 @@
     "itis",
     "sc-fw-guide",
     "wrd-fw",
+    "wrd-psl",
     "inat-open-data",
-    "wrd-protected"
-   ]
+    "crd-limits"
+   ],
+   "taxonNote": "Georgia DNR has proposed listing this fish as Endangered. The proposal was not in force on 2026-12-27 and is expected to go to the Board for approval in 2027."
   },
   {
    "id": "itis-161071",
@@ -7166,15 +7668,20 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Rounded snout",
+    "Smooth barbels under the snout, not fringed",
+    "Lower lip has two lobes",
+    "Light tan to brown back, cream below"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-553269",
-     "distinguishing": "Do not rely on a photo to separate sturgeons; Atlantic and shortnose sturgeon are on Georgia's protected species list."
+     "distinguishing": "Do not rely on a photo to separate sturgeons. In Georgia the lake sturgeon lives in the Coosa River system; Atlantic and shortnose sturgeon live in coastal rivers."
     }
    ],
    "typicalLength": null,
-   "habitat": null,
+   "habitat": "Restored by stocking to the Coosa River system in northwest Georgia",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -7202,6 +7709,8 @@
    ],
    "sourceIDs": [
     "itis",
+    "al-lakesturgeon",
+    "wrd-lakesturgeon",
     "inat-open-data"
    ]
   },
@@ -7422,10 +7931,18 @@
    "waterClasses": [
     "freshwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Slender minnow with a black blotch at the front of the dorsal fin",
+    "Black spot at the base of the tail",
+    "Dark olive back and silvery sides with a thick dusky stripe"
+   ],
    "lookAlikes": [],
-   "typicalLength": null,
-   "habitat": null,
+   "typicalLength": {
+    "minInches": 5.0,
+    "maxInches": 12.0,
+    "note": "From the cited source. Not a legal size."
+   },
+   "habitat": "Small creeks",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -7463,6 +7980,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "mdc-creekchub",
     "inat-open-data"
    ]
   },
@@ -7927,10 +8445,22 @@
    "range": null,
    "handlingNotes": null,
    "statuses": [],
-   "images": [],
+   "images": [
+    {
+     "file": "images/kajikia-albida-commons.jpg",
+     "caption": "White Marlin off North Carolina",
+     "creator": "Dominic Sherony",
+     "licence": "CC-BY-SA-2.0",
+     "licenceURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "sourceURL": "https://commons.wikimedia.org/wiki/File:White_Marlin_in_North_Carolina_1394318584.jpg",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": false
+    }
+   ],
    "sourceIDs": [
     "itis",
-    "va-guide"
+    "va-guide",
+    "commons"
    ]
   },
   {
@@ -8324,22 +8854,28 @@
    "commonNames": [
     "Pompano Dolphinfish"
    ],
-   "aliases": [],
+   "aliases": [
+    "Pompano Dolphin"
+   ],
    "synonyms": [],
    "family": "Coryphaenidae",
    "familyCommonName": "Dolphinfishes",
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Body deeper than a quarter of its length, not counting the tail",
+    "Large, square tooth patch on the tongue",
+    "Young fish have a white edge around the whole tail"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-168791",
-     "distinguishing": "Dolphinfish is the common species; males have a very blunt forehead."
+     "distinguishing": "Common dolphinfish is slimmer: its body depth is under a quarter of its length."
     }
    ],
    "typicalLength": null,
-   "habitat": null,
+   "habitat": "Offshore",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -8357,7 +8893,7 @@
    ],
    "sourceIDs": [
     "itis",
-    "va-guide",
+    "flmnh-pompanodolphin",
     "inat-open-data"
    ]
   },
@@ -9969,7 +10505,8 @@
     "Silver Seatrout"
    ],
    "aliases": [
-    "Silver Trout"
+    "Silver Trout",
+    "White Trout"
    ],
    "synonyms": [],
    "family": "Sciaenidae",
@@ -9977,7 +10514,13 @@
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Grayish back with silvery sides and no strong markings, sometimes faint rows of spots",
+    "Pair of large canine teeth at the tip of the upper jaw",
+    "Large eye and short snout",
+    "Lower half of the tail longer than the upper half",
+    "8 to 9 soft anal fin rays"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-169241",
@@ -9988,14 +10531,31 @@
      "distinguishing": "Spotted seatrout has round black dots on the fins."
     }
    ],
-   "typicalLength": null,
-   "habitat": null,
+   "typicalLength": {
+    "minInches": null,
+    "maxInches": 10.0,
+    "note": "From the cited source. Not a legal size."
+   },
+   "habitat": "Offshore over sand or sandy mud; enters bays in cold months",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
-   "images": [],
+   "images": [
+    {
+     "file": "images/cynoscion-nothus-ku.jpg",
+     "caption": "Silver Seatrout, preserved museum specimen",
+     "creator": "University of Kansas Biodiversity Institute",
+     "licence": "CC-BY-4.0",
+     "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceURL": "https://www.gbif.org/occurrence/656962539",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": false
+    }
+   ],
    "sourceIDs": [
-    "itis"
+    "itis",
+    "fwc-silverseatrout",
+    "ku-fish"
    ]
   },
   {
@@ -11920,17 +12480,24 @@
    "commonNames": [
     "Atlantic Cutlassfish"
    ],
-   "aliases": [],
+   "aliases": [
+    "Ribbonfish"
+   ],
    "synonyms": [],
    "family": "Trichiuridae",
    "familyCommonName": "Cutlassfishes",
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Ribbon-like body tapering to a point",
+    "No tail fin and no pelvic fins",
+    "One long dorsal fin along the back",
+    "Steel blue with a silvery shine when fresh"
+   ],
    "lookAlikes": [],
    "typicalLength": null,
-   "habitat": null,
+   "habitat": "Continental shelf to about 330 ft",
    "range": null,
    "handlingNotes": null,
    "statuses": [],
@@ -11958,6 +12525,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "vims-cutlassfish",
     "inat-open-data"
    ]
   },
@@ -12250,10 +12818,22 @@
      "note": "On Georgia's prohibited shark list."
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "images/rhizoprionodon-porosus-noaa-drawing.jpg",
+     "caption": "Caribbean Sharpnose Shark, drawing",
+     "creator": "Mark Grace, NOAA Technical Report NMFS 153 (2001)",
+     "licence": "Public domain",
+     "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "sourceURL": "https://spo.nmfs.noaa.gov/sites/default/files/legacy-pdfs/tr153.pdf",
+     "modifications": "Extracted from the report and re-encoded",
+     "isPrimary": false
+    }
+   ],
    "sourceIDs": [
     "itis",
     "noaa-rec-shark",
+    "noaa-grace",
     "crd-limits"
    ]
   },
@@ -12809,7 +13389,18 @@
      "note": "On Georgia's prohibited shark list."
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "images/isurus-paucus-noaa.jpg",
+     "caption": "Longfin Mako",
+     "creator": "NOAA Fisheries",
+     "licence": "Public domain",
+     "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "sourceURL": "https://www.fisheries.noaa.gov/new-england-mid-atlantic/atlantic-highly-migratory-species/shark-identification-cooperative-shark-2",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": false
+    }
+   ],
    "sourceIDs": [
     "itis",
     "noaa-rec-shark",
@@ -12850,7 +13441,7 @@
     },
     {
      "taxonID": "itis-159884",
-     "distinguishing": "Can be confused with Bigeye Sand Tiger; compare both profiles."
+     "distinguishing": "Can be confused with Bigeye Sand Tiger: very large eyes."
     }
    ],
    "typicalLength": {
@@ -12924,15 +13515,20 @@
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Very large eyes",
+    "Blackish or reddish-black body with no spots",
+    "Often a grey or whitish patch on the first dorsal fin",
+    "Second dorsal fin smaller than the first and larger than the anal fin"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-159888",
-     "distinguishing": "Sand tiger is the inshore relative."
+     "distinguishing": "Sand tiger has small eyes and two dorsal fins of about the same size."
     }
    ],
    "typicalLength": null,
-   "habitat": null,
+   "habitat": "Deep and open ocean",
    "range": null,
    "handlingNotes": null,
    "statuses": [
@@ -12943,10 +13539,22 @@
      "note": "On Georgia's prohibited shark list."
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "images/odontaspis-noronhai-noaa.jpg",
+     "caption": "Bigeye Sand Tiger caught off Hawaii",
+     "creator": "NOAA Pacific Islands Regional Office Observer Program",
+     "licence": "Public domain",
+     "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "sourceURL": "https://commons.wikimedia.org/wiki/File:Odontaspis_noronhai.jpg",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": false
+    }
+   ],
    "sourceIDs": [
     "itis",
-    "noaa-rec-shark",
+    "fao-sandtigers",
+    "commons",
     "crd-limits"
    ]
   },
@@ -13160,7 +13768,7 @@
     },
     {
      "taxonID": "itis-160345",
-     "distinguishing": "Can be confused with Galapagos Shark; compare both profiles."
+     "distinguishing": "Can be confused with Galapagos Shark: low ridge between the dorsal fins."
     }
    ],
    "typicalLength": {
@@ -13255,7 +13863,18 @@
      "note": "On Georgia's prohibited shark list."
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "images/carcharhinus-altimus-noaa.jpg",
+     "caption": "Bignose Shark",
+     "creator": "NOAA Fisheries, Apex Predators Program",
+     "licence": "Public domain",
+     "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "sourceURL": "https://www.fisheries.noaa.gov/new-england-mid-atlantic/atlantic-highly-migratory-species/shark-identification-cooperative-shark",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": false
+    }
+   ],
    "sourceIDs": [
     "itis",
     "noaa-prohibited",
@@ -13278,15 +13897,20 @@
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Low ridge between the dorsal fins",
+    "Broadly rounded snout",
+    "First dorsal fin tall and nearly straight, starting over the inner edge of the pectoral fin",
+    "Long, broad pectoral fins"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-160268",
-     "distinguishing": "Dusky shark is a very similar ridgeback shark."
+     "distinguishing": "Dusky shark is very similar, with a less upright first dorsal fin. A count of backbone segments is the surest way to tell them apart, so a photo cannot settle it."
     }
    ],
    "typicalLength": null,
-   "habitat": null,
+   "habitat": "Oceanic islands; rare along the US mainland",
    "range": null,
    "handlingNotes": null,
    "statuses": [
@@ -13331,6 +13955,8 @@
    ],
    "sourceIDs": [
     "itis",
+    "flmnh-galapagos",
+    "noaa-grace",
     "inat-open-data",
     "crd-limits"
    ]
@@ -13377,7 +14003,18 @@
      "note": "On Georgia's prohibited shark list."
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "images/carcharhinus-signatus-noaa.jpg",
+     "caption": "Night Shark, head",
+     "creator": "NOAA Fisheries",
+     "licence": "Public domain",
+     "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "sourceURL": "https://www.fisheries.noaa.gov/new-england-mid-atlantic/atlantic-highly-migratory-species/shark-identification-cooperative-shark-2",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": false
+    }
+   ],
    "sourceIDs": [
     "itis",
     "noaa-prohibited",
@@ -13476,14 +14113,22 @@
    "commonNames": [
     "Narrowtooth Shark"
    ],
-   "aliases": [],
+   "aliases": [
+    "Copper Shark",
+    "Bronze Whaler"
+   ],
    "synonyms": [],
    "family": "Carcharhinidae",
    "familyCommonName": "Requiem sharks",
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Often bronzy grey, with no strong markings on the fins",
+    "Fairly long, narrowly rounded or pointed snout",
+    "Narrow, bent upper teeth",
+    "Usually no ridge between the dorsal fins"
+   ],
    "lookAlikes": [],
    "typicalLength": null,
    "habitat": null,
@@ -13521,6 +14166,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "fao-carcharhinids",
     "inat-open-data",
     "crd-limits"
    ]
@@ -13561,10 +14207,22 @@
      "note": "On Georgia's prohibited shark list."
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "images/carcharhinus-porosus-noaa-drawing.jpg",
+     "caption": "Smalltail Shark, drawing",
+     "creator": "Mark Grace, NOAA Technical Report NMFS 153 (2001)",
+     "licence": "Public domain",
+     "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "sourceURL": "https://spo.nmfs.noaa.gov/sites/default/files/legacy-pdfs/tr153.pdf",
+     "modifications": "Extracted from the report and re-encoded",
+     "isPrimary": false
+    }
+   ],
    "sourceIDs": [
     "itis",
     "noaa-rec-shark",
+    "noaa-grace",
     "crd-limits"
    ]
   },
@@ -14327,7 +14985,28 @@
      "note": "On Georgia's prohibited shark list."
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "images/alopias-superciliosus-noaa.jpg",
+     "caption": "Bigeye Thresher, head",
+     "creator": "NOAA Fisheries",
+     "licence": "Public domain",
+     "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "sourceURL": "https://www.fisheries.noaa.gov/new-england-mid-atlantic/atlantic-highly-migratory-species/shark-identification-cooperative-shark",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": false
+    },
+    {
+     "file": "images/alopias-superciliosus-noaa-top.jpg",
+     "caption": "Bigeye Thresher, head from above",
+     "creator": "NOAA Fisheries",
+     "licence": "Public domain",
+     "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "sourceURL": "https://www.fisheries.noaa.gov/new-england-mid-atlantic/atlantic-highly-migratory-species/shark-identification-cooperative-shark",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": false
+    }
+   ],
    "sourceIDs": [
     "itis",
     "noaa-rec-shark",
@@ -14410,8 +15089,22 @@
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
-   "lookAlikes": [],
+   "idClues": [
+    "Seven gill slits on each side",
+    "Single small dorsal fin",
+    "Narrow, pointed head",
+    "Large eyes, green in life"
+   ],
+   "lookAlikes": [
+    {
+     "taxonID": "itis-159819",
+     "distinguishing": "Bluntnose sixgill has six gill slits and a blunt snout."
+    },
+    {
+     "taxonID": "itis-564645",
+     "distinguishing": "Bigeye sixgill has six gill slits."
+    }
+   ],
    "typicalLength": null,
    "habitat": null,
    "range": null,
@@ -14438,6 +15131,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "flmnh-sevengill",
     "inat-open-data",
     "crd-limits"
    ]
@@ -14457,11 +15151,20 @@
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Six gill slits on each side",
+    "Single dorsal fin set close to the tail",
+    "Broad head with a blunt, rounded snout",
+    "Six saw-like teeth on each side of the lower jaw"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-564645",
-     "distinguishing": "Bigeye sixgill is a close relative."
+     "distinguishing": "Bigeye sixgill is much smaller, with a narrow pointed head and five comb-like teeth on each side of the lower jaw."
+    },
+    {
+     "taxonID": "itis-159844",
+     "distinguishing": "Can be confused with Sharpnose Sevengill Shark: seven gill slits on each side."
     }
    ],
    "typicalLength": null,
@@ -14500,6 +15203,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "flmnh-bluntsixgill",
     "inat-open-data",
     "crd-limits"
    ]
@@ -14519,11 +15223,20 @@
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Six gill slits on each side",
+    "Single small dorsal fin",
+    "Narrow, pointed head with large eyes",
+    "Five comb-like teeth on each side of the lower jaw"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-159819",
-     "distinguishing": "Bluntnose sixgill is a close relative."
+     "distinguishing": "Bluntnose sixgill is much larger, with a blunt snout and six teeth on each side of the lower jaw."
+    },
+    {
+     "taxonID": "itis-159844",
+     "distinguishing": "Can be confused with Sharpnose Sevengill Shark: seven gill slits on each side."
     }
    ],
    "typicalLength": null,
@@ -14541,6 +15254,7 @@
    "images": [],
    "sourceIDs": [
     "itis",
+    "flmnh-bigeyesixgill",
     "crd-limits"
    ]
   },
@@ -14905,6 +15619,10 @@
     {
      "taxonID": "itis-160951",
      "distinguishing": "Southern stingray has pointed corners and a blunt front edge."
+    },
+    {
+     "taxonID": "itis-160954",
+     "distinguishing": "Can be confused with Bluntnose Stingray: blunt snout."
     }
    ],
    "typicalLength": null,
@@ -14968,11 +15686,19 @@
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Blunt snout",
+    "Disk with rounded corners",
+    "Well-developed skin folds on both the top and underside of the whip-like tail"
+   ],
    "lookAlikes": [
     {
      "taxonID": "itis-160951",
      "distinguishing": "Southern stingray has pointed disc corners."
+    },
+    {
+     "taxonID": "itis-160953",
+     "distinguishing": "Atlantic stingray has a clearly different disk shape."
     }
    ],
    "typicalLength": null,
@@ -15014,6 +15740,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "flmnh-bluntstingray",
     "inat-open-data"
    ],
    "taxonNote": "ITIS files this fish as Dasyatis say."
@@ -15094,7 +15821,12 @@
    "waterClasses": [
     "saltwater"
    ],
-   "idClues": [],
+   "idClues": [
+    "Very wide, diamond-shaped body with long wing-like fins",
+    "Two forward lobes in front of the mouth",
+    "Wide mouth at the front of the head",
+    "Black back with a white belly, or black on both sides"
+   ],
    "lookAlikes": [],
    "typicalLength": null,
    "habitat": null,
@@ -15135,6 +15867,7 @@
    ],
    "sourceIDs": [
     "itis",
+    "noaa-manta",
     "inat-open-data"
    ],
    "taxonNote": "ITIS files this fish as Manta birostris."

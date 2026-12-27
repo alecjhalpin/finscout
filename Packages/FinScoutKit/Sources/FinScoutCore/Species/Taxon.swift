@@ -42,6 +42,8 @@ public struct Taxon: Codable, Hashable, Sendable, Identifiable {
     public var habitat: String?
     public var range: String?
     public var handlingNotes: String?
+    /// A caution about the name or legal standing, such as a listing that is only proposed.
+    public var taxonNote: String?
     public var statuses: [Status]
     public var images: [Image]
     public var sourceIDs: [String]
@@ -50,11 +52,11 @@ public struct Taxon: Codable, Hashable, Sendable, Identifiable {
         self.id = id; self.scientificName = scientificName; self.commonNames = commonNames; self.aliases = aliases
         self.synonyms = synonyms; self.family = family; self.familyCommonName = familyCommonName; self.waterClasses = waterClasses
         self.idClues = idClues; self.lookAlikes = lookAlikes; self.typicalLength = nil; self.habitat = habitat; self.range = range
-        self.handlingNotes = handlingNotes; self.statuses = []; self.images = []; self.sourceIDs = []
+        self.handlingNotes = handlingNotes; self.taxonNote = nil; self.statuses = []; self.images = []; self.sourceIDs = []
     }
 
     enum CodingKeys: String, CodingKey {
-        case id, scientificName, commonNames, aliases, synonyms, family, familyCommonName, waterClasses, idClues, lookAlikes, typicalLength, habitat, range, handlingNotes, statuses, images, sourceIDs
+        case id, scientificName, commonNames, aliases, synonyms, family, familyCommonName, waterClasses, idClues, lookAlikes, typicalLength, habitat, range, handlingNotes, taxonNote, statuses, images, sourceIDs
     }
     public init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
@@ -72,6 +74,7 @@ public struct Taxon: Codable, Hashable, Sendable, Identifiable {
         habitat = try c.decodeIfPresent(String.self, forKey: .habitat)
         range = try c.decodeIfPresent(String.self, forKey: .range)
         handlingNotes = try c.decodeIfPresent(String.self, forKey: .handlingNotes)
+        taxonNote = try c.decodeIfPresent(String.self, forKey: .taxonNote)
         statuses = try c.list(.statuses)
         images = try c.list(.images)
         sourceIDs = try c.list(.sourceIDs)

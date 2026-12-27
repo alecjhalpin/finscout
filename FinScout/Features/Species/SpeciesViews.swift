@@ -132,6 +132,7 @@ struct SpeciesDetailView: View {
                 ForEach(taxon.statuses, id: \.self) { s in
                     StatusBadge(icon: s.status == .protected ? "shield.fill" : "info.circle", text: "\(s.status.rawValue.capitalized) in \(model.data.jurisdictionName(s.jurisdictionID) ?? s.jurisdictionID)", tint: s.status == .protected || s.status == .invasive ? Palette.attention : Palette.teal)
                 }
+                if let n = taxon.taxonNote { Banner(message: n) }
                 if !taxon.idClues.isEmpty {
                     SectionTitle(text: "How to recognise it")
                     VStack(alignment: .leading, spacing: 10) { ForEach(taxon.idClues, id: \.self) { Label($0, systemImage: "eye") } }.font(.subheadline).panel()
@@ -203,21 +204,22 @@ struct SpeciesGallery: View {
                         if let u = SpeciesImage.load(images[i].file) { Image(uiImage: u).resizable().scaledToFill() }
                     }
                     .frame(maxWidth: .infinity).frame(height: 250).clipped().tag(i)
-                    .accessibilityElement().accessibilityLabel("Photo \(i + 1) of \(images.count), \(name)")
+                    .accessibilityElement().accessibilityLabel("Picture \(i + 1) of \(images.count), \(images[i].caption ?? name)")
                 }
             }
             .tabViewStyle(.page(indexDisplayMode: images.count > 1 ? .always : .never))
             .frame(height: 250)
             .clipShape(.rect(cornerRadius: Space.corner))
             VStack(alignment: .leading, spacing: 2) {
-                Text("Photo: \(shown.creator)")
+                if let c = shown.caption, c != name { Text(c).fontWeight(.semibold).foregroundStyle(Palette.text) }
+                Text("Picture: \(shown.creator)")
                 if let m = shown.modifications { Text(m) }
                 HStack(spacing: Space.m) {
                     if let u = shown.licenceURL.flatMap(URL.init(string:)) { Link(shown.licence, destination: u) } else { Text(shown.licence) }
                     if let u = shown.sourceURL.flatMap(URL.init(string:)) { Link("Original", destination: u) }
                 }
                 .fontWeight(.semibold).foregroundStyle(Palette.teal).frame(minHeight: 44)
-                Text("Named by community members, not checked by a fisheries expert.")
+                Text(shown.sourceURL?.contains("inaturalist.org") == true ? "Named by community members, not checked by a fisheries expert." : "Named by the source, not checked again by a fisheries expert.")
             }
             .font(.footnote).foregroundStyle(Palette.muted)
         }

@@ -145,3 +145,10 @@ private typealias S = Synthetic
         #expect(throws: PackError.missing("none.json")) { try PackStore(directory: dir).loadRules("none.json") }
     }
 }
+
+@Suite struct TaxonNoteTests {
+    @Test func noteIsReadFromTheCatalogue() throws {
+        let json = #"{"id":"t","scientificName":"Exemplum notum","commonNames":["Demo Fish"],"taxonNote":"Listing proposed, not in force."}"#
+        #expect(try JSONDecoder().decode(Taxon.self, from: Data(json.utf8)).taxonNote == "Listing proposed, not in force.")
+    }
+}

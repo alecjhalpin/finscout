@@ -16,7 +16,7 @@ public struct CalendarDate: Hashable, Comparable, Sendable, CustomStringConverti
 
     public init?(_ string: String) {
         let parts = string.split(separator: "-", omittingEmptySubsequences: false)
-        guard parts.count == 3, parts[0].count == 4, parts[1].count == 2, parts[2].count == 2,
+        guard string.allSatisfy({ $0 == "-" || ("0"..."9").contains($0) }), parts.count == 3, parts[0].count == 4, parts[1].count == 2, parts[2].count == 2,
               let y = Int(parts[0]), let m = Int(parts[1]), let d = Int(parts[2]) else { return nil }
         self.init(year: y, month: m, day: d)
     }
@@ -83,7 +83,7 @@ public enum SeasonDay: Hashable, Sendable {
     public init?(_ string: String) {
         if string.hasPrefix("--") {
             let parts = string.dropFirst(2).split(separator: "-", omittingEmptySubsequences: false)
-            guard parts.count == 2, parts[0].count == 2, parts[1].count == 2,
+            guard string.allSatisfy({ $0 == "-" || ("0"..."9").contains($0) }), parts.count == 2, parts[0].count == 2, parts[1].count == 2,
                   let m = Int(parts[0]), let d = Int(parts[1]), (1...12).contains(m),
                   // 2024 is a leap year, so "--02-29" is accepted.
                   (1...CalendarDate.daysIn(month: m, year: 2024)).contains(d) else { return nil }

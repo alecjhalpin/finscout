@@ -115,7 +115,7 @@ public struct RuleEvaluator: Sendable {
                 if let b = rule.effectiveEnd, harvestDay > b { continue }
                 let applies = applicability(of: rule, request: request, context: context)
                 if applies.match == .no { continue }
-                let problem = sourceProblem(rule.sourceID, context)
+                let problem = sourceProblem(rule.sourceID, context) ?? groupProblem(rule.taxa, context)
                 if let problem { setReasons.insert(problem) }
                 candidates.append(Candidate(rule: rule, applies: applies.match, why: applies.why, missing: applies.missing, trusted: setIsUsable && problem == nil))
             }
@@ -123,13 +123,29 @@ public struct RuleEvaluator: Sendable {
         reasons += setReasons.sorted()
 
         // Stated precedence. Only a trusted, certainly applicable rule can set another aside.
-        var superseded: [String: String] = [:]
-        var maybeSuperseded: [String: String] = [:]
-        for c in candidates {
-            for target in c.rule.overrides {
-                if c.applies == .yes && c.trusted && scopeIsCertain { superseded[target] = c.rule.id } else { maybeSuperseded[target] = c.rule.id }
+        // A size-limited count that is not about this fish replaces nothing.
+        var overriders: [(rule: Rule, isCertain: Bool)] = []
+        for c in candidates where !c.rule.overrides.isEmpty {
+            var certain = c.applies == .yes && c.trusted && scopeIsCertain
+            if case .count(_, _, _, let size?) = c.rule.value {
+                switch lengthTest(request.length, unit: size.unit, method: size.method, ranges: [size.range]) {
+                case .outside: continue
+                case .unknown: certain = false
+                case .inside: break
+                }
             }
+            overriders.append((c.rule, certain))
         }
+        // A rule that is itself replaced no longer replaces others. The validator rejects cycles, so this settles.
+        var superseded: [String: String] = [:]
+        for _ in 0...overriders.count {
+            var next: [String: String] = [:]
+            for o in overriders where o.isCertain && superseded[o.rule.id] == nil { for t in o.rule.overrides { next[t] = o.rule.id } }
+            if next == superseded { break }
+            superseded = next
+        }
+        var maybeSuperseded: [String: String] = [:]
+        for o in overriders where !o.isCertain || superseded[o.rule.id] != nil { for t in o.rule.overrides { maybeSuperseded[t] = o.rule.id } }
 
         // Two rules of the same kind that disagree, with no stated precedence, cannot be settled here.
         var conflicted = Set<String>()
@@ -156,9 +172,9 @@ public struct RuleEvaluator: Sendable {
         for c in candidates.sorted(by: { ($0.rule.type.order, $0.rule.id) < ($1.rule.type.order, $1.rule.id) }) {
             var outcome: ConstraintOutcome
             var explanation: String
-            if let by = superseded[c.rule.id] {
+            if superseded[c.rule.id] != nil {
                 outcome = .notApplicable
-                explanation = "Replaced here by a more specific rule (\(by))."
+                explanation = "Replaced here by a more specific rule."
             } else if !c.trusted {
                 outcome = .unknown
                 explanation = "Shown for reference only. This rule has not been verified as current."
@@ -171,9 +187,9 @@ public struct RuleEvaluator: Sendable {
             } else if conflicted.contains(c.rule.id) {
                 outcome = .unknown
                 explanation = "Another official rule disagrees and no precedence is stated."
-            } else if let by = maybeSuperseded[c.rule.id] {
+            } else if maybeSuperseded[c.rule.id] != nil {
                 outcome = .unknown
-                explanation = "Another rule (\(by)) may replace this one here."
+                explanation = "Another rule may replace this one here."
             } else {
                 let r = test(c.rule, request: request, context: context)
                 outcome = r.outcome
@@ -190,11 +206,31 @@ public struct RuleEvaluator: Sendable {
             results.append(ConstraintResult(id: c.rule.id, type: c.rule.type, outcome: outcome, requirement: describe(c.rule), explanation: explanation, referenceOnly: !c.trusted, sourceID: c.rule.sourceID, locator: c.rule.locator, originalText: c.rule.originalText))
         }
 
+        // Closure freshness. The check must have covered every authority over this water, using reviewed sources.
+        var closuresAreFresh = false
+        if let check = pack.closureCheck {
+            let age = request.asOf.timeIntervalSince(check.checkedAt)
+            let used = check.sourceIDs.compactMap(pack.source).filter { $0.jurisdictionID.map(jurisdictionIDs.contains) ?? true }
+            let covered = used.contains { $0.jurisdictionID == nil } || jurisdictionIDs.allSatisfy { j in used.contains { $0.jurisdictionID == j } }
+            if age < -300 {
+                reasons.append("The device clock is earlier than the last closure check, so freshness cannot be judged.")
+            } else if age > Double(check.freshForDays) * 86_400 {
+                reasons.append("Emergency closures were last checked on \(CalendarDate(check.checkedAt, in: zone)). That is too long ago to rely on.")
+            } else if !covered || used.contains(where: { sourceProblem($0.id, context) != nil }) {
+                reasons.append("Emergency closures here have not been checked against a reviewed source.")
+            } else {
+                closuresAreFresh = true
+            }
+        } else {
+            reasons.append("Emergency closures have not been checked.")
+        }
+
         // Closures and other notices
         var noticeBlocks = false
         for (n, water) in notices {
             let trusted = sourceProblem(n.sourceID, context) == nil
-            let certain = trusted && water == .yes && scopeIsCertain && n.state == .active
+            // Without an end date, only a recent check shows that the closure still stands.
+            let certain = trusted && water == .yes && scopeIsCertain && n.state == .active && (closuresAreFresh || n.effectiveEnd != nil)
             if n.kind == .closure && certain {
                 results.insert(ConstraintResult(id: n.id, type: .season, outcome: .fail, requirement: n.title, explanation: "An official closure covers this catch.", referenceOnly: false, sourceID: n.sourceID, locator: nil, originalText: nil), at: 0)
             } else {
@@ -203,27 +239,12 @@ public struct RuleEvaluator: Sendable {
             }
         }
 
-        // Closure freshness
-        var closuresAreFresh = false
-        if let check = pack.closureCheck {
-            let age = request.asOf.timeIntervalSince(check.checkedAt)
-            if age < -300 {
-                reasons.append("The device clock is earlier than the last closure check, so freshness cannot be judged.")
-            } else if age <= Double(check.freshForDays) * 86_400 {
-                closuresAreFresh = true
-            } else {
-                reasons.append("Emergency closures were last checked on \(CalendarDate(check.checkedAt, in: zone)). That is too long ago to rely on.")
-            }
-        } else {
-            reasons.append("Emergency closures have not been checked.")
-        }
-
         // Coverage. Every entry that touches this catch must be complete; one good entry does not hide a bad one.
         let touching = pack.coverage.filter { c in
             jurisdictionIDs.contains(c.jurisdictionID) && pack.matches(c.taxa, taxon: taxon) && waterMatch(c.waterScope, context) != .no
         }
         let coverageIsComplete = !touching.isEmpty
-            && touching.contains { $0.jurisdictionID == jurisdictionID }
+            && jurisdictionIDs.allSatisfy { j in touching.contains { $0.jurisdictionID == j } }
             && touching.allSatisfy { c in
                 guard c.isComplete, waterMatch(c.waterScope, context) == .yes, let a = c.effectiveStart, let b = c.effectiveEnd else { return false }
                 return a <= harvestDay && harvestDay <= b && c.sourceIDs.allSatisfy { sourceProblem($0, context) == nil }
@@ -232,6 +253,13 @@ public struct RuleEvaluator: Sendable {
         if !coverageIsComplete {
             reasons.append(touching.isEmpty ? "FinScout has not covered this species here." : "FinScout's coverage of this species here is not complete.")
             for gap in Set(touching.flatMap(\.gaps)).sorted() { reasons.append(gap) }
+        }
+
+        // An authority outside the chosen one, such as a refuge, may have its own rules for this very water.
+        if let id = waterbody?.id {
+            let others = pack.ruleSets.filter { !jurisdictionIDs.contains($0.jurisdictionID) }.contains { $0.rules.contains { $0.waterScope.waterbodyIDs.contains(id) && pack.matches($0.taxa, taxon: taxon) } }
+                || pack.notices.contains { !jurisdictionIDs.contains($0.jurisdictionID) && $0.state != .lifted && $0.kind != .advisory && $0.waterScope.waterbodyIDs.contains(id) && pack.matches($0.taxa, taxon: taxon) }
+            if others { reasons.append("Another authority also has rules or closures for this water.") }
         }
 
         // Verdict
@@ -319,11 +347,26 @@ public struct RuleEvaluator: Sendable {
         return nil
     }
 
+    /// Which species a group holds is a claim of its own, and needs a reviewed source too.
+    private func groupProblem(_ scope: TaxonScope, _ c: Context) -> String? {
+        guard !scope.isEveryFish, !scope.taxonIDs.contains(c.taxon) else { return nil }
+        for g in c.pack.taxonGroups where scope.groupIDs.contains(g.id) && g.taxonIDs.contains(c.taxon) {
+            guard let s = g.sourceID else { return "A species group has no source." }
+            if let p = sourceProblem(s, c) { return p }
+        }
+        return nil
+    }
+
     private func waterMatch(_ scope: WaterScope, _ c: Context) -> Match {
         var result: Match = .yes
         if !scope.waterClasses.isEmpty {
             if let chosen = c.place.waterClass {
-                if !scope.waterClasses.contains(chosen) { return .no }
+                if !scope.waterClasses.contains(chosen) {
+                    // Tidal water can fall under saltwater rules, and the other way round. Agencies draw that line differently.
+                    let marine: Set<WaterClass> = [.saltwater, .tidal]
+                    guard marine.contains(chosen), !marine.isDisjoint(with: scope.waterClasses) else { return .no }
+                    result = .unknown
+                }
             } else if let classes = c.waterbody?.waterClasses, !classes.isEmpty {
                 let overlap = Set(classes).intersection(scope.waterClasses)
                 if overlap.isEmpty { return .no }
@@ -370,6 +413,12 @@ public struct RuleEvaluator: Sendable {
     }
 
     private func conflict(_ a: Rule, _ b: Rule, pack: RulePack) -> Bool {
+        // A ban for all waters beside a limit for this water: the limit suggests an exception that nobody has stated.
+        func exception(_ ban: Rule, _ limit: Rule) -> Bool {
+            guard case .retentionProhibited = ban.value, case .count(let max, _, _, _) = limit.value, max > 0 else { return false }
+            return ban.waterScope.waterbodyIDs.isEmpty && !limit.waterScope.waterbodyIDs.isEmpty && !limit.taxa.isEveryFish
+        }
+        if exception(a, b) || exception(b, a) { return true }
         guard a.type == b.type else { return false }
         switch (a.value, b.value) {
         case (.season, .season), (.length, .length), (.weight, .weight):

@@ -24,15 +24,33 @@ public enum BagCounter {
             case .possession: guard CalendarDate(c.caughtAt, in: zone) == day else { continue }
             }
             if let j = c.place.jurisdictionID, j != jurisdictionID, period != .possession { continue }
+            let water = c.place.waterbodyID.flatMap(pack.waterbody)
+            var unsure = false
+            if !rule.waterScope.waterbodyIDs.isEmpty || !rule.waterScope.excludedWaterbodyIDs.isEmpty {
+                if let id = c.place.waterbodyID {
+                    if rule.waterScope.excludedWaterbodyIDs.contains(id) || (!rule.waterScope.waterbodyIDs.isEmpty && !rule.waterScope.waterbodyIDs.contains(id)) { continue }
+                } else { unsure = true }
+            }
+            if !rule.waterScope.waterClasses.isEmpty {
+                let classes = c.place.waterClass.map { [$0] } ?? water?.waterClasses ?? []
+                let inside = Set(classes).intersection(rule.waterScope.waterClasses)
+                if classes == [.freshwater] && inside.isEmpty { continue }
+                if inside.count != Set(classes).count || classes.isEmpty { unsure = true }
+            }
+            if rule.waterScope.areaDescription?.isEmpty == false { unsure = true }
             if !rule.taxa.isEveryFish {
                 guard let t = c.taxonID else { undecided += 1; continue }
                 guard taxa.contains(t) else { continue }
             }
             if let size {
                 guard let l = c.length, l.source == .physical, l.method == size.method else { undecided += 1; continue }
-                guard size.range.contains(l.millimeters, factor: size.unit.millimeters) else { continue }
+                switch [size.range].contains(l.millimeters, plusMinus: l.uncertaintyMillimeters, factor: size.unit.millimeters) {
+                case .some(true): break
+                case .some(false): continue
+                case .none: undecided += 1; continue
+                }
             }
-            count += 1
+            if unsure { undecided += 1 } else { count += 1 }
         }
         if let trip = journal.trips.first(where: { $0.id == tripID }) {
             let sameDay = CalendarDate(trip.startedAt, in: zone) == day

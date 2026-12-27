@@ -112,6 +112,10 @@ public struct LocationResolver: Sendable {
             let s = suggest(fix: fix, caughtAt: caughtAt, waterbodies: [])
             let usable = !s.ambiguities.contains(.approximateFix) && !s.ambiguities.contains(.staleFix)
             if usable {
+                if let b = waterbody?.bounds {
+                    let c = fix.coordinate, margin = 0.05
+                    if c.latitude < b.minLat - margin || c.latitude > b.maxLat + margin || c.longitude < b.minLon - margin || c.longitude > b.maxLon + margin { a.insert(.conflictsWithFix) }
+                }
                 if let suggested = s.jurisdictionID, suggested != jurisdictionID, jurisdictionID.split(separator: "-").count == 2 {
                     a.insert(s.ambiguities.contains(.nearBoundary) ? .nearBoundary : .conflictsWithFix)
                 } else if s.ambiguities.contains(.nearBoundary) && waterbody == nil {

@@ -81,7 +81,7 @@ struct WhereView: View {
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Confirm") {
                         if usesOwnName { place.waterbodyID = nil }
-                        if !keepsPosition { place.fix = nil }
+                        draft.keepsPosition = keepsPosition
                         draft.setPlace(place)
                         dismiss()
                     }
@@ -92,7 +92,7 @@ struct WhereView: View {
                 place = draft.place
                 if place.jurisdictionID == nil { place.jurisdictionID = model.preferences.homeJurisdictionID }
                 usesOwnName = place.waterbodyID == nil && place.name != nil
-                keepsPosition = place.fix != nil || model.preferences.attachesLocation
+                keepsPosition = draft.keepsPosition || model.preferences.attachesLocation
             }
         }
     }

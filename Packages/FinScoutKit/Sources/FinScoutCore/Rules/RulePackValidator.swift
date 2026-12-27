@@ -87,7 +87,14 @@ public struct RulePackValidator: Sendable {
             if set.status == .published && (set.effectiveStart == nil || set.effectiveEnd == nil) {
                 error(path, "a published rule set needs an effective start and end")
             }
-            for r in set.rules { check(r) }
+            for r in set.rules {
+                check(r)
+                if case .season(let open, let closed) = r.value, let a = set.effectiveStart, let b = set.effectiveEnd {
+                    // Last year's dates left in a new rule set would read as "never open" or "never closed".
+                    let fixed = (open + closed).compactMap { p -> (CalendarDate, CalendarDate)? in if case .fixed(let x) = p.start, case .fixed(let y) = p.end { (x, y) } else { nil } }
+                    if !fixed.isEmpty && fixed.count == (open + closed).count && !fixed.contains(where: { $0.0 <= b && $0.1 >= a }) { error("rules/\(r.id)", "season dates lie outside the rule set's period") }
+                }
+            }
         }
         func check(_ r: Rule) {
             let path = "rules/\(r.id)"
@@ -118,6 +125,8 @@ public struct RulePackValidator: Sendable {
             case .unparsed(let s): if s.isEmpty { error(path, "unparsed rule has no summary") }
             }
         }
+        // One answer is shared by every condition with the same ID, so the question must be the same.
+        for (id, list) in Dictionary(grouping: rules.flatMap(\.conditions), by: \.id) where Set(list.map(\.question)).count > 1 { error("conditions/\(id)", "asks different questions under one id") }
         // Override cycles would make both rules disappear.
         let graph = Dictionary(rules.map { ($0.id, $0.overrides) }, uniquingKeysWith: { a, _ in a })
         for start in graph.keys.sorted() {
@@ -152,6 +161,7 @@ public struct RulePackValidator: Sendable {
             checkSource(n.sourceID, path)
             checkTaxa(n.taxa, path)
             checkWater(n.waterScope, path)
+            checkDates(n.effectiveStart, n.effectiveEnd, path)
         }
         if let c = pack.closureCheck {
             for s in c.sourceIDs { checkSource(s, "closureCheck") }

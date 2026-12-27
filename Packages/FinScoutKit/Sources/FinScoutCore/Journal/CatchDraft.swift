@@ -12,10 +12,12 @@ public struct CatchDraft: Hashable, Sendable {
     public var photoIDs: [String] = []
     public var place = RecordedPlace()
     public var placeConfirmed = false
+    /// The reading always helps check the chosen place. It is saved only if the angler wants that.
+    public var keepsPosition = false
     public var length: LengthReading?
     public var weight: WeightReading?
     public var disposition: Disposition = .notRecorded
-    public var tripID: UUID?
+    public var tripID: UUID? { didSet { if tripID != oldValue { counts = [:] } } }
     public var bait = ""
     public var technique = ""
     public var notes = ""
@@ -28,7 +30,7 @@ public struct CatchDraft: Hashable, Sendable {
         recordID = r.id; caughtAt = r.caughtAt; timeZoneID = r.timeZoneID
         identity = r.taxonID.map(SpeciesIdentity.confirmed) ?? .unknown
         speciesName = r.speciesName; identification = r.identification; reportedMisidentification = r.reportedMisidentification ?? false
-        photoIDs = r.photoIDs; place = r.place; placeConfirmed = r.place.jurisdictionID != nil
+        photoIDs = r.photoIDs; place = r.place; placeConfirmed = r.place.jurisdictionID != nil; keepsPosition = r.place.fix != nil
         length = r.length; weight = r.weight; disposition = r.disposition; tripID = r.tripID
         bait = r.bait ?? ""; technique = r.technique ?? ""; notes = r.notes ?? ""
     }
@@ -63,6 +65,8 @@ public struct CatchDraft: Hashable, Sendable {
 
     public func record(now: Date, evaluation: Evaluation?) -> CatchRecord {
         func clean(_ s: String) -> String? { let t = s.trimmingCharacters(in: .whitespacesAndNewlines); return t.isEmpty ? nil : t }
+        var place = place
+        if !keepsPosition { place.fix = nil }
         var r = CatchRecord(id: recordID ?? UUID(), createdAt: now, caughtAt: caughtAt, timeZoneID: timeZoneID, taxonID: taxonID, speciesName: speciesName, identification: identification, photoIDs: photoIDs, place: place, length: length, weight: weight, disposition: disposition, tripID: tripID, bait: clean(bait), technique: clean(technique), notes: clean(notes))
         r.reportedMisidentification = reportedMisidentification ? true : nil
         r.rulePackVersion = evaluation?.rulePackVersion

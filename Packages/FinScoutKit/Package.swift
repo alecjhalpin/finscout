@@ -12,7 +12,7 @@ let package = Package(
     ],
     targets: [
         .target(name: "FinScoutCore"),
-        .target(name: "FinScoutFixtures", dependencies: ["FinScoutCore"], resources: [.process("Resources")]),
+        .target(name: "FinScoutFixtures", dependencies: ["FinScoutCore"]),
         .executableTarget(name: "packcheck", dependencies: ["FinScoutCore"]),
         .testTarget(name: "FinScoutCoreTests", dependencies: ["FinScoutCore", "FinScoutFixtures"]),
     ],

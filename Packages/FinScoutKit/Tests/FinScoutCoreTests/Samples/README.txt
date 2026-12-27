@@ -1,0 +1,1 @@
+Unedited responses recorded 27 December 2026 from api.weather.gov, api.tidesandcurrents.noaa.gov and api.waterdata.usgs.gov. US Government works, public domain. For parser tests only; never shown in the app.

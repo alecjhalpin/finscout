@@ -21,6 +21,7 @@
 | Journal | CSV export, catch card without a position | Works |
 | Profile | Units, home state, gear, coverage, sources, privacy, delete everything | Works |
 | Profile | Licence reminders | Needs a phone to see the notification |
+| Species | Two fish compared side by side | Works |
 | Species | Guide to 204 Georgia fish, 197 with pictures, offline search | Works; no expert has checked the photos |
 | Data | Signed remote rule updates | Not built |
 | Business | Subscriptions, accounts, sync, sharing with friends, widgets, Apple Watch | Not built |

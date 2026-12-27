@@ -12,29 +12,31 @@ Every push to `main` runs these checks on GitHub's standard hosted machines. Res
 | Screen tests, small phone | `scripts/ci_simulator.sh small` | iPhone 17e simulator, UTC |
 | Screen tests, large phone | `scripts/ci_simulator.sh large`, split over two machines as `large tours` and `large flows` | iPhone 18 Pro Max simulator, Georgia time |
 
-## Baseline: 27 December 2026, commit b828630, [run 52058574214](https://github.com/alecjhalpin/finscout/actions/runs/52058574214)
+## Full run: 27 December 2026, commit 28f1e02, [run 52088157124](https://github.com/alecjhalpin/finscout/actions/runs/52088157124)
 | Check | Result |
 |---|---|
-| Logic tests | 112 passed, 0 failed |
+| Logic tests | 121 passed, 0 failed |
 | Release build | Succeeded |
+| Live weather, tide and river services | Passed |
 | Small phone | 3 of 3 screen tests passed |
-| Large phone | 7 of 7 demo screen tests passed |
-| Real app with live Georgia DNR data | Passed. Explore listed 269 places with the default filter |
+| Large phone | 11 of 11 demo screen tests passed |
+| Real app with live Georgia DNR data | 2 of 2 passed. Explore listed 323 places with the default filter |
 
-The live check of federal services was added after this run.
+The screen tests cover all five tabs in light, dark and large text; a catch from photo to a failed rule check; an unknown fish saved by hand; editing, deleting and restoring a catch, and the bag and journal counts that follow; closed and unverified places; place search; and the loading, offline, saved-copy and camera-off states.
 
-The screen tests open all five tabs in light, dark and large text; take a photo through look-alikes, species choice, rule check, a length that is too short, and saving; save an unknown fish by hand; open the forecast with no connection; and open rule coverage and the species guide.
+The street-level count asked Apple about 65 of the 323 listed places, evenly spread. It had pictures near 12 of them. Nobody checked that the pictures show the right place.
 
-## Found by looking at the first screenshots, and fixed
-- The verdict did not say which rule failed. It now names the rule.
-- The catch time used the phone's time zone, not that of the state where the fish was caught.
-- Icons ran into text at large sizes, and search in the species guide was hidden behind a small icon.
+## Found by these tests and fixed
+- On a new install, a header photo larger than its frame took the taps meant for the Profile button.
+- With large text or the keyboard open, the map card's height fed back into the layout and the app stopped responding.
+- A refresh of the forecast could be canceled by the redraw it caused.
+- A search that matched only unverified places said "No places match". It now offers to show them.
 
 ## Not tested
-- **Any physical iPhone**: camera, light, zoom, GPS, notifications, heat, battery and sunlight readability.
+- **Any physical iPhone**: camera, light, zoom, focus, GPS, haptics, notifications, heat, battery and sunlight readability.
 - **iOS 18 to 26.** The app is built to run from iOS 18, but only the current simulators were used.
-- VoiceOver by a person. Labels exist, but nobody has listened to a full session.
-- Every filter, export, edit and delete path on screen. Their logic has tests; the buttons do not.
+- VoiceOver by a person, and Increase Contrast on screen. The color ratios were calculated.
+- On screen: centering on a real location, map clusters, the full-screen street view, choosing a photo from the library, trips, and export. Clusters, trips and export have logic tests.
 - Photo length estimates against real fish.
 - Whether the Georgia rules are right. No person has compared them with the official text, so the app gives no positive answer for a real catch.
 - Upgrade from an older version, because there is none yet.

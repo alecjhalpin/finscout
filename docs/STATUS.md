@@ -1,6 +1,6 @@
 # Feature status
 
-**Works** means built and covered by automated tests on a simulator or in the logic tests. **Needs a phone** means built, but a simulator cannot prove it.
+**Works** means built, compiled and shown working at least in part by an automated test, either of the logic or on a simulator. Not every button has its own screen test; [TEST_REPORT.md](TEST_REPORT.md) lists what was run and what was not. **Needs a phone** means built, but a simulator cannot prove it.
 
 | Area | Feature | State |
 |---|---|---|

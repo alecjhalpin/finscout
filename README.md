@@ -24,7 +24,7 @@ open FinScout.xcodeproj     # choose the FinScout scheme and an iPhone simulator
 ```sh
 swift test --package-path Packages/FinScoutKit                          # rules, data, forecast, journal. Runs on Mac or Linux.
 swift run --package-path Packages/FinScoutKit packcheck "$PWD/data"     # validates the data files
-scripts/ci_simulator.sh                                                 # app build, UI tests and screenshots (Mac)
+scripts/ci_simulator.sh large                                              # app build, UI tests and screenshots (Mac)
 ```
 
 ## Where things are

@@ -14,6 +14,7 @@ let package = Package(
         .target(name: "FinScoutCore"),
         .target(name: "FinScoutFixtures", dependencies: ["FinScoutCore"]),
         .executableTarget(name: "packcheck", dependencies: ["FinScoutCore"]),
+        .executableTarget(name: "livecheck", dependencies: ["FinScoutCore"]),
         .testTarget(name: "FinScoutCoreTests", dependencies: ["FinScoutCore", "FinScoutFixtures"], resources: [.copy("Samples")]),
     ],
     swiftLanguageModes: [.v6]

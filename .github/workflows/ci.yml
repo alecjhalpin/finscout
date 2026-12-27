@@ -18,6 +18,15 @@ jobs:
       - uses: actions/checkout@v4
       - run: swift test --package-path Packages/FinScoutKit
 
+  live-services:
+    name: Live federal weather, tide and river services
+    # US government services only. Georgia DNR is checked on the simulator, where its responses stay out of the logs.
+    runs-on: ubuntu-latest
+    container: swift:6.4-noble
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift run --package-path Packages/FinScoutKit livecheck "$PWD/data/stations-us-ga.json"
+
   app-release:
     name: Release build
     # Standard hosted runners only. The -xlarge labels are billed even for public repositories.

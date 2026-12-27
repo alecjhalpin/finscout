@@ -19,12 +19,8 @@ enum Demo {
         var d = AppData()
         d.manifestVersion = "demo"
         d.rules = Synthetic.pack()
-        d.species = SpeciesIndex(taxa)
-        // The real guide holds only sourced text and openly licensed photos, so pictures of it can be published.
-        if ProcessInfo.processInfo.arguments.contains("-realSpecies") {
-            let real = AppData.load(from: Bundle.main.resourceURL ?? Bundle.main.bundleURL)
-            d.species = real.species; d.speciesSources = real.speciesSources
-        }
+        // The guide holds only sourced text and openly licensed photos, so it is real here too. The rules and places are not.
+        if let pack = species { d.species = SpeciesIndex(pack.taxa); d.speciesSources = pack.sources }
         d.access = AccessPack(version: "demo", dataClass: .synthetic, sources: [Synthetic.source("demo-access")], points: places)
         d.stations = stations
         let offline = ProcessInfo.processInfo.arguments.contains("-offline")
@@ -37,14 +33,21 @@ enum Demo {
         return model
     }
 
-    static let taxa: [Taxon] = [
-        Taxon(id: Synthetic.bass, scientificName: "Exemplum primum", commonNames: ["Demo Bass"], aliases: ["Green Demo"], waterClasses: [.freshwater],
-              idClues: ["Invented clue: a dark band along the side", "Invented clue: the jaw reaches past the eye"], lookAlikes: [.init(taxonID: Synthetic.lookAlike, distinguishing: "Invented difference: rows of small spots below the band.")]),
-        Taxon(id: Synthetic.lookAlike, scientificName: "Exemplum simile", commonNames: ["Demo Spotted Bass"], waterClasses: [.freshwater],
-              idClues: ["Invented clue: rows of small spots", "Invented clue: the jaw stops at the eye"], lookAlikes: [.init(taxonID: Synthetic.bass, distinguishing: "Invented difference: one solid band.")]),
-        Taxon(id: Synthetic.trout, scientificName: "Exemplum rivi", commonNames: ["Demo Trout"], waterClasses: [.freshwater], idClues: ["Invented clue: pale spots on a dark back"]),
-        Taxon(id: Synthetic.sturgeon, scientificName: "Exemplum magnum", commonNames: ["Demo Sturgeon"], waterClasses: [.freshwater, .tidal], idClues: ["Invented clue: bony plates"]),
-    ]
+    /// The bundled guide, with four fish answering to the invented rules' names.
+    static let species: SpeciesPack? = {
+        guard let u = Bundle.main.url(forResource: "species", withExtension: "json"), var text = try? String(contentsOf: u, encoding: .utf8) else { return nil }
+        for (real, demo) in [("itis-168160", Synthetic.bass), ("itis-168161", Synthetic.lookAlike), ("itis-161989", Synthetic.trout), ("itis-553269", Synthetic.sturgeon)] {
+            text = text.replacingOccurrences(of: "\"\(real)\"", with: "\"\(demo)\"")
+        }
+        return try? FinScoutJSON.decoder().decode(SpeciesPack.self, from: Data(text.utf8))
+    }()
+    private static func fish(_ name: String) -> Taxon? { species?.taxa.first { $0.name == name } }
+
+    /// A licensed photo of the species, by its place in the guide's gallery.
+    static func photo(_ file: String) -> UIImage? {
+        Bundle.main.url(forResource: (file as NSString).lastPathComponent, withExtension: nil).flatMap { UIImage(contentsOfFile: $0.path) }
+    }
+    static var scanPhoto: String { fish("Largemouth Bass")?.images.dropFirst().first?.file ?? "" }
 
     static let places: [AccessPoint] = {
         func p(_ n: Int, _ name: String, _ kinds: [AccessPoint.Kind], _ lat: Double, _ lon: Double, op: AccessPoint.Operation = .open, v: AccessPoint.Verification = .verified) -> AccessPoint {
@@ -65,14 +68,19 @@ enum Demo {
         let start = Synthetic.now
         let place = RecordedPlace(jurisdictionID: Synthetic.state, waterbodyID: Synthetic.lake, name: "Demo Lake", waterClass: .freshwater)
         let trip = Trip(name: "Demo morning on the lake", startedAt: start.addingTimeInterval(-4 * 3_600), timeZoneID: "America/New_York", place: place, checklist: [.init(text: "Fishing license", isDone: true), .init(text: "Ruler and scale", isDone: true), .init(text: "Check closures and weather")])
-        let photo = try? model.photos.save(picture().jpegData(compressionQuality: 0.9) ?? Data())
+        // Species, picture, length, weight, days ago. The first four are today's trip.
+        let log: [(String, Int, String, String?, Int, Disposition)] = [
+            ("Largemouth Bass", 0, "18.5", "3.4", 0, .kept), ("Brown Trout", 1, "14.0", nil, 0, .kept), ("Black Crappie", 0, "11.5", "1.1", 0, .kept), ("Spotted Bass", 0, "12.0", nil, 0, .released),
+            ("Rainbow Trout", 1, "16.8", "1.9", 6, .released), ("Bluegill", 1, "7.6", nil, 9, .released), ("Smallmouth Bass", 0, "17.1", "2.8", 15, .released), ("Chain Pickerel", 0, "22.5", "3.1", 21, .released), ("Yellow Perch", 0, "10.2", nil, 30, .kept),
+            ("Channel Catfish", 0, "24.6", "5.2", 41, .released), ("Red Drum", 1, "26.0", "6.8", 58, .released), ("Largemouth Bass", 1, "15.5", "2.1", 74, .released), ("Bluegill", 2, "6.9", nil, 88, .released), ("Largemouth Bass", 2, "9.5", nil, 103, .released),
+        ]
         model.edit { j in
             j.start(trip)
-            for i in 0..<14 {
-                let t = taxa[[0, 0, 1, 2, 0, 1][i % 6]]
-                var c = CatchRecord(createdAt: start, caughtAt: start.addingTimeInterval(i < 2 ? Double(-i - 1) * 3_600 : Double(-i) * 11 * 86_400), timeZoneID: "America/New_York", taxonID: t.id, speciesName: t.name, place: place,
-                                    length: Synthetic.length("\(12 + i % 5).\([0, 5][i % 2])"), weight: WeightReading(value: Synthetic.n("\(1 + i % 3).4"), unit: .pounds, source: .physical), disposition: i % 3 == 0 ? .kept : .released, tripID: i < 2 ? trip.id : nil, bait: ["Spinner", "Worm", "Spinner"][i % 3], technique: "Casting", notes: i == 0 ? "Overcast, near the old dock." : nil)
-                if i < 5, let photo { c.photoIDs = [photo] }
+            for (i, e) in log.enumerated() {
+                guard let t = fish(e.0) else { continue }
+                var c = CatchRecord(createdAt: start, caughtAt: start.addingTimeInterval(e.4 == 0 ? Double(-i - 1) * 2_400 : Double(-e.4) * 86_400), timeZoneID: "America/New_York", taxonID: t.id, speciesName: t.name, place: place,
+                                    length: Synthetic.length(e.2), weight: e.3.map { WeightReading(value: Synthetic.n($0), unit: .pounds, source: .physical) }, disposition: e.5, tripID: e.4 == 0 ? trip.id : nil, bait: ["Spinner", "Worm", "Spinner"][i % 3], technique: "Casting", notes: i == 0 ? "Overcast, near the old dock." : nil)
+                if t.images.indices.contains(e.1), let d = photo(t.images[e.1].file)?.jpegData(compressionQuality: 0.9), let id = try? model.photos.save(d) { c.photoIDs = [id] }
                 if i % 4 == 0 { c.place.fix = LocationFix(coordinate: Coordinate(latitude: 33.4 + Double(i) * 0.01, longitude: -83.2), horizontalAccuracy: 10, takenAt: c.caughtAt) }
                 j.add(c)
             }
@@ -81,36 +89,13 @@ enum Demo {
             j.licences = [LicenceReminder(name: "Demo license", expires: Synthetic.day("2026-12-31"))]
         }
     }
-
-    /// A drawn fish beside a drawn ruler. No real photo is used.
-    static func picture() -> UIImage {
-        let size = CGSize(width: 1_200, height: 900)
-        let format = UIGraphicsImageRendererFormat()
-        format.scale = 1
-        return UIGraphicsImageRenderer(size: size, format: format).image { c in
-            UIColor(red: 0.62, green: 0.5, blue: 0.36, alpha: 1).setFill(); c.fill(CGRect(origin: .zero, size: size))
-            for y in stride(from: 0, to: 900, by: 90) { UIColor(white: 0, alpha: 0.13).setFill(); c.fill(CGRect(x: 0, y: y, width: 1_200, height: 5)) }
-            let body = UIBezierPath()
-            body.move(to: CGPoint(x: 150, y: 400))
-            body.addCurve(to: CGPoint(x: 890, y: 390), controlPoint1: CGPoint(x: 330, y: 200), controlPoint2: CGPoint(x: 660, y: 230))
-            body.addLine(to: CGPoint(x: 1_050, y: 270)); body.addLine(to: CGPoint(x: 1_010, y: 410)); body.addLine(to: CGPoint(x: 1_050, y: 550)); body.addLine(to: CGPoint(x: 890, y: 430))
-            body.addCurve(to: CGPoint(x: 150, y: 400), controlPoint1: CGPoint(x: 660, y: 600), controlPoint2: CGPoint(x: 330, y: 610))
-            UIColor(red: 0.36, green: 0.47, blue: 0.33, alpha: 1).setFill(); body.fill()
-            UIColor(red: 0.12, green: 0.2, blue: 0.14, alpha: 0.8).setFill(); UIBezierPath(roundedRect: CGRect(x: 330, y: 385, width: 540, height: 34), cornerRadius: 17).fill()
-            UIColor.white.setFill(); UIBezierPath(ovalIn: CGRect(x: 235, y: 345, width: 44, height: 44)).fill()
-            UIColor.black.setFill(); UIBezierPath(ovalIn: CGRect(x: 246, y: 356, width: 22, height: 22)).fill()
-            UIColor(red: 0.95, green: 0.85, blue: 0.4, alpha: 1).setFill(); c.fill(CGRect(x: 240, y: 660, width: 720, height: 70))
-            UIColor.black.setFill()
-            for i in 0...12 { c.fill(CGRect(x: 240 + i * 60 - (i == 12 ? 4 : 0), y: 660, width: 4, height: i % 6 == 0 ? 50 : 30)) }
-        }
-    }
 }
 
 private struct DemoIdentifier: FishIdentifying {
     var unavailableReason: String? { nil }
     var isDemo: Bool { true }
     func identify(imageData: Data) async throws -> IdentificationOutcome {
-        .ambiguous(IdentificationRecord(modelID: "demo", modelVersion: "demo", inferredAt: Synthetic.now, candidates: [.init(taxonID: Synthetic.bass, label: "Demo Bass", score: 0.6), .init(taxonID: Synthetic.lookAlike, label: "Demo Spotted Bass", score: 0.3)], isDemo: true))
+        .ambiguous(IdentificationRecord(modelID: "demo", modelVersion: "demo", inferredAt: Synthetic.now, candidates: [.init(taxonID: Synthetic.bass, label: "Largemouth Bass", score: 0.6), .init(taxonID: Synthetic.lookAlike, label: "Spotted Bass", score: 0.3)], isDemo: true))
     }
 }
 

@@ -4,6 +4,7 @@ import PhotosUI
 import SwiftUI
 
 struct ScanView: View {
+    var onClose: () -> Void
     @Environment(AppModel.self) private var model
     @Environment(\.scenePhase) private var phase
     @Environment(\.openURL) private var openURL
@@ -15,30 +16,27 @@ struct ScanView: View {
     @State private var item: PhotosPickerItem?
     @State private var session: CatchSession?
     @State private var picksSpecies = false
+    @State private var showsHelp = false
     @State private var problem: String?
 
     enum CameraState: Equatable { case starting, needsPermission, denied, unavailable, ready(hasTorch: Bool, zooms: [Double]) }
 
     var body: some View {
         ZStack {
-            Palette.night.ignoresSafeArea()
-            VStack(spacing: Space.m) {
+            backdrop.ignoresSafeArea()
+            VStack(spacing: 0) {
                 topBar
                 viewfinder
-                controls
-                Button { picksSpecies = true } label: { Label("Search species instead", systemImage: "magnifyingglass").font(.headline).frame(maxWidth: .infinity, minHeight: 48) }
-                    .foregroundStyle(.white)
-                    .background(.white.opacity(0.14), in: .rect(cornerRadius: 14))
-                    .accessibilityIdentifier("searchInstead")
+                bottomPanel
             }
-            .padding(.horizontal, Space.gutter)
-            .padding(.bottom, 12)
         }
+        .foregroundStyle(.white)
         .environment(\.colorScheme, .dark)
         .task(id: isActive) { if isActive { await start() } else { engine.stop(); torch = false } }
         .task(id: item) { await importPhoto() }
         .alert("Photo problem", isPresented: Binding(get: { problem != nil }, set: { if !$0 { problem = nil } })) { Button("OK") {} } message: { Text(problem ?? "") }
         .fullScreenCover(item: $session) { s in CatchFlow(session: s, start: s.newPhotos.isEmpty ? .check : .photo) }
+        .sheet(isPresented: $showsHelp) { ScanHelp() }
         .sheet(isPresented: $picksSpecies) {
             SpeciesPicker(water: nil) { t in
                 var d = model.newDraft()
@@ -52,84 +50,127 @@ struct ScanView: View {
 
     private var isActive: Bool { model.tab == .scan && phase == .active && session == nil }
 
+    /// What the camera sees fills the whole screen, behind the controls.
+    @ViewBuilder private var backdrop: some View {
+        switch camera {
+        case .ready: CameraPreview(engine: engine).overlay(scrim)
+        #if DEBUG
+        case .demo: Color.black.overlay { if let i = Demo.photo(Demo.scanPhoto) { Image(uiImage: i).resizable().scaledToFill() } }.clipped().overlay(scrim)
+        #endif
+        default: SceneImage(scene: .shore).overlay(Palette.night.opacity(0.72))
+        }
+    }
+    private var scrim: some View {
+        LinearGradient(stops: [.init(color: .black.opacity(0.7), location: 0), .init(color: .black.opacity(0), location: 0.3), .init(color: .black.opacity(0), location: 0.7), .init(color: .black.opacity(0.4), location: 1)], startPoint: .top, endPoint: .bottom).allowsHitTesting(false)
+    }
+
     private var topBar: some View {
-        HStack {
-            Text("Scan").font(.title.weight(.bold)).foregroundStyle(.white).accessibilityAddTraits(.isHeader)
-            Spacer()
-            if case .ready(true, _) = camera {
-                Button { torch.toggle(); engine.setTorch(torch) } label: { Image(systemName: torch ? "bolt.fill" : "bolt.slash").font(.headline).frame(width: 48, height: 48).background(.white.opacity(0.14), in: .circle) }
-                    .foregroundStyle(torch ? Color.yellow : .white)
-                    .accessibilityLabel(torch ? "Turn light off" : "Turn light on")
+        VStack(spacing: 6) {
+            HStack {
+                Button(action: onClose) { circle("xmark") }.accessibilityLabel("Close the camera").accessibilityIdentifier("closeScan")
+                Spacer()
+                Text("Scan a Fish").font(.title2.weight(.heavy)).accessibilityAddTraits(.isHeader)
+                Spacer()
+                Button { showsHelp = true } label: { circle("questionmark") }.accessibilityLabel("How to take a good photo")
+            }
+            if canAim {
+                Text("Take a clear photo of the whole fish\n(side view works best).").font(.subheadline.weight(.medium)).multilineTextAlignment(.center)
             }
         }
-        .padding(.top, 8)
+        .shadow(color: .black.opacity(0.5), radius: 5)
+        .padding(.horizontal, Space.gutter).padding(.top, 6)
     }
+    private func circle(_ icon: String) -> some View {
+        Image(systemName: icon).font(.headline).frame(width: 46, height: 46).background(.black.opacity(0.45), in: .circle).foregroundStyle(.white)
+    }
+    private var canAim: Bool { switch camera { case .ready, .demo: true; default: false } }
 
     @ViewBuilder private var viewfinder: some View {
         ZStack {
             switch camera {
             case .ready(_, let zooms):
-                CameraPreview(engine: engine)
-                Corners().stroke(.white.opacity(0.9), style: .init(lineWidth: 3, lineCap: .round)).padding(22).allowsHitTesting(false)
+                aim
+                VStack { Spacer(); if zooms.count > 1 { zoomControl(zooms) } }.padding(.bottom, 16)
+            case .demo:
+                aim
                 VStack {
-                    Text("Show the whole fish from the side").font(.subheadline.weight(.semibold)).padding(.horizontal, 14).padding(.vertical, 8).background(.black.opacity(0.55), in: .capsule).foregroundStyle(.white)
                     Spacer()
-                    if zooms.count > 1 {
-                        HStack(spacing: 6) {
-                            ForEach(zooms, id: \.self) { z in
-                                Button { zoom = z; engine.setZoom(z) } label: {
-                                    Text(z == 0.5 ? "0.5×" : "\(Int(z))×").font(.footnote.weight(.bold)).frame(width: 44, height: 44).background(zoom == z ? .white : .black.opacity(0.5), in: .circle).foregroundStyle(zoom == z ? .black : .white)
-                                }
-                                .accessibilityLabel("Zoom \(z.formatted())")
-                                .accessibilityAddTraits(zoom == z ? .isSelected : [])
-                            }
-                        }
-                    }
+                    PictureLabel(text: "Demo photo, not a live camera")
                 }
-                .padding(.vertical, 34)
+                .padding(.bottom, 16)
             case .starting: ProgressView().tint(.white)
             case .needsPermission:
                 message("camera", "Take a photo of your fish", "FinScout looks at the photo on this iPhone. It is not uploaded.") { Button("Allow the camera") { Task { await askForCamera() } }.buttonStyle(.action) }
             case .denied:
                 message("camera.badge.ellipsis", "The camera is turned off", "Turn it on in Settings, or choose a photo you already have.") { Button("Open Settings") { if let u = URL(string: UIApplication.openSettingsURLString) { openURL(u) } }.buttonStyle(.secondary) }
             case .unavailable:
-                message("camera.fill", "No camera here", "Choose a photo you already have, or search for the species.") {
-                    #if DEBUG
-                    if model.isDemo { Button("Use the demo photo") { Task { await use(Demo.picture().jpegData(compressionQuality: 0.9) ?? Data(), fromLibrary: false) } }.buttonStyle(.action).accessibilityIdentifier("demoPhoto") }
-                    #endif
-                }
+                message("camera.fill", "No camera here", "Choose a photo you already have, or search for the species.") { EmptyView() }
             }
-            if isBusy { Color.black.opacity(0.45); ProgressView("Preparing the photo").tint(.white).foregroundStyle(.white) }
+            if isBusy { ProgressView("Preparing the photo").tint(.white).padding(20).background(.black.opacity(0.7), in: .rect(cornerRadius: 16)) }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(.white.opacity(0.06))
-        .clipShape(.rect(cornerRadius: 24))
+    }
+    private var aim: some View {
+        Corners().stroke(.white, style: .init(lineWidth: 4, lineCap: .round, lineJoin: .round))
+            .aspectRatio(1.36, contentMode: .fit).padding(.horizontal, 24)
+            .shadow(color: .black.opacity(0.4), radius: 4).allowsHitTesting(false).accessibilityHidden(true)
+    }
+    private func zoomControl(_ zooms: [Double]) -> some View {
+        HStack(spacing: 4) {
+            ForEach(zooms, id: \.self) { z in
+                Button { zoom = z; engine.setZoom(z) } label: {
+                    Text(z == 0.5 ? "0.5×" : "\(Int(z))×").font(.subheadline.weight(.bold)).frame(width: 58, height: 44)
+                        .background(zoom == z ? Color(red: 0.98, green: 0.96, blue: 0.91) : .clear, in: .capsule).foregroundStyle(zoom == z ? .black : .white)
+                }
+                .accessibilityLabel("Zoom \(z.formatted())")
+                .accessibilityAddTraits(zoom == z ? .isSelected : [])
+            }
+        }
+        .padding(4).background(.black.opacity(0.6), in: .capsule)
     }
     private func message<V: View>(_ icon: String, _ title: String, _ text: String, @ViewBuilder action: () -> V) -> some View {
         ScrollView { StateMessage(icon: icon, title: title, message: text, actions: action).padding(.top, 40) }.scrollBounceBehavior(.basedOnSize)
     }
 
-    private var controls: some View {
-        HStack {
-            PhotosPicker(selection: $item, matching: .images) { Image(systemName: "photo.on.rectangle").font(.title3).frame(width: 56, height: 56).background(.white.opacity(0.14), in: .circle) }
-                .foregroundStyle(.white).accessibilityLabel("Choose a photo").accessibilityIdentifier("choosePhoto")
-            Spacer()
-            Button { Task { await shoot() } } label: {
-                Circle().fill(.white).frame(width: 66, height: 66).padding(6).overlay(Circle().strokeBorder(.white, lineWidth: 4))
+    private var bottomPanel: some View {
+        VStack(spacing: 14) {
+            HStack(alignment: .top) {
+                PhotosPicker(selection: $item, matching: .images) { control("photo.on.rectangle.angled", "Gallery") }
+                    .accessibilityLabel("Choose a photo").accessibilityIdentifier("choosePhoto")
+                Button { Task { await shoot() } } label: {
+                    Circle().fill(Color(red: 0.98, green: 0.96, blue: 0.91)).frame(width: 70, height: 70).padding(6).overlay(Circle().strokeBorder(Color(red: 0.98, green: 0.96, blue: 0.91), lineWidth: 4))
+                }
+                .disabled(!canShoot).opacity(canShoot ? 1 : 0.35)
+                .frame(maxWidth: .infinity)
+                .accessibilityLabel("Take photo").accessibilityIdentifier("shutter")
+                Button { torch.toggle(); engine.setTorch(torch) } label: { control(torch ? "flashlight.on.fill" : "flashlight.off.fill", "Torch", isOn: torch) }
+                    .disabled(!hasTorch).opacity(hasTorch ? 1 : 0.45)
+                    .accessibilityLabel(torch ? "Turn light off" : "Turn light on")
             }
-            .disabled(!canShoot).opacity(canShoot ? 1 : 0.35)
-            .accessibilityLabel("Take photo")
-            Spacer()
-            Button { session = CatchSession(new: model.newDraft()) } label: { Image(systemName: "square.and.pencil").font(.title3).frame(width: 56, height: 56).background(.white.opacity(0.14), in: .circle) }
-                .foregroundStyle(.white).accessibilityLabel("Record a catch without a photo").accessibilityIdentifier("manualCatch")
+            HStack(spacing: 10) {
+                Button { picksSpecies = true } label: { Label("Search species", systemImage: "magnifyingglass").wideControl() }.accessibilityIdentifier("searchInstead")
+                Button { session = CatchSession(new: model.newDraft()) } label: { Label("No photo", systemImage: "square.and.pencil").wideControl() }
+                    .accessibilityLabel("Record a catch without a photo").accessibilityIdentifier("manualCatch")
+            }
         }
+        .padding(.horizontal, Space.gutter).padding(.top, 20).padding(.bottom, 8)
+        .background(Palette.nightPanel.clipShape(.rect(topLeadingRadius: 26, topTrailingRadius: 26)).ignoresSafeArea(edges: .bottom))
     }
-    private var canShoot: Bool { if case .ready = camera { !isBusy } else { false } }
+    private func control(_ icon: String, _ title: String, isOn: Bool = false) -> some View {
+        VStack(spacing: 6) {
+            Image(systemName: icon).font(.title3).frame(width: 52, height: 52).background(isOn ? AnyShapeStyle(Color.yellow) : AnyShapeStyle(.white.opacity(0.16)), in: .circle).foregroundStyle(isOn ? .black : .white)
+            Text(title).font(.footnote.weight(.semibold)).foregroundStyle(.white)
+        }
+        .frame(maxWidth: .infinity)
+        .contentShape(.rect)
+    }
+    private var hasTorch: Bool { if case .ready(true, _) = camera { true } else { false } }
+    private var canShoot: Bool { canAim && !isBusy }
 
     // MARK: Actions
 
     private func start() async {
-        guard !model.isDemo else { camera = .unavailable; return }
+        guard !model.isDemo else { camera = .demo; return }
         switch AVCaptureDevice.authorizationStatus(for: .video) {
         case .authorized:
             if let c = await engine.start() { camera = .ready(hasTorch: c.hasTorch, zooms: c.zooms); engine.setZoom(zoom) } else { camera = .unavailable }
@@ -144,6 +185,9 @@ struct ScanView: View {
     private func shoot() async {
         isBusy = true
         defer { isBusy = false }
+        #if DEBUG
+        if camera == .demo { await use(Demo.photo(Demo.scanPhoto)?.jpegData(compressionQuality: 0.9) ?? Data(), fromLibrary: false); return }
+        #endif
         guard let d = await engine.capture() else { problem = "The photo could not be taken. Try again."; return }
         await use(d, fromLibrary: false)
     }
@@ -162,13 +206,42 @@ struct ScanView: View {
     }
 }
 
+private extension View {
+    func wideControl() -> some View {
+        font(.subheadline.weight(.semibold)).lineLimit(1).minimumScaleFactor(0.7).foregroundStyle(.white)
+            .frame(maxWidth: .infinity, minHeight: 46).background(.white.opacity(0.12), in: .rect(cornerRadius: 13))
+    }
+}
+
 private struct Corners: Shape {
     func path(in r: CGRect) -> Path {
         var p = Path()
-        let l: CGFloat = 34
-        for (x, y, dx, dy) in [(r.minX, r.minY, l, l), (r.maxX, r.minY, -l, l), (r.minX, r.maxY, l, -l), (r.maxX, r.maxY, -l, -l)] {
-            p.move(to: CGPoint(x: x + dx, y: y)); p.addLine(to: CGPoint(x: x, y: y)); p.addLine(to: CGPoint(x: x, y: y + dy))
+        let l: CGFloat = 46, c: CGFloat = 16
+        for (x, y, dx, dy) in [(r.minX, r.minY, 1.0, 1.0), (r.maxX, r.minY, -1.0, 1.0), (r.minX, r.maxY, 1.0, -1.0), (r.maxX, r.maxY, -1.0, -1.0)] {
+            p.move(to: CGPoint(x: x + dx * l, y: y))
+            p.addLine(to: CGPoint(x: x + dx * c, y: y))
+            p.addQuadCurve(to: CGPoint(x: x, y: y + dy * c), control: CGPoint(x: x, y: y))
+            p.addLine(to: CGPoint(x: x, y: y + dy * l))
         }
         return p
+    }
+}
+
+private struct ScanHelp: View {
+    @Environment(\.dismiss) private var dismiss
+    var body: some View {
+        NavigationStack {
+            List {
+                Label("Lay the fish flat or hold it level, side on.", systemImage: "fish")
+                Label("Show the whole fish, from the snout to the tail.", systemImage: "arrow.left.and.right")
+                Label("Use soft light. Turn the fish away from glare.", systemImage: "sun.max")
+                Label("Put a ruler beside it if you want a length estimate.", systemImage: "ruler")
+                Label("Wet your hands first, and be quick if you plan to release it.", systemImage: "drop")
+            }
+            .scrollContentBackground(.hidden).screenBackground()
+            .navigationTitle("A good photo").navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
+        }
+        .presentationDetents([.medium, .large])
     }
 }

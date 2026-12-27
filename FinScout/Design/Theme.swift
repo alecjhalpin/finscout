@@ -3,21 +3,31 @@ import UIKit
 
 /// Colour tokens from the design specification. Each pair was checked for contrast by scripts/check_contrast.py.
 enum Palette {
-    static let surface = token(0xF7F5EE, 0x101B19)
-    static let raised = token(0xFFFFFF, 0x1A2925)
-    static let text = token(0x132D28, 0xF4F6EF)
-    static let muted = token(0x52645D, 0xAABAB1)
-    static let pine = token(0x174C3C, 0x86C7A6)
-    static let teal = token(0x17665F, 0x8DD5CB)
-    static let clay = token(0xA94D27, 0xF4A87A)
-    static let border = token(0xCFD8D1, 0x344A40)
-    static let positive = token(0x176342, 0x90DBAB)
-    static let attention = token(0x795102, 0xF1C46A)
+    static let surface = token(0xFBF6EA, 0x0E1914)
+    static let raised = token(0xFFFCF4, 0x18271F)
+    static let sand = token(0xEFE8D7, 0x24362C)
+    static let text = token(0x14301F, 0xF4F3E8)
+    static let muted = token(0x575E52, 0xA9B5A9)
+    static let pine = token(0x1F4D33, 0x9CCBA4)
+    static let teal = token(0x1C5A4C, 0x9AD3BE)
+    static let clay = token(0xA9450F, 0xF58A4B)
+    static let border = token(0xDDD5C1, 0x33463A)
+    static let positive = token(0x1B6138, 0x97D9A2)
+    static let attention = token(0x7A4A05, 0xF2C063)
     static let failure = token(0xA73631, 0xFFABA4)
-    /// Text on a filled brand or status colour: white in light mode, deep pine in dark mode.
-    static let onFill = token(0xFFFFFF, 0x101B19)
+    /// Filled buttons, selected chips and the camera panel. Always with onFill text.
+    static let pineFill = token(0x1F4D33, 0x2F6E49)
+    static let clayFill = token(0xBC4F17, 0xBC4F17)
+    static let onFill = token(0xFFFFFF, 0xFFFFFF)
+    /// Quiet highlight behind a rating or the selected tab.
+    static let sage = token(0xDDE8C6, 0x2C4A35)
+    static let peach = token(0xFBE0C6, 0x3A2A1C)
+    static let positiveSwitch = token(0x2B7A47, 0x3F9A5C)
+    /// Sun symbols only, never text.
+    static let sun = token(0xD9701B, 0xF7A85B)
     /// The camera screen stays dark in both modes.
-    static let night = Color(red: 0x10 / 255, green: 0x1B / 255, blue: 0x19 / 255)
+    static let night = Color(red: 0x0E / 255, green: 0x19 / 255, blue: 0x14 / 255)
+    static let nightPanel = Color(red: 0x1B / 255, green: 0x36 / 255, blue: 0x27 / 255)
 
     private static func token(_ light: UInt32, _ dark: UInt32) -> Color {
         Color(uiColor: UIColor { $0.userInterfaceStyle == .dark ? rgb(dark) : rgb(light) })
@@ -38,7 +48,7 @@ enum Space {
 }
 
 struct PrimaryButtonStyle: ButtonStyle {
-    var tint: Color = Palette.pine
+    var tint: Color = Palette.pineFill
     @Environment(\.isEnabled) private var isEnabled
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
@@ -62,8 +72,7 @@ struct SecondaryButtonStyle: ButtonStyle {
             .frame(maxWidth: .infinity, minHeight: 50)
             .padding(.horizontal, Space.m)
             .foregroundStyle(Palette.pine)
-            .background(Palette.raised, in: .rect(cornerRadius: 14))
-            .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Palette.pine.opacity(0.45)))
+            .background(Palette.sand, in: .rect(cornerRadius: 14))
             .opacity(isEnabled ? (configuration.isPressed ? 0.7 : 1) : 0.45)
             .contentShape(.rect)
     }
@@ -72,7 +81,7 @@ struct SecondaryButtonStyle: ButtonStyle {
 extension ButtonStyle where Self == PrimaryButtonStyle {
     static var primary: PrimaryButtonStyle { PrimaryButtonStyle() }
     /// The one main action on a screen.
-    static var action: PrimaryButtonStyle { PrimaryButtonStyle(tint: Palette.clay) }
+    static var action: PrimaryButtonStyle { PrimaryButtonStyle(tint: Palette.clayFill) }
 }
 extension ButtonStyle where Self == SecondaryButtonStyle {
     static var secondary: SecondaryButtonStyle { SecondaryButtonStyle() }

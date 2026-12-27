@@ -12,6 +12,9 @@ struct JournalView: View {
     @State private var showsExport = false
     @State private var editing: CatchSession?
     @State private var newTrip = false
+    @State private var showsList = false
+    @State private var searches = false
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     enum Section: String, CaseIterable { case catches = "Catches", trips = "Trips", stats = "Stats" }
 
@@ -19,10 +22,10 @@ struct JournalView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: Space.m) {
-                    SceneHeader(title: "Journal", subtitle: model.journal.catches.isEmpty ? "Your catches stay on this iPhone" : "\(model.journal.catches.count) \(model.journal.catches.count == 1 ? "catch" : "catches"), only on this iPhone")
+                    SceneHeader(title: "Catch Journal", subtitle: "Your fishing log, photos and records, only on this iPhone.")
                     VStack(alignment: .leading, spacing: Space.m) {
                         if let p = model.journalProblem { Banner(kind: .failure, title: "Journal problem", message: p) }
-                        Picker("Section", selection: $section) { ForEach(Section.allCases, id: \.self) { Text($0.rawValue).tag($0) } }.pickerStyle(.segmented)
+                        Segments(options: Section.allCases.map { ($0, $0.rawValue, nil) }, selection: $section)
                         switch section {
                         case .catches: catches
                         case .trips: TripsSection(newTrip: $newTrip)
@@ -33,7 +36,8 @@ struct JournalView: View {
                 }
                 .padding(.bottom, Space.xl)
             }
-            .ignoresSafeArea(edges: model.isDemo ? [] : .top)
+            .safeAreaInset(edge: .bottom) { if section == .catches, !model.journal.catches.isEmpty, model.recentlyDeleted == nil { logButton } }
+            .ignoresSafeArea(edges: .top)
             .foregroundStyle(Palette.text)
             .screenBackground()
             .toolbar(.hidden, for: .navigationBar)
@@ -52,7 +56,7 @@ struct JournalView: View {
                     Button("Undo") { model.undoDelete() }.font(.subheadline.weight(.bold))
                 }
                 .foregroundStyle(Palette.onFill)
-                .padding(.horizontal, 16).frame(minHeight: 50).background(Palette.pine, in: .rect(cornerRadius: 14)).padding(12)
+                .padding(.horizontal, 16).frame(minHeight: 50).background(Palette.pineFill, in: .rect(cornerRadius: 14)).padding(12)
                 .task(id: gone.id) { try? await Task.sleep(for: .seconds(8)); if !Task.isCancelled { model.discardDeleted() } }
             }
         }
@@ -66,33 +70,69 @@ struct JournalView: View {
             }
             .panel()
         } else {
-            HStack(spacing: Space.s) {
-                HStack {
-                    Image(systemName: "magnifyingglass").foregroundStyle(Palette.muted).accessibilityHidden(true)
-                    TextField("Species, place, bait or note", text: $query.text).autocorrectionDisabled()
-                }
-                .padding(.horizontal, 12).frame(minHeight: 48).background(Palette.raised, in: .rect(cornerRadius: 14)).overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Palette.border))
-                Button { showsFilters = true } label: {
-                    Image(systemName: "slider.horizontal.3").font(.headline).frame(width: 48, height: 48)
-                        .foregroundStyle(query.isActive ? Palette.onFill : Palette.pine).background(query.isActive ? Palette.pine : Palette.raised, in: .rect(cornerRadius: 14)).overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Palette.border))
-                }
-                .accessibilityLabel(query.isActive ? "Filters on" : "Filters")
-            }
-            ScrollView(.horizontal) {
-                HStack(spacing: Space.s) {
-                    Chip(title: "Add by hand", icon: "plus", isOn: false) { editing = CatchSession(new: model.newDraft()) }
-                    Chip(title: "My map", icon: "map", isOn: false) { showsMap = true }
-                    Chip(title: "Export", icon: "square.and.arrow.up", isOn: false) { showsExport = true }
-                }
-                .padding(.vertical, 1)
-            }
-            .scrollIndicators(.hidden)
             let found = query.apply(to: model.journal.catches)
+            HStack(spacing: Space.s) {
+                Text(count(found.count)).font(.title3.weight(.bold)).accessibilityAddTraits(.isHeader)
+                Spacer()
+                Button { withAnimation(.snappy) { searches.toggle(); if !searches { query.text = "" } } } label: { RoundIcon(name: "magnifyingglass", isOn: searches) }.accessibilityLabel("Search catches")
+                Button { showsFilters = true } label: { RoundIcon(name: "line.3.horizontal.decrease", isOn: query.isActive) }.accessibilityLabel(query.isActive ? "Filters on" : "Filters")
+                Menu {
+                    Button { showsList.toggle() } label: { Label(showsList ? "Show as pictures" : "Show as a list", systemImage: showsList ? "square.grid.3x3" : "list.bullet") }
+                    Button { showsMap = true } label: { Label("My private map", systemImage: "map") }
+                    Button { showsExport = true } label: { Label("Export", systemImage: "square.and.arrow.up") }
+                } label: { RoundIcon(name: "ellipsis") }
+                .accessibilityLabel("More")
+            }
+            .buttonStyle(.plain)
+            if searches { SearchField(prompt: "Species, place, bait or note", text: $query.text) }
             if found.isEmpty {
                 StateMessage(icon: "magnifyingglass", title: "No matching catches", message: "Try another word or clear the filters.") { Button("Clear") { query = CatchQuery() }.buttonStyle(.secondary) }.panel()
             }
-            LazyVStack(spacing: 12) { ForEach(found) { c in NavigationLink(value: c.id) { CatchCard(record: c) }.buttonStyle(.plain) } }
+            if showsList {
+                LazyVStack(spacing: 12) { ForEach(found) { c in NavigationLink(value: c.id) { CatchCard(record: c) }.buttonStyle(.plain) } }
+            } else {
+                LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10, alignment: .top), count: typeSize.isAccessibilitySize ? 1 : typeSize > .xLarge ? 2 : 3), spacing: 18) {
+                    ForEach(found) { c in NavigationLink(value: c.id) { CatchTile(record: c) }.buttonStyle(.plain) }
+                }
+            }
         }
+    }
+    private func count(_ shown: Int) -> String {
+        let n = model.journal.catches.count
+        return shown == n ? "\(n) \(n == 1 ? "Catch" : "Catches")" : "\(shown) of \(n) Catches"
+    }
+    private var logButton: some View {
+        Menu {
+            Button { model.tab = .scan } label: { Label("Scan a fish", systemImage: "camera") }
+            Button { editing = CatchSession(new: model.newDraft()) } label: { Label("Add by hand", systemImage: "square.and.pencil") }
+        } label: {
+            Label("Log a Catch", systemImage: "plus").font(.headline).foregroundStyle(Palette.onFill)
+                .padding(.horizontal, 30).frame(minHeight: 52).background(Palette.clayFill, in: .capsule)
+                .shadow(color: .black.opacity(0.25), radius: 6, y: 3)
+        }
+        .padding(.bottom, 10)
+        .accessibilityIdentifier("logCatch")
+    }
+}
+
+/// One square in the photo grid.
+struct CatchTile: View {
+    var record: CatchRecord
+    var body: some View {
+        VStack(alignment: .leading, spacing: 3) {
+            Color.clear.aspectRatio(1.18, contentMode: .fit)
+                .overlay { CatchPhoto(id: record.photoIDs.first, pixels: 500) }
+                .clipShape(.rect(cornerRadius: 12))
+                .padding(.bottom, 3)
+            Text(record.speciesName ?? "Not identified").font(.subheadline.weight(.bold)).lineLimit(2)
+            if let l = record.length { Text(Format.length(l)).font(.footnote.weight(.semibold)) }
+            Text(record.caughtAt.formatted(record.style(.dateTime.month(.abbreviated).day().year()))).font(.footnote).foregroundStyle(Palette.muted)
+        }
+        .foregroundStyle(Palette.text)
+        .multilineTextAlignment(.leading)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .contentShape(.rect)
+        .accessibilityElement(children: .combine)
     }
 }
 
@@ -194,7 +234,7 @@ struct CatchDetailView: View {
                     .panel()
                 }
                 if let f = c.place.fix {
-                    Map(initialPosition: .region(.init(center: f.coordinate.clLocation, latitudinalMeters: 1_500, longitudinalMeters: 1_500)), interactionModes: []) { Marker("Catch", coordinate: f.coordinate.clLocation).tint(Palette.clay) }
+                    Map(initialPosition: .region(.init(center: f.coordinate.clLocation, latitudinalMeters: 1_500, longitudinalMeters: 1_500)), interactionModes: []) { Marker("Catch", coordinate: f.coordinate.clLocation).tint(Palette.clayFill) }
                         .frame(height: 170).clipShape(.rect(cornerRadius: Space.corner))
                     Label("The position is private and is left out when you share.", systemImage: "lock.fill").font(.footnote).foregroundStyle(Palette.muted)
                 }
@@ -228,7 +268,7 @@ struct CatchMapView: View {
             if placed.isEmpty {
                 ScrollView { StateMessage(icon: "map", title: "No positions saved", message: "Only catches where you chose to keep the exact position show here. You can choose that when you pick the place.") }
             } else {
-                Map(selection: $selected) { ForEach(placed) { c in Marker(c.speciesName ?? "Not identified", systemImage: "fish", coordinate: c.place.fix!.coordinate.clLocation).tint(Palette.clay).tag(c.id) } }
+                Map(selection: $selected) { ForEach(placed) { c in Marker(c.speciesName ?? "Not identified", systemImage: "fish", coordinate: c.place.fix!.coordinate.clLocation).tint(Palette.clayFill).tag(c.id) } }
                     .safeAreaInset(edge: .bottom) { if let id = selected, let c = placed.first(where: { $0.id == id }) { NavigationLink(value: c.id) { CatchCard(record: c) }.buttonStyle(.plain).padding(12) } }
             }
         }
@@ -306,7 +346,7 @@ private struct CardArt: View {
                 Text(record.speciesName ?? "My catch").font(.system(size: 28, weight: .bold))
                 Text(record.caughtAt.formatted(record.style(.dateTime.month(.wide).day().year()))).font(.system(size: 15))
                 if showsSize, let s = [record.length.map(Format.length), record.weight.map(Format.weight)].compactMap({ $0 }).joined(separator: ", ").nilIfEmpty { Text(s).font(.system(size: 18, weight: .semibold)) }
-                Text("FinScout").font(.system(size: 13, weight: .semibold)).padding(.top, 8).opacity(0.8)
+                BrandLogo(tint: .white, isWide: true).padding(.top, 10)
             }
             .foregroundStyle(.white).padding(22).frame(width: 360, alignment: .leading).background(Color(red: 0.09, green: 0.3, blue: 0.24))
         }

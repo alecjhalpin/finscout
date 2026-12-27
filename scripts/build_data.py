@@ -15,6 +15,10 @@ for p in sorted(src.glob("*.json")):
 images = src / "species-images"
 if images.exists():
     for p in sorted(images.glob("*.jpg")): shutil.copy(p, out / p.name)
+scenery = src / "scenery"
+if scenery.exists():
+    for p in sorted(scenery.glob("scene-*.jpg")): shutil.copy(p, out / p.name)
+    shutil.copy(scenery / "scenery.json", out / "scenery.json")
 version = hashlib.sha256("".join(f["sha256"] for f in files).encode()).hexdigest()[:10]
 (out / "data-manifest.json").write_text(json.dumps({"schemaVersion": 1, "version": version, "files": files}, indent=1))
 print(f"{len(files)} files, version {version}")

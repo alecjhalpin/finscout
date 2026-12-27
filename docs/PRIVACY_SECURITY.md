@@ -18,4 +18,4 @@
 | Outside privacy and legal review | Owner |
 
 ## Who receives what
-NWS: rounded position. NOAA and USGS: station ID. Georgia DNR and GitHub: a fixed request. Apple Maps: searches and the map area. All see the phone's internet address.
+NWS: rounded position. NOAA and USGS: station ID. Georgia DNR and GitHub: a fixed request. Apple Maps: searches, the map area, and the position of a public place whose picture is shown. Google Maps: only when the angler taps "Open in Google Maps", and only that public place's position, never a catch. All see the phone's internet address.

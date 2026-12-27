@@ -12,8 +12,14 @@ struct CheckView: View {
     var body: some View {
         let e = model.evaluate(session.draft)
         ScrollView {
+            VStack(alignment: .leading, spacing: 0) {
+            SceneHeader(title: "Catch Compliance", subtitle: "Check rules and log your catch", scene: .forest, style: .dark, height: 220)
             VStack(alignment: .leading, spacing: Space.m) {
-                VerdictPanel(evaluation: e)
+                VStack(spacing: 10) {
+                    speciesCard
+                    row("Where", session.draft.place.summary(model.data), "mappin.and.ellipse", missing: !session.draft.placeConfirmed || e.missingInputs.contains(.place), .place).panel(padding: 10)
+                }
+                VerdictPanel(evaluation: e, officialURL: officialURL(e))
                 facts(e)
                 questions(e)
                 constraints(e, reference: false)
@@ -21,12 +27,19 @@ struct CheckView: View {
                 sources(e)
                 Text("FinScout is an aid, not legal advice or a license check. The official rules decide.").font(.footnote).foregroundStyle(Palette.muted)
             }
-            .padding(Space.gutter)
+            .padding(.horizontal, Space.gutter)
+            .padding(.bottom, Space.gutter)
+            .overlapsHeader()
+            }
+            .tint(Palette.pine)
         }
+        .ignoresSafeArea(edges: .top)
         .foregroundStyle(Palette.text)
         .screenBackground()
         .navigationTitle("Rule check")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar { ToolbarItem(placement: .principal) { Text("").accessibilityHidden(true) } }
+        .modifier(DarkBarBeforeGlass())
         .safeAreaInset(edge: .bottom) {
             Button("Continue to save") { session.path.append(.details) }.buttonStyle(.action)
                 .padding(.horizontal, Space.gutter).padding(.vertical, 10).background(.bar)
@@ -49,12 +62,9 @@ struct CheckView: View {
 
     // MARK: Facts
 
-    private func facts(_ e: Evaluation) -> some View {
+    @ViewBuilder private func facts(_ e: Evaluation) -> some View {
+        SectionTitle(text: "Catch Details")
         VStack(spacing: 0) {
-            row("Species", speciesText, "fish", missing: session.draft.taxonID == nil, .species)
-            Divider()
-            row("Where", session.draft.place.summary(model.data), "mappin.and.ellipse", missing: !session.draft.placeConfirmed || e.missingInputs.contains(.place), .place)
-            Divider()
             row("Length", session.draft.length.map { "\(Format.length($0)), \($0.method.title.lowercased())" } ?? "Not measured", "ruler", missing: e.missingInputs.contains { if case .length = $0 { true } else { false } }, .length)
             Divider()
             row("Weight", session.draft.weight.map(Format.weight) ?? "Not weighed", "scalemass", missing: e.missingInputs.contains(.weight), .weight)
@@ -64,6 +74,36 @@ struct CheckView: View {
                 .padding(.vertical, 8)
         }
         .panel(padding: 14)
+    }
+    private var speciesCard: some View {
+        let taxon = session.draft.taxonID.flatMap(model.data.species.taxon)
+        return Button { sheet = .species } label: {
+            HStack(spacing: 14) {
+                Group {
+                    if let d = session.newPhotos.first, let i = UIImage(data: d) { Color.clear.overlay { Image(uiImage: i).resizable().scaledToFill() }.clipped() }
+                    else if let taxon { SpeciesImage(taxon: taxon) }
+                    else { ZStack { Palette.sage; Image(systemName: "fish").font(.title2).foregroundStyle(Palette.pine) } }
+                }
+                .frame(width: 112, height: 72).clipShape(.rect(cornerRadius: 10)).accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Species").font(.footnote).foregroundStyle(Palette.muted)
+                    Text(speciesText).font(.title3.weight(.bold))
+                    if taxon == nil { StatusBadge(icon: "exclamationmark.circle", text: "Needed", tint: Palette.attention) }
+                }
+                .multilineTextAlignment(.leading)
+                Spacer(minLength: 4)
+                Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(Palette.muted)
+            }
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .panel(padding: 10)
+        .accessibilityIdentifier("fact-species")
+    }
+    /// The page that settles the question: the source of a checked rule, or the state's own rules page.
+    private func officialURL(_ e: Evaluation) -> URL? {
+        let state = model.data.directory?.state(session.draft.place.jurisdictionID ?? model.preferences.homeJurisdictionID ?? "us-ga")
+        return (e.sources.first?.officialURL ?? state?.regulationsURL).flatMap(URL.init(string:))
     }
     private var speciesText: String {
         switch session.draft.identity {
@@ -165,8 +205,18 @@ struct CheckView: View {
     }
 }
 
+/// Before the glass navigation bar, a solid dark bar keeps its buttons readable over the photo.
+private struct DarkBarBeforeGlass: ViewModifier {
+    func body(content: Content) -> some View {
+        if #available(iOS 26, *) { content } else {
+            content.toolbarBackground(Palette.night, for: .navigationBar).toolbarBackground(.visible, for: .navigationBar).toolbarColorScheme(.dark, for: .navigationBar)
+        }
+    }
+}
+
 struct VerdictPanel: View {
     var evaluation: Evaluation
+    var officialURL: URL?
     @State private var showsAll = false
     private var style: (icon: String, tint: Color, text: String) {
         switch evaluation.verdict {
@@ -202,6 +252,9 @@ struct VerdictPanel: View {
                     Label { Text(r) } icon: { Image(systemName: "circle.fill").font(.system(size: 6)) }.font(.subheadline)
                 }
                 if evaluation.reasons.count > 3 { Button(showsAll ? "Show fewer" : "Show all \(evaluation.reasons.count) reasons") { showsAll.toggle() }.font(.subheadline.weight(.semibold)).frame(minHeight: 44) }
+            }
+            if let officialURL {
+                Link(destination: officialURL) { Label("View Official Source", systemImage: "arrow.up.right.square") }.buttonStyle(.primary)
             }
             Text("Coverage here: \(evaluation.coverageStatus.title). Rule data \(evaluation.rulePackVersion ?? "not available").").font(.footnote).foregroundStyle(Palette.muted)
         }

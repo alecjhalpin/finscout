@@ -162,4 +162,12 @@ private actor StubFetcher: HTTPFetching {
         #expect(ActivityEstimate.estimate(for: hour("2026-06-15T16:00:00Z", wind: "25 mph", "Sunny"), sun: sun).level == .lower)
         #expect(ActivityEstimate.estimate(for: hour("2026-06-15T16:00:00Z", wind: nil, "Sunny"), sun: sun).level == .notRated)
     }
+
+    @Test func outlookNeverOversells() {
+        #expect(ActivityEstimate.outlook([]) == .init(level: .notRated, higher: 0, rated: 0, total: 0))
+        #expect(ActivityEstimate.outlook([.notRated, .notRated]).level == .notRated)
+        #expect(ActivityEstimate.outlook([.higher, .typical, .notRated]) == .init(level: .typical, higher: 1, rated: 2, total: 3))
+        #expect(ActivityEstimate.outlook([.higher, .higher, .lower]).level == .higher)
+        #expect(ActivityEstimate.outlook([.lower, .higher]).level == .lower)
+    }
 }

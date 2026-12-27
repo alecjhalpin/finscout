@@ -5,21 +5,19 @@ import UIKit
 /// A licensed reference picture, or a drawn placeholder. Never another species standing in.
 struct SpeciesImage: View {
     var taxon: Taxon
+    var pixels = 480
+    @State private var image: UIImage?
     var body: some View {
-        ZStack {
-            Palette.teal.opacity(0.12)
-            if let name = taxon.primaryImage?.file, let image = Self.load(name) {
-                Image(uiImage: image).resizable().scaledToFill()
-            } else {
-                Image(systemName: "fish").font(.title2).foregroundStyle(Palette.teal)
+        let name = taxon.primaryImage?.file
+        Color.clear
+            .overlay {
+                if let name, let i = image ?? BundledImage.cached(name, pixels: pixels) { Image(uiImage: i).resizable().scaledToFill() } else {
+                    ZStack { Palette.sage; Image(systemName: "fish").font(.title2).foregroundStyle(Palette.pine) }
+                }
             }
-        }
-        .clipped()
-        .accessibilityHidden(true)
-    }
-    static func load(_ file: String) -> UIImage? {
-        let name = (file as NSString).lastPathComponent
-        return Bundle.main.url(forResource: name, withExtension: nil).flatMap { UIImage(contentsOfFile: $0.path) }
+            .clipped()
+            .task(id: name) { if let name { image = await BundledImage.load(name, pixels: pixels) } }
+            .accessibilityHidden(true)
     }
 }
 
@@ -88,25 +86,106 @@ struct WaterMenu: View {
     }
 }
 
+/// The groups anglers ask for, worked out from each fish's family and name.
+enum SpeciesGroup: String, CaseIterable {
+    case all = "All Species", bass = "Bass", trout = "Trout", panfish = "Panfish", catfish = "Catfish", pike = "Pike", drum = "Drum", sharks = "Sharks", favorites = "Favorites"
+    func contains(_ t: Taxon) -> Bool {
+        let isBass = t.name.localizedCaseInsensitiveContains("bass")
+        return switch self {
+        case .all, .favorites: true
+        case .bass: isBass
+        case .trout: t.family == "Salmonidae"
+        case .panfish: (t.family == "Centrarchidae" && !isBass) || t.name == "Yellow Perch"
+        case .catfish: ["Ictaluridae", "Ariidae"].contains(t.family)
+        case .pike: t.family == "Esocidae"
+        case .drum: t.family == "Sciaenidae"
+        case .sharks: (t.familyCommonName ?? "").localizedCaseInsensitiveContains("shark") || t.familyCommonName == "Sand tigers"
+        }
+    }
+}
+
 struct SpeciesGuideView: View {
     @Environment(AppModel.self) private var model
     @State private var query = ""
     @State private var water: WaterClass?
-    @State private var favouritesOnly = false
+    @State private var group: SpeciesGroup = .all
     var body: some View {
-        let found = model.data.species.search(query, water: water).filter { !favouritesOnly || model.journal.favouriteTaxa.contains($0.id) }
-        List {
-            Toggle("Favorites only", isOn: $favouritesOnly).listRowBackground(Palette.raised)
-            if found.isEmpty {
-                StateMessage(icon: "fish", title: model.data.species.taxa.isEmpty ? "No species guide" : "No match", message: model.data.species.taxa.isEmpty ? "This version of FinScout has no species list." : "Try another name or turn off a filter.").listRowBackground(Color.clear)
+        let logged = Set(model.journal.catches.compactMap(\.taxonID))
+        let found = model.data.species.search(query, water: water).filter { group.contains($0) && (group != .favorites || model.journal.favouriteTaxa.contains($0.id)) }
+        ScrollView {
+            LazyVStack(alignment: .leading, spacing: 12) {
+                SceneHeader(title: "Species Field Guide", subtitle: "Compare fish, read what sets them apart, and track the ones you log.")
+                SearchField(prompt: "Search species, such as trout or bass", text: $query, id: "speciesSearch").padding(.horizontal, Space.gutter)
+                ScrollView(.horizontal) {
+                    HStack(spacing: Space.s) { ForEach(SpeciesGroup.allCases, id: \.self) { g in Chip(title: g.rawValue, icon: nil, isOn: group == g) { group = g } } }
+                        .padding(.vertical, 1).padding(.horizontal, Space.gutter)
+                }
+                .scrollIndicators(.hidden)
+                Group {
+                    if query.isEmpty, !model.data.species.taxa.isEmpty { collection(logged) }
+                    if found.isEmpty {
+                        StateMessage(icon: "fish", title: model.data.species.taxa.isEmpty ? "No species guide" : "No match", message: model.data.species.taxa.isEmpty ? "This version of FinScout has no species list." : "Try another name or turn off a filter.").panel()
+                    }
+                    ForEach(found) { t in NavigationLink { SpeciesDetailView(taxon: t) } label: { GuideCard(taxon: t, isLogged: logged.contains(t.id)) }.buttonStyle(.plain) }
+                }
+                .padding(.horizontal, Space.gutter)
             }
-            ForEach(found) { t in NavigationLink { SpeciesDetailView(taxon: t) } label: { SpeciesRow(taxon: t) }.listRowBackground(Palette.raised) }
+            .padding(.bottom, Space.xl)
         }
-        .scrollContentBackground(.hidden)
+        .ignoresSafeArea(edges: .top)
+        .scrollDismissesKeyboard(.immediately)
+        .foregroundStyle(Palette.text)
         .screenBackground()
-        .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: "Name or scientific name")
-        .navigationTitle("Species guide")
-        .toolbar { ToolbarItem(placement: .primaryAction) { WaterMenu(water: $water) } }
+        .navigationTitle("Species guide").navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            ToolbarItem(placement: .principal) { Text("").accessibilityHidden(true) }
+            ToolbarItem(placement: .primaryAction) { WaterMenu(water: $water) }
+        }
+    }
+    private func collection(_ logged: Set<TaxonID>) -> some View {
+        let all = model.data.species.taxa.count, mine = model.data.species.taxa.filter { logged.contains($0.id) }.count
+        return VStack(alignment: .leading, spacing: 10) {
+            HStack(spacing: 12) {
+                FishMark().fill(Palette.pine, style: .init(eoFill: true)).frame(width: 42, height: 22).accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: 1) { Text("My Collection").font(.headline); Text("\(mine) of \(all) species logged").font(.footnote).foregroundStyle(Palette.muted) }
+                Spacer()
+                Text((Double(mine) / Double(all)).formatted(.percent.precision(.fractionLength(0)))).font(.title3.weight(.heavy)).foregroundStyle(Palette.pine)
+            }
+            GeometryReader { g in
+                ZStack(alignment: .leading) { Capsule().fill(Palette.sand); Capsule().fill(Palette.pineFill).frame(width: mine == 0 ? 0 : max(12, g.size.width * CGFloat(mine) / CGFloat(all))) }
+            }
+            .frame(height: 12).accessibilityHidden(true)
+        }
+        .panel(padding: 14)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+private struct GuideCard: View {
+    @Environment(\.dynamicTypeSize) private var typeSize
+    var taxon: Taxon
+    var isLogged: Bool
+    var body: some View {
+        let big = typeSize.isAccessibilitySize
+        let layout = big ? AnyLayout(VStackLayout(alignment: .leading, spacing: 10)) : AnyLayout(HStackLayout(spacing: 12))
+        layout {
+            SpeciesImage(taxon: taxon).frame(width: big ? nil : 142, height: big ? 170 : 100).clipShape(.rect(cornerRadius: 12))
+            VStack(alignment: .leading, spacing: 3) {
+                HStack(alignment: .top) {
+                    Text(taxon.name).font(.headline.weight(.bold))
+                    Spacer(minLength: 4)
+                    Image(systemName: isLogged ? "checkmark.circle.fill" : "circle").font(.title3).foregroundStyle(isLogged ? Palette.positive : Palette.muted).accessibilityLabel(isLogged ? "Logged" : "Not logged yet")
+                }
+                Text(taxon.scientificName).font(.subheadline).italic()
+                if let f = taxon.familyCommonName ?? taxon.family { Text("Family: \(f)").font(.footnote).foregroundStyle(Palette.muted) }
+                if !taxon.waterClasses.isEmpty { Text("Water: \(taxon.waterClasses.map { $0.title.lowercased() }.joined(separator: ", "))").font(.footnote).foregroundStyle(Palette.muted) }
+            }
+            .multilineTextAlignment(.leading)
+            if !big { Image(systemName: "chevron.right").font(.footnote.weight(.bold)).foregroundStyle(Palette.muted) }
+        }
+        .panel(padding: 8)
+        .contentShape(.rect)
+        .accessibilityElement(children: .combine)
     }
 }
 
@@ -200,8 +279,7 @@ struct SpeciesGallery: View {
             TabView(selection: $index) {
                 ForEach(images.indices, id: \.self) { i in
                     ZStack {
-                        Palette.teal.opacity(0.12)
-                        if let u = SpeciesImage.load(images[i].file) { Image(uiImage: u).resizable().scaledToFill() }
+                        GalleryPicture(file: images[i].file)
                     }
                     .frame(maxWidth: .infinity).frame(height: 250).clipped().tag(i)
                     .accessibilityElement().accessibilityLabel("Picture \(i + 1) of \(images.count), \(images[i].caption ?? name)")
@@ -223,5 +301,14 @@ struct SpeciesGallery: View {
             }
             .font(.footnote).foregroundStyle(Palette.muted)
         }
+    }
+}
+
+private struct GalleryPicture: View {
+    var file: String
+    @State private var image: UIImage?
+    var body: some View {
+        Color.clear.overlay { if let i = image ?? BundledImage.cached(file, pixels: 1_200) { Image(uiImage: i).resizable().scaledToFill() } else { Palette.sage } }.clipped()
+            .task(id: file) { image = await BundledImage.load(file, pixels: 1_200) }
     }
 }

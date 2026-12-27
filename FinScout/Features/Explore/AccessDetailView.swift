@@ -13,14 +13,7 @@ struct AccessDetailView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.m) {
-                Map(initialPosition: .region(.init(center: point.coordinate.clLocation, latitudinalMeters: 1_800, longitudinalMeters: 1_800)), interactionModes: []) {
-                    Marker(point.name, systemImage: point.primaryKind.icon, coordinate: point.coordinate.clLocation).tint(Palette.pine)
-                }
-                .mapStyle(.hybrid(elevation: .realistic))
-                .frame(height: 210)
-                .clipShape(.rect(cornerRadius: Space.corner))
-                .accessibilityLabel("Map of \(point.name)")
-
+                PlacePicture(point: point, size: CGSize(width: 400, height: 230)).frame(height: 230).clipShape(.rect(cornerRadius: Space.corner))
                 VStack(alignment: .leading, spacing: 6) {
                     Text(point.name).font(.title2.weight(.bold)).accessibilityAddTraits(.isHeader)
                     Text([point.waterbodyName, point.county.map { "\($0) County" }].compactMap { $0 }.joined(separator: ", ")).font(.subheadline).foregroundStyle(Palette.muted)
@@ -42,6 +35,19 @@ struct AccessDetailView: View {
                     }
                     .buttonStyle(.secondary)
                 }
+
+                if standing != .closed && standing != .restricted {
+                    Link(destination: point.googleMapsURL) { Label("Open in Google Maps", systemImage: "arrow.up.right.square") }.buttonStyle(.secondary)
+                        .accessibilityIdentifier("googleMaps")
+                    Text("Google Maps may show visitors' photos. It receives this public place's position, not yours from FinScout.").font(.footnote).foregroundStyle(Palette.muted)
+                }
+                Map(initialPosition: .region(.init(center: point.coordinate.clLocation, latitudinalMeters: 1_800, longitudinalMeters: 1_800)), interactionModes: []) {
+                    Marker(point.name, systemImage: point.primaryKind.icon, coordinate: point.coordinate.clLocation).tint(Palette.pineFill)
+                }
+                .mapStyle(.hybrid(elevation: .realistic))
+                .frame(height: 190)
+                .clipShape(.rect(cornerRadius: Space.corner))
+                .accessibilityLabel("Map of \(point.name)")
 
                 SectionTitle(text: "What the agency says")
                 VStack(spacing: 10) {
@@ -99,14 +105,17 @@ struct AccessDetailView: View {
         }
     }
     private func fact(_ label: String, _ value: String?) -> FactRow { FactRow(label: label, value: value ?? "Not known", isUnknown: value == nil) }
-    private func openDirections() {
-        let item = MKMapItem(placemark: MKPlacemark(coordinate: point.coordinate.clLocation))
-        item.name = point.name
-        item.openInMaps(launchOptions: [MKLaunchOptionsDirectionsModeKey: MKLaunchOptionsDirectionsModeDriving])
-    }
+    private func openDirections() { point.openDirections() }
 }
 
 extension AccessPoint {
+    /// Google's documented Maps link: the app if it is installed, otherwise the website. Carries only this public point.
+    var googleMapsURL: URL { URL(string: "https://www.google.com/maps/search/?api=1&query=\(latitude)%2C\(longitude)")! }
+    @MainActor func openDirections() {
+        let item = MKMapItem(placemark: MKPlacemark(coordinate: coordinate.clLocation))
+        item.name = name
+        item.openInMaps(launchOptions: [MKLaunchOptionsDirectionsModeKey: MKLaunchOptionsDirectionsModeDriving])
+    }
     var coordinate: Coordinate { Coordinate(latitude: latitude, longitude: longitude) }
     var primaryKind: Kind { kinds.first ?? .other }
 }

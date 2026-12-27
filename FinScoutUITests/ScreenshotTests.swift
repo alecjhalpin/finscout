@@ -18,7 +18,7 @@ final class ScreenshotTests: XCTestCase {
         add(a)
     }
     private func tab(_ app: XCUIApplication, _ name: String) {
-        let b = app.tabBars.buttons[name]
+        let b = app.buttons["tab-\(name)"]
         XCTAssertTrue(b.waitForExistence(timeout: 15), "no \(name) tab")
         b.tap()
     }
@@ -28,17 +28,25 @@ final class ScreenshotTests: XCTestCase {
     }
 
     private func tour(_ app: XCUIApplication, prefix: String) {
-        tab(app, "Explore"); sleep(4); shot(app, "\(prefix)-01-explore-map")
-        tap(app.buttons["toggleList"], "list button"); sleep(1)
-        shot(app, "\(prefix)-02-explore-list")
+        tab(app, "Explore"); sleep(5); shot(app, "\(prefix)-01-explore-map")
+        tap(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Demo North Ramp'")).firstMatch, "a place")
+        XCTAssertTrue(app.buttons["placeCard"].waitForExistence(timeout: 10))
+        sleep(4); shot(app, "\(prefix)-02-explore-place")
+        tap(app.buttons["toggleList"], "list button"); sleep(1); shot(app, "\(prefix)-03-explore-list")
         tab(app, "Forecast")
         XCTAssertTrue(app.staticTexts["Hour by hour"].waitForExistence(timeout: 15))
-        sleep(1); shot(app, "\(prefix)-03-forecast")
-        app.swipeUp(); sleep(1); shot(app, "\(prefix)-04-forecast-hours")
-        tab(app, "Scan"); sleep(1); shot(app, "\(prefix)-05-scan")
-        tab(app, "Journal"); sleep(1); shot(app, "\(prefix)-06-journal")
-        app.buttons["Stats"].tap(); sleep(1); shot(app, "\(prefix)-07-stats")
-        tab(app, "Profile"); sleep(1); shot(app, "\(prefix)-08-profile")
+        sleep(1); shot(app, "\(prefix)-04-forecast")
+        app.swipeUp(); sleep(1); shot(app, "\(prefix)-05-forecast-hours")
+        tab(app, "Scan"); sleep(1); shot(app, "\(prefix)-06-scan")
+        tap(app.buttons["closeScan"], "close the camera")
+        tab(app, "Journal"); sleep(2); shot(app, "\(prefix)-07-journal")
+        tap(app.buttons["segment-Stats"], "stats"); sleep(1); shot(app, "\(prefix)-08-stats")
+        tab(app, "Profile"); sleep(1); shot(app, "\(prefix)-09-profile-trip")
+        app.swipeUp(); sleep(1); shot(app, "\(prefix)-10-profile-records")
+        app.swipeDown(); app.swipeDown()
+        tap(app.buttons["segment-Profile"], "profile"); sleep(1); shot(app, "\(prefix)-11-profile-settings")
+        tap(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Species guide'")).firstMatch, "guide")
+        sleep(2); shot(app, "\(prefix)-12-species-guide")
     }
 
     func testTourLight() { tour(launch("-demo"), prefix: "light") }
@@ -48,28 +56,34 @@ final class ScreenshotTests: XCTestCase {
     }
 
     /// Photo, look-alikes, species, rule check, measurement and save.
-    func testCatchFlow() {
-        let app = launch("-demo")
+    func testCatchFlow() { catchFlow(launch("-demo"), prefix: "flow-light") }
+    func testCatchFlowDark() { catchFlow(launch("-demo", "-dark"), prefix: "flow-dark") }
+
+    private func catchFlow(_ app: XCUIApplication, prefix: String) {
         tab(app, "Scan")
-        tap(app.buttons["demoPhoto"], "demo photo")
+        tap(app.buttons["shutter"], "shutter")
         XCTAssertTrue(app.staticTexts["It could be one of these"].waitForExistence(timeout: 20))
-        shot(app, "flow-01-identify")
+        sleep(1); shot(app, "\(prefix)-01-identify")
         tap(app.buttons["This is it"].firstMatch, "confirm species")
+        XCTAssertTrue(app.buttons["checkRules"].waitForExistence(timeout: 10))
+        sleep(1); shot(app, "\(prefix)-02-result")
+        tap(app.buttons["checkRules"], "check the rules")
         XCTAssertTrue(app.staticTexts["verdict"].waitForExistence(timeout: 10))
         XCTAssertEqual(app.staticTexts["verdict"].label, "Cannot verify")
-        shot(app, "flow-02-check")
+        sleep(1); shot(app, "\(prefix)-03-check")
         tap(app.buttons["fact-length"], "length row")
         let field = app.textFields["lengthField"]
         tap(field, "length field")
         field.typeText("9.5")
-        shot(app, "flow-03-length")
+        shot(app, "\(prefix)-04-length")
         app.navigationBars.buttons["Use"].tap()
         XCTAssertTrue(app.staticTexts["Does not meet verified requirement"].waitForExistence(timeout: 10))
-        sleep(1); shot(app, "flow-04-too-short")
+        sleep(1); shot(app, "\(prefix)-05-too-short")
         tap(app.buttons["continueToSave"], "continue")
         tap(app.navigationBars.buttons["saveCatch"], "save")
+        tap(app.buttons["closeScan"], "close the camera")
         tab(app, "Journal")
-        XCTAssertTrue(app.staticTexts["15 catches, only on this iPhone"].waitForExistence(timeout: 10))
+        XCTAssertTrue(app.staticTexts["15 Catches"].waitForExistence(timeout: 10))
     }
 
     func testSaveUnknownFishByHand() {
@@ -79,7 +93,7 @@ final class ScreenshotTests: XCTestCase {
         shot(app, "state-journal-empty")
         tap(app.buttons["Add by hand"], "add by hand")
         tap(app.navigationBars.buttons["saveCatch"], "save")
-        XCTAssertTrue(app.staticTexts["1 catch, only on this iPhone"].waitForExistence(timeout: 10))
+        XCTAssertTrue(app.staticTexts["1 Catch"].waitForExistence(timeout: 10))
     }
 
     func testOfflineForecast() {
@@ -90,14 +104,15 @@ final class ScreenshotTests: XCTestCase {
     }
 
     func testGuideAndCoverage() {
-        let app = launch("-demo", "-realSpecies")
+        let app = launch("-demo")
         tab(app, "Profile")
+        tap(app.buttons["segment-Profile"], "profile")
         app.buttons.matching(NSPredicate(format: "label CONTAINS 'Rule coverage'")).firstMatch.tap()
         sleep(1); shot(app, "state-coverage")
         app.navigationBars.buttons.firstMatch.tap()
         app.buttons.matching(NSPredicate(format: "label CONTAINS 'Species guide'")).firstMatch.tap()
         sleep(1); shot(app, "state-species")
-        let search = app.searchFields.firstMatch
+        let search = app.textFields["speciesSearch"]
         XCTAssertTrue(search.waitForExistence(timeout: 10))
         search.tap(); search.typeText("Largemouth")
         let row = app.buttons.matching(NSPredicate(format: "label CONTAINS 'Largemouth Bass'")).firstMatch
@@ -121,11 +136,23 @@ final class ScreenshotTests: XCTestCase {
         print("LIVE ACCESS: \(count)")
         XCTAssertGreaterThan(number, 200)
         tab(app, "Scan"); sleep(1); shot(app, "real-02-scan")
-        tab(app, "Profile"); shot(app, "real-03-profile")
+        tap(app.buttons["closeScan"], "close the camera")
+        tab(app, "Profile")
+        tap(app.buttons["segment-Profile"], "profile"); shot(app, "real-03-profile")
         app.buttons.matching(NSPredicate(format: "label CONTAINS 'Rule coverage'")).firstMatch.tap()
         sleep(1); shot(app, "real-04-coverage")
         app.navigationBars.buttons.firstMatch.tap()
         app.buttons.matching(NSPredicate(format: "label CONTAINS 'Species guide'")).firstMatch.tap()
         sleep(1); shot(app, "real-05-species")
+    }
+
+    /// How many listed places Apple has street-level imagery for. Prints numbers only and takes no picture.
+    func testStreetImageryCoverage() {
+        let app = launch("-countLookAround")
+        tap(app.buttons["getStarted"], "get started")
+        let result = app.staticTexts["lookAroundCount"]
+        let done = expectation(for: NSPredicate(format: "label BEGINSWITH 'done'"), evaluatedWith: result)
+        wait(for: [done], timeout: 240)
+        print("STREET IMAGERY: \(result.label)")
     }
 }

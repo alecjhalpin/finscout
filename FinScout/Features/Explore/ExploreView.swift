@@ -6,6 +6,7 @@ struct ExploreView: View {
     @Environment(AppModel.self) private var model
     @State private var filter = AccessFilter()
     @State private var showsList = false
+    @State private var searches = false
     @State private var showsFilters = false
     @State private var selectedID: String?
     @State private var detail: AccessPoint?
@@ -58,48 +59,38 @@ struct ExploreView: View {
     }
 
     private var header: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            HStack(alignment: .firstTextBaseline) {
-                Text("Explore").font(.largeTitle.weight(.bold)).accessibilityAddTraits(.isHeader)
+        VStack(alignment: .leading, spacing: 10) {
+            HStack {
+                BrandLogo(isWide: true)
                 Spacer()
-                Button { withAnimation(.snappy) { showsList.toggle() } } label: {
-                    Label(showsList ? "Map" : "List", systemImage: showsList ? "map" : "list.bullet").font(.subheadline.weight(.semibold)).frame(minHeight: 44)
-                }
-                .accessibilityIdentifier("toggleList")
+                Button { withAnimation(.snappy) { searches.toggle(); if !searches { filter.text = "" } } } label: { RoundIcon(name: "magnifyingglass", isOn: searches) }
+                    .accessibilityLabel("Search places").accessibilityIdentifier("searchPlaces")
+                Button { withAnimation(.snappy) { showsList.toggle() } } label: { RoundIcon(name: showsList ? "map" : "list.bullet") }
+                    .accessibilityLabel(showsList ? "Show the map" : "Show the list").accessibilityIdentifier("toggleList")
             }
+            VStack(alignment: .leading, spacing: 2) {
+                Text("Explore").font(.largeTitle.weight(.heavy)).accessibilityAddTraits(.isHeader)
+                Text("Find public access, plan a trip, and fish smarter.").font(.subheadline).foregroundStyle(Palette.muted)
+            }
+            if searches { SearchField(prompt: "Find a lake, river or pier", text: $filter.text) }
             HStack(spacing: Space.s) {
-                HStack {
-                    Image(systemName: "magnifyingglass").foregroundStyle(Palette.muted).accessibilityHidden(true)
-                    TextField("Find a lake, river or pier", text: $filter.text).submitLabel(.search).autocorrectionDisabled()
-                    if !filter.text.isEmpty {
-                        Button { filter.text = "" } label: { Image(systemName: "xmark.circle.fill").frame(width: 32, height: 44) }.foregroundStyle(Palette.muted).accessibilityLabel("Clear search")
-                    }
-                }
-                .padding(.horizontal, 12)
-                .frame(minHeight: 48)
-                .background(Palette.raised, in: .rect(cornerRadius: 14))
-                .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Palette.border))
-                Button { showsFilters = true } label: {
-                    Image(systemName: "slider.horizontal.3").font(.headline).frame(width: 48, height: 48)
-                        .background(filter.activeCount > 0 ? Palette.pine : Palette.raised, in: .rect(cornerRadius: 14))
-                        .foregroundStyle(filter.activeCount > 0 ? Palette.onFill : Palette.pine)
-                        .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Palette.border))
-                }
-                .accessibilityLabel(filter.activeCount > 0 ? "Filters, \(filter.activeCount) on" : "Filters")
-                .accessibilityIdentifier("filters")
-            }
-            ScrollView(.horizontal) {
-                HStack(spacing: Space.s) {
-                    Chip(title: "Saved", icon: "bookmark", isOn: filter.savedOnly) { filter.savedOnly.toggle() }
-                    ForEach([AccessPoint.Kind.boatRamp, .bank, .pier, .carryInLaunch], id: \.self) { k in
-                        Chip(title: k.title, icon: k.icon, isOn: filter.kinds.contains(k)) {
-                            if filter.kinds.remove(k) == nil { filter.kinds.insert(k) }
+                ScrollView(.horizontal) {
+                    HStack(spacing: Space.s) {
+                        Chip(title: "Access (\(results.count))", icon: "mappin.and.ellipse", isOn: filter.kinds.isEmpty && !filter.savedOnly) { filter.kinds = []; filter.savedOnly = false }
+                        ForEach([AccessPoint.Kind.boatRamp, .bank, .pier, .carryInLaunch], id: \.self) { k in
+                            Chip(title: k.chip, icon: nil, isOn: filter.kinds.contains(k)) {
+                                if filter.kinds.remove(k) == nil { filter.kinds.insert(k) }
+                            }
                         }
+                        Chip(title: "Saved", icon: "bookmark", isOn: filter.savedOnly) { filter.savedOnly.toggle() }
                     }
+                    .padding(.vertical, 1)
                 }
-                .padding(.vertical, 1)
+                .scrollIndicators(.hidden)
+                Button { showsFilters = true } label: { RoundIcon(name: "slider.horizontal.3", isOn: filter.activeCount > 0) }
+                    .accessibilityLabel(filter.activeCount > 0 ? "Filters, \(filter.activeCount) on" : "Filters")
+                    .accessibilityIdentifier("filters")
             }
-            .scrollIndicators(.hidden)
         }
         .foregroundStyle(Palette.text)
         .padding(.horizontal, Space.gutter)
@@ -131,9 +122,11 @@ struct ExploreView: View {
         Map(position: $camera, selection: $selectedID) {
             UserAnnotation()
             ForEach(pins(results)) { p in
-                Marker(p.name, systemImage: p.primaryKind.icon, coordinate: p.coordinate.clLocation)
-                    .tint(p.standing(on: model.today) == .verifiedPublic ? Palette.pine : Palette.attention)
-                    .tag(p.id)
+                Annotation(p.name, coordinate: p.coordinate.clLocation, anchor: .bottom) {
+                    MapPin(icon: p.primaryKind.icon, isSelected: p.id == selectedID, isVerified: p.standing(on: model.today) == .verifiedPublic)
+                }
+                .annotationTitles(p.id == selectedID ? .hidden : .automatic)
+                .tag(p.id)
             }
         }
         .mapStyle(.standard(elevation: .realistic, pointsOfInterest: .excludingAll))
@@ -154,39 +147,51 @@ struct ExploreView: View {
                     .onTapGesture { self.locationNote = nil }
             }
         }
-        .safeAreaInset(edge: .bottom) { mapPanel(results).padding(.horizontal, 12).padding(.bottom, 10) }
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            VStack(spacing: 12) {
+                Capsule().fill(Palette.muted.opacity(0.45)).frame(width: 44, height: 5).accessibilityHidden(true)
+                mapPanel(results)
+            }
+            .foregroundStyle(Palette.text)
+            .padding(.top, 10).padding(.bottom, 12)
+            .background(Palette.surface, in: .rect(topLeadingRadius: 26, topTrailingRadius: 26))
+            .animation(.snappy, value: selectedID)
+        }
     }
 
     @ViewBuilder private func mapPanel(_ results: [(point: AccessPoint, meters: Double?)]) -> some View {
         if let hit = results.first(where: { $0.point.id == selectedID }) {
-            VStack(alignment: .leading, spacing: 12) {
-                AccessSummary(point: hit.point, meters: hit.meters)
-                HStack(spacing: Space.s) {
-                    Button("Details") { detail = hit.point }.buttonStyle(.primary)
-                    Button { model.edit { $0.toggleSaved(hit.point) } } label: {
-                        Label(model.journal.isSaved(hit.point.id) ? "Saved" : "Save", systemImage: model.journal.isSaved(hit.point.id) ? "bookmark.fill" : "bookmark")
-                    }
-                    .buttonStyle(.secondary)
-                }
-            }
-            .panel()
-            .transition(.move(edge: .bottom).combined(with: .opacity))
+            PlaceCard(point: hit.point, meters: hit.meters, onClose: { selectedID = nil }) { detail = hit.point }
+                .padding(.horizontal, Space.gutter)
         } else if results.isEmpty {
             VStack(alignment: .leading, spacing: 8) {
                 Text("No places match").font(.headline)
                 Text("Try fewer filters or another name.").font(.subheadline).foregroundStyle(Palette.muted)
                 Button("Clear filters") { filter = AccessFilter() }.buttonStyle(.secondary)
             }
-            .panel()
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.horizontal, Space.gutter)
         } else {
-            VStack(alignment: .leading, spacing: 4) {
-                Text(results.count == 1 ? "1 place" : "\(results.count) places").font(.headline)
-                Text("Listed as public by the agencies. A missing place does not mean there is no access.").font(.footnote).foregroundStyle(Palette.muted)
-                if case .loaded(let f, _) = model.liveAccess, let s = model.data.liveAccess?.source {
-                    Text("Access data: \(s.authority), read \(f.fetchedAt.formatted(date: .abbreviated, time: .omitted)), and US federal agencies.").font(.footnote).foregroundStyle(Palette.muted)
+            VStack(alignment: .leading, spacing: 10) {
+                Text(results.count == 1 ? "1 place" : "\(results.count) places").font(.title3.weight(.bold)).padding(.horizontal, Space.gutter)
+                ScrollView(.horizontal) {
+                    LazyHStack(alignment: .top, spacing: 12) {
+                        ForEach(pins(results).prefix(8)) { p in
+                            Button { selectedID = p.id } label: { SmallPlaceCard(point: p) }.buttonStyle(.plain)
+                        }
+                    }
+                    .padding(.horizontal, Space.gutter)
                 }
+                .scrollIndicators(.hidden)
+                .fixedSize(horizontal: false, vertical: true)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Listed as public by the agencies. A missing place does not mean there is no access.")
+                    if case .loaded(let f, _) = model.liveAccess, let s = model.data.liveAccess?.source {
+                        Text("Access data: \(s.authority), read \(f.fetchedAt.formatted(date: .abbreviated, time: .omitted)), and US federal agencies.")
+                    }
+                }
+                .font(.caption).foregroundStyle(Palette.muted).padding(.horizontal, Space.gutter)
             }
-            .panel(padding: 14)
         }
     }
 
@@ -234,7 +239,7 @@ struct AccessSummary: View {
     var body: some View {
         HStack(alignment: .top, spacing: 12) {
             Image(systemName: point.primaryKind.icon).font(.title3).frame(width: 44, height: 44)
-                .foregroundStyle(Palette.onFill).background(Palette.pine, in: .rect(cornerRadius: 12)).accessibilityHidden(true)
+                .foregroundStyle(Palette.onFill).background(Palette.pineFill, in: .rect(cornerRadius: 12)).accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 4) {
                 Text(point.name).font(.headline).multilineTextAlignment(.leading)
                 Text([point.kinds.map(\.title).joined(separator: ", "), point.waterbodyName].compactMap { $0?.nilIfEmpty }.joined(separator: " on "))

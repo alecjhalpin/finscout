@@ -7,15 +7,7 @@ struct TripsSection: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             if let t = model.journal.activeTrip {
-                NavigationLink(value: t) {
-                    VStack(alignment: .leading, spacing: 8) {
-                        StatusBadge(icon: "record.circle", text: "On this trip now", tint: Palette.positive)
-                        Text(t.name).font(.title3.weight(.bold))
-                        Text(line(t)).font(.subheadline).foregroundStyle(Palette.muted)
-                    }
-                    .panel()
-                }
-                .buttonStyle(.plain)
+                ActiveTripCard(trip: t)
             } else {
                 Button { newTrip = true } label: { Label("Start a trip", systemImage: "plus") }.buttonStyle(.action)
             }
@@ -31,6 +23,77 @@ struct TripsSection: View {
     private func line(_ t: Trip) -> String {
         let n = model.journal.catches(in: t).count
         return "\(t.startedAt.formatted(date: .abbreviated, time: .omitted)), \(n) \(n == 1 ? "catch" : "catches")"
+    }
+}
+
+/// The trip in progress with the fish logged on it.
+struct ActiveTripCard: View {
+    @Environment(AppModel.self) private var model
+    var trip: Trip
+    @State private var adding: CatchSession?
+    var body: some View {
+        let list = model.journal.catches(in: trip), kept = list.filter { $0.disposition == .kept }
+        let bag = kept.count + trip.priorKept.reduce(0) { $0 + $1.count }
+        VStack(alignment: .leading, spacing: 12) {
+            ViewThatFits(in: .horizontal) {
+                HStack { SectionTitle(text: "Active Fishing Trip"); Spacer(minLength: 8); progress }
+                VStack(alignment: .leading, spacing: 6) { SectionTitle(text: "Active Fishing Trip"); progress }
+            }
+            VStack(spacing: 0) {
+                NavigationLink(value: trip) {
+                    HStack(spacing: 14) {
+                        SceneImage(scene: .creek, pixels: 500).frame(width: 112).frame(minHeight: 96).clipped()
+                        VStack(alignment: .leading, spacing: 5) {
+                            Text(trip.name).font(.headline)
+                            Label(trip.startedAt.formatted(date: .abbreviated, time: .omitted), systemImage: "calendar").font(.footnote)
+                            Label(trip.place.summary(model.data), systemImage: "mappin").font(.footnote)
+                        }
+                        .multilineTextAlignment(.leading).padding(.vertical, 10)
+                        Spacer(minLength: 0)
+                        Image(systemName: "chevron.right").font(.footnote.weight(.bold)).foregroundStyle(Palette.muted).padding(.trailing, 14)
+                    }
+                    .fixedSize(horizontal: false, vertical: true)
+                    .contentShape(.rect)
+                }
+                .buttonStyle(.plain)
+                Divider().overlay(Palette.border)
+                VStack(alignment: .leading, spacing: 0) {
+                    HStack {
+                        Text("Trip Bag Log").font(.subheadline.weight(.bold)) + Text(" (\(bag) kept)").font(.subheadline)
+                        Spacer(minLength: 8)
+                        Button { var d = model.newDraft(); d.disposition = .kept; adding = CatchSession(new: d) } label: {
+                            Label("Add to Bag", systemImage: "plus").font(.footnote.weight(.bold)).foregroundStyle(Palette.onFill).padding(.horizontal, 12).frame(minHeight: 34).background(Palette.clayFill, in: .capsule).frame(minHeight: 44)
+                        }
+                        .buttonStyle(.plain)
+                    }
+                    if kept.isEmpty { Text("No kept fish yet.").font(.footnote).foregroundStyle(Palette.muted).padding(.bottom, 8) }
+                    ForEach(kept.prefix(5)) { c in
+                        Divider().overlay(Palette.border)
+                        NavigationLink(value: c.id) {
+                            HStack(spacing: 12) {
+                                CatchPhoto(id: c.photoIDs.first, pixels: 200).frame(width: 58, height: 36).clipShape(.rect(cornerRadius: 7))
+                                Text(c.speciesName ?? "Not identified").font(.subheadline.weight(.semibold)).multilineTextAlignment(.leading)
+                                Spacer(minLength: 4)
+                                if let l = c.length { Text(Format.length(l)).font(.footnote) }
+                                Image(systemName: "chevron.right").font(.caption.weight(.bold)).foregroundStyle(Palette.muted)
+                            }
+                            .frame(minHeight: 48).contentShape(.rect)
+                        }
+                        .buttonStyle(.plain)
+                    }
+                    if list.count > kept.count { Text("\(list.count - kept.count) more on this trip, not kept.").font(.footnote).foregroundStyle(Palette.muted).padding(.vertical, 8) }
+                }
+                .padding(.horizontal, 14).padding(.vertical, 6)
+            }
+            .background(Palette.raised)
+            .clipShape(.rect(cornerRadius: Space.corner))
+            .overlay(RoundedRectangle(cornerRadius: Space.corner).strokeBorder(Palette.border))
+        }
+        .foregroundStyle(Palette.text)
+        .fullScreenCover(item: $adding) { CatchFlow(session: $0, start: .details) }
+    }
+    private var progress: some View {
+        Text("IN PROGRESS").font(.caption.weight(.heavy)).foregroundStyle(Palette.onFill).padding(.horizontal, 12).padding(.vertical, 6).background(Palette.clayFill, in: .capsule)
     }
 }
 

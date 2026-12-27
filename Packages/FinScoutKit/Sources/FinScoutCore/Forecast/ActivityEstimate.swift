@@ -43,4 +43,21 @@ public struct ActivityEstimate: Hashable, Sendable {
         if wind > 18 { score -= 2; reasons.append("Strong wind") }
         return ActivityEstimate(level: score >= 2 ? .higher : (score < 0 ? .lower : .typical), reasons: reasons)
     }
+
+    /// A day in one line. The level is the one most rated hours share; a tie takes the lower one, so the summary never oversells.
+    public struct Outlook: Hashable, Sendable {
+        public var level: Level
+        public var higher: Int
+        public var rated: Int
+        public var total: Int
+    }
+    public static func outlook(_ levels: [Level]) -> Outlook {
+        let rated = levels.filter { $0 != .notRated }
+        var best = Level.notRated, most = 0
+        for l in [Level.lower, .typical, .higher] {
+            let n = rated.filter { $0 == l }.count
+            if n > most { best = l; most = n }
+        }
+        return Outlook(level: best, higher: rated.filter { $0 == .higher }.count, rated: rated.count, total: levels.count)
+    }
 }

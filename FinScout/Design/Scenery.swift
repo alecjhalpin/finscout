@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Original drawn landscape for page headers. No photograph and no imported artwork.
+/// Original drawn landscape. Stands in when a scenery photo is missing.
 struct RiverScene: View {
     @Environment(\.colorScheme) private var scheme
     var body: some View {
@@ -68,27 +68,6 @@ struct RiverScene: View {
             }
         }
         .accessibilityHidden(true)
-    }
-}
-
-/// Large title over the landscape. The scrim keeps the text readable in both modes.
-struct SceneHeader: View {
-    var title: String
-    var subtitle: String?
-    var body: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Text(title).font(.largeTitle.weight(.bold)).foregroundStyle(Palette.text).accessibilityAddTraits(.isHeader)
-            if let subtitle { Text(subtitle).font(.subheadline.weight(.medium)).foregroundStyle(Palette.text) }
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(.horizontal, Space.gutter)
-        .padding(.top, 84)
-        .padding(.bottom, Space.m)
-        .background {
-            RiverScene()
-                .overlay(LinearGradient(colors: [Palette.surface.opacity(0), Palette.surface.opacity(0.75), Palette.surface], startPoint: .top, endPoint: .bottom))
-                .ignoresSafeArea(edges: .top)
-        }
     }
 }
 

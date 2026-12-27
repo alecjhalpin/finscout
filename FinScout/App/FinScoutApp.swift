@@ -38,26 +38,28 @@ extension AppModel {
 struct RootView: View {
     @Environment(AppModel.self) private var model
     @State private var showsIntro = false
+    @State private var returnTab = AppTab.explore
 
     var body: some View {
         @Bindable var model = model
         VStack(spacing: 0) {
-        if model.isDemo {
-            Text("DEMO DATA: invented species, rules and places")
-                .font(.caption.weight(.bold)).lineLimit(1).minimumScaleFactor(0.4)
-                .frame(maxWidth: .infinity)
-                .padding(.vertical, 4)
-                .foregroundStyle(.white)
-                .background(Color(red: 0.65, green: 0.21, blue: 0.19).ignoresSafeArea(edges: .top))
+            TabView(selection: $model.tab) {
+                Tab(value: AppTab.explore) { ExploreView().toolbar(.hidden, for: .tabBar) }
+                Tab(value: AppTab.forecast) { ForecastView().toolbar(.hidden, for: .tabBar) }
+                Tab(value: AppTab.scan) { ScanView(onClose: { model.tab = returnTab }).toolbar(.hidden, for: .tabBar) }
+                Tab(value: AppTab.journal) { JournalView().toolbar(.hidden, for: .tabBar) }
+                Tab(value: AppTab.profile) { ProfileView().toolbar(.hidden, for: .tabBar) }
+            }
+            if model.isDemo { DemoStrip() }
+            #if DEBUG
+            if CoverageProbe.isRequested { CoverageProbe() }
+            #endif
+            // The camera fills the screen, with its own close button.
+            if model.tab != .scan { MainTabBar(selection: $model.tab) }
         }
-        TabView(selection: $model.tab) {
-            Tab("Explore", systemImage: "map", value: AppTab.explore) { ExploreView() }
-            Tab("Forecast", systemImage: "cloud.sun", value: AppTab.forecast) { ForecastView() }
-            Tab("Scan", systemImage: "camera.viewfinder", value: AppTab.scan) { ScanView() }
-            Tab("Journal", systemImage: "book.closed", value: AppTab.journal) { JournalView() }
-            Tab("Profile", systemImage: "person.crop.circle", value: AppTab.profile) { ProfileView() }
-        }
-        }
+        .background(model.tab == .scan ? Palette.nightPanel : Palette.surface)
+        .ignoresSafeArea(.keyboard, edges: .bottom)
+        .onChange(of: model.tab) { old, new in if new == .scan { returnTab = old } }
         .onAppear { showsIntro = !model.preferences.hasSeenIntro }
         .sheet(isPresented: $showsIntro) { IntroView().interactiveDismissDisabled(false) }
         .onChange(of: showsIntro) { _, shown in if !shown { model.preferences.hasSeenIntro = true } }

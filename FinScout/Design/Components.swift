@@ -31,7 +31,7 @@ struct Chip: View {
             .padding(.horizontal, 14)
             .frame(minHeight: 44)
             .foregroundStyle(isOn ? Palette.onFill : Palette.text)
-            .background(isOn ? Palette.pine : Palette.raised, in: .capsule)
+            .background(isOn ? Palette.pineFill : Palette.raised, in: .capsule)
             .overlay(Capsule().strokeBorder(isOn ? .clear : Palette.border))
         }
         .buttonStyle(.plain)

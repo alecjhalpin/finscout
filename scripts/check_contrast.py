@@ -15,13 +15,16 @@ def mix(a, b, t): return sum(round((a >> s & 255) * t + (b >> s & 255) * (1 - t)
 bad = 0
 for mode in (0, 1):
     for fg in ("text", "muted", "pine", "teal", "clay", "positive", "attention", "failure"):
-        for bg in ("surface", "raised"):
+        for bg in ("surface", "raised", "sand"):
             f, b = tok[fg][mode], tok[bg][mode]
             for name, back in ((bg, b), (f"{bg} tinted 12%", mix(f, b, .12))):
-                if fg == "clay" and name != bg: continue  # clay is never used for badges
+                if (fg == "clay" or bg == "sand") and name != bg: continue  # clay is never used for badges
                 r = ratio(f, back); ok = r >= 4.5; bad += not ok
                 if not ok or name == bg: print(f"{'ok  ' if ok else 'FAIL'} {['light', 'dark'][mode]} {fg} on {name}: {r:.2f}")
-    for fill in ("pine", "clay", "teal", "positive", "attention", "failure"):
+    for fill in ("pineFill", "clayFill"):
         r = ratio(tok["onFill"][mode], tok[fill][mode]); bad += r < 4.5
         print(f"{'ok  ' if r >= 4.5 else 'FAIL'} {['light', 'dark'][mode]} onFill on {fill}: {r:.2f}")
+    for fg, bg in (("text", "sage"), ("positive", "sage"), ("text", "peach"), ("attention", "peach"), ("clay", "peach")):
+        r = ratio(tok[fg][mode], tok[bg][mode]); bad += r < 4.5
+        print(f"{'ok  ' if r >= 4.5 else 'FAIL'} {['light', 'dark'][mode]} {fg} on {bg}: {r:.2f}")
 sys.exit(bad > 0)

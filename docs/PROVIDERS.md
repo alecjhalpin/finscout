@@ -8,7 +8,8 @@ No provider needs a key, so there is nothing to configure. If one is added, put 
 | NOAA CO-OPS | Tides, coastal temperature and level | Public domain; credit shown | Free |
 | USGS Water Data API v1 | River flow, level, temperature | Public domain; credit shown | Free |
 | Georgia DNR map service | Access places | **No licence stated. Legal check before launch** | Free |
-| Apple MapKit | Map, search, directions | Apple Developer Program terms | Included |
+| Google Maps link | Opens a public place in Google Maps when tapped. A plain link, no SDK, key or copied content | Google Maps URLs terms | Free |
+| Apple MapKit | Map, search, directions, Look Around and satellite pictures of public places | Apple Developer Program terms | Included |
 | GitHub raw file | Access closures file | GitHub terms. Not meant as a high-traffic host; move it before a large launch | Free |
 
 **Running cost today:** none. **Expected before launch:** Apple Developer Program, 99 USD a year; a domain and simple web hosting for the support and privacy pages; a paid Georgia rules reviewer and a legal check, for which no quotes exist yet.

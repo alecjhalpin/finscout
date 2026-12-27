@@ -5,7 +5,7 @@ struct IntroView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.l) {
-                RiverScene().frame(height: 210).clipShape(.rect(cornerRadius: 20))
+                SceneImage(scene: .river).frame(height: 230).overlay(alignment: .top) { BrandLogo(tint: Color(red: 0.12, green: 0.3, blue: 0.2)).padding(.top, 20) }.clipShape(.rect(cornerRadius: 20))
                 VStack(alignment: .leading, spacing: 8) {
                     Text("Know your water.\nRemember your catch.").font(.largeTitle.weight(.bold)).accessibilityAddTraits(.isHeader)
                     Text("FinScout works without an account.").foregroundStyle(Palette.muted)

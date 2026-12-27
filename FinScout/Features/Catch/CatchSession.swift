@@ -78,7 +78,21 @@ struct CatchFlow: View {
     enum Start { case photo, check, details }
     @State private var confirmsDiscard = false
 
+    /// The rule check opens on a dark photo, where green buttons would vanish without the newer glass bar.
+    private var barTint: Color {
+        let onCheck = session.path.last == .check || (session.path.isEmpty && start == .check)
+        if #available(iOS 26, *) { return Palette.pine }
+        return onCheck ? .white : Palette.pine
+    }
+
     var body: some View {
+        VStack(spacing: 0) {
+            flow
+            if model.isDemo { DemoStrip() }
+        }
+        .background(Palette.surface)
+    }
+    private var flow: some View {
         NavigationStack(path: $session.path) {
             Group {
                 switch start {
@@ -97,7 +111,7 @@ struct CatchFlow: View {
                 }
             }
         }
-        .tint(Palette.pine)
+        .tint(barTint)
         .interactiveDismissDisabled()
         .confirmationDialog(session.isNew ? "Discard this catch?" : "Discard your changes?", isPresented: $confirmsDiscard, titleVisibility: .visible) {
             Button("Discard", role: .destructive) { dismiss() }

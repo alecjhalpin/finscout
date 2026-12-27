@@ -3,7 +3,11 @@ import Foundation
 import Observation
 import SwiftUI
 
-enum AppTab: String, Hashable, CaseIterable { case explore, forecast, scan, journal, profile }
+enum AppTab: String, Hashable, CaseIterable {
+    case explore, forecast, scan, journal, profile
+    var title: String { rawValue.capitalized }
+    var icon: String { switch self { case .explore: "map"; case .forecast: "cloud.sun"; case .scan: "camera"; case .journal: "book"; case .profile: "person" } }
+}
 
 struct Preferences: Codable, Equatable {
     var usesMetric = false

@@ -1,0 +1,10 @@
+// Build settings shared by all targets. Signing values live in Config/Local.xcconfig, which git ignores.
+// Copy Config/Local.xcconfig.example to start.
+FINSCOUT_BUNDLE_ID = dev.finscout.app
+MARKETING_VERSION = 0.1.0
+CURRENT_PROJECT_VERSION = 1
+IPHONEOS_DEPLOYMENT_TARGET = 18.0
+SWIFT_VERSION = 6.0
+TARGETED_DEVICE_FAMILY = 1,2
+CODE_SIGN_STYLE = Automatic
+#include? "Local.xcconfig"

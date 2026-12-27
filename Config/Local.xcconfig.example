@@ -1,0 +1,3 @@
+// Copy to Config/Local.xcconfig. Never commit the copy.
+DEVELOPMENT_TEAM = ABCDE12345
+FINSCOUT_BUNDLE_ID = com.yourcompany.finscout

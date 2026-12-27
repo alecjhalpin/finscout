@@ -7,6 +7,7 @@ struct ExploreView: View {
     @State private var filter = AccessFilter()
     @State private var showsList = false
     @State private var searches = false
+    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var showsFilters = false
     @State private var selectedID: String?
     @State private var detail: AccessPoint?
@@ -55,6 +56,12 @@ struct ExploreView: View {
             .task { await model.loadLiveAccess() }
             .sheet(isPresented: $showsFilters) { AccessFilterView(filter: $filter, hasOrigin: origin != nil) }
         }
+        .onChange(of: selectedID) {
+            guard let p = results.first(where: { $0.point.id == selectedID })?.point else { return }
+            // Close enough to see the water's edge, unless the angler is already closer.
+            let span = min(visible.span.latitudeDelta, 0.06)
+            withAnimation { camera = .region(.init(center: p.coordinate.clLocation, span: .init(latitudeDelta: span, longitudeDelta: span))) }
+        }
         .onChange(of: filter) { if let id = selectedID, !self.results.contains(where: { $0.point.id == id }) { selectedID = nil } }
     }
 
@@ -70,7 +77,7 @@ struct ExploreView: View {
             }
             VStack(alignment: .leading, spacing: 2) {
                 Text("Explore").font(.largeTitle.weight(.heavy)).accessibilityAddTraits(.isHeader)
-                Text("Find public access, plan a trip, and fish smarter.").font(.subheadline).foregroundStyle(Palette.muted)
+                if !typeSize.isAccessibilitySize { Text("Find public access, plan a trip, and fish smarter.").font(.subheadline).foregroundStyle(Palette.muted) }
             }
             if searches { SearchField(prompt: "Find a lake, river or pier", text: $filter.text) }
             HStack(spacing: Space.s) {

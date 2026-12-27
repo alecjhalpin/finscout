@@ -4,6 +4,10 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+    inputs:
+      skip:
+        description: Screen tests to leave out, by name, when their last run passed and nothing they cover changed
+        default: ""
 permissions:
   contents: read
 concurrency:
@@ -57,6 +61,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build, test and capture
+        env:
+          SKIP_TESTS: ${{ inputs.skip }}
         run: scripts/ci_simulator.sh ${{ matrix.set }}
       - uses: actions/upload-artifact@v4
         if: always()

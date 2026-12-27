@@ -139,7 +139,7 @@ struct SceneHeader<Accessory: View>: View {
                 if isDark {
                     LinearGradient(stops: [.init(color: .black.opacity(0.35), location: 0), .init(color: .black.opacity(0.12), location: 0.35), .init(color: Palette.night.opacity(style == .dark ? 0.7 : 0.75), location: 0.8), .init(color: style == .dark ? Palette.night.opacity(0.8) : Palette.surface, location: 1)], startPoint: .top, endPoint: .bottom)
                 } else {
-                    LinearGradient(stops: [.init(color: Palette.surface.opacity(0.7), location: 0), .init(color: Palette.surface.opacity(0.25), location: 0.35), .init(color: Palette.surface.opacity(0.78), location: 0.68), .init(color: Palette.surface, location: 1)], startPoint: .top, endPoint: .bottom)
+                    LinearGradient(stops: [.init(color: Palette.surface.opacity(0.35), location: 0), .init(color: Palette.surface.opacity(0.1), location: 0.4), .init(color: Palette.surface.opacity(0.74), location: 0.66), .init(color: Palette.surface.opacity(0.92), location: 0.82), .init(color: Palette.surface, location: 1)], startPoint: .top, endPoint: .bottom)
                 }
             }
         }
@@ -157,6 +157,22 @@ extension View {
         padding(.top, Space.m)
             .background(Palette.surface, in: .rect(topLeadingRadius: 26, topTrailingRadius: 26))
             .padding(.top, -26)
+    }
+}
+
+/// Balance scales, for the rules.
+struct ScalesMark: Shape {
+    func path(in r: CGRect) -> Path {
+        func p(_ x: Double, _ y: Double) -> CGPoint { CGPoint(x: r.minX + x * r.width, y: r.minY + y * r.height) }
+        var b = Path()
+        b.move(to: p(0.5, 0.04)); b.addLine(to: p(0.5, 0.94))
+        b.move(to: p(0.28, 0.94)); b.addLine(to: p(0.72, 0.94))
+        b.move(to: p(0.14, 0.2)); b.addLine(to: p(0.86, 0.2))
+        for x in [0.18, 0.82] {
+            b.move(to: p(x - 0.16, 0.62)); b.addLine(to: p(x, 0.2)); b.addLine(to: p(x + 0.16, 0.62))
+            b.move(to: p(x - 0.18, 0.62)); b.addQuadCurve(to: p(x + 0.18, 0.62), control: p(x, 0.92)); b.closeSubpath()
+        }
+        return b
     }
 }
 
@@ -279,6 +295,6 @@ struct DemoStrip: View {
             .font(.system(size: 11, weight: .bold))
             .foregroundStyle(.white)
             .frame(maxWidth: .infinity).padding(.vertical, 3)
-            .background(Color(red: 0.62, green: 0.2, blue: 0.17))
+            .background(Color(red: 0.62, green: 0.2, blue: 0.17), ignoresSafeAreaEdges: [])
     }
 }

@@ -123,10 +123,11 @@ struct SpeciesGuideView: View {
                 .scrollIndicators(.hidden)
                 Group {
                     if query.isEmpty, !model.data.species.taxa.isEmpty { collection(logged) }
+                    if query.isEmpty, !logged.isEmpty, !found.isEmpty { Text("Fish you logged come first, then A to Z.").font(.footnote).foregroundStyle(Palette.muted) }
                     if found.isEmpty {
                         StateMessage(icon: "fish", title: model.data.species.taxa.isEmpty ? "No species guide" : "No match", message: model.data.species.taxa.isEmpty ? "This version of FinScout has no species list." : "Try another name or turn off a filter.").panel()
                     }
-                    ForEach(found) { t in NavigationLink { SpeciesDetailView(taxon: t) } label: { GuideCard(taxon: t, isLogged: logged.contains(t.id)) }.buttonStyle(.plain) }
+                    ForEach(query.isEmpty ? found.filter { logged.contains($0.id) } + found.filter { !logged.contains($0.id) } : found) { t in NavigationLink { SpeciesDetailView(taxon: t) } label: { GuideCard(taxon: t, isLogged: logged.contains(t.id)) }.buttonStyle(.plain) }
                 }
                 .padding(.horizontal, Space.gutter)
             }

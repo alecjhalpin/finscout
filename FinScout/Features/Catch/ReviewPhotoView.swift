@@ -71,7 +71,7 @@ struct ReviewPhotoView: View {
         }
         Button { session.path = [.check] } label: {
             HStack(spacing: 16) {
-                Image(systemName: "scalemass").font(.title).accessibilityHidden(true)
+                ScalesMark().stroke(style: .init(lineWidth: 2.2, lineCap: .round, lineJoin: .round)).frame(width: 42, height: 38).accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 3) {
                     Text("Check Legal Requirements").font(.title3.weight(.bold))
                     Text(model.isDemo ? "See the invented demo rules for this fish." : "See the rules for this species where you are.").font(.subheadline)

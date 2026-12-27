@@ -28,6 +28,8 @@ case "$part" in
   flows) only+=(-skip-testing:$tests/testTourLight -skip-testing:$tests/testTourDark -skip-testing:$tests/testTourLargeText) ;;
 esac
 if [ "$size" = small ]; then only=(-only-testing:FinScoutUITests/ScreenshotTests/testTourLight -only-testing:FinScoutUITests/ScreenshotTests/testTourLargeText -only-testing:FinScoutUITests/ScreenshotTests/testCatchFlow); fi
+# A manual run may leave out tests that already passed. A push always runs everything.
+for t in ${SKIP_TESTS:-}; do [[ "$t" =~ ^test[A-Za-z]+$ ]] && only+=("-skip-testing:$tests/$t"); done
 xcodebuild test-without-building -project FinScout.xcodeproj -scheme FinScout -destination "id=$udid" -derivedDataPath build/dd \
   -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 240 -maximum-test-execution-time-allowance 300 \
   ${only[@]+"${only[@]}"} -resultBundlePath build/run.xcresult > build/test.log 2>&1

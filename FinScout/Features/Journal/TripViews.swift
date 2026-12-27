@@ -29,6 +29,7 @@ struct TripsSection: View {
 /// The trip in progress with the fish logged on it.
 struct ActiveTripCard: View {
     @Environment(AppModel.self) private var model
+    @Environment(\.dynamicTypeSize) private var typeSize
     var trip: Trip
     @State private var adding: CatchSession?
     var body: some View {
@@ -58,11 +59,11 @@ struct ActiveTripCard: View {
                 .buttonStyle(.plain)
                 Divider().overlay(Palette.border)
                 VStack(alignment: .leading, spacing: 0) {
-                    HStack {
+                    (typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: 2)) : AnyLayout(HStackLayout())) {
                         Text("Trip Bag Log").font(.subheadline.weight(.bold)) + Text(" (\(bag) kept)").font(.subheadline)
-                        Spacer(minLength: 8)
+                        if !typeSize.isAccessibilitySize { Spacer(minLength: 8) }
                         Button { var d = model.newDraft(); d.disposition = .kept; adding = CatchSession(new: d) } label: {
-                            Label("Add to Bag", systemImage: "plus").font(.footnote.weight(.bold)).foregroundStyle(Palette.onFill).padding(.horizontal, 12).frame(minHeight: 34).background(Palette.clayFill, in: .capsule).frame(minHeight: 44)
+                            Label("Add to Bag", systemImage: "plus").lineLimit(1).font(.footnote.weight(.bold)).foregroundStyle(Palette.onFill).padding(.horizontal, 12).frame(minHeight: 34).background(Palette.clayFill, in: .capsule).frame(minHeight: 44)
                         }
                         .buttonStyle(.plain)
                     }

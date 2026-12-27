@@ -105,6 +105,7 @@ private struct PinShape: Shape {
 /// The chosen place, over the map.
 struct PlaceCard: View {
     @Environment(AppModel.self) private var model
+    @Environment(\.dynamicTypeSize) private var typeSize
     var point: AccessPoint
     var meters: Double?
     var onClose: () -> Void
@@ -116,7 +117,7 @@ struct PlaceCard: View {
             Button(action: onDetails) {
                 VStack(alignment: .leading, spacing: 8) {
                     PlacePicture(point: point, size: CGSize(width: 400, height: 170))
-                        .frame(height: 150).clipShape(.rect(cornerRadius: Space.corner))
+                        .frame(height: typeSize.isAccessibilitySize ? 100 : 150).clipShape(.rect(cornerRadius: Space.corner))
                         .overlay(alignment: .topLeading) { AccessBadge(standing: standing).background(Palette.surface, in: .capsule).padding(10) }
                     HStack(alignment: .top) {
                         VStack(alignment: .leading, spacing: 3) {
@@ -134,7 +135,7 @@ struct PlaceCard: View {
             .buttonStyle(.plain)
             .accessibilityHint("Opens the details")
             .accessibilityIdentifier("placeCard")
-            HStack(spacing: 10) {
+            (typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(spacing: 8)) : AnyLayout(HStackLayout(spacing: 10))) {
                 Button {
                     // Anything short of a verified entrance is explained on the details page first.
                     if standing == .verifiedPublic && point.coordinateQuality == .entrance { point.openDirections() } else { onDetails() }
@@ -143,7 +144,7 @@ struct PlaceCard: View {
                 Button { model.edit { $0.toggleSaved(point) } } label: {
                     Label(model.journal.isSaved(point.id) ? "Saved" : "Save", systemImage: model.journal.isSaved(point.id) ? "bookmark.fill" : "bookmark").lineLimit(1).minimumScaleFactor(0.7)
                 }
-                .buttonStyle(.secondary).frame(maxWidth: 140)
+                .buttonStyle(.secondary).frame(maxWidth: typeSize.isAccessibilitySize ? .infinity : 140)
             }
             if standing != .closed && standing != .restricted {
                 Link(destination: point.googleMapsURL) { Label("Open in Google Maps", systemImage: "arrow.up.right.square").font(.subheadline.weight(.semibold)).frame(maxWidth: .infinity, minHeight: 32) }

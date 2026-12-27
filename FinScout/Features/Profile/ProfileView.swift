@@ -115,11 +115,16 @@ struct ProfileView: View {
         group("Settings") {
             Toggle(isOn: $model.preferences.usesMetric) { Label("Metric units", systemImage: "ruler") }.tint(Palette.positiveSwitch).frame(minHeight: 48)
             Divider().overlay(Palette.border)
-            Picker(selection: $model.preferences.homeJurisdictionID) {
-                Text("Not set").tag(String?.none)
-                ForEach(model.data.directory?.states ?? []) { Text($0.name).tag(String?.some($0.jurisdictionID)) }
-            } label: { Label("Home state", systemImage: "house") }
-            .pickerStyle(.navigationLink).frame(minHeight: 48)
+            HStack {
+                Label("Home state", systemImage: "house")
+                Spacer()
+                Picker("Home state", selection: $model.preferences.homeJurisdictionID) {
+                    Text("Not set").tag(String?.none)
+                    ForEach(model.data.directory?.states ?? []) { Text($0.name).tag(String?.some($0.jurisdictionID)) }
+                }
+                .labelsHidden().pickerStyle(.menu).tint(Palette.pine)
+            }
+            .frame(minHeight: 48)
         }
         group("About") {
             link("Privacy and your data", "What leaves this iPhone, export and delete", "hand.raised") { PrivacyView() }

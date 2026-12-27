@@ -29,7 +29,7 @@ final class ScreenshotTests: XCTestCase {
 
     private func tour(_ app: XCUIApplication, prefix: String) {
         tab(app, "Explore"); sleep(5); shot(app, "\(prefix)-01-explore-map")
-        tap(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Demo North Ramp'")).firstMatch, "a place")
+        tap(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Demo Pier Park'")).firstMatch, "a place")
         XCTAssertTrue(app.buttons["placeCard"].waitForExistence(timeout: 10))
         sleep(4); shot(app, "\(prefix)-02-explore-place")
         tap(app.buttons["toggleList"], "list button"); sleep(1); shot(app, "\(prefix)-03-explore-list")
@@ -107,10 +107,10 @@ final class ScreenshotTests: XCTestCase {
         let app = launch("-demo")
         tab(app, "Profile")
         tap(app.buttons["segment-Profile"], "profile")
-        app.buttons.matching(NSPredicate(format: "label CONTAINS 'Rule coverage'")).firstMatch.tap()
+        tap(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Rule coverage'")).firstMatch, "rule coverage")
         sleep(1); shot(app, "state-coverage")
         app.navigationBars.buttons.firstMatch.tap()
-        app.buttons.matching(NSPredicate(format: "label CONTAINS 'Species guide'")).firstMatch.tap()
+        tap(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Species guide'")).firstMatch, "species guide")
         sleep(1); shot(app, "state-species")
         let search = app.textFields["speciesSearch"]
         XCTAssertTrue(search.waitForExistence(timeout: 10))
@@ -139,17 +139,18 @@ final class ScreenshotTests: XCTestCase {
         tap(app.buttons["closeScan"], "close the camera")
         tab(app, "Profile")
         tap(app.buttons["segment-Profile"], "profile"); shot(app, "real-03-profile")
-        app.buttons.matching(NSPredicate(format: "label CONTAINS 'Rule coverage'")).firstMatch.tap()
+        tap(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Rule coverage'")).firstMatch, "rule coverage")
         sleep(1); shot(app, "real-04-coverage")
         app.navigationBars.buttons.firstMatch.tap()
-        app.buttons.matching(NSPredicate(format: "label CONTAINS 'Species guide'")).firstMatch.tap()
+        tap(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Species guide'")).firstMatch, "species guide")
         sleep(1); shot(app, "real-05-species")
     }
 
     /// How many listed places Apple has street-level imagery for. Prints numbers only and takes no picture.
     func testStreetImageryCoverage() {
         let app = launch("-countLookAround")
-        tap(app.buttons["getStarted"], "get started")
+        let start = app.buttons["getStarted"]
+        if start.waitForExistence(timeout: 10) { start.tap() }
         let result = app.staticTexts["lookAroundCount"]
         let done = expectation(for: NSPredicate(format: "label BEGINSWITH 'done'"), evaluatedWith: result)
         wait(for: [done], timeout: 240)

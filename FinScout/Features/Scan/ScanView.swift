@@ -57,7 +57,19 @@ struct ScanView: View {
         switch camera {
         case .ready: CameraPreview(engine: engine).overlay(scrim)
         #if DEBUG
-        case .demo: Color.black.overlay { if let i = Demo.photo(Demo.scanPhoto) { Image(uiImage: i).resizable().scaledToFill() } }.clipped().overlay(scrim)
+        case .demo: GeometryReader { g in
+            if let i = Demo.photo(Demo.scanPhoto) {
+                let w = g.size.width * 1.12
+                ZStack {
+                    Image(uiImage: i).resizable().scaledToFill().frame(width: g.size.width, height: g.size.height).blur(radius: 38, opaque: true)
+                    Image(uiImage: i).resizable().scaledToFit().frame(width: w)
+                        .mask(LinearGradient(stops: [.init(color: .clear, location: 0), .init(color: .black, location: 0.16), .init(color: .black, location: 0.84), .init(color: .clear, location: 1)], startPoint: .top, endPoint: .bottom))
+                        .offset(y: -g.size.height * 0.05)
+                }
+                .frame(width: g.size.width, height: g.size.height).clipped()
+            }
+        }
+        .overlay(scrim)
         #endif
         default: SceneImage(scene: .shore).overlay(Palette.night.opacity(0.72))
         }

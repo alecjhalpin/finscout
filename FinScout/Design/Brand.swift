@@ -331,11 +331,13 @@ struct CompactBar: ViewModifier {
                 .transition(.opacity)
             }
         }
-        .toolbar { if hasNavigationBar { ToolbarItem(placement: .principal) { Text(isShown ? title : "").font(.headline).accessibilityHidden(!isShown) } } }
+        .toolbar { if hasNavigationBar { ToolbarItem(placement: .principal) { Text(isShown || after < 0 ? title : "").font(.headline).foregroundStyle(Palette.text).lineLimit(1).accessibilityHidden(!isShown && after >= 0) } } }
     }
 }
 extension View {
     func compactBar(_ title: String, hasNavigationBar: Bool = false) -> some View { modifier(CompactBar(title: title, hasNavigationBar: hasNavigationBar)) }
+    /// For pages that start under the navigation bar: solid as soon as anything scrolls behind it. At rest the offset is minus the bar's height.
+    func solidBar(_ title: String) -> some View { modifier(CompactBar(title: title, hasNavigationBar: true, after: -80)) }
 }
 
 // MARK: Photos and labels

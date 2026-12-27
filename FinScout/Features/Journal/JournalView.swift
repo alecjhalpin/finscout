@@ -248,6 +248,7 @@ struct CatchDetailView: View {
             .foregroundStyle(Palette.text)
             .padding(Space.gutter)
         }
+        .solidBar(c.speciesName ?? "Not identified")
         .screenBackground()
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {

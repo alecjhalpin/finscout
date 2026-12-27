@@ -18,7 +18,6 @@ struct ExploreView: View {
     @State private var locationNote: String?
     @State private var hasPlacedCamera = false
     @State private var cardHeight: CGFloat = 330
-    @State private var mapHeight: CGFloat = 480
 
     static let georgia = MKCoordinateRegion(center: .init(latitude: 32.9, longitude: -83.4), span: .init(latitudeDelta: 5.4, longitudeDelta: 5.0))
 
@@ -64,16 +63,20 @@ struct ExploreView: View {
     var body: some View {
         let results = results
         NavigationStack {
-            VStack(spacing: 0) {
-                header
-                liveStatus
-                if points.isEmpty {
-                    ScrollView { NoAccessData() }
-                } else if showsList {
-                    list(results)
-                } else {
-                    map(results)
+            // The reader's size is what the screen offers. Measuring the map itself would feed the card's height back into itself.
+            GeometryReader { screen in
+                VStack(spacing: 0) {
+                    header
+                    liveStatus
+                    if points.isEmpty {
+                        ScrollView { NoAccessData() }
+                    } else if showsList {
+                        list(results)
+                    } else {
+                        map(results, cardLimit: max(200, screen.size.height * 0.52))
+                    }
                 }
+                .frame(width: screen.size.width, height: screen.size.height, alignment: .top)
             }
             .screenBackground()
             .toolbar(.hidden, for: .navigationBar)
@@ -151,7 +154,7 @@ struct ExploreView: View {
         }
     }
 
-    private func map(_ results: [(point: AccessPoint, meters: Double?)]) -> some View {
+    private func map(_ results: [(point: AccessPoint, meters: Double?)], cardLimit: CGFloat) -> some View {
         Map(position: $camera, selection: $selectedID) {
             UserAnnotation()
             ForEach(clusters(results)) { group in
@@ -196,17 +199,16 @@ struct ExploreView: View {
         .safeAreaInset(edge: .bottom, spacing: 0) {
             VStack(spacing: 12) {
                 Capsule().fill(Palette.muted.opacity(0.45)).frame(width: 44, height: 5).accessibilityHidden(true)
-                mapPanel(results)
+                mapPanel(results, cardLimit: cardLimit)
             }
             .foregroundStyle(Palette.text)
             .padding(.top, 10).padding(.bottom, 12)
             .background(Palette.surface, in: .rect(topLeadingRadius: 26, topTrailingRadius: 26))
             .animation(.snappy, value: selectedID)
         }
-        .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { mapHeight = $0 }
     }
 
-    @ViewBuilder private func mapPanel(_ results: [(point: AccessPoint, meters: Double?)]) -> some View {
+    @ViewBuilder private func mapPanel(_ results: [(point: AccessPoint, meters: Double?)], cardLimit: CGFloat) -> some View {
         if let hit = results.first(where: { $0.point.id == selectedID }) {
             // Long hours or permit limits, or large text, can make the card taller than the map. It scrolls then, and nothing is cut.
             ScrollView {
@@ -215,7 +217,7 @@ struct ExploreView: View {
                     .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { cardHeight = $0 }
             }
             .scrollBounceBehavior(.basedOnSize)
-            .frame(height: min(cardHeight, max(200, mapHeight * 0.86 - 27)))
+            .frame(height: min(cardHeight, cardLimit))
         } else if results.isEmpty {
             VStack(alignment: .leading, spacing: 8) {
                 Text("No places match").font(.headline)

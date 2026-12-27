@@ -96,6 +96,7 @@ struct AccessDetailView: View {
             .foregroundStyle(Palette.text)
             .padding(Space.gutter)
         }
+        .solidBar(point.primaryKind.title)
         .screenBackground()
         .task { scene = await PlaceImagery.shared.scene(for: point) }
         .lookAroundViewer(isPresented: $looksAround, initialScene: scene)

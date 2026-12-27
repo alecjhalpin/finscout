@@ -39,6 +39,7 @@ struct CompareView: View {
             .padding(Space.gutter)
         }
         .screenBackground()
+        .solidBar("Compare")
         .navigationTitle("Compare").navigationBarTitleDisplayMode(.inline)
         .sheet(isPresented: $picks) { SpeciesPicker(water: nil, isComparing: true) { second = $0 } }
     }

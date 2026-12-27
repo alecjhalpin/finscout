@@ -120,7 +120,7 @@ struct ScanView: View {
             case .needsPermission:
                 message("camera", "Take a photo of your fish", "FinScout looks at the photo on this iPhone. It is not uploaded.") { Button("Allow the camera") { Task { await askForCamera() } }.buttonStyle(.action) }
             case .denied:
-                message("camera.badge.ellipsis", "The camera is turned off", "Turn it on in Settings, or choose a photo you already have.") { Button("Open Settings") { if let u = URL(string: UIApplication.openSettingsURLString) { openURL(u) } }.buttonStyle(.secondary) }
+                message("camera.badge.ellipsis", "The camera is turned off", "Turn it on in Settings, or choose a photo you already have.") { Button("Open Settings") { if let u = URL(string: UIApplication.openSettingsURLString) { openURL(u) } }.buttonStyle(.action) }
             case .unavailable:
                 message("camera.fill", "No camera here", "Choose a photo you already have, or search for the species.") { EmptyView() }
             }

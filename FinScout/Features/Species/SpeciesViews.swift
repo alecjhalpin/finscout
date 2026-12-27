@@ -254,6 +254,7 @@ struct SpeciesDetailView: View {
             .foregroundStyle(Palette.text)
             .padding(Space.gutter)
         }
+        .solidBar(taxon.name)
         .screenBackground()
         .navigationTitle(taxon.name)
         .navigationBarTitleDisplayMode(.inline)

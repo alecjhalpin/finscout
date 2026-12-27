@@ -17,6 +17,7 @@ struct ScanView: View {
     @State private var session: CatchSession?
     @State private var picksSpecies = false
     @State private var showsHelp = false
+    @State private var picksPhoto = false
     @State private var problem: String?
 
     enum CameraState: Equatable { case starting, needsPermission, denied, unavailable, ready(hasTorch: Bool, zooms: [Double]), demo }
@@ -36,6 +37,7 @@ struct ScanView: View {
         .task(id: item) { await importPhoto() }
         .alert("Photo problem", isPresented: Binding(get: { problem != nil }, set: { if !$0 { problem = nil } })) { Button("OK") {} } message: { Text(problem ?? "") }
         .fullScreenCover(item: $session) { s in CatchFlow(session: s, start: s.newPhotos.isEmpty ? .check : .photo) }
+        .photosPicker(isPresented: $picksPhoto, selection: $item, matching: .images)
         .sheet(isPresented: $showsHelp) { ScanHelp() }
         .sheet(isPresented: $picksSpecies) {
             SpeciesPicker(water: nil) { t in
@@ -135,7 +137,7 @@ struct ScanView: View {
     private var bottomPanel: some View {
         VStack(spacing: 14) {
             HStack(alignment: .top) {
-                PhotosPicker(selection: $item, matching: .images) { control("photo.on.rectangle.angled", "Gallery") }
+                Button { picksPhoto = true } label: { control("photo.on.rectangle.angled", "Gallery") }
                     .accessibilityLabel("Choose a photo").accessibilityIdentifier("choosePhoto")
                 Button { Task { await shoot() } } label: {
                     Circle().fill(Color(red: 0.98, green: 0.96, blue: 0.91)).frame(width: 70, height: 70).padding(6).overlay(Circle().strokeBorder(Color(red: 0.98, green: 0.96, blue: 0.91), lineWidth: 4))

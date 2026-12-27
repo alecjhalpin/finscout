@@ -163,11 +163,12 @@ private actor StubFetcher: HTTPFetching {
         #expect(ActivityEstimate.estimate(for: hour("2026-06-15T16:00:00Z", wind: nil, "Sunny"), sun: sun).level == .notRated)
     }
 
-    @Test func outlookNeverOversells() {
-        #expect(ActivityEstimate.outlook([]) == .init(level: .notRated, higher: 0, rated: 0, total: 0))
-        #expect(ActivityEstimate.outlook([.notRated, .notRated]).level == .notRated)
-        #expect(ActivityEstimate.outlook([.higher, .typical, .notRated]) == .init(level: .typical, higher: 1, rated: 2, total: 3))
-        #expect(ActivityEstimate.outlook([.higher, .higher, .lower]).level == .higher)
-        #expect(ActivityEstimate.outlook([.lower, .higher]).level == .lower)
+    @Test func outlookMatchesItsCounts() {
+        typealias O = ActivityEstimate.Outlook
+        #expect(O([]).title == "Not rated" && O([.notRated]).title == "Not rated")
+        #expect(O([.higher, .typical, .notRated]).title == "Mixed")
+        #expect(O([.higher, .typical, .notRated]).details == "3 hours: 1 higher, 1 typical, 1 not rated")
+        #expect(O([.higher, .higher, .lower]).title == "Mostly higher")
+        #expect(O([.typical]).details == "1 hour: 1 typical")
     }
 }

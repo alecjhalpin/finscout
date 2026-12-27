@@ -18,6 +18,7 @@ struct ScanView: View {
     @State private var picksSpecies = false
     @State private var showsHelp = false
     @State private var picksPhoto = false
+    @State private var shots = 0
     @State private var problem: String?
 
     enum CameraState: Equatable { case starting, needsPermission, denied, unavailable, ready(hasTorch: Bool, zooms: [Double]), demo }
@@ -37,6 +38,8 @@ struct ScanView: View {
         .task(id: item) { await importPhoto() }
         .alert("Photo problem", isPresented: Binding(get: { problem != nil }, set: { if !$0 { problem = nil } })) { Button("OK") {} } message: { Text(problem ?? "") }
         .fullScreenCover(item: $session) { s in CatchFlow(session: s, start: s.newPhotos.isEmpty ? .check : .photo) }
+        .sensoryFeedback(.impact, trigger: shots)
+        .sensoryFeedback(.selection, trigger: zoom)
         .photosPicker(isPresented: $picksPhoto, selection: $item, matching: .images)
         .sheet(isPresented: $showsHelp) { ScanHelp() }
         .sheet(isPresented: $picksSpecies) {
@@ -184,7 +187,9 @@ struct ScanView: View {
     // MARK: Actions
 
     private func start() async {
-        guard !model.isDemo else { camera = .demo; return }
+        #if DEBUG
+        if model.isDemo { camera = ProcessInfo.processInfo.arguments.contains("-cameraDenied") ? .denied : .demo; return }
+        #endif
         switch AVCaptureDevice.authorizationStatus(for: .video) {
         case .authorized:
             if let c = await engine.start() { camera = .ready(hasTorch: c.hasTorch, zooms: c.zooms); engine.setZoom(zoom) } else { camera = .unavailable }
@@ -198,6 +203,7 @@ struct ScanView: View {
     }
     private func shoot() async {
         isBusy = true
+        shots += 1
         defer { isBusy = false }
         #if DEBUG
         if camera == .demo { await use(Demo.photo(Demo.scanPhoto)?.jpegData(compressionQuality: 0.9) ?? Data(), fromLibrary: false); return }

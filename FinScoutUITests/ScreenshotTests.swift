@@ -103,6 +103,68 @@ final class ScreenshotTests: XCTestCase {
         shot(app, "state-forecast-offline")
     }
 
+    /// Loading, saved copies after the connection is lost, and a refused camera.
+    func testOtherStates() {
+        let slow = launch("-demo", "-slow")
+        tab(slow, "Forecast")
+        XCTAssertTrue(slow.staticTexts["Loading conditions"].waitForExistence(timeout: 10))
+        shot(slow, "state-forecast-loading")
+        slow.terminate()
+
+        let stale = launch("-demo", "-offlineAfterFirst")
+        tab(stale, "Forecast")
+        XCTAssertTrue(stale.staticTexts["Latest reading"].waitForExistence(timeout: 20))
+        let top = stale.scrollViews.firstMatch.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.35))
+        top.press(forDuration: 0.1, thenDragTo: stale.scrollViews.firstMatch.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.95)))
+        XCTAssertTrue(stale.staticTexts["Last saved reading"].waitForExistence(timeout: 20), "saved copies are not marked")
+        sleep(1); shot(stale, "state-forecast-saved-copy")
+        stale.terminate()
+
+        let denied = launch("-demo", "-cameraDenied")
+        tab(denied, "Scan")
+        XCTAssertTrue(denied.buttons["Open Settings"].waitForExistence(timeout: 10))
+        shot(denied, "state-camera-denied")
+    }
+
+    /// Closed, restricted and unconfirmed places stay hidden until asked for, and are labeled when shown.
+    func testPlaceStatuses() {
+        let app = launch("-demo")
+        XCTAssertTrue(app.staticTexts["3 places"].waitForExistence(timeout: 15))
+        tap(app.buttons["filters"], "filters")
+        let toggle = app.switches["Include places not verified"]
+        XCTAssertTrue(toggle.waitForExistence(timeout: 10))
+        toggle.switches.firstMatch.tap()
+        tap(app.navigationBars.buttons["Done"], "done")
+        XCTAssertTrue(app.staticTexts["5 places"].waitForExistence(timeout: 10))
+        sleep(3); shot(app, "state-places-all")
+        tap(app.buttons["toggleList"], "list button")
+        XCTAssertTrue(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Demo Closed Ramp' AND label CONTAINS 'Closed'")).firstMatch.waitForExistence(timeout: 10))
+        XCTAssertTrue(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Demo Old Landing' AND label CONTAINS 'Access not verified'")).firstMatch.exists)
+        sleep(1); shot(app, "state-places-list")
+    }
+
+    /// Kept counts, the journal count and undo follow an edit and a deletion.
+    func testEditAndDelete() {
+        let app = launch("-demo")
+        tab(app, "Profile")
+        XCTAssertTrue(app.staticTexts["Trip Bag Log (3 kept)"].waitForExistence(timeout: 10))
+        tab(app, "Journal")
+        tap(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Largemouth Bass, 18.5 in'")).firstMatch, "first catch")
+        sleep(1); shot(app, "state-catch-detail")
+        tap(app.navigationBars.buttons["Edit"], "edit")
+        tap(app.segmentedControls["disposition"].buttons["Released"], "released")
+        shot(app, "state-catch-form")
+        tap(app.navigationBars.buttons["saveCatch"], "save")
+        tab(app, "Profile")
+        XCTAssertTrue(app.staticTexts["Trip Bag Log (2 kept)"].waitForExistence(timeout: 10), "the bag did not follow the edit")
+        tab(app, "Journal")
+        tap(app.navigationBars.buttons["Delete catch"], "delete")
+        tap(app.buttons["Delete"].firstMatch, "confirm delete")
+        XCTAssertTrue(app.staticTexts["13 Catches"].waitForExistence(timeout: 10), "the count did not follow the deletion")
+        tap(app.buttons["Undo"], "undo")
+        XCTAssertTrue(app.staticTexts["14 Catches"].waitForExistence(timeout: 10), "undo did not bring the catch back")
+    }
+
     func testGuideAndCoverage() {
         let app = launch("-demo")
         tab(app, "Profile")
@@ -120,6 +182,10 @@ final class ScreenshotTests: XCTestCase {
         row.tap()
         sleep(1); shot(app, "state-species-detail")
         app.swipeUp(); sleep(1); shot(app, "state-species-detail-more")
+        let compare = app.buttons.matching(NSPredicate(format: "label CONTAINS 'Compare side by side'")).firstMatch
+        tap(compare, "compare")
+        XCTAssertTrue(app.staticTexts["How to tell them apart"].waitForExistence(timeout: 10))
+        sleep(1); shot(app, "state-species-compare")
     }
 
     /// The shipping configuration with the bundled data and no demo argument.
@@ -139,6 +205,8 @@ final class ScreenshotTests: XCTestCase {
         tap(app.buttons["closeScan"], "close the camera")
         tab(app, "Profile")
         tap(app.buttons["segment-Profile"], "profile"); shot(app, "real-03-profile")
+        _ = app.buttons["segment-Profile"].waitForExistence(timeout: 5)
+        print("REAL PROFILE: state=\(app.state.rawValue) selected=\(app.buttons["segment-Profile"].isSelected) trip=\(app.buttons["Start a trip"].exists) buttons=\(app.buttons.count)")
         tap(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Rule coverage'")).firstMatch, "rule coverage")
         sleep(1); shot(app, "real-04-coverage")
         app.navigationBars.buttons.firstMatch.tap()

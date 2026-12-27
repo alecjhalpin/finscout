@@ -44,20 +44,26 @@ public struct ActivityEstimate: Hashable, Sendable {
         return ActivityEstimate(level: score >= 2 ? .higher : (score < 0 ? .lower : .typical), reasons: reasons)
     }
 
-    /// A day in one line. The level is the one most rated hours share; a tie takes the lower one, so the summary never oversells.
+    /// A day in one line: the level most rated hours share, or none when two levels tie or nothing is rated.
     public struct Outlook: Hashable, Sendable {
-        public var level: Level
-        public var higher: Int
-        public var rated: Int
-        public var total: Int
-    }
-    public static func outlook(_ levels: [Level]) -> Outlook {
-        let rated = levels.filter { $0 != .notRated }
-        var best = Level.notRated, most = 0
-        for l in [Level.lower, .typical, .higher] {
-            let n = rated.filter { $0 == l }.count
-            if n > most { best = l; most = n }
+        public var leading: Level?
+        public var higher = 0, typical = 0, lower = 0, notRated = 0
+        public var rated: Int { higher + typical + lower }
+        public var total: Int { rated + notRated }
+
+        public init(_ levels: [Level]) {
+            for l in levels {
+                switch l { case .higher: higher += 1; case .typical: typical += 1; case .lower: lower += 1; case .notRated: notRated += 1 }
+            }
+            let most = max(higher, typical, lower)
+            let leaders = [(Level.higher, higher), (.typical, typical), (.lower, lower)].filter { $0.1 == most }
+            leading = most > 0 && leaders.count == 1 ? leaders[0].0 : nil
         }
-        return Outlook(level: best, higher: rated.filter { $0 == .higher }.count, rated: rated.count, total: levels.count)
+        public var title: String { rated == 0 ? "Not rated" : leading.map { "Mostly \($0.title.lowercased())" } ?? "Mixed" }
+        /// The counts behind the title, so the two can never disagree.
+        public var details: String {
+            let parts = [(higher, "higher"), (typical, "typical"), (lower, "lower"), (notRated, "not rated")].filter { $0.0 > 0 }.map { "\($0.0) \($0.1)" }
+            return "\(total) \(total == 1 ? "hour" : "hours"): \(parts.joined(separator: ", "))"
+        }
     }
 }

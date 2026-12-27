@@ -83,12 +83,19 @@ struct CatchPhoto: View {
     @Environment(AppModel.self) private var model
     var id: String?
     var pixels = 700
+    /// Shows the whole picture over a soft copy of itself, for the large view of a catch.
+    var isWhole = false
     @State private var image: UIImage?
     var body: some View {
         ZStack {
             Palette.teal.opacity(0.12)
             if let image {
-                Image(uiImage: image).resizable().scaledToFill()
+                if isWhole {
+                    Color.clear.overlay { Image(uiImage: image).resizable().scaledToFill().blur(radius: 30, opaque: true) }.clipped()
+                    Image(uiImage: image).resizable().scaledToFit()
+                } else {
+                    Image(uiImage: image).resizable().scaledToFill()
+                }
             } else {
                 Image(systemName: "fish").font(.title).foregroundStyle(Palette.teal.opacity(0.7))
             }

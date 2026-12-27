@@ -7,11 +7,11 @@ enum Palette {
     static let raised = token(0xFFFCF4, 0x18271F)
     static let sand = token(0xEFE8D7, 0x24362C)
     static let text = token(0x14301F, 0xF4F3E8)
-    static let muted = token(0x575E52, 0xA9B5A9)
+    static let muted = token(0x575E52, 0xA9B5A9, strong: (0x353C32, 0xD6DED3))
     static let pine = token(0x1F4D33, 0x9CCBA4)
     static let teal = token(0x1C5A4C, 0x9AD3BE)
     static let clay = token(0xA9450F, 0xF58A4B)
-    static let border = token(0xDDD5C1, 0x33463A)
+    static let border = token(0xDDD5C1, 0x33463A, strong: (0x6F7466, 0x8CA294))
     static let positive = token(0x1B6138, 0x97D9A2)
     static let attention = token(0x7A4A05, 0xF2C063)
     static let failure = token(0xA73631, 0xFFABA4)
@@ -29,8 +29,13 @@ enum Palette {
     static let night = Color(red: 0x0E / 255, green: 0x19 / 255, blue: 0x14 / 255)
     static let nightPanel = Color(red: 0x1B / 255, green: 0x36 / 255, blue: 0x27 / 255)
 
-    private static func token(_ light: UInt32, _ dark: UInt32) -> Color {
-        Color(uiColor: UIColor { $0.userInterfaceStyle == .dark ? rgb(dark) : rgb(light) })
+    /// `strong` is used when Increase Contrast is on, which also helps in bright sun.
+    private static func token(_ light: UInt32, _ dark: UInt32, strong: (light: UInt32, dark: UInt32)? = nil) -> Color {
+        Color(uiColor: UIColor {
+            let isDark = $0.userInterfaceStyle == .dark
+            if let strong, $0.accessibilityContrast == .high { return rgb(isDark ? strong.dark : strong.light) }
+            return rgb(isDark ? dark : light)
+        })
     }
     private static func rgb(_ v: UInt32) -> UIColor {
         UIColor(red: CGFloat(v >> 16 & 0xFF) / 255, green: CGFloat(v >> 8 & 0xFF) / 255, blue: CGFloat(v & 0xFF) / 255, alpha: 1)

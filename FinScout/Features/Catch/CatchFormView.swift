@@ -67,7 +67,7 @@ struct CatchFormView: View {
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .confirmationAction) {
-                Button("Save") { if let p = session.save(in: model) { problem = p } else { onSaved() } }
+                Button("Save") { if let p = session.save(in: model) { problem = p } else { UINotificationFeedbackGenerator().notificationOccurred(.success); onSaved() } }
                     .fontWeight(.bold).disabled(model.journalIsReadOnly).accessibilityIdentifier("saveCatch")
             }
         }

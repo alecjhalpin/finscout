@@ -102,8 +102,16 @@ private struct DemoIdentifier: FishIdentifying {
 /// Answers in the providers' own formats, so the real parsers run.
 private struct DemoFetcher: HTTPFetching {
     var offline: Bool
+    /// Answers each address once and then loses the connection, to show how saved data looks.
+    private let answered = Answered()
+    private actor Answered { var urls: Set<URL> = []; func isFirst(_ u: URL) -> Bool { urls.insert(u).inserted } }
+    init(offline: Bool) { self.offline = offline }
+
     func get(_ url: URL) async throws -> Data {
+        let arguments = ProcessInfo.processInfo.arguments
         if offline { throw ProviderError.offline }
+        if arguments.contains("-slow") { try await Task.sleep(for: .seconds(60)) }
+        if arguments.contains("-offlineAfterFirst"), await !answered.isFirst(url) { throw ProviderError.offline }
         let iso = ISO8601DateFormatter(), s = url.absoluteString
         let object: [String: Any]
         if s.contains("/points/") {

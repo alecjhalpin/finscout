@@ -203,6 +203,7 @@ struct Segments<T: Hashable>: View {
         }
         .background(Palette.sand, in: .rect(cornerRadius: 13))
         .overlay(RoundedRectangle(cornerRadius: 13).strokeBorder(Palette.border))
+        .sensoryFeedback(.selection, trigger: selection)
     }
 }
 
@@ -283,6 +284,7 @@ struct MainTabBar: View {
         .padding(.horizontal, 8).padding(.top, 6).padding(.bottom, 2)
         .background(Palette.surface.ignoresSafeArea(edges: .bottom))
         .overlay(alignment: .top) { Rectangle().fill(Palette.border).frame(height: 1) }
+        .sensoryFeedback(.selection, trigger: selection)
         .accessibilityElement(children: .contain)
         .accessibilityAddTraits(.isTabBar)
     }
@@ -296,5 +298,72 @@ struct DemoStrip: View {
             .foregroundStyle(.white)
             .frame(maxWidth: .infinity).padding(.vertical, 3)
             .background(Color(red: 0.62, green: 0.2, blue: 0.17), ignoresSafeAreaEdges: [])
+    }
+}
+
+// MARK: Scrolling
+
+/// Keeps page text from running under the clock. Once the photo header scrolls away, a solid bar with the page's name takes its place.
+struct CompactBar: ViewModifier {
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    var title: String
+    /// Pages with a navigation bar show the name there, beside its buttons.
+    var hasNavigationBar = false
+    var after: CGFloat = 150
+    @State private var isShown = false
+    func body(content: Content) -> some View {
+        ZStack(alignment: .top) {
+            content.onScrollGeometryChange(for: Bool.self) { $0.contentOffset.y > after } action: { _, new in
+                withAnimation(reduceMotion ? nil : .easeOut(duration: 0.18)) { isShown = new }
+            }
+            if isShown {
+                VStack(spacing: 0) {
+                    if hasNavigationBar { Color.clear.frame(height: 1) } else {
+                        Text(title).font(.headline).foregroundStyle(Palette.text).lineLimit(1).padding(.horizontal, Space.gutter).frame(maxWidth: .infinity, minHeight: 40)
+                    }
+                    Rectangle().fill(Palette.border).frame(height: 1)
+                }
+                .background(Palette.surface, ignoresSafeAreaEdges: .top)
+                .accessibilityHidden(true)
+                .transition(.opacity)
+            }
+        }
+        .toolbar { if hasNavigationBar { ToolbarItem(placement: .principal) { Text(isShown ? title : "").font(.headline).accessibilityHidden(!isShown) } } }
+    }
+}
+extension View {
+    func compactBar(_ title: String, hasNavigationBar: Bool = false) -> some View { modifier(CompactBar(title: title, hasNavigationBar: hasNavigationBar)) }
+}
+
+// MARK: Photos and labels
+
+/// A photo at its own shape, so no part of the fish is cut off. Very tall or wide photos sit on a soft copy of themselves.
+struct WholePhoto: View {
+    var image: UIImage
+    var body: some View {
+        let ratio = image.size.width / max(1, image.size.height)
+        Color.clear.aspectRatio(min(1.9, max(0.95, ratio)), contentMode: .fit)
+            .overlay { Image(uiImage: image).resizable().scaledToFill().blur(radius: 30, opaque: true) }
+            .overlay { Image(uiImage: image).resizable().scaledToFit() }
+            .clipShape(.rect(cornerRadius: Space.corner))
+    }
+}
+
+/// Says where a number comes from, so a reading is never taken for a forecast.
+struct DataKind: View {
+    enum Kind: String { case measured = "Measured", forecast = "Forecast", calculated = "Calculated", experiment = "Experiment" }
+    var kind: Kind
+    var body: some View {
+        let (icon, tint): (String, Color) = switch kind {
+        case .measured: ("sensor", Palette.positive)
+        case .forecast: ("clock.arrow.circlepath", Palette.teal)
+        case .calculated: ("function", Palette.muted)
+        case .experiment: ("flask", Palette.clay)
+        }
+        HStack(spacing: 4) { Image(systemName: icon).imageScale(.small); Text(kind.rawValue) }
+            .font(.caption.weight(.bold)).foregroundStyle(tint)
+            .padding(.horizontal, 8).padding(.vertical, 4)
+            .overlay(Capsule().strokeBorder(tint.opacity(0.6)))
+            .fixedSize()
     }
 }

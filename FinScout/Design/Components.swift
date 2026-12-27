@@ -153,14 +153,16 @@ struct SourceStrip: View {
             }
             StatusBadge(icon: reviewed ? "checkmark.seal.fill" : "hourglass", text: reviewText, tint: reviewed ? Palette.positive : Palette.attention)
             if let url = URL(string: source.officialURL) {
-                Link(destination: url) { Label("Open official source", systemImage: "arrow.up.right.square") }
+                Link(destination: url) { Label(isInvented ? "Open demo source" : "Open official source", systemImage: "arrow.up.right.square") }
                     .font(.subheadline.weight(.semibold)).foregroundStyle(Palette.teal).frame(minHeight: 44)
             }
         }
         .panel()
     }
-    private var reviewed: Bool { source.reviewStatus == .humanReviewed }
+    private var isInvented: Bool { source.authority.hasPrefix("Synthetic") }
+    private var reviewed: Bool { source.reviewStatus == .humanReviewed && !isInvented }
     private var reviewText: String {
+        if isInvented { return "Invented for the demo" }
         if reviewed, let d = source.lastReviewedAt { return "Reviewed \(d.formatted(date: .abbreviated, time: .omitted))" }
         if let d = source.retrievedAt { return "Not reviewed, copied \(d.formatted(date: .abbreviated, time: .omitted))" }
         return "Not reviewed"

@@ -45,7 +45,7 @@ if [ "$size" = large ] && [ "$part" != tours ]; then
     -parallel-testing-enabled NO -test-timeouts-enabled YES -maximum-test-execution-time-allowance 300 \
     -only-testing:FinScoutUITests/ScreenshotTests/testRealAppAndLiveAccess -only-testing:FinScoutUITests/ScreenshotTests/testStreetImageryCoverage -resultBundlePath "$live_dir/live.xcresult" > "$live_dir/live.txt" 2>&1
   live=$?
-  grep -oE "Test Case.*(passed|failed)|LIVE ACCESS: [0-9]+ places|STREET IMAGERY: done: [0-9a-z, ]+|ScreenshotTests.swift:[0-9]+: error" "$live_dir/live.txt"
+  grep -oE "Test Case.*(passed|failed)|LIVE ACCESS: [0-9]+ places|STREET IMAGERY: done: [0-9a-z, ]+|REAL PROFILE: [a-z0-9= ]+|missing: [a-z ]+|ScreenshotTests.swift:[0-9]+: error" "$live_dir/live.txt"
   echo "Live access test exit code: $live (full log is kept out of the artifacts on purpose)"
   if [ $live -ne 0 ]; then status=$live; fi
 fi

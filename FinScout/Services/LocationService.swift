@@ -20,6 +20,9 @@ final class LocationService: NSObject, CLLocationManagerDelegate {
     private let manager = CLLocationManager()
     private var waiting: [CheckedContinuation<LocationFix?, Never>] = []
 
+    /// Already allowed, so asking for a reading shows no prompt.
+    var isAllowed: Bool { [.authorizedWhenInUse, .authorizedAlways].contains(manager.authorizationStatus) }
+
     override init() {
         super.init()
         manager.delegate = self

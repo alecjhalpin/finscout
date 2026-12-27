@@ -8,6 +8,7 @@ struct ExploreView: View {
     @State private var showsList = false
     @State private var searches = false
     @Environment(\.dynamicTypeSize) private var typeSize
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var showsFilters = false
     @State private var selectedID: String?
     @State private var detail: AccessPoint?
@@ -15,10 +16,9 @@ struct ExploreView: View {
     @State private var visible: MKCoordinateRegion = ExploreView.georgia
     @State private var origin: Coordinate?
     @State private var locationNote: String?
+    @State private var hasPlacedCamera = false
 
     static let georgia = MKCoordinateRegion(center: .init(latitude: 32.9, longitude: -83.4), span: .init(latitudeDelta: 5.4, longitudeDelta: 5.0))
-    /// More pins than this are unreadable; the list still shows everything.
-    private static let maximumPins = 120
 
     private var points: [AccessPoint] {
         var all = model.accessPoints
@@ -29,11 +29,18 @@ struct ExploreView: View {
     private var results: [(point: AccessPoint, meters: Double?)] {
         filter.apply(to: points, from: origin, saved: Set(model.journal.savedAccess.map(\.id)), today: model.today)
     }
-    private func pins(_ r: [(point: AccessPoint, meters: Double?)]) -> [AccessPoint] {
+    /// Places in view as pins and groups. The chosen place keeps its own pin and is drawn last, on top.
+    private func clusters(_ r: [(point: AccessPoint, meters: Double?)]) -> [PlaceCluster] {
         let c = visible.center, s = visible.span
-        let inside = r.map(\.point).filter { abs($0.latitude - c.latitude) < s.latitudeDelta * 0.6 && abs($0.longitude - c.longitude) < s.longitudeDelta * 0.6 }
-        let middle = Coordinate(latitude: c.latitude, longitude: c.longitude)
-        return Array(inside.sorted { middle.meters(to: $0.coordinate) < middle.meters(to: $1.coordinate) }.prefix(Self.maximumPins))
+        let inside = r.map(\.point).filter { $0.id == selectedID || abs($0.latitude - c.latitude) < s.latitudeDelta * 0.7 && abs($0.longitude - c.longitude) < s.longitudeDelta * 0.7 }
+        return PlaceCluster.group(inside, latitudeSpan: s.latitudeDelta, selected: selectedID)
+    }
+    /// The places worth showing first: verified before the rest, then the nearest to the angler or to the middle of the map.
+    private func nearby(_ r: [(point: AccessPoint, meters: Double?)]) -> [(point: AccessPoint, meters: Double?)] {
+        let from = origin ?? Coordinate(latitude: visible.center.latitude, longitude: visible.center.longitude)
+        func rank(_ p: AccessPoint) -> Int { p.standing(on: model.today) == .verifiedPublic ? 0 : 1 }
+        let order = r.map { ($0, rank($0.point), from.meters(to: $0.point.coordinate)) }.sorted { ($0.1, $0.2) < ($1.1, $1.2) }
+        return order.prefix(10).map(\.0)
     }
 
     var body: some View {
@@ -53,15 +60,16 @@ struct ExploreView: View {
             .screenBackground()
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(item: $detail) { AccessDetailView(point: $0) }
-            .task { await model.loadLiveAccess() }
+            .task { await placeCamera(); await model.loadLiveAccess() }
             .sheet(isPresented: $showsFilters) { AccessFilterView(filter: $filter, hasOrigin: origin != nil) }
         }
         .onChange(of: selectedID) {
             guard let p = results.first(where: { $0.point.id == selectedID })?.point else { return }
             // Close enough to see the water's edge, unless the angler is already closer.
             let span = min(visible.span.latitudeDelta, 0.06)
-            withAnimation { camera = .region(.init(center: p.coordinate.clLocation, span: .init(latitudeDelta: span, longitudeDelta: span))) }
+            withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.6)) { camera = .region(.init(center: p.coordinate.clLocation, span: .init(latitudeDelta: span, longitudeDelta: span))) }
         }
+        .sensoryFeedback(.selection, trigger: selectedID)
         .onChange(of: filter) { if let id = selectedID, !self.results.contains(where: { $0.point.id == id }) { selectedID = nil } }
     }
 
@@ -128,12 +136,21 @@ struct ExploreView: View {
     private func map(_ results: [(point: AccessPoint, meters: Double?)]) -> some View {
         Map(position: $camera, selection: $selectedID) {
             UserAnnotation()
-            ForEach(pins(results)) { p in
-                Annotation(p.name, coordinate: p.coordinate.clLocation, anchor: .bottom) {
-                    MapPin(icon: p.primaryKind.icon, isSelected: p.id == selectedID, isVerified: p.standing(on: model.today) == .verifiedPublic)
+            ForEach(clusters(results)) { group in
+                if group.points.count > 1 {
+                    Annotation("", coordinate: group.center.clLocation) {
+                        Button { zoom(to: group) } label: { ClusterPin(count: group.points.count) }.buttonStyle(.plain)
+                            .accessibilityLabel("\(group.points.count) places close together").accessibilityHint("Zooms in")
+                    }
+                } else if let p = group.points.first {
+                    Annotation(p.name, coordinate: p.coordinate.clLocation, anchor: .bottom) {
+                        MapPin(icon: p.primaryKind.icon, isSelected: p.id == selectedID, standing: p.standing(on: model.today))
+                            .accessibilityLabel("\(p.name), \(p.standing(on: model.today).title)")
+                    }
+                    // Only the chosen place is named while a card is open, so the name and the card always agree.
+                    .annotationTitles(selectedID == nil || p.id == selectedID ? .automatic : .hidden)
+                    .tag(p.id)
                 }
-                .annotationTitles(p.id == selectedID ? .hidden : .automatic)
-                .tag(p.id)
             }
         }
         .mapStyle(.standard(elevation: .realistic, pointsOfInterest: .excludingAll))
@@ -149,7 +166,11 @@ struct ExploreView: View {
         }
         .overlay(alignment: .top) {
             if let locationNote {
-                Banner(kind: .attention, message: locationNote).background(Palette.surface, in: .rect(cornerRadius: 12))
+                VStack(alignment: .leading, spacing: 0) {
+                    Banner(kind: .attention, message: locationNote)
+                    if model.location.problem == .denied, let u = URL(string: UIApplication.openSettingsURLString) { Link("Open Settings", destination: u).font(.subheadline.weight(.bold)).foregroundStyle(Palette.pine).padding(.horizontal, 12).frame(minHeight: 44) }
+                }
+                .background(Palette.surface, in: .rect(cornerRadius: 12))
                     .padding(12).padding(.trailing, 56)
                     .onTapGesture { self.locationNote = nil }
             }
@@ -180,11 +201,19 @@ struct ExploreView: View {
             .padding(.horizontal, Space.gutter)
         } else {
             VStack(alignment: .leading, spacing: 10) {
-                Text(results.count == 1 ? "1 place" : "\(results.count) places").font(.title3.weight(.bold)).padding(.horizontal, Space.gutter)
+                HStack(alignment: .firstTextBaseline) {
+                    Text(results.count == 1 ? "1 place" : "\(results.count) places").font(.title3.weight(.bold))
+                    Spacer()
+                    if origin == nil {
+                        Button { Task { await recenter() } } label: { Label("Near me", systemImage: "location").font(.subheadline.weight(.bold)).frame(minHeight: 44).contentShape(.rect) }
+                            .buttonStyle(.plain).foregroundStyle(Palette.pine).accessibilityIdentifier("nearMe")
+                    } else { Text("Nearest first").font(.subheadline).foregroundStyle(Palette.muted) }
+                }
+                .padding(.horizontal, Space.gutter)
                 ScrollView(.horizontal) {
                     LazyHStack(alignment: .top, spacing: 12) {
-                        ForEach(pins(results).prefix(8)) { p in
-                            Button { selectedID = p.id } label: { SmallPlaceCard(point: p) }.buttonStyle(.plain)
+                        ForEach(nearby(results), id: \.point.id) { r in
+                            Button { selectedID = r.point.id } label: { SmallPlaceCard(point: r.point, meters: r.meters) }.buttonStyle(.plain)
                         }
                     }
                     .padding(.horizontal, Space.gutter)
@@ -217,6 +246,20 @@ struct ExploreView: View {
             .padding(Space.gutter)
         }
         .refreshable { await model.loadLiveAccess(force: true) }
+    }
+
+    /// Opens where the angler is when location is already allowed, else at their forecast place, else on the state. Never prompts by itself.
+    private func placeCamera() async {
+        guard !hasPlacedCamera else { return }
+        hasPlacedCamera = true
+        if !model.isDemo, model.location.isAllowed { await recenter(); return }
+        if let p = model.preferences.forecastPlace { camera = .region(.init(center: p.coordinate.clLocation, latitudinalMeters: 60_000, longitudinalMeters: 60_000)) }
+    }
+    private func zoom(to group: PlaceCluster) {
+        let lat = group.points.map(\.latitude), lon = group.points.map(\.longitude)
+        let span = MKCoordinateSpan(latitudeDelta: max(0.02, (lat.max()! - lat.min()!) * 1.7), longitudeDelta: max(0.02, (lon.max()! - lon.min()!) * 1.7))
+        let middle = CLLocationCoordinate2D(latitude: (lat.max()! + lat.min()!) / 2, longitude: (lon.max()! + lon.min()!) / 2)
+        withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.5)) { camera = .region(.init(center: middle, span: span)) }
     }
 
     private func recenter() async {

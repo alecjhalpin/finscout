@@ -5,6 +5,7 @@ import SwiftUI
 struct ReviewPhotoView: View {
     @Environment(AppModel.self) private var model
     @Bindable var session: CatchSession
+    @Environment(\.dismiss) private var dismiss
     @State private var picksSpecies = false
     @State private var shown: Taxon?
     /// The species the angler settled on. The result page shows only a confirmed fish.
@@ -14,7 +15,12 @@ struct ReviewPhotoView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.m) {
                 photo
-                ForEach(session.problems, id: \.self) { Banner(kind: .attention, message: $0.advice) }
+                if confirmed == nil, !session.problems.isEmpty {
+                    VStack(alignment: .leading, spacing: 8) {
+                        ForEach(session.problems, id: \.self) { Banner(kind: .attention, message: $0.advice) }
+                        Button { dismiss() } label: { Label("Take another photo", systemImage: "arrow.counterclockwise") }.buttonStyle(.secondary)
+                    }
+                }
                 if let confirmed { about(confirmed) } else {
                     result
                     actions
@@ -26,6 +32,7 @@ struct ReviewPhotoView: View {
         .screenBackground()
         .navigationTitle("Scan Result")
         .navigationBarTitleDisplayMode(.inline)
+        .sensoryFeedback(.success, trigger: confirmed?.id)
         .task { await session.identify(with: model.identifier) }
         .sheet(isPresented: $picksSpecies) { SpeciesPicker(water: session.draft.place.waterClass) { confirm($0) } }
         .sheet(item: $shown) { t in NavigationStack { SpeciesDetailView(taxon: t, onConfirm: confirmed == nil ? { confirm($0) } : nil).toolbar { ToolbarItem(placement: .cancellationAction) { Button("Close") { shown = nil } } } } }
@@ -39,9 +46,7 @@ struct ReviewPhotoView: View {
 
     @ViewBuilder private var photo: some View {
         if let data = session.newPhotos.first, let image = UIImage(data: data) {
-            Color.clear.frame(height: 270)
-                .overlay { Image(uiImage: image).resizable().scaledToFill() }
-                .clipShape(.rect(cornerRadius: Space.corner))
+            WholePhoto(image: image)
                 .overlay(alignment: .bottomTrailing) { if model.isDemo { PictureLabel(text: "Demo photo").padding(12) } }
                 .accessibilityElement()
                 .accessibilityLabel("Your photo")
@@ -168,7 +173,7 @@ struct ReviewPhotoView: View {
             }
             Button("I don't know the species") { session.draft.identity = .unknown; session.draft.speciesName = nil; session.path = [.details] }.buttonStyle(.secondary)
                 .accessibilityIdentifier("unknownSpecies")
-            Text("If you are not sure what it is, the safe choice is to release it.").font(.footnote).foregroundStyle(Palette.muted).frame(maxWidth: .infinity)
+            Text("If you are not sure what it is, a rule check cannot settle it. Ask the agency or read the official rules.").font(.footnote).foregroundStyle(Palette.muted).frame(maxWidth: .infinity)
         }
     }
 }

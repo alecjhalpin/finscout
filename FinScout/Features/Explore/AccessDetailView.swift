@@ -6,6 +6,8 @@ struct AccessDetailView: View {
     @Environment(AppModel.self) private var model
     var point: AccessPoint
     @State private var confirmsDirections = false
+    @State private var scene: MKLookAroundScene?
+    @State private var looksAround = false
 
     private var standing: AccessStanding { point.standing(on: model.today) }
     private var source: Source? { model.accessSource(point.sourceID) }
@@ -14,6 +16,13 @@ struct AccessDetailView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.m) {
                 PlacePicture(point: point, size: CGSize(width: 400, height: 230)).frame(height: 230).clipShape(.rect(cornerRadius: Space.corner))
+                    .overlay(alignment: .topTrailing) {
+                        if scene != nil {
+                            Button { looksAround = true } label: { Label("Look around", systemImage: "binoculars.fill").font(.footnote.weight(.bold)).foregroundStyle(Palette.onFill).padding(.horizontal, 12).frame(minHeight: 44).background(Palette.pineFill, in: .capsule) }
+                                .buttonStyle(.plain).padding(10)
+                        }
+                    }
+                if scene != nil { Text("Street-level pictures start at the nearest road Apple has driven, which may not be the entrance.").font(.footnote).foregroundStyle(Palette.muted) }
                 VStack(alignment: .leading, spacing: 6) {
                     Text(point.name).font(.title2.weight(.bold)).accessibilityAddTraits(.isHeader)
                     Text([point.waterbodyName, point.county.map { "\($0) County" }].compactMap { $0 }.joined(separator: ", ")).font(.subheadline).foregroundStyle(Palette.muted)
@@ -81,6 +90,8 @@ struct AccessDetailView: View {
             .padding(Space.gutter)
         }
         .screenBackground()
+        .task { scene = await PlaceImagery.shared.scene(for: point) }
+        .lookAroundViewer(isPresented: $looksAround, initialScene: scene)
         .navigationTitle(point.primaryKind.title)
         .navigationBarTitleDisplayMode(.inline)
         .confirmationDialog("Check before you go", isPresented: $confirmsDirections, titleVisibility: .visible) {

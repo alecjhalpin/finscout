@@ -26,6 +26,7 @@ struct ProfileView: View {
                 .padding(.bottom, Space.xl)
             }
             .ignoresSafeArea(edges: .top)
+            .compactBar("Your Fishing")
             .foregroundStyle(Palette.text)
             .screenBackground()
             .toolbar(.hidden, for: .navigationBar)

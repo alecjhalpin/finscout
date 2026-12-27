@@ -19,13 +19,14 @@ struct CheckView: View {
                     speciesCard
                     row("Where", session.draft.place.summary(model.data), "mappin.and.ellipse", missing: !session.draft.placeConfirmed || e.missingInputs.contains(.place), .place).panel(padding: 10)
                 }
-                VerdictPanel(evaluation: e, officialURL: officialURL(e))
+                VerdictPanel(evaluation: e, officialURL: officialURL(e), isDemo: isDemoRules)
                 facts(e)
+                basis(e)
                 questions(e)
                 constraints(e, reference: false)
                 constraints(e, reference: true)
                 sources(e)
-                Text("FinScout is an aid, not legal advice or a license check. The official rules decide.").font(.footnote).foregroundStyle(Palette.muted)
+                Text(isDemoRules ? "This screen uses invented rules to show how a check works. Do not use it to decide about a real fish." : "FinScout is an aid, not legal advice or a license check. The official rules decide.").font(.footnote).foregroundStyle(Palette.muted)
             }
             .padding(.horizontal, Space.gutter)
             .padding(.bottom, Space.gutter)
@@ -34,17 +35,18 @@ struct CheckView: View {
             .tint(Palette.pine)
         }
         .ignoresSafeArea(edges: .top)
+        .compactBar("Catch Compliance", hasNavigationBar: true)
         .foregroundStyle(Palette.text)
         .screenBackground()
         .navigationTitle("Rule check")
         .navigationBarTitleDisplayMode(.inline)
-        .toolbar { ToolbarItem(placement: .principal) { Text("").accessibilityHidden(true) } }
         .modifier(DarkBarBeforeGlass())
         .safeAreaInset(edge: .bottom) {
             Button("Continue to save") { session.path.append(.details) }.buttonStyle(.action)
                 .padding(.horizontal, Space.gutter).padding(.vertical, 10).background(.bar)
                 .accessibilityIdentifier("continueToSave")
         }
+        .sensoryFeedback(trigger: e.verdict) { _, new in new == .doesNotMeet ? .warning : .selection }
         .sheet(item: $sheet) { s in
             switch s {
             case .species: SpeciesPicker(water: nil) { session.draft.confirmSpecies($0) }
@@ -100,6 +102,27 @@ struct CheckView: View {
         .panel(padding: 10)
         .accessibilityIdentifier("fact-species")
     }
+    private var isDemoRules: Bool { model.data.rules?.dataClass == .synthetic }
+
+    /// What the check was made for, and how old its rules are.
+    @ViewBuilder private func basis(_ e: Evaluation) -> some View {
+        let p = session.draft.place
+        let water = p.waterbodyID.flatMap { model.data.rules?.waterbody($0) }
+        let checked = e.sources.compactMap { $0.reviewStatus == .humanReviewed ? $0.lastReviewedAt : nil }.min()
+        let copied = e.sources.compactMap(\.retrievedAt).min()
+        SectionTitle(text: "What this check covers")
+        VStack(spacing: 10) {
+            FactRow(label: "Jurisdiction", value: model.data.jurisdictionName(p.jurisdictionID) ?? "Not chosen", isUnknown: p.jurisdictionID == nil)
+            FactRow(label: "Waterbody", value: water?.name ?? p.name ?? "Not chosen", isUnknown: water == nil && p.name == nil)
+            FactRow(label: "Water type", value: p.waterClass?.title ?? "Not chosen", isUnknown: p.waterClass == nil)
+            FactRow(label: "Fishing day", value: session.draft.caughtAt.formatted(fishingDay))
+            FactRow(label: "Measured as", value: session.draft.length?.method.title ?? wantedMethod(e).title)
+            FactRow(label: "Rules verified", value: isDemoRules ? "Never, invented for the demo" : checked.map { $0.formatted(date: .abbreviated, time: .omitted) } ?? "Not yet by a person", isUnknown: checked == nil || isDemoRules)
+            if !isDemoRules, let copied { FactRow(label: "Copied from the agency", value: copied.formatted(date: .abbreviated, time: .omitted)) }
+        }
+        .panel()
+    }
+    private var fishingDay: Date.FormatStyle { var f = Date.FormatStyle.dateTime.month(.abbreviated).day().year(); f.timeZone = model.timeZone(of: session.draft); return f }
     /// The page that settles the question: the source of a checked rule, or the state's own rules page.
     private func officialURL(_ e: Evaluation) -> URL? {
         let state = model.data.directory?.state(session.draft.place.jurisdictionID ?? model.preferences.homeJurisdictionID ?? "us-ga")
@@ -217,16 +240,22 @@ private struct DarkBarBeforeGlass: ViewModifier {
 struct VerdictPanel: View {
     var evaluation: Evaluation
     var officialURL: URL?
+    /// Invented rules, in demo mode. Every verdict made from them says so.
+    var isDemo = false
     @State private var showsAll = false
     private var style: (icon: String, tint: Color, text: String) {
         switch evaluation.verdict {
-        case .doesNotMeet: ("xmark.octagon.fill", Palette.failure, "At least one verified rule is not met. Do not keep this fish.")
-        case .meetsChecked: ("checkmark.seal.fill", Palette.positive, "Every rule FinScout checked is met. It has not checked your license, or any rule outside its coverage.")
-        case .cannotVerify: ("questionmark.diamond.fill", Palette.attention, "Not enough is confirmed to say. Release the fish or check the official rules.")
+        case .doesNotMeet: ("xmark.octagon.fill", Palette.failure, isDemo ? "At least one invented demo rule is not met." : "This fish does not meet at least one verified rule. The rule is shown below.")
+        case .meetsChecked: ("checkmark.seal.fill", Palette.positive, isDemo ? "Every invented demo rule is met. This says nothing about real rules." : "Every rule FinScout checked is met. It has not checked your license, or any rule outside its coverage.")
+        case .cannotVerify: ("questionmark.diamond.fill", Palette.attention, "FinScout cannot say whether this fish may be kept. Something is missing or not reviewed. The official rules decide.")
         }
     }
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
+            if isDemo {
+                Label("INVENTED DEMO RULES, NOT REAL LAW", systemImage: "theatermasks.fill").font(.caption.weight(.heavy)).foregroundStyle(Palette.onFill)
+                    .padding(.horizontal, 10).padding(.vertical, 6).frame(maxWidth: .infinity).background(Color(red: 0.62, green: 0.2, blue: 0.17), in: .rect(cornerRadius: 8))
+            }
             HStack(alignment: .top, spacing: 14) {
                 Image(systemName: style.icon).font(.system(.largeTitle)).foregroundStyle(style.tint).accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 4) {
@@ -254,9 +283,9 @@ struct VerdictPanel: View {
                 if evaluation.reasons.count > 3 { Button(showsAll ? "Show fewer" : "Show all \(evaluation.reasons.count) reasons") { showsAll.toggle() }.font(.subheadline.weight(.semibold)).frame(minHeight: 44) }
             }
             if let officialURL {
-                Link(destination: officialURL) { Label("View Official Source", systemImage: "arrow.up.right.square") }.buttonStyle(.primary)
+                Link(destination: officialURL) { Label(isDemo ? "View Demo Source" : "View Official Source", systemImage: "arrow.up.right.square") }.buttonStyle(.primary)
             }
-            Text("Coverage here: \(evaluation.coverageStatus.title). Rule data \(evaluation.rulePackVersion ?? "not available").").font(.footnote).foregroundStyle(Palette.muted)
+            Text(isDemo ? "Coverage and rule data are invented for this demo." : "Coverage here: \(evaluation.coverageStatus.title). Rule data \(evaluation.rulePackVersion ?? "not available").").font(.footnote).foregroundStyle(Palette.muted)
         }
         .foregroundStyle(Palette.text)
         .padding(Space.m)

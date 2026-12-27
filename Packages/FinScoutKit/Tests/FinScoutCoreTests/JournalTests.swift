@@ -111,6 +111,38 @@ private func temporaryFile() -> URL { FileManager.default.temporaryDirectory.app
         #expect(n(rule: big)!.undecided >= 1)
     }
 
+    @Test("Collection, records and trip bag follow every edit and deletion") func countsFollowEdits() {
+        func taxon(_ id: String) -> Taxon { Taxon(id: id, scientificName: id, commonNames: [id]) }
+        let guide = SpeciesIndex([taxon(S.bass), taxon(S.trout)])
+        var j = Journal()
+        let trip = Trip(name: "T", startedAt: S.date("2026-06-15T10:00:00Z"), timeZoneID: zone)
+        j.start(trip)
+        let bass = fish(length: S.length("20"), trip: trip.id), second = fish(length: S.length("14"), trip: trip.id)
+        j.add(bass); j.add(second); j.add(fish(nil)); j.add(fish("not-in-the-guide"))
+        func kept() -> Int { j.catches(in: j.trips[0]).filter { $0.disposition == .kept }.count }
+        // Two bass are one species. A fish without a confirmed species, or outside the guide, adds nothing.
+        #expect(guide.collected(in: j.catches) == [S.bass])
+        #expect(kept() == 2 && JournalStatistics(j.catches).bests.first { $0.taxonID == S.bass }?.longest?.id == bass.id)
+
+        var corrected = bass
+        corrected.taxonID = S.trout; corrected.speciesName = "Demo trout"; corrected.disposition = .released
+        j.update(corrected, at: S.now)
+        #expect(guide.collected(in: j.catches) == [S.bass, S.trout])
+        #expect(kept() == 1 && JournalStatistics(j.catches).bests.first { $0.taxonID == S.bass }?.longest?.id == second.id)
+
+        let gone = j.deleteCatch(second.id)!
+        #expect(guide.collected(in: j.catches) == [S.trout] && kept() == 0)
+        j.add(gone)
+        #expect(guide.collected(in: j.catches) == [S.bass, S.trout] && kept() == 1)
+    }
+
+    @Test("A new catch keeps no exact position unless the angler asks") func privateByDefault() {
+        var d = CatchDraft(caughtAt: S.now, timeZoneID: zone)
+        #expect(!d.keepsPosition)
+        d.setPlace(RecordedPlace(jurisdictionID: S.state, fix: LocationFix(coordinate: Coordinate(latitude: 33, longitude: -84), horizontalAccuracy: 5, takenAt: S.now)))
+        #expect(d.record(now: S.now, evaluation: nil).place.fix == nil)
+    }
+
     @Test func statistics() {
         var estimate = fish(length: S.length("30", source: .cameraEstimate)); estimate.disposition = .released
         let list = [fish(length: S.length("14"), bait: "Worm"), fish(length: S.length("38", unit: .centimeters), bait: "worm "), estimate, fish(S.trout, bait: "Fly"), fish(nil)]

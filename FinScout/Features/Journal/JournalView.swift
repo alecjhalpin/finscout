@@ -38,6 +38,7 @@ struct JournalView: View {
             }
             .safeAreaInset(edge: .bottom) { if section == .catches, !model.journal.catches.isEmpty, model.recentlyDeleted == nil { logButton } }
             .ignoresSafeArea(edges: .top)
+            .compactBar("Catch Journal")
             .foregroundStyle(Palette.text)
             .screenBackground()
             .toolbar(.hidden, for: .navigationBar)
@@ -208,7 +209,7 @@ struct CatchDetailView: View {
     private func content(_ c: CatchRecord) -> some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.m) {
-                TabView { ForEach(c.photoIDs.isEmpty ? [""] : c.photoIDs, id: \.self) { p in CatchPhoto(id: p.nilIfEmpty, pixels: 1_400) } }
+                TabView { ForEach(c.photoIDs.isEmpty ? [""] : c.photoIDs, id: \.self) { p in CatchPhoto(id: p.nilIfEmpty, pixels: 1_400, isWhole: true) } }
                     .tabViewStyle(.page).frame(height: 280).clipShape(.rect(cornerRadius: Space.corner))
                 VStack(alignment: .leading, spacing: 4) {
                     Text(c.speciesName ?? "Not identified").font(.title.weight(.bold)).accessibilityAddTraits(.isHeader)

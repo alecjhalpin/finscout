@@ -10,6 +10,7 @@ import SwiftUI
     private var order: [String] = []
 
     func cached(_ id: String) -> Picture? { found[id] }
+    func scene(for p: AccessPoint) async -> MKLookAroundScene? { try? await MKLookAroundSceneRequest(coordinate: p.coordinate.clLocation).scene }
 
     func picture(for p: AccessPoint, size: CGSize) async -> Picture? {
         if let hit = found[p.id] { return hit }
@@ -77,18 +78,41 @@ struct PlacePicture: View {
 struct MapPin: View {
     var icon: String
     var isSelected: Bool
-    var isVerified: Bool
+    var standing: AccessStanding
+    private var fill: Color {
+        switch standing {
+        case .verifiedPublic: Color(red: 0.12, green: 0.30, blue: 0.20)
+        case .checkOverdue, .unverified: Color(red: 0.55, green: 0.36, blue: 0.04)
+        case .closed, .restricted: Color(red: 0.62, green: 0.17, blue: 0.14)
+        }
+    }
+    /// The symbol changes too, so color is never the only sign.
+    private var symbol: String {
+        switch standing { case .verifiedPublic: icon; case .checkOverdue: "clock"; case .unverified: "questionmark"; case .closed: "xmark"; case .restricted: "lock.fill" }
+    }
     var body: some View {
-        let width: CGFloat = isSelected ? 46 : 34
+        let width: CGFloat = isSelected ? 48 : 36
         ZStack(alignment: .top) {
-            PinShape().fill(isSelected ? Palette.clayFill : isVerified ? Palette.pineFill : Color(red: 0.48, green: 0.36, blue: 0.12))
+            PinShape().fill(isSelected && standing == .verifiedPublic ? Palette.clayFill : fill)
             PinShape().stroke(.white, lineWidth: 2.5)
-            Image(systemName: icon).font(.system(size: width * 0.42, weight: .bold)).foregroundStyle(.white).frame(width: width, height: width)
+            Image(systemName: symbol).font(.system(size: width * 0.42, weight: .bold)).foregroundStyle(.white).frame(width: width, height: width)
         }
         .frame(width: width, height: width * 1.32)
         .shadow(color: .black.opacity(0.3), radius: 3, y: 2)
         .contentShape(.rect)
         .animation(.snappy, value: isSelected)
+    }
+}
+/// Several places too close to draw apart.
+struct ClusterPin: View {
+    var count: Int
+    var body: some View {
+        Text("\(count)").font(.system(size: 15, weight: .heavy, design: .rounded)).foregroundStyle(.white)
+            .frame(width: count > 99 ? 50 : 42, height: count > 99 ? 50 : 42)
+            .background(Color(red: 0.12, green: 0.30, blue: 0.20), in: .circle)
+            .overlay(Circle().strokeBorder(.white, lineWidth: 2.5))
+            .padding(4).background(Color(red: 0.12, green: 0.30, blue: 0.20).opacity(0.25), in: .circle)
+            .contentShape(.circle)
     }
 }
 private struct PinShape: Shape {
@@ -124,6 +148,7 @@ struct PlaceCard: View {
                             Text(point.name).font(.title3.weight(.heavy))
                             Text([point.kinds.map(\.title).joined(separator: ", ").nilIfEmpty, point.waterbodyName].compactMap { $0 }.joined(separator: " • ")).font(.subheadline).foregroundStyle(Palette.muted)
                             if let meters { Label("\(Format.distance(meters, metric: model.preferences.usesMetric)) away in a straight line", systemImage: "mappin.circle.fill").font(.subheadline) }
+                            if let f = point.quickFacts { Text(f).font(.footnote).foregroundStyle(Palette.muted) }
                         }
                         .multilineTextAlignment(.leading)
                         Spacer(minLength: 8)
@@ -161,11 +186,12 @@ struct PlaceCard: View {
 struct SmallPlaceCard: View {
     @Environment(AppModel.self) private var model
     var point: AccessPoint
+    var meters: Double?
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
             PlacePicture(point: point, size: CGSize(width: 400, height: 230), isLabelled: false).frame(width: 190, height: 104).clipShape(.rect(cornerRadius: 14))
             Text(point.name).font(.subheadline.weight(.bold)).lineLimit(2)
-            Text(point.primaryKind.title).font(.footnote).foregroundStyle(Palette.muted).lineLimit(1)
+            Text([point.primaryKind.title, meters.map { Format.distance($0, metric: model.preferences.usesMetric) }].compactMap { $0 }.joined(separator: " • ")).font(.footnote).foregroundStyle(Palette.muted).lineLimit(1)
         }
         .multilineTextAlignment(.leading)
         .frame(width: 190, alignment: .leading)
@@ -174,6 +200,14 @@ struct SmallPlaceCard: View {
     }
 }
 
+extension AccessPoint {
+    /// What the agency states about the place, leaving out everything unknown.
+    var quickFacts: String? {
+        [feeDescription ?? fee.text(yes: "Entry fee", no: "No entry fee"), hours, amenities.parking == .yes ? "Parking" : nil, amenities.restrooms == .yes ? "Restrooms" : nil,
+         amenities.wheelchairAccessible == .yes ? "Wheelchair access" : nil, lastCheckedAt.map { "Checked \($0.formatted(date: .abbreviated, time: .omitted))" }]
+            .compactMap { $0 }.joined(separator: " • ").nilIfEmpty
+    }
+}
 extension AccessPoint.Kind {
     var chip: String { switch self { case .boatRamp: "Ramps"; case .bank: "Shore Access"; case .pier: "Piers"; case .carryInLaunch: "Carry-in"; default: title } }
 }

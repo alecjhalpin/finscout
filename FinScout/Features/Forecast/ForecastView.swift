@@ -35,6 +35,7 @@ struct ForecastView: View {
                 .padding(.bottom, Space.xl)
             }
             .ignoresSafeArea(edges: .top)
+            .compactBar(place.map { "Forecast for \($0.name)" } ?? "Fishing Forecast")
             .screenBackground()
             .toolbar(.hidden, for: .navigationBar)
             .refreshable { await load(force: true) }
@@ -124,6 +125,7 @@ struct ForecastView: View {
     }
     private func observed(_ o: WeatherObservation, stale: Bool) -> some View {
         VStack(alignment: .leading, spacing: 10) {
+            HStack { Text(stale ? "Last saved reading" : "Latest reading").font(.headline); Spacer(); DataKind(kind: .measured) }
             HStack(alignment: .firstTextBaseline) {
                 Text(o.temperatureC.map { Format.temperature(celsius: $0, metric: metric) } ?? "No reading").font(.title.weight(.heavy))
                 Text(o.summary ?? "").font(.headline)
@@ -143,14 +145,17 @@ struct ForecastView: View {
 
     @ViewBuilder private func outlookCard(_ place: SavedPlace) -> some View {
         let sun = sunTimes(place)
-        let o = ActivityEstimate.outlook(hours().map { ActivityEstimate.estimate(for: $0, sun: sun).level })
+        let o = ActivityEstimate.Outlook(hours().map { ActivityEstimate.estimate(for: $0, sun: sun).level })
         if o.total > 0 {
             HStack(spacing: 16) {
                 FishMark().fill(Palette.pine, style: .init(eoFill: true)).frame(width: 46, height: 24).padding(12).background(Palette.surface.opacity(0.75), in: .circle).accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("Activity Outlook").font(.subheadline.weight(.bold))
-                    Text(o.level == .notRated ? "Not rated" : o.level.title).font(.title.weight(.heavy)).foregroundStyle(Palette.pine)
-                    Text(o.rated == 0 ? "Storms or missing wind data." : "\(o.higher) of \(o.rated) rated \(o.rated == 1 ? "hour" : "hours") \(o.higher == 1 ? "is" : "are") higher\(o.rated < o.total ? ", \(o.total - o.rated) not rated" : "").").font(.footnote)
+                    ViewThatFits(in: .horizontal) {
+                        HStack { Text("Activity Outlook").font(.subheadline.weight(.bold)); Spacer(minLength: 8); DataKind(kind: .experiment) }
+                        VStack(alignment: .leading, spacing: 4) { Text("Activity Outlook").font(.subheadline.weight(.bold)); DataKind(kind: .experiment) }
+                    }
+                    Text(o.title).font(.title.weight(.heavy)).foregroundStyle(Palette.pine)
+                    Text(o.details).font(.footnote)
                 }
                 Spacer(minLength: 0)
             }
@@ -166,15 +171,15 @@ struct ForecastView: View {
         let moon = Astronomy.moon(at: day.startOfDay(in: forecast.timeZone).addingTimeInterval(43_200))
         let list = hours()
         let hour = dayOffset == 0 ? list.first : list.min { abs($0.start.timeIntervalSince(noon)) < abs($1.start.timeIntervalSince(noon)) }
-        let when = dayOffset == 0 ? "Next hour" : "Midday"
         let water = [forecast.river?.state, forecast.coast?.state].compactMap { $0?.value?.first { $0.quantity == .temperatureC } }.first
         return VStack(spacing: 10) {
             LazyVGrid(columns: [GridItem(.adaptive(minimum: tileWidth), spacing: 8)], spacing: 8) {
-                tile("Sunrise", sun.sunrise.map(clock) ?? "None", nil, "sunrise", Palette.sun)
-                tile("Wind", hour?.windText?.nilIfEmpty ?? "No data", hour?.windDirection.map { "\($0), \(when.lowercased())" } ?? when, "wind", Palette.teal)
-                tile("Weather", hour?.summary ?? "No data", when, hour?.icon.replacingOccurrences(of: ".fill", with: "") ?? "cloud", Palette.sun)
-                tile("Water", water.map { $0.text(metric: metric) } ?? "No reading", water == nil ? "Nearby" : "Nearest station", "water.waves", Palette.teal)
+                tile("Sunrise", sun.sunrise.map(clock) ?? "None", "Calculated", "sunrise", Palette.sun)
+                tile("Wind", hour?.windText?.nilIfEmpty ?? "No data", hour?.windDirection.map { "\($0), forecast" } ?? "Forecast", "wind", Palette.teal)
+                tile("Weather", hour?.summary ?? "No data", "Forecast", hour?.icon.replacingOccurrences(of: ".fill", with: "") ?? "cloud", Palette.sun)
+                tile("Water", water.map { $0.text(metric: metric) } ?? "No reading", water == nil ? "Nearby" : "Measured", "water.waves", Palette.teal)
             }
+            Text("Wind and weather are the forecast for \(hour.map { hourName($0.start) } ?? "this day"). Water is the latest reading from the nearest station.").font(.caption).foregroundStyle(Palette.muted).frame(maxWidth: .infinity, alignment: .leading)
             HStack {
                 Label("Sunset \(sun.sunset.map(clock) ?? "none today")", systemImage: "sunset")
                 Spacer()
@@ -207,7 +212,7 @@ struct ForecastView: View {
     }
 
     @ViewBuilder private func hourlySection(_ place: SavedPlace) -> some View {
-        HStack(alignment: .firstTextBaseline) { SectionTitle(text: "Hour by hour"); Spacer(); Text(dayName(dayOffset)).font(.subheadline).foregroundStyle(Palette.muted) }
+        HStack(alignment: .firstTextBaseline) { SectionTitle(text: "Hour by hour"); Spacer(); DataKind(kind: .forecast) }
         switch forecast.hourly {
         case .idle, .loading: ProgressView().frame(maxWidth: .infinity).padding()
         case .unavailable(let m): Banner(message: m)
@@ -224,9 +229,10 @@ struct ForecastView: View {
         if list.isEmpty {
             Banner(message: "No hourly forecast for this day yet.")
         } else {
+            Text("\(dayName(dayOffset)). The colored labels are the experimental activity rating, not part of the official forecast.").font(.footnote).foregroundStyle(Palette.muted)
             VStack(alignment: .leading, spacing: 0) {
                 ForEach(list) { h in
-                    HourRow(hour: h, estimate: ActivityEstimate.estimate(for: h, sun: sun), time: clock(h.start), metric: metric)
+                    HourRow(hour: h, estimate: ActivityEstimate.estimate(for: h, sun: sun), time: hourName(h.start), metric: metric)
                     if h.id != list.last?.id { Divider().overlay(Palette.border) }
                 }
             }
@@ -295,6 +301,7 @@ struct ForecastView: View {
     private func sunTimes(_ p: SavedPlace) -> SunTimes { Astronomy.sunTimes(latitude: p.coordinate.latitude, longitude: p.coordinate.longitude, on: day, in: forecast.timeZone) }
     private func style(_ f: Date.FormatStyle) -> Date.FormatStyle { var f = f; f.timeZone = forecast.timeZone; return f }
     private func clock(_ d: Date) -> String { d.formatted(style(.dateTime.hour().minute())) }
+    private func hourName(_ d: Date) -> String { d.formatted(style(.dateTime.hour())) }
     private func time(_ d: Date) -> String { clock(d) }
     private func dayTime(_ d: Date) -> String { d.formatted(style(.dateTime.month(.abbreviated).day().hour().minute())) }
     private func dayName(_ n: Int) -> String {
@@ -310,26 +317,33 @@ private struct HourRow: View {
     var metric: Bool
     var body: some View {
         ViewThatFits(in: .horizontal) {
-            HStack(spacing: 10) {
-                Text(time).frame(width: 72, alignment: .leading)
-                Image(systemName: hour.icon.replacingOccurrences(of: ".fill", with: "")).font(.title3).foregroundStyle(hour.icon.contains("sun") ? Palette.sun : Palette.teal).frame(width: 30)
-                temperature.frame(width: 50, alignment: .leading)
+            HStack(spacing: 8) {
+                Text(time).fontWeight(.semibold).frame(width: 58, alignment: .leading)
+                VStack(spacing: 2) { symbol; rain }.frame(width: 44)
+                temperature.font(.headline).frame(width: 52, alignment: .leading)
                 wind.frame(maxWidth: .infinity, alignment: .leading)
                 level
             }
             .lineLimit(1)
-            VStack(alignment: .leading, spacing: 4) {
-                HStack { Text(time); temperature; Spacer() }
-                wind
-                level
+            VStack(alignment: .leading, spacing: 6) {
+                HStack(spacing: 12) { Text(time).fontWeight(.semibold); symbol; temperature; Spacer(); rain }
+                HStack { wind; Spacer(); level }
+                    .fixedSize(horizontal: false, vertical: true)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
         }
         .font(.subheadline)
         .foregroundStyle(Palette.text)
-        .padding(.vertical, 10)
+        .frame(minHeight: 36)
+        .padding(.vertical, 9)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("\(time), \(hour.summary), \(hour.temperatureF.map { Format.temperature(fahrenheit: $0, metric: metric) } ?? "no temperature"), wind \(windText), rain chance \(hour.precipitationChance.map { "\($0) percent" } ?? "not given"). Experimental activity: \(estimate.level.title). \(estimate.reasons.joined(separator: ", "))")
+    }
+    private var symbol: some View {
+        Image(systemName: hour.icon.replacingOccurrences(of: ".fill", with: "")).font(.title3).foregroundStyle(hour.icon.contains("sun") ? Palette.sun : Palette.teal)
+    }
+    @ViewBuilder private var rain: some View {
+        if let p = hour.precipitationChance, p >= 10 { Text("\(p)%").font(.caption.weight(.semibold)).foregroundStyle(Palette.teal) }
     }
     private var temperature: some View { Text(hour.temperatureF.map { Format.temperature(fahrenheit: $0, metric: metric) } ?? "None").fontWeight(.semibold) }
     private var windText: String { [hour.windDirection, hour.windText].compactMap { $0?.nilIfEmpty }.joined(separator: " ") }

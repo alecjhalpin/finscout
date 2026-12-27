@@ -74,3 +74,8 @@ public struct JournalStatistics: Hashable, Sendable {
         return first
     }
 }
+
+extension SpeciesIndex {
+    /// Guide species with at least one confirmed catch in the journal. Each counts once, however many were caught.
+    public func collected(in catches: [CatchRecord]) -> Set<TaxonID> { Set(catches.compactMap(\.taxonID).filter { taxon($0) != nil }) }
+}

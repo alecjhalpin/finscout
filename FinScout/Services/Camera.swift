@@ -50,8 +50,8 @@ final class CameraEngine: NSObject, AVCapturePhotoCaptureDelegate, @unchecked Se
     func setZoom(_ z: Double) { configure { d in d.videoZoomFactor = min(max(z / d.displayVideoZoomFactorMultiplier, d.minAvailableVideoZoomFactor), d.maxAvailableVideoZoomFactor) } }
     func focus(at p: CGPoint) {
         configure { d in
-            if d.isFocusPointOfInterestSupported { d.focusPointOfInterest = p; d.focusMode = .autoFocus }
-            if d.isExposurePointOfInterestSupported { d.exposurePointOfInterest = p; d.exposureMode = .autoExpose }
+            if d.isFocusPointOfInterestSupported { d.focusPointOfInterest = p; d.focusMode = d.isFocusModeSupported(.continuousAutoFocus) ? .continuousAutoFocus : .autoFocus }
+            if d.isExposurePointOfInterestSupported { d.exposurePointOfInterest = p; d.exposureMode = d.isExposureModeSupported(.continuousAutoExposure) ? .continuousAutoExposure : .autoExpose }
         }
     }
 

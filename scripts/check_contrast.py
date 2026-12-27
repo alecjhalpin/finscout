@@ -2,7 +2,8 @@
 """Checks the colour tokens in Theme.swift against WCAG AA (4.5:1 for text). Exits 1 on a failure."""
 import pathlib, re, sys
 src = pathlib.Path(__file__).resolve().parent.parent.joinpath("FinScout/Design/Theme.swift").read_text()
-tok = {n: (int(a, 16), int(b, 16)) for n, a, b in re.findall(r"static let (\w+) = token\(0x(\w{6}), 0x(\w{6})\)", src)}
+tok = {n: (int(a, 16), int(b, 16)) for n, a, b in re.findall(r"static let (\w+) = token\(0x(\w{6}), 0x(\w{6})[,)]", src)}
+strong = {n: (int(a, 16), int(b, 16)) for n, a, b in re.findall(r"static let (\w+) = token\([^\n]*strong: \(0x(\w{6}), 0x(\w{6})\)", src)}
 def lum(v):
     out = 0
     for shift, k in ((16, .2126), (8, .7152), (0, .0722)):
@@ -27,4 +28,7 @@ for mode in (0, 1):
     for fg, bg in (("text", "sage"), ("positive", "sage"), ("text", "peach"), ("attention", "peach"), ("clay", "peach")):
         r = ratio(tok[fg][mode], tok[bg][mode]); bad += r < 4.5
         print(f"{'ok  ' if r >= 4.5 else 'FAIL'} {['light', 'dark'][mode]} {fg} on {bg}: {r:.2f}")
+for mode in (0, 1):  # Increase Contrast aims for 7:1
+    r = min(ratio(strong["muted"][mode], tok[bg][mode]) for bg in ("surface", "raised", "sand")); bad += r < 7
+    print(f"{'ok  ' if r >= 7 else 'FAIL'} {['light', 'dark'][mode]} muted with Increase Contrast: {r:.2f}")
 sys.exit(bad > 0)

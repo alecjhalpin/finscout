@@ -43,6 +43,8 @@ struct SpeciesPicker: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
     @State var water: WaterClass?
+    /// Picking a fish to compare says nothing about what was caught.
+    var isComparing = false
     var onPick: (Taxon) -> Void
     @State private var query = ""
 
@@ -56,15 +58,19 @@ struct SpeciesPicker: View {
                     StateMessage(icon: "magnifyingglass", title: "No match", message: "Try another common name, or the scientific name. If the fish is not listed, save it without a species.").listRowBackground(Color.clear)
                 }
                 ForEach(found) { t in
-                    NavigationLink { SpeciesDetailView(taxon: t) { onPick($0); dismiss() } } label: { SpeciesRow(taxon: t) }
-                        .listRowBackground(Palette.raised)
+                    Group {
+                        if isComparing { Button { onPick(t); dismiss() } label: { SpeciesRow(taxon: t) }.buttonStyle(.plain) } else {
+                            NavigationLink { SpeciesDetailView(taxon: t) { onPick($0); dismiss() } } label: { SpeciesRow(taxon: t) }
+                        }
+                    }
+                    .listRowBackground(Palette.raised)
                 }
             }
             .scrollContentBackground(.hidden)
             .screenBackground()
             .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: "Name, nickname or scientific name")
             .autocorrectionDisabled()
-            .navigationTitle("Choose the species")
+            .navigationTitle(isComparing ? "Compare with" : "Choose the species")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("Cancel") { dismiss() } }
@@ -110,7 +116,7 @@ struct SpeciesGuideView: View {
     @State private var water: WaterClass?
     @State private var group: SpeciesGroup = .all
     var body: some View {
-        let logged = Set(model.journal.catches.compactMap(\.taxonID))
+        let logged = model.data.species.collected(in: model.journal.catches)
         let found = model.data.species.search(query, water: water).filter { group.contains($0) && (group != .favorites || model.journal.favouriteTaxa.contains($0.id)) }
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 12) {
@@ -134,17 +140,17 @@ struct SpeciesGuideView: View {
             .padding(.bottom, Space.xl)
         }
         .ignoresSafeArea(edges: .top)
+        .compactBar("Species Field Guide", hasNavigationBar: true)
         .scrollDismissesKeyboard(.immediately)
         .foregroundStyle(Palette.text)
         .screenBackground()
         .navigationTitle("Species guide").navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ToolbarItem(placement: .principal) { Text("").accessibilityHidden(true) }
             ToolbarItem(placement: .primaryAction) { WaterMenu(water: $water) }
         }
     }
     private func collection(_ logged: Set<TaxonID>) -> some View {
-        let all = model.data.species.taxa.count, mine = model.data.species.taxa.filter { logged.contains($0.id) }.count
+        let all = model.data.species.taxa.count, mine = logged.count
         return VStack(alignment: .leading, spacing: 10) {
             HStack(spacing: 12) {
                 FishMark().fill(Palette.pine, style: .init(eoFill: true)).frame(width: 42, height: 22).accessibilityHidden(true)
@@ -226,12 +232,16 @@ struct SpeciesDetailView: View {
                                 NavigationLink { SpeciesDetailView(taxon: other, onConfirm: onConfirm) } label: { SpeciesRow(taxon: other) }.buttonStyle(.plain)
                             }
                             Text(l.distinguishing).font(.subheadline)
+                            if let other = model.data.species.taxon(l.taxonID) {
+                                NavigationLink { CompareView(first: taxon, second: other) } label: { Label("Compare side by side", systemImage: "rectangle.split.2x1").font(.subheadline.weight(.bold)).frame(minHeight: 44) }.foregroundStyle(Palette.pine)
+                            }
                         }
                         .panel()
                     }
                 }
+                NavigationLink { CompareView(first: taxon) } label: { Label("Compare with any fish", systemImage: "rectangle.split.2x1") }.buttonStyle(.secondary).accessibilityIdentifier("compareAny")
                 if let h = taxon.handlingNotes { SectionTitle(text: "Handling"); Text(h).font(.subheadline).panel() }
-                let facts = [("Family", taxon.familyCommonName ?? taxon.family), ("Water", taxon.waterClasses.map(\.title).joined(separator: ", ").nilIfEmpty), ("Typical length", lengthText), ("Habitat", taxon.habitat), ("Range", taxon.range)].filter { $0.1 != nil }
+                let facts = [("Family", taxon.familyCommonName ?? taxon.family), ("Water", taxon.waterClasses.map(\.title).joined(separator: ", ").nilIfEmpty), ("Typical length", taxon.lengthText), ("Habitat", taxon.habitat), ("Range", taxon.range)].filter { $0.1 != nil }
                 if !facts.isEmpty {
                     SectionTitle(text: "About")
                     VStack(spacing: 10) { ForEach(facts, id: \.0) { FactRow(label: $0.0, value: $0.1 ?? "") } }.panel()
@@ -262,11 +272,6 @@ struct SpeciesDetailView: View {
         }
     }
     private var sourceList: [Source]? { model.data.speciesSources.filter { taxon.sourceIDs.contains($0.id) } }
-    private var lengthText: String? {
-        guard let l = taxon.typicalLength else { return nil }
-        let range = [l.minInches, l.maxInches].compactMap { $0.map { $0.formatted(.number.precision(.fractionLength(0...1))) } }.joined(separator: " to ")
-        return [range.nilIfEmpty.map { "\($0) in" }, l.note].compactMap { $0 }.joined(separator: ". ").nilIfEmpty
-    }
 }
 
 /// Every picture with its maker, licence and changes, as the licences ask.
@@ -274,6 +279,7 @@ struct SpeciesGallery: View {
     var images: [Taxon.Image]
     var name: String
     @State private var index = 0
+    @State private var showsCredit = false
     var body: some View {
         let shown = images[min(index, images.count - 1)]
         VStack(alignment: .leading, spacing: 8) {
@@ -291,14 +297,21 @@ struct SpeciesGallery: View {
             .clipShape(.rect(cornerRadius: Space.corner))
             VStack(alignment: .leading, spacing: 2) {
                 if let c = shown.caption, c != name { Text(c).fontWeight(.semibold).foregroundStyle(Palette.text) }
-                Text("Picture: \(shown.creator)")
-                if let m = shown.modifications { Text(m) }
-                HStack(spacing: Space.m) {
-                    if let u = shown.licenceURL.flatMap(URL.init(string:)) { Link(shown.licence, destination: u) } else { Text(shown.licence) }
-                    if let u = shown.sourceURL.flatMap(URL.init(string:)) { Link("Original", destination: u) }
+                // The maker and the license stay in view, as the licenses ask. The rest folds away.
+                DisclosureGroup("Photo: \(shown.creator), \(shown.licence)", isExpanded: $showsCredit) {
+                    VStack(alignment: .leading, spacing: 4) {
+                        if let m = shown.modifications { Text(m) }
+                        HStack(spacing: Space.m) {
+                            if let u = shown.licenceURL.flatMap(URL.init(string:)) { Link("License: \(shown.licence)", destination: u) }
+                            if let u = shown.sourceURL.flatMap(URL.init(string:)) { Link("Original photo", destination: u) }
+                        }
+                        .fontWeight(.semibold).foregroundStyle(Palette.teal).frame(minHeight: 44)
+                        Text(shown.sourceURL?.contains("inaturalist.org") == true ? "Named by community members, not checked by a fisheries expert." : "Named by the source, not checked again by a fisheries expert.")
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
                 }
-                .fontWeight(.semibold).foregroundStyle(Palette.teal).frame(minHeight: 44)
-                Text(shown.sourceURL?.contains("inaturalist.org") == true ? "Named by community members, not checked by a fisheries expert." : "Named by the source, not checked again by a fisheries expert.")
+                .tint(Palette.pine)
+                .accessibilityIdentifier("photoCredit")
             }
             .font(.footnote).foregroundStyle(Palette.muted)
         }

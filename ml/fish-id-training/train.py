@@ -107,12 +107,13 @@ def main():
     teach = None
     if S.get('teacher'):
         q = os.path.join(a.out, S['teacher'], 'final.pt')
-        if not os.path.exists(q): log(f"{a.stage}: the teacher ({S['teacher']}) has not finished yet"); return 1
-        z = torch.load(q, map_location='cpu', weights_only=False)
+        if os.path.exists(q): z = torch.load(q, map_location='cpu', weights_only=False)
+        elif a.speed_test: K = STAGES[S['teacher']]; z = dict(classes=classes, model=K['model'], size=a.size or K['size'], weights=make(K['model'], False, size=a.size or K['size']).state_dict())   # an untrained stand-in, for timing only
+        else: log(f"{a.stage}: the teacher ({S['teacher']}) has not finished yet"); return 1
         if z['classes'] != classes: log('The teacher knows a different list of fish. Stopping.'); return 1
         teach = make(z['model'], False, size=z['size']); teach.load_state_dict(z['weights']); teach.to(dev).eval().requires_grad_(False); tsize = z['size']
     E = a.epochs; step = 0; hist = []; best = None
-    if C: net.load_state_dict(C['net']); ema.module.load_state_dict(C['ema']); opt.load_state_dict(C['opt']); step, E, hist, spent = C['step'], C['epochs'], C['hist'], C['spent']; N = C['epoch_photos']; ema_steps = C['ema_steps']; log(f'{a.stage}: carrying on from step {step} of {E * N // EFF}'); 
+    if C: net.load_state_dict(C['net']); ema.module.load_state_dict(C['ema']); opt.load_state_dict(C['opt']); step, E, hist, spent = C['step'], C['epochs'], C['hist'], C['spent']; N = C['epoch_photos']; ema_steps = C['ema_steps']; log(f'{a.stage}: carrying on from step {step}')
     else: spent = 0.; ema_steps = 0
     lossf = torch.nn.CrossEntropyLoss(ignore_index=-100, label_smoothing=.1)
     def forward_backward(x, y, k):
@@ -141,7 +142,7 @@ def main():
         ds = Photos(np.array(tr['pid'])[o], tr['y'][o], S['size'], True); return torch.utils.data.DataLoader(ds, micro, shuffle=False, num_workers=a.workers, pin_memory=dev == 'cuda', drop_last=True, worker_init_fn=worker_init, generator=g, prefetch_factor=4 if a.workers else None)
     def lr_at(s, total): w = max(1, min(total // 20, N // EFF)); return s / w if s < w else .02 + .98 * .5 * (1 + math.cos(math.pi * (s - w) / max(1, total - w)))
     def ckpt():
-        save_ckpt(ck, dict(net=net.state_dict(), ema=ema.module.state_dict(), opt=opt.state_dict(), step=step, epochs=E, hist=hist, spent=spent, epoch_photos=N, classes=classes, ema_steps=ema_steps, stage=a.stage))
+        save_ckpt(ck, dict(net=net.state_dict(), ema=ema.module.state_dict(), opt=opt.state_dict(), step=step, epochs=None if provisional else E, hist=hist, spent=spent, epoch_photos=N, classes=classes, ema_steps=ema_steps, stage=a.stage))
     last = tick = time.time(); lastgpu = last; run = collections.deque(maxlen=200); speed = collections.deque(maxlen=200); bad = 0; warm = 40 if dev == 'cuda' else 3; t_meas = None; provisional = E is None; E = E or S['epochs']; seen = 0
     while step < E * N // EFF:
         ep, skip = step * EFF // N, step * EFF % N; it = iter(loader(ep, skip)); interrupted = False

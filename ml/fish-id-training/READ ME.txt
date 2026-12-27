@@ -1,0 +1,11 @@
+FinScout fish training
+
+START TRAINING.bat   Starts, or carries on from the last save. Leave its window open.
+STOP TRAINING.bat    Saves and stops within a minute.
+CHECK PROGRESS.bat   Shows where it is and how long is left.
+
+Before starting: close games, Wallpaper Engine and other apps that use the graphics card.
+Progress is saved every 10 minutes. After a crash or restart, start it again.
+Results appear in the runs folder. Nothing outside this folder is changed; delete the folder to remove it all.
+
+The photos are from iNaturalist, licensed CC0, CC BY or public domain. Model files are DINOv2 (Apache 2.0).

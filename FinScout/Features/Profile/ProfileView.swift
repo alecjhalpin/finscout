@@ -324,7 +324,7 @@ struct SourcesView: View {
             sources("Rules", model.data.rules?.sources)
             sources("Access places", model.data.access?.sources)
             sources("Species facts", model.data.speciesSources)
-            if !Scene.credits.isEmpty { Section("Scenery") { ForEach(Scene.credits, id: \.self) { c in OfficialLinkRow(title: c.caption ?? "Landscape", subtitle: [c.creator, c.licence, c.modifications].compactMap { $0 }.joined(separator: ", "), url: c.sourceURL ?? c.licenceURL) } } }
+            if !Scenery.credits.isEmpty { Section("Scenery") { ForEach(Scenery.credits, id: \.self) { c in OfficialLinkRow(title: c.caption ?? "Landscape", subtitle: [c.creator, c.licence, c.modifications].compactMap { $0 }.joined(separator: ", "), url: c.sourceURL ?? c.licenceURL) } } }
             let pictures = model.data.species.taxa.flatMap { t in t.images.map { (t.name, $0) } }
             if !pictures.isEmpty { Section("Pictures") { ForEach(pictures, id: \.1) { p in OfficialLinkRow(title: p.0, subtitle: "\(p.1.creator), \(p.1.licence)", url: p.1.sourceURL ?? p.1.licenceURL) } } }
             Section("Map outlines") { Text("State outlines from the U.S. Census Bureau, public domain.").font(.subheadline) }

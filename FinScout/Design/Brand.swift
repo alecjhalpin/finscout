@@ -58,7 +58,7 @@ struct BrandLogo: View {
 // MARK: Scenery
 
 /// Openly licensed landscape photos. They set a mood and never stand for a particular place.
-enum Scene: String, CaseIterable {
+enum Scenery: String, CaseIterable {
     case river = "scene-river.jpg", forest = "scene-forest.jpg", sunrise = "scene-sunrise.jpg", creek = "scene-creek.jpg", shore = "scene-shore.jpg"
 
     struct Credit: Codable, Hashable {
@@ -88,7 +88,7 @@ enum Scene: String, CaseIterable {
 }
 
 struct SceneImage: View {
-    var scene: Scene
+    var scene: Scenery
     var pixels = 1_600
     var alignment: Alignment = .center
     @State private var image: UIImage?
@@ -109,7 +109,7 @@ struct SceneHeader<Accessory: View>: View {
     @Environment(\.colorScheme) private var scheme
     var title: String
     var subtitle: String?
-    var scene: Scene = .river
+    var scene: Scenery = .river
     var style: Style = .misty
     /// Pages with a navigation bar show their logo there.
     var showsLogo = true
@@ -117,7 +117,7 @@ struct SceneHeader<Accessory: View>: View {
     @ViewBuilder var accessory: Accessory
 
     private var isDark: Bool { style == .dark || scheme == .dark }
-    private var shown: Scene { style == .misty && scheme == .dark ? .forest : scene }
+    private var shown: Scenery { style == .misty && scheme == .dark ? .forest : scene }
     private var ink: Color { isDark ? .white : Palette.text }
 
     var body: some View {
@@ -146,7 +146,7 @@ struct SceneHeader<Accessory: View>: View {
     }
 }
 extension SceneHeader where Accessory == EmptyView {
-    init(title: String, subtitle: String? = nil, scene: Scene = .river, style: Style = .misty, showsLogo: Bool = true, height: CGFloat = 250) {
+    init(title: String, subtitle: String? = nil, scene: Scenery = .river, style: Style = .misty, showsLogo: Bool = true, height: CGFloat = 250) {
         self.init(title: title, subtitle: subtitle, scene: scene, style: style, showsLogo: showsLogo, height: height) { EmptyView() }
     }
 }

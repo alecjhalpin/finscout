@@ -20,6 +20,11 @@ enum Demo {
         d.manifestVersion = "demo"
         d.rules = Synthetic.pack()
         d.species = SpeciesIndex(taxa)
+        // The real guide holds only sourced text and openly licensed photos, so pictures of it can be published.
+        if ProcessInfo.processInfo.arguments.contains("-realSpecies") {
+            let real = AppData.load(from: Bundle.main.resourceURL ?? Bundle.main.bundleURL)
+            d.species = real.species; d.speciesSources = real.speciesSources
+        }
         d.access = AccessPack(version: "demo", dataClass: .synthetic, sources: [Synthetic.source("demo-access")], points: places)
         d.stations = stations
         let offline = ProcessInfo.processInfo.arguments.contains("-offline")

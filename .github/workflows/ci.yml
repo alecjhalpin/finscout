@@ -58,3 +58,25 @@ jobs:
         with:
           name: logs-${{ matrix.size }}
           path: build/*.log
+
+  publish-screenshots:
+    name: Publish demo screenshots
+    # Puts the filtered demo pictures on the ci-screenshots branch, which holds one commit and no app code.
+    needs: app-ui
+    if: always() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: screenshots-*
+          path: /tmp/shots
+      - run: |
+          git checkout --orphan ci-screenshots
+          git rm -rfq .
+          cp -r /tmp/shots/. .
+          git add -A
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Demo screenshots from ${{ github.sha }}"
+          git push --force origin ci-screenshots

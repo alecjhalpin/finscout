@@ -89,6 +89,24 @@ final class ScreenshotTests: XCTestCase {
         shot(app, "state-forecast-offline")
     }
 
+    func testGuideAndCoverage() {
+        let app = launch("-demo", "-realSpecies")
+        tab(app, "Profile")
+        app.buttons.matching(NSPredicate(format: "label CONTAINS 'Rule coverage'")).firstMatch.tap()
+        sleep(1); shot(app, "state-coverage")
+        app.navigationBars.buttons.firstMatch.tap()
+        app.buttons.matching(NSPredicate(format: "label CONTAINS 'Species guide'")).firstMatch.tap()
+        sleep(1); shot(app, "state-species")
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 10))
+        search.tap(); search.typeText("Largemouth")
+        let row = app.buttons.matching(NSPredicate(format: "label CONTAINS 'Largemouth Bass'")).firstMatch
+        XCTAssertTrue(row.waitForExistence(timeout: 10))
+        row.tap()
+        sleep(1); shot(app, "state-species-detail")
+        app.swipeUp(); sleep(1); shot(app, "state-species-detail-more")
+    }
+
     /// The shipping configuration with the bundled data and no demo argument.
     func testRealAppAndLiveAccess() {
         let app = launch()

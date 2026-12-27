@@ -17,7 +17,7 @@ if [ $code -ne 0 ]; then tail -30 build/build.log; exit $code; fi
 wait
 date
 # The full set runs on the large phone. The small one checks layout.
-only=()
+only=(-skip-testing:FinScoutUITests/ScreenshotTests/testRealAppAndLiveAccess)
 if [ "$size" = small ]; then only=(-only-testing:FinScoutUITests/ScreenshotTests/testTourLight -only-testing:FinScoutUITests/ScreenshotTests/testTourLargeText -only-testing:FinScoutUITests/ScreenshotTests/testCatchFlow); fi
 xcodebuild test-without-building -project FinScout.xcodeproj -scheme FinScout -destination "id=$udid" -derivedDataPath build/dd \
   -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 240 -maximum-test-execution-time-allowance 300 \
@@ -25,6 +25,18 @@ xcodebuild test-without-building -project FinScout.xcodeproj -scheme FinScout -d
 status=$?
 grep -E "error:|Test Case.*(passed|failed)|Executed|TEST |LIVE ACCESS" build/test.log | tail -80
 xcrun xcresulttool export attachments --path build/run.xcresult --output-path build/screenshots || true
-python3 scripts/name_screenshots.py build/screenshots || true
+# If the filter fails, publish nothing.
+python3 scripts/name_screenshots.py build/screenshots || { echo "error: screenshot filter failed"; rm -rf build/screenshots; status=1; }
+# The live test runs alone. Its full log and result stay on the runner, because they can hold Georgia DNR data.
+if [ "$size" = large ]; then
+  live_dir="${RUNNER_TEMP:-$(mktemp -d)}"
+  xcodebuild test-without-building -project FinScout.xcodeproj -scheme FinScout -destination "id=$udid" -derivedDataPath build/dd \
+    -parallel-testing-enabled NO -test-timeouts-enabled YES -maximum-test-execution-time-allowance 300 \
+    -only-testing:FinScoutUITests/ScreenshotTests/testRealAppAndLiveAccess -resultBundlePath "$live_dir/live.xcresult" > "$live_dir/live.txt" 2>&1
+  live=$?
+  grep -oE "Test Case.*(passed|failed)|LIVE ACCESS: [0-9]+ places|ScreenshotTests.swift:[0-9]+: error" "$live_dir/live.txt"
+  echo "Live access test exit code: $live (full log is kept out of the artifacts on purpose)"
+  if [ $live -ne 0 ]; then status=$live; fi
+fi
 date
 exit $status

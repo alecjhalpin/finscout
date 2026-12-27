@@ -28,6 +28,13 @@ struct AccessDetailView: View {
                     Text([point.waterbodyName, point.county.map { "\($0) County" }].compactMap { $0 }.joined(separator: ", ")).font(.subheadline).foregroundStyle(Palette.muted)
                     AccessBadge(standing: standing)
                 }
+                if !point.conditions.isEmpty {
+                    VStack(alignment: .leading, spacing: 10) {
+                        Text("Before you go").font(.headline)
+                        PlaceConditions(point: point).font(.subheadline)
+                    }
+                    .panel()
+                }
                 if standing == .verifiedPublic && point.operation != .open {
                     Banner(kind: .attention, title: "Check for closures", message: "The agency lists this as public, but FinScout has not confirmed that it is open today.")
                 } else if standing != .verifiedPublic {

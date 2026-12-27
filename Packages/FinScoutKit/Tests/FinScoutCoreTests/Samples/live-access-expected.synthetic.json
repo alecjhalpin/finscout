@@ -206,7 +206,7 @@
    "fee": "no",
    "feeDescription": null,
    "permitRequired": "yes",
-   "permitDescription": "For property access, DNR requires one of: a hunting licence, a fishing licence or a Lands Pass. A fishing licence is required to fish.",
+   "permitDescription": "For property access, DNR requires one of: a hunting license, a fishing license or a Lands Pass. A fishing license is required to fish.",
    "hours": null,
    "targetTaxonIDs": [],
    "officialURL": "https://georgiawildlife.com/boating/boater-resources",

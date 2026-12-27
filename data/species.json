@@ -3257,6 +3257,16 @@
    "statuses": [],
    "images": [
     {
+     "file": "images/amia-calva-629121070.jpg",
+     "caption": "Bowfin",
+     "creator": "James-LaFontaine (iNaturalist: jameslafo)",
+     "licence": "CC-BY-4.0",
+     "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceURL": "https://www.inaturalist.org/photos/629121070",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": true
+    },
+    {
      "file": "images/amia-calva-19631879.jpg",
      "caption": "Bowfin",
      "creator": "Tia Offner (iNaturalist: toffner)",
@@ -3264,7 +3274,7 @@
      "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
      "sourceURL": "https://www.inaturalist.org/photos/19631879",
      "modifications": "Resized and re-encoded; embedded metadata removed",
-     "isPrimary": true
+     "isPrimary": false
     },
     {
      "file": "images/amia-calva-339798757.jpg",
@@ -3273,16 +3283,6 @@
      "licence": "CC-BY-4.0",
      "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
      "sourceURL": "https://www.inaturalist.org/photos/339798757",
-     "modifications": "Resized and re-encoded; embedded metadata removed",
-     "isPrimary": false
-    },
-    {
-     "file": "images/amia-calva-629121070.jpg",
-     "caption": "Bowfin",
-     "creator": "James-LaFontaine (iNaturalist: jameslafo)",
-     "licence": "CC-BY-4.0",
-     "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
-     "sourceURL": "https://www.inaturalist.org/photos/629121070",
      "modifications": "Resized and re-encoded; embedded metadata removed",
      "isPrimary": false
     }
@@ -5325,22 +5325,22 @@
    "statuses": [],
    "images": [
     {
-     "file": "images/alosa-mediocris-627525635.jpg",
-     "caption": "Hickory Shad",
-     "creator": "Reizo Knapp (iNaturalist: reizobk)",
-     "licence": "CC-BY-4.0",
-     "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
-     "sourceURL": "https://www.inaturalist.org/photos/627525635",
-     "modifications": "Resized and re-encoded; embedded metadata removed",
-     "isPrimary": true
-    },
-    {
      "file": "images/alosa-mediocris-470262642.jpg",
      "caption": "Hickory Shad",
      "creator": "James-LaFontaine (iNaturalist: jameslafo)",
      "licence": "CC-BY-4.0",
      "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
      "sourceURL": "https://www.inaturalist.org/photos/470262642",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": true
+    },
+    {
+     "file": "images/alosa-mediocris-627525635.jpg",
+     "caption": "Hickory Shad",
+     "creator": "Reizo Knapp (iNaturalist: reizobk)",
+     "licence": "CC-BY-4.0",
+     "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceURL": "https://www.inaturalist.org/photos/627525635",
      "modifications": "Resized and re-encoded; embedded metadata removed",
      "isPrimary": false
     }
@@ -7359,6 +7359,16 @@
    "statuses": [],
    "images": [
     {
+     "file": "images/perca-flavescens-533177218.jpg",
+     "caption": "Yellow Perch",
+     "creator": "moxostoma (iNaturalist)",
+     "licence": "CC-BY-4.0",
+     "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceURL": "https://www.inaturalist.org/photos/533177218",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": true
+    },
+    {
      "file": "images/perca-flavescens-531570932.jpg",
      "caption": "Yellow Perch",
      "creator": "Johnny C (iNaturalist: johnny68996)",
@@ -7366,7 +7376,7 @@
      "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
      "sourceURL": "https://www.inaturalist.org/photos/531570932",
      "modifications": "Resized and re-encoded; embedded metadata removed",
-     "isPrimary": true
+     "isPrimary": false
     },
     {
      "file": "images/perca-flavescens-31732947.jpg",
@@ -7375,16 +7385,6 @@
      "licence": "CC0-1.0",
      "licenceURL": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceURL": "https://www.inaturalist.org/photos/31732947",
-     "modifications": "Resized and re-encoded; embedded metadata removed",
-     "isPrimary": false
-    },
-    {
-     "file": "images/perca-flavescens-533177218.jpg",
-     "caption": "Yellow Perch",
-     "creator": "moxostoma (iNaturalist)",
-     "licence": "CC-BY-4.0",
-     "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
-     "sourceURL": "https://www.inaturalist.org/photos/533177218",
      "modifications": "Resized and re-encoded; embedded metadata removed",
      "isPrimary": false
     }
@@ -7811,22 +7811,22 @@
    "statuses": [],
    "images": [
     {
-     "file": "images/mugil-curema-160765468.jpg",
-     "caption": "White Mullet",
-     "creator": "Tia Offner (iNaturalist: toffner)",
-     "licence": "CC-BY-4.0",
-     "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
-     "sourceURL": "https://www.inaturalist.org/photos/160765468",
-     "modifications": "Resized and re-encoded; embedded metadata removed",
-     "isPrimary": true
-    },
-    {
      "file": "images/mugil-curema-755760226.jpg",
      "caption": "White Mullet",
      "creator": "Melissa Meadows (iNaturalist: melissameadows)",
      "licence": "CC-BY-4.0",
      "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
      "sourceURL": "https://www.inaturalist.org/photos/755760226",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": true
+    },
+    {
+     "file": "images/mugil-curema-160765468.jpg",
+     "caption": "White Mullet",
+     "creator": "Tia Offner (iNaturalist: toffner)",
+     "licence": "CC-BY-4.0",
+     "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceURL": "https://www.inaturalist.org/photos/160765468",
      "modifications": "Resized and re-encoded; embedded metadata removed",
      "isPrimary": false
     },
@@ -9016,22 +9016,22 @@
    "statuses": [],
    "images": [
     {
-     "file": "images/paralichthys-dentatus-551582824.jpg",
-     "caption": "Summer Flounder",
-     "creator": "Chris Wyse (iNaturalist: cwyse)",
-     "licence": "CC0-1.0",
-     "licenceURL": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "sourceURL": "https://www.inaturalist.org/photos/551582824",
-     "modifications": "Resized and re-encoded; embedded metadata removed",
-     "isPrimary": true
-    },
-    {
      "file": "images/paralichthys-dentatus-391753531.jpg",
      "caption": "Summer Flounder",
      "creator": "Conway Hawn (iNaturalist: conhawn)",
      "licence": "CC0-1.0",
      "licenceURL": "https://creativecommons.org/publicdomain/zero/1.0/",
      "sourceURL": "https://www.inaturalist.org/photos/391753531",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": true
+    },
+    {
+     "file": "images/paralichthys-dentatus-551582824.jpg",
+     "caption": "Summer Flounder",
+     "creator": "Chris Wyse (iNaturalist: cwyse)",
+     "licence": "CC0-1.0",
+     "licenceURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "sourceURL": "https://www.inaturalist.org/photos/551582824",
      "modifications": "Resized and re-encoded; embedded metadata removed",
      "isPrimary": false
     },
@@ -9590,22 +9590,22 @@
    "statuses": [],
    "images": [
     {
-     "file": "images/scomberomorus-maculatus-309872316.jpg",
-     "caption": "Spanish Mackerel",
-     "creator": "Donna Fernstrom (iNaturalist: wingedwolfpsion)",
-     "licence": "CC-BY-4.0",
-     "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
-     "sourceURL": "https://www.inaturalist.org/photos/309872316",
-     "modifications": "Resized and re-encoded; embedded metadata removed",
-     "isPrimary": true
-    },
-    {
      "file": "images/scomberomorus-maculatus-562021582.jpg",
      "caption": "Spanish Mackerel",
      "creator": "Brandon McCracken (iNaturalist: bmac922)",
      "licence": "CC-BY-4.0",
      "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
      "sourceURL": "https://www.inaturalist.org/photos/562021582",
+     "modifications": "Resized and re-encoded; embedded metadata removed",
+     "isPrimary": true
+    },
+    {
+     "file": "images/scomberomorus-maculatus-309872316.jpg",
+     "caption": "Spanish Mackerel",
+     "creator": "Donna Fernstrom (iNaturalist: wingedwolfpsion)",
+     "licence": "CC-BY-4.0",
+     "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
+     "sourceURL": "https://www.inaturalist.org/photos/309872316",
      "modifications": "Resized and re-encoded; embedded metadata removed",
      "isPrimary": false
     }

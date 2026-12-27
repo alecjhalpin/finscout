@@ -51,9 +51,11 @@ enum Demo {
 
     static let places: [AccessPoint] = {
         func p(_ n: Int, _ name: String, _ kinds: [AccessPoint.Kind], _ lat: Double, _ lon: Double, op: AccessPoint.Operation = .open, v: AccessPoint.Verification = .verified) -> AccessPoint {
-            AccessPoint(id: "demo-\(n)", sourceID: "demo-access", name: name, kinds: kinds, waterClasses: [.freshwater], waterbodyName: "Demo Lake", latitude: lat, longitude: lon, coordinateQuality: .entrance,
+            var place = AccessPoint(id: "demo-\(n)", sourceID: "demo-access", name: name, kinds: kinds, waterClasses: [.freshwater], waterbodyName: "Demo Lake", latitude: lat, longitude: lon, coordinateQuality: .entrance,
                         access: .public, operation: op, managingAgency: "Synthetic Test Agency", county: "Demo", amenities: .init(parking: .yes, restrooms: .yes, wheelchairAccessible: n == 1 ? .yes : .unknown), fee: n == 2 ? .yes : .no, permitRequired: .no,
                         officialURL: "https://example.com", lastCheckedAt: Synthetic.date("2026-06-01T00:00:00Z"), refreshBy: Synthetic.day("2026-09-01"), verification: v)
+            if n == 2 { place.hours = "Demo hours: open Saturday to Monday only, sunrise to sunset" }
+            return place
         }
         return [p(1, "Demo North Ramp", [.boatRamp, .dock], 33.52, -83.28), p(2, "Demo Pier Park", [.pier, .bank], 33.41, -83.19), p(3, "Demo Mill Launch", [.carryInLaunch], 33.33, -83.36), p(4, "Demo Closed Ramp", [.boatRamp], 33.45, -83.05, op: .closed), p(5, "Demo Old Landing", [.bank], 33.38, -83.45, v: .unverified)]
     }()

@@ -148,6 +148,7 @@ struct PlaceCard: View {
                             Text(point.name).font(.title3.weight(.heavy))
                             Text([point.kinds.map(\.title).joined(separator: ", ").nilIfEmpty, point.waterbodyName].compactMap { $0 }.joined(separator: " • ")).font(.subheadline).foregroundStyle(Palette.muted)
                             if let meters { Label("\(Format.distance(meters, metric: model.preferences.usesMetric)) away in a straight line", systemImage: "mappin.circle.fill").font(.subheadline) }
+                            PlaceConditions(point: point).font(.footnote)
                             if let f = point.quickFacts { Text(f).font(.footnote).foregroundStyle(Palette.muted) }
                         }
                         .multilineTextAlignment(.leading)
@@ -183,6 +184,19 @@ struct PlaceCard: View {
     }
 }
 
+/// Hours and passes in full. They can be real limits, such as a pond that opens three days a week, so they are never cut short.
+struct PlaceConditions: View {
+    var point: AccessPoint
+    var body: some View {
+        if !point.conditions.isEmpty {
+            VStack(alignment: .leading, spacing: 6) {
+                ForEach(point.conditions, id: \.text) { c in Label { Text(c.text) } icon: { Image(systemName: c.icon).foregroundStyle(Palette.attention) } }
+            }
+            .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+}
+
 struct SmallPlaceCard: View {
     @Environment(AppModel.self) private var model
     var point: AccessPoint
@@ -201,9 +215,12 @@ struct SmallPlaceCard: View {
 }
 
 extension AccessPoint {
+    var conditions: [(icon: String, text: String)] {
+        [hours.map { ("clock", $0) }, (permitDescription ?? (permitRequired == .yes ? "Pass or permit required" : nil)).map { ("ticket", $0) }].compactMap { $0 }
+    }
     /// What the agency states about the place, leaving out everything unknown.
     var quickFacts: String? {
-        [feeDescription ?? fee.text(yes: "Entry fee", no: "No entry fee"), hours, amenities.parking == .yes ? "Parking" : nil, amenities.restrooms == .yes ? "Restrooms" : nil,
+        [feeDescription ?? fee.text(yes: "Entry fee", no: "No entry fee"), amenities.parking == .yes ? "Parking" : nil, amenities.restrooms == .yes ? "Restrooms" : nil,
          amenities.wheelchairAccessible == .yes ? "Wheelchair access" : nil, lastCheckedAt.map { "Checked \($0.formatted(date: .abbreviated, time: .omitted))" }]
             .compactMap { $0 }.joined(separator: " • ").nilIfEmpty
     }

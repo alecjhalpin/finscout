@@ -69,7 +69,7 @@ final class AppModel {
         let loader = CachedLoader(fetcher: fetcher, cache: responseCache, now: now)
         conditions = ConditionsService(loader: loader)
         liveService = data.liveAccess.map { LiveAccessService(loader: loader, rules: $0) }
-        accessPoints = data.access?.points ?? []
+        accessPoints = (data.access?.points ?? []) + data.coast
         photos = PhotoStore(directory: directory.appending(path: "Photos"))
         location = LocationService()
         file = JournalFile(url: directory.appending(path: "journal.json"))
@@ -98,7 +98,7 @@ final class AppModel {
         lastLiveRequest = now()
         liveAccess = state
         closuresComparedAt = (try? await liveService.currentRules())??.closures.comparedAt
-        if let live = state.value { accessPoints = LiveAccessParser.join(bundled: data.access?.points ?? [], live: live) }
+        if let live = state.value { accessPoints = LiveAccessParser.join(bundled: data.access?.points ?? [], live: live) + data.coast }
     }
 
     /// The clock the fishing day follows: that of the state the fish was caught in, or the draft's own.
@@ -155,7 +155,7 @@ final class AppModel {
         await responseCache.clear()
         liveAccess = .idle
         lastLiveRequest = nil
-        accessPoints = data.access?.points ?? []
+        accessPoints = (data.access?.points ?? []) + data.coast
         preferences = Preferences(hasSeenIntro: true)
         journalIsReadOnly = false
         journalProblem = nil

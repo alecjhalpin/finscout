@@ -201,6 +201,15 @@ final class ScreenshotTests: XCTestCase {
         let number = Int(count.filter(\.isNumber)) ?? 0
         print("LIVE ACCESS: \(count)")
         XCTAssertGreaterThan(number, 200)
+        // The bundled coastal list stands beside the live places.
+        tap(app.buttons["searchPlaces"], "search")
+        let search = app.textFields["searchField"]
+        tap(search, "search field"); search.typeText("Harris Neck Creek Fishing Dock\n")
+        XCTAssertTrue(app.staticTexts["1 place"].waitForExistence(timeout: 10), "the coastal list is missing")
+        app.buttons["Clear search"].tap()
+        tap(search, "search field"); search.typeText("Tybee Ocean Pier\n")
+        tap(app.buttons["showUnverified"], "show places without verified access")
+        XCTAssertTrue(app.staticTexts["1 place"].waitForExistence(timeout: 10), "a search hides that a place is unverified")
         tab(app, "Scan"); sleep(1); shot(app, "real-02-scan")
         tap(app.buttons["closeScan"], "close the camera")
         tab(app, "Profile")

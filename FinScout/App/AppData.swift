@@ -7,6 +7,8 @@ struct AppData: Sendable {
     var species = SpeciesIndex([])
     var speciesSources: [Source] = []
     var access: AccessPack?
+    /// Coastal piers and shore spots from DNR's accessible fishing list. Many stand beside a boat ramp the app already shows, so they are never merged with it.
+    var coast: [AccessPoint] = []
     var liveAccess: LiveAccessRules?
     var stations: StationPack?
     var directory: OfficialDirectory?
@@ -35,6 +37,10 @@ struct AppData: Sendable {
             d.speciesSources = s.sources
         }
         d.access = attempt(accessFile) { try store.load(AccessPack.self, accessFile) }.flatMap { $0.dataClass == .production ? $0 : nil }
+        if let c = attempt("access-coast-us-ga.json", { try store.load(AccessPack.self, "access-coast-us-ga.json") }), c.dataClass == .production {
+            d.coast = c.points
+            d.access?.sources += c.sources
+        }
         d.liveAccess = attempt("live-access-us-ga.json") { try store.load(LiveAccessRules.self, "live-access-us-ga.json") }
         d.stations = attempt(stationsFile) { try store.load(StationPack.self, stationsFile) }
         d.directory = attempt("official-directory.json") { try store.load(OfficialDirectory.self, "official-directory.json") }

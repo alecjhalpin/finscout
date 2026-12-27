@@ -1,7 +1,12 @@
 {
  "schemaVersion": 1,
- "version": "f1d1a7e402",
+ "version": "6a5be16f1e",
  "files": [
+  {
+   "file": "access-coast-us-ga.json",
+   "sha256": "7cf8a17cc10774a5015cba92aa0800934fb53371cb0d303295e3f1d09d34deab",
+   "bytes": 51398
+  },
   {
    "file": "access-us-ga.json",
    "sha256": "b25b80acc328f00cde5364157b6028d197fa73e97e86765e964d6836cb732ca7",

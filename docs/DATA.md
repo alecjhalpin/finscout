@@ -7,6 +7,7 @@
 | Rule links | 50 states and 8 federal pages | Found by search. Not all opened and checked |
 | Species | 204 fish of Georgia, 197 with pictures, 200 with sourced clues | Drafted by software from cited sources. Pictures are openly licensed or public domain. Most were named by community members, and no expert has checked them |
 | Access, bundled | 66 federal places in Georgia, 9 confirmed public | US government work |
+| Access, coast | 47 piers and shore spots, 3 confirmed public | Georgia DNR, Coastal Resources Division. No license stated by DNR. The owner chose to include it on 27 December 2026 |
 | Access, live | Georgia DNR map service, about 820 places | Loaded by the app. No licence stated by DNR |
 | Stations | 433 tide and river stations in and near Georgia | US government work |
 

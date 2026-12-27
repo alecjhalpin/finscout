@@ -29,6 +29,22 @@ struct ExploreView: View {
     private var results: [(point: AccessPoint, meters: Double?)] {
         filter.apply(to: points, from: origin, saved: Set(model.journal.savedAccess.map(\.id)), today: model.today)
     }
+    /// Matches the filter holds back because their access is not verified. A search must not claim a known place does not exist.
+    private var heldBack: Int {
+        guard !filter.includeUnverified, !filter.text.isEmpty else { return 0 }
+        var wide = filter
+        wide.includeUnverified = true
+        return wide.apply(to: points, from: origin, saved: Set(model.journal.savedAccess.map(\.id)), today: model.today).count - results.count
+    }
+    @ViewBuilder private var heldBackButton: some View {
+        let n = heldBack
+        if n > 0 {
+            Button { filter.includeUnverified = true } label: {
+                Label(n == 1 ? "Show 1 match without verified access" : "Show \(n) matches without verified access", systemImage: "questionmark.circle")
+            }
+            .buttonStyle(.secondary).accessibilityIdentifier("showUnverified")
+        }
+    }
     /// Places in view as pins and groups. The chosen place keeps its own pin and is drawn last, on top.
     private func clusters(_ r: [(point: AccessPoint, meters: Double?)]) -> [PlaceCluster] {
         let c = visible.center, s = visible.span
@@ -87,7 +103,7 @@ struct ExploreView: View {
                 Text("Explore").font(.largeTitle.weight(.heavy)).accessibilityAddTraits(.isHeader)
                 if !typeSize.isAccessibilitySize { Text("Find public access, plan a trip, and fish smarter.").font(.subheadline).foregroundStyle(Palette.muted) }
             }
-            if searches { SearchField(prompt: "Find a lake, river or pier", text: $filter.text) }
+            if searches { SearchField(prompt: "Find a lake, river or pier", text: $filter.text).onSubmit { let found = self.results.map(\.point); if !found.isEmpty { zoom(to: PlaceCluster(points: found)) } } }
             HStack(spacing: Space.s) {
                 ScrollView(.horizontal) {
                     HStack(spacing: Space.s) {
@@ -195,6 +211,7 @@ struct ExploreView: View {
             VStack(alignment: .leading, spacing: 8) {
                 Text("No places match").font(.headline)
                 Text("Try fewer filters or another name.").font(.subheadline).foregroundStyle(Palette.muted)
+                heldBackButton
                 Button("Clear filters") { filter = AccessFilter() }.buttonStyle(.secondary)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -210,6 +227,7 @@ struct ExploreView: View {
                     } else { Text("Nearest first").font(.subheadline).foregroundStyle(Palette.muted) }
                 }
                 .padding(.horizontal, Space.gutter)
+                heldBackButton.padding(.horizontal, Space.gutter)
                 ScrollView(.horizontal) {
                     LazyHStack(alignment: .top, spacing: 12) {
                         ForEach(nearby(results), id: \.point.id) { r in
@@ -223,7 +241,7 @@ struct ExploreView: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Text("Listed as public by the agencies. A missing place does not mean there is no access.")
                     if case .loaded(let f, _) = model.liveAccess, let s = model.data.liveAccess?.source {
-                        Text("Access data: \(s.authority), read \(f.fetchedAt.formatted(date: .abbreviated, time: .omitted)), and US federal agencies.")
+                        Text("Access data: \(s.authority), read \(f.fetchedAt.formatted(date: .abbreviated, time: .omitted)), and US federal agencies. Coastal spots: Georgia DNR, Coastal Resources Division.")
                     }
                 }
                 .font(.caption).foregroundStyle(Palette.muted).padding(.horizontal, Space.gutter)
@@ -239,6 +257,7 @@ struct ExploreView: View {
                         Button("Clear filters") { filter = AccessFilter() }.buttonStyle(.secondary)
                     }
                 }
+                heldBackButton
                 ForEach(results, id: \.point.id) { r in
                     Button { detail = r.point } label: { AccessSummary(point: r.point, meters: r.meters).panel() }.buttonStyle(.plain)
                 }
@@ -257,7 +276,7 @@ struct ExploreView: View {
     }
     private func zoom(to group: PlaceCluster) {
         let lat = group.points.map(\.latitude), lon = group.points.map(\.longitude)
-        let span = MKCoordinateSpan(latitudeDelta: max(0.02, (lat.max()! - lat.min()!) * 1.7), longitudeDelta: max(0.02, (lon.max()! - lon.min()!) * 1.7))
+        let span = MKCoordinateSpan(latitudeDelta: max(0.0015, (lat.max()! - lat.min()!) * 1.7), longitudeDelta: max(0.0015, (lon.max()! - lon.min()!) * 1.7))
         let middle = CLLocationCoordinate2D(latitude: (lat.max()! + lat.min()!) / 2, longitude: (lon.max()! + lon.min()!) / 2)
         withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.5)) { camera = .region(.init(center: middle, span: span)) }
     }

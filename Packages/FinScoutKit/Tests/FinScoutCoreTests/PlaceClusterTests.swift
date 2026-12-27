@@ -22,6 +22,12 @@ import Testing
         #expect(g.contains { $0.points.map(\.id) == ["p9"] })
         #expect(!g.contains { $0.points.count > 1 && $0.points.contains { $0.id == "p9" } })
     }
+    @Test("A pier 20 m from a ramp shares a pin until the map is close enough to tap both") func neighbors() {
+        // The pair sits across a grid line on purpose.
+        let pair = [place("ramp", 31.99991, -81.2), place("pier", 32.00009, -81.2)]
+        for span in [4.0, 1, 0.25, 0.0625, 0.01] { #expect(PlaceCluster.group(pair, latitudeSpan: span).count == 1, "span \(span)") }
+        #expect(PlaceCluster.group(pair, latitudeSpan: 0.003).count == 2)
+    }
     @Test func clustersHaveUniqueIDs() {
         let g = PlaceCluster.group(many, latitudeSpan: 1)
         #expect(Set(g.map(\.id)).count == g.count)

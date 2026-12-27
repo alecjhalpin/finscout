@@ -1,0 +1,47 @@
+[
+ {
+  "caption": "Fog over the Klamath River and its conifer forest",
+  "creator": "Steve Gough/USFWS",
+  "licence": "Public domain",
+  "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "sourceURL": "https://www.fws.gov/media/fog-klamath-river",
+  "file": "scene-river.jpg",
+  "modifications": "Cropped, resized"
+ },
+ {
+  "caption": "Spruce-lined river in Nowitna National Wildlife Refuge, Alaska",
+  "creator": "USFWS",
+  "licence": "Public domain",
+  "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "sourceURL": "https://www.fws.gov/media/river-scene",
+  "file": "scene-forest.jpg",
+  "modifications": "Cropped, resized and darkened"
+ },
+ {
+  "caption": "Sunrise at Kanuti National Wildlife Refuge, Alaska",
+  "creator": "Tina Moran/U.S. Fish and Wildlife Service",
+  "licence": "Public domain",
+  "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "sourceURL": "https://www.fws.gov/media/sunrise-kanuti-refuge",
+  "file": "scene-sunrise.jpg",
+  "modifications": "Cropped, resized"
+ },
+ {
+  "caption": "Myrtle Creek near Kootenai National Wildlife Refuge",
+  "creator": "Carlene Hardt/USFWS",
+  "licence": "Public domain",
+  "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "sourceURL": "https://www.fws.gov/media/kootenai-nwr-myrtle-creek-0",
+  "file": "scene-creek.jpg",
+  "modifications": "Cropped, resized"
+ },
+ {
+  "caption": "Pine forest reflected in a lake, Alligator River National Wildlife Refuge",
+  "creator": "Steve Hillebrand/USFWS",
+  "licence": "Public domain",
+  "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "sourceURL": "https://www.fws.gov/media/reflections-nature",
+  "file": "scene-shore.jpg",
+  "modifications": "Cropped, resized"
+ }
+]

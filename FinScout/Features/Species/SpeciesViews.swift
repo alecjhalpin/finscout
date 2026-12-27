@@ -15,7 +15,7 @@ struct SpeciesImage: View {
                     ZStack { Palette.sage; Image(systemName: "fish").font(.title2).foregroundStyle(Palette.pine) }
                 }
             }
-            .clipped()
+            .clipped().contentShape(.rect)
             .task(id: name) { if let name { image = await BundledImage.load(name, pixels: pixels) } }
             .accessibilityHidden(true)
     }
@@ -322,7 +322,7 @@ private struct GalleryPicture: View {
     var file: String
     @State private var image: UIImage?
     var body: some View {
-        Color.clear.overlay { if let i = image ?? BundledImage.cached(file, pixels: 1_200) { Image(uiImage: i).resizable().scaledToFill() } else { Palette.sage } }.clipped()
+        Color.clear.overlay { if let i = image ?? BundledImage.cached(file, pixels: 1_200) { Image(uiImage: i).resizable().scaledToFill() } else { Palette.sage } }.clipped().contentShape(.rect)
             .task(id: file) { image = await BundledImage.load(file, pixels: 1_200) }
     }
 }

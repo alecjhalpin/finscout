@@ -22,7 +22,8 @@ final class ForecastModel {
         isLoading = true
         defer { isLoading = false }
         let c = place.coordinate
-        (grid, hourly, observation, alerts) = (.loading, .loading, .loading, .loading)
+        // A refresh keeps the last answers on screen until the new ones arrive.
+        if !force { (grid, hourly, observation, alerts) = (.loading, .loading, .loading, .loading) }
         // A tide station speaks for the water near it; a river gauge for its own reach.
         tides = ConditionsService.nearest(stations, to: c, provider: .noaaTides, parameter: ["tidePrediction"], within: 40_000).map { .init(station: $0.station, meters: $0.meters, state: .loading) }
         coast = ConditionsService.nearest(stations, to: c, provider: .noaaTides, parameter: ["waterTemperature", "waterLevel"], within: 40_000).map { .init(station: $0.station, meters: $0.meters, state: .loading) }

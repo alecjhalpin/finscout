@@ -100,7 +100,7 @@ struct CatchPhoto: View {
                 Image(systemName: "fish").font(.title).foregroundStyle(Palette.teal.opacity(0.7))
             }
         }
-        .clipped()
+        .clipped().contentShape(.rect)
         .task(id: id) {
             guard let id else { image = nil; return }
             let store = model.photos, pixels = pixels

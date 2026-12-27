@@ -8,6 +8,7 @@ struct ScanView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.scenePhase) private var phase
     @Environment(\.openURL) private var openURL
+    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var engine = CameraEngine()
     @State private var camera: CameraState = .starting
     @State private var torch = false
@@ -164,7 +165,7 @@ struct ScanView: View {
                     .disabled(!hasTorch).opacity(hasTorch ? 1 : 0.45)
                     .accessibilityLabel(torch ? "Turn light off" : "Turn light on")
             }
-            HStack(spacing: 10) {
+            (typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(spacing: 8)) : AnyLayout(HStackLayout(spacing: 10))) {
                 Button { picksSpecies = true } label: { Label("Search species", systemImage: "magnifyingglass").wideControl() }.accessibilityIdentifier("searchInstead")
                 Button { session = CatchSession(new: model.newDraft()) } label: { Label("No photo", systemImage: "square.and.pencil").wideControl() }
                     .accessibilityLabel("Record a catch without a photo").accessibilityIdentifier("manualCatch")

@@ -98,6 +98,9 @@ struct SceneImage: View {
                 if let i = image ?? BundledImage.cached(scene.rawValue, pixels: pixels) { Image(uiImage: i).resizable().scaledToFill() } else { RiverScene() }
             }
             .clipped()
+            // A filled photo is larger than its frame, and would swallow taps meant for the controls around it.
+            .contentShape(.rect)
+            .allowsHitTesting(false)
             .accessibilityHidden(true)
             .task(id: scene) { image = await BundledImage.load(scene.rawValue, pixels: pixels) }
     }

@@ -17,6 +17,8 @@ struct ExploreView: View {
     @State private var origin: Coordinate?
     @State private var locationNote: String?
     @State private var hasPlacedCamera = false
+    @State private var cardHeight: CGFloat = 330
+    @State private var mapHeight: CGFloat = 480
 
     static let georgia = MKCoordinateRegion(center: .init(latitude: 32.9, longitude: -83.4), span: .init(latitudeDelta: 5.4, longitudeDelta: 5.0))
 
@@ -201,12 +203,19 @@ struct ExploreView: View {
             .background(Palette.surface, in: .rect(topLeadingRadius: 26, topTrailingRadius: 26))
             .animation(.snappy, value: selectedID)
         }
+        .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { mapHeight = $0 }
     }
 
     @ViewBuilder private func mapPanel(_ results: [(point: AccessPoint, meters: Double?)]) -> some View {
         if let hit = results.first(where: { $0.point.id == selectedID }) {
-            PlaceCard(point: hit.point, meters: hit.meters, onClose: { selectedID = nil }) { detail = hit.point }
-                .padding(.horizontal, Space.gutter)
+            // Long hours or permit limits, or large text, can make the card taller than the map. It scrolls then, and nothing is cut.
+            ScrollView {
+                PlaceCard(point: hit.point, meters: hit.meters, onClose: { selectedID = nil }) { detail = hit.point }
+                    .padding(.horizontal, Space.gutter)
+                    .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { cardHeight = $0 }
+            }
+            .scrollBounceBehavior(.basedOnSize)
+            .frame(height: min(cardHeight, max(200, mapHeight * 0.86 - 27)))
         } else if results.isEmpty {
             VStack(alignment: .leading, spacing: 8) {
                 Text("No places match").font(.headline)
@@ -264,7 +273,7 @@ struct ExploreView: View {
             }
             .padding(Space.gutter)
         }
-        .refreshable { await model.loadLiveAccess(force: true) }
+        .refreshable { await Task { await model.loadLiveAccess(force: true) }.value }
     }
 
     /// Opens where the angler is when location is already allowed, else at their forecast place, else on the state. Never prompts by itself.

@@ -38,7 +38,8 @@ struct ForecastView: View {
             .compactBar(place.map { "Forecast for \($0.name)" } ?? "Fishing Forecast")
             .screenBackground()
             .toolbar(.hidden, for: .navigationBar)
-            .refreshable { await load(force: true) }
+            // SwiftUI may cancel the refresh task when the view redraws, which would leave the page loading for ever.
+            .refreshable { await Task { await load(force: true) }.value }
             .sheet(isPresented: $picksPlace) { PlacePicker { model.preferences.forecastPlace = $0; dayOffset = 0 } }
         }
         .task(id: place) { await load() }
@@ -152,7 +153,7 @@ struct ForecastView: View {
                 VStack(alignment: .leading, spacing: 2) {
                     ViewThatFits(in: .horizontal) {
                         HStack { Text("Activity Outlook").font(.subheadline.weight(.bold)); Spacer(minLength: 8); DataKind(kind: .experiment) }
-                        VStack(alignment: .leading, spacing: 4) { Text("Activity Outlook").font(.subheadline.weight(.bold)); DataKind(kind: .experiment) }
+                        VStack(alignment: .leading, spacing: 4) { Text("Activity Outlook").font(.subheadline.weight(.bold)).fixedSize(horizontal: false, vertical: true); DataKind(kind: .experiment) }
                     }
                     Text(o.title).font(.title.weight(.heavy)).foregroundStyle(Palette.pine)
                     Text(o.details).font(.footnote)
@@ -172,12 +173,13 @@ struct ForecastView: View {
         let list = hours()
         let hour = dayOffset == 0 ? list.first : list.min { abs($0.start.timeIntervalSince(noon)) < abs($1.start.timeIntervalSince(noon)) }
         let water = [forecast.river?.state, forecast.coast?.state].compactMap { $0?.value?.first { $0.quantity == .temperatureC } }.first
+        let missing = forecast.isLoading ? "Loading" : "No data"
         return VStack(spacing: 10) {
             LazyVGrid(columns: [GridItem(.adaptive(minimum: tileWidth), spacing: 8)], spacing: 8) {
                 tile("Sunrise", sun.sunrise.map(clock) ?? "None", "Calculated", "sunrise", Palette.sun)
-                tile("Wind", hour?.windText?.nilIfEmpty ?? "No data", hour?.windDirection.map { "\($0), forecast" } ?? "Forecast", "wind", Palette.teal)
-                tile("Weather", hour?.summary ?? "No data", "Forecast", hour?.icon.replacingOccurrences(of: ".fill", with: "") ?? "cloud", Palette.sun)
-                tile("Water", water.map { $0.text(metric: metric) } ?? "No reading", water == nil ? "Nearby" : "Measured", "water.waves", Palette.teal)
+                tile("Wind", hour?.windText?.nilIfEmpty ?? missing, hour?.windDirection.map { "\($0), forecast" } ?? "Forecast", "wind", Palette.teal)
+                tile("Weather", hour?.summary ?? missing, "Forecast", hour?.icon.replacingOccurrences(of: ".fill", with: "") ?? "cloud", Palette.sun)
+                tile("Water", water.map { $0.text(metric: metric) } ?? (forecast.isLoading ? "Loading" : "No reading"), water == nil ? "Nearby" : "Measured", "water.waves", Palette.teal)
             }
             Text("Wind and weather are the forecast for \(hour.map { hourName($0.start) } ?? "this day"). Water is the latest reading from the nearest station.").font(.caption).foregroundStyle(Palette.muted).frame(maxWidth: .infinity, alignment: .leading)
             HStack {

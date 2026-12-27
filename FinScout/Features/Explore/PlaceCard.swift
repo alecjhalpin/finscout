@@ -61,7 +61,7 @@ struct PlacePicture: View {
                     }
                 }
             }
-            .clipped()
+            .clipped().contentShape(.rect)
             .overlay(alignment: .bottomTrailing) {
                 if let shown, isLabelled || shown.isStreetLevel { PictureLabel(text: shown.isStreetLevel ? "Street view nearby, Apple" : "Satellite view, Apple").padding(10) }
             }
@@ -142,7 +142,8 @@ struct PlaceCard: View {
                 VStack(alignment: .leading, spacing: 8) {
                     PlacePicture(point: point, size: CGSize(width: 400, height: 170))
                         .frame(height: typeSize.isAccessibilitySize ? 100 : 150).clipShape(.rect(cornerRadius: Space.corner))
-                        .overlay(alignment: .topLeading) { AccessBadge(standing: standing).background(Palette.surface, in: .capsule).padding(10) }
+                        .overlay(alignment: .topLeading) { if !typeSize.isAccessibilitySize { AccessBadge(standing: standing).background(Palette.surface, in: .capsule).padding(10) } }
+                    if typeSize.isAccessibilitySize { AccessBadge(standing: standing) }
                     HStack(alignment: .top) {
                         VStack(alignment: .leading, spacing: 3) {
                             Text(point.name).font(.title3.weight(.heavy))

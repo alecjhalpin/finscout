@@ -14,6 +14,9 @@ public struct LiveAccessRules: Codable, Sendable {
         struct Item: Codable, Sendable { var match: String; var county: String?; var operation: AccessPoint.Operation; var note: String }
         public var url: String
         public var comparedAt: Date
+        /// How many days a comparison with the agency's closures page supports the word "open". A proposed setting.
+        var openValidDays: Int?
+        var trust: TimeInterval { Double(openValidDays ?? 7) * 86_400 }
         var items: [Item]
     }
     var schemaVersion: Int
@@ -47,8 +50,6 @@ public struct LiveAccessRules: Codable, Sendable {
         var name: String? { if case .one(let s) = self { s } else { nil } }
     }
 
-    /// How long a comparison with the agency's closures page supports the word "open". A proposed setting.
-    public static let closureTrust: TimeInterval = 7 * 86_400
 }
 
 /// The small file the app refreshes between releases. It can change closures and switch the source off, and nothing else:
@@ -164,7 +165,7 @@ public struct LiveAccessParser: Sendable {
         }
         p.notes = notes.isEmpty ? nil : notes.joined(separator: " ")
         let age = now.timeIntervalSince(rules.closures.comparedAt)
-        if p.operation == .open && (age < -300 || age > LiveAccessRules.closureTrust) { p.operation = .unknown }
+        if p.operation == .open && (age < -300 || age > rules.closures.trust) { p.operation = .unknown }
         return p
     }
 
@@ -216,11 +217,15 @@ public struct LiveAccessService: Sendable {
     public func currentRules(force: Bool = false) async throws -> LiveAccessRules? {
         let now = loader.now()
         let bundled = rules.closures
-        let state = try await loader.load(LiveAccessUpdate.url, policy: FreshnessPolicy(refreshAfter: 43_200, staleAfter: LiveAccessRules.closureTrust), force: force) { try LiveAccessUpdate.parse($0, replacing: bundled, now: now) }
+        let state = try await loader.load(LiveAccessUpdate.url, policy: FreshnessPolicy(refreshAfter: 43_200, staleAfter: bundled.trust), force: force) { try LiveAccessUpdate.parse($0, replacing: bundled, now: now) }
         guard let u = state.value else { return rules }
         guard u.sourceEnabled else { return nil }
         var r = rules
-        if u.closures.comparedAt > bundled.comparedAt { r.closures = u.closures }
+        if u.closures.comparedAt > bundled.comparedAt {
+            r.closures = u.closures
+            // An update may shorten the trust period, never lengthen it.
+            r.closures.openValidDays = min(u.closures.openValidDays ?? .max, bundled.openValidDays ?? 7)
+        }
         return r
     }
 

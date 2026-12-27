@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "version": "0.1.0",
+ "version": "0.2.0",
  "dataClass": "production",
  "jurisdictions": [
   {
@@ -1075,16 +1075,16 @@
    "title": "Ga. Comp. R. & Regs. Subject 391-2-4, Saltwater Fishing Regulations",
    "section": "391-2-4-.03 to .17",
    "revision": "Current through rules filed through 2026-12-04",
-   "retrievedAt": "2026-12-27T03:05:07Z",
+   "retrievedAt": "2026-12-27T03:16:29Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-02",
    "updateIntervalDays": 7,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Not cleared. The site carries a Fastcase, Inc copyright notice. FinScout stores facts and section numbers only, no text. Ask the Georgia Secretary of State (Administrative Procedures) before republishing text.",
-   "contentHash": "sha256:8c383546535a879e770a19c620a9f8d25a5ca80736619825f0449e9530b6a44c",
+   "contentHash": "sha256:720d935377b5e42de935c2f2f226c83d4168508c6e92330cb707c127da9ccfd2",
    "reviewStatus": "pendingReview",
-   "notes": "contentHash is SHA-256 of the page's visible text with whitespace collapsed, as rendered in a browser. It is not a hash of the original file. On 2026-12-27 the site said it was current through filings of 2026-12-04 and still showed the 2026 red drum limits."
+   "notes": "contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text. On 2026-12-27 the site said it was current through filings of 2026-12-04 and still showed the 2026 red drum limits."
   },
   {
    "id": "ga-sos-391-4-3",
@@ -1094,16 +1094,35 @@
    "title": "Ga. Comp. R. & Regs. Subject 391-4-3, Fishing Regulations",
    "section": "391-4-3-.02 to .16",
    "revision": "Current through rules filed through 2026-12-04",
-   "retrievedAt": "2026-12-27T03:05:07Z",
+   "retrievedAt": "2026-12-27T03:16:33Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-26",
    "updateIntervalDays": 30,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Not cleared. The site carries a Fastcase, Inc copyright notice. FinScout stores facts and section numbers only, no text. Ask the Georgia Secretary of State (Administrative Procedures) before republishing text.",
-   "contentHash": "sha256:9a32a6b9d3187e2a7c46c66e07e173127dc60da1782ea350417ab09301241028",
+   "contentHash": "sha256:e1738373301a09f85480df6e20389d89115bd63d172525611bde9831083db4ac",
    "reviewStatus": "pendingReview",
-   "notes": "contentHash is SHA-256 of the page's visible text with whitespace collapsed, as rendered in a browser. It is not a hash of the original file. The rendered text of .03(3)(c)-(e) and .15(1) is garbled; those parts need the official PDF."
+   "notes": "contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text. The page drops the rule number in .15(1); the official PDF has it. Item (d) of .03(3) is missing from both."
+  },
+  {
+   "id": "ga-sos-dept-391-pdf",
+   "jurisdictionID": "us-ga",
+   "authority": "Georgia Board of Natural Resources (published by the Georgia Secretary of State)",
+   "officialURL": "https://rules.sos.ga.gov/Download_pdf.aspx?st=GASOS&year=2026&dept=Departments&pdf=Department%20391%20RULES%20OF%20GEORGIA%20DEPARTMENT%20OF%20NATURAL%20RESOURCES",
+   "title": "Rules of Georgia Department of Natural Resources, Department 391 (official PDF)",
+   "section": "Subjects 391-2-4 and 391-4-3",
+   "revision": "Current through rules filed through 2026-12-04",
+   "retrievedAt": "2026-12-27T03:29:06Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "AI comparison with the Subject pages; pending human comparison",
+   "rights": "Not cleared. The site carries a Fastcase, Inc copyright notice. FinScout stores facts and section numbers only, no text. Ask the Georgia Secretary of State (Administrative Procedures) before republishing text.",
+   "contentHash": "sha256:e7050b18f15fb2f3028b30b9c90087f5a635a8597077481839733a4039d235bd",
+   "reviewStatus": "pendingReview",
+   "notes": "23 MB, 2,907 pages, created 2026-12-16. Same words as the Subject pages in every section used by the pack, apart from rule numbers the pages drop. The link has a year in it and will need updating in 2027."
   },
   {
    "id": "ga-crd-limits",
@@ -1112,15 +1131,16 @@
    "officialURL": "https://coastalgadnr.org/limits",
    "title": "Recreational finfish season, limits, and sizes",
    "section": "whole page",
-   "retrievedAt": "2026-12-27T03:08:56Z",
+   "retrievedAt": "2026-12-27T03:16:37Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-02",
    "updateIntervalDays": 7,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Not cleared. No reuse licence is stated on the site. Facts and links only.",
    "reviewStatus": "pendingReview",
-   "notes": "Shows both the 2026 and the 2027 red drum limits. Disagrees with the rule text on bluefish season and gag minimum size."
+   "notes": "Shows both the 2026 and the 2027 red drum limits. Disagrees with the rule text on bluefish season and gag minimum size. contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text.",
+   "contentHash": "sha256:cb91648050a6f6705fb3db2c2fd5304a1d14c29ddf26fd6094573b792a3a2b3a"
   },
   {
    "id": "ga-crd-red-drum-2027",
@@ -1131,15 +1151,16 @@
    "section": "press release",
    "effectiveStart": "2027-01-01",
    "publishedDate": "2026-12-15",
-   "retrievedAt": "2026-12-27T02:56:47Z",
+   "retrievedAt": "2026-12-27T03:16:39Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-02",
    "updateIntervalDays": 7,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Not cleared. No reuse licence is stated on the site. Facts and links only.",
    "reviewStatus": "pendingReview",
-   "notes": "Announces Board approval. The amended rule had not appeared on the Secretary of State site when checked."
+   "notes": "Announces Board approval. The amended rule had not appeared on the Secretary of State site when checked. contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text.",
+   "contentHash": "sha256:559f5f8a4b4c97e8fcde32ebd990aefdf5b18ca5eaa6ce944e0a88f6e0a76112"
   },
   {
    "id": "ga-bnr-red-drum-memo",
@@ -1149,15 +1170,16 @@
    "title": "Board memorandum: proposed amendment to Rule 391-2-4-.04",
    "section": "p. A-7 (effective date), p. A-18 (amended row (3)(m))",
    "effectiveStart": "2027-01-01",
-   "retrievedAt": "2026-12-27T02:56:47Z",
+   "retrievedAt": "2026-12-27T03:16:42Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-26",
    "updateIntervalDays": 30,
-   "ingestionMethod": "AI reading of PDF text extraction, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Not cleared. No reuse licence is stated on the site. Facts and links only.",
    "reviewStatus": "pendingReview",
-   "notes": "Read through a text extraction that lost strike-through and underline. Compare with the PDF itself."
+   "notes": "Dated 2026-05-04, before adoption. Pages A-12 (marked-up) and A-18 (clean) were read by eye and agree with the pack. Approval is taken from the press release. contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text.",
+   "contentHash": "sha256:d4b2f8cd54c48f6b396e40bd5a3e7685aaf11c99c48bd8a710ca6c17b9219818"
   },
   {
    "id": "ga-crd-endorsement-2027",
@@ -1167,14 +1189,16 @@
    "title": "Georgia Board of Natural Resources approves Reef and Migratory Fish Endorsement rules",
    "section": "press release",
    "effectiveStart": "2027-01-01",
-   "retrievedAt": "2026-12-27T02:56:19Z",
+   "retrievedAt": "2026-12-27T03:16:44Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-02",
    "updateIntervalDays": 7,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Not cleared. No reuse licence is stated on the site. Facts and links only.",
-   "reviewStatus": "pendingReview"
+   "reviewStatus": "pendingReview",
+   "contentHash": "sha256:a16192e7f40835993dc039c0cd03757145921fb3abb608b3e6f25c34bca08f95",
+   "notes": "contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text."
   },
   {
    "id": "ga-bnr-endorsement-memo",
@@ -1184,15 +1208,16 @@
    "title": "Board memorandum: Reef and Migratory Fish Endorsement",
    "section": "Rule 391-2-4-.16(4)(c) and .17(2)(m), pp. A-12 to A-14",
    "effectiveStart": "2027-01-01",
-   "retrievedAt": "2026-12-27T02:56:19Z",
+   "retrievedAt": "2026-12-27T03:16:47Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-26",
    "updateIntervalDays": 30,
-   "ingestionMethod": "AI reading of PDF text extraction, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Not cleared. No reuse licence is stated on the site. Facts and links only.",
    "reviewStatus": "pendingReview",
-   "notes": "The resolution page (dated 2026-12-01) had blank signature lines. Approval is taken from the press release."
+   "notes": "The resolution page (dated 2026-12-01) had blank signature lines. Approval is taken from the press release. contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text.",
+   "contentHash": "sha256:d7891a500db43bc58f679ab58954e06d6d892bbaa011c64577664f3c49c12c1d"
   },
   {
    "id": "ga-guide-finfish",
@@ -1202,16 +1227,16 @@
    "title": "Finfish Seasons, Limits, Sizes (2026-27 Georgia guide)",
    "section": "page updated 2026-08-27",
    "revision": "2026-27 guide",
-   "retrievedAt": "2026-12-27T03:05:07Z",
+   "retrievedAt": "2026-12-27T03:16:49Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-26",
    "updateIntervalDays": 30,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "All rights reserved by eRegulations. Facts and links only; do not copy text, tables or images.",
-   "contentHash": "sha256:bc4e126fcb815d69f01783e540a8cc1a3d2e375515f488683b8493942dcc487d",
+   "contentHash": "sha256:1c268a93c5ac47afbecbe1aa84fd1398276c224a46cb2e9586efc537202e1d1d",
    "reviewStatus": "pendingReview",
-   "notes": "contentHash is SHA-256 of the page's visible text with whitespace collapsed, as rendered in a browser. It is not a hash of the original file. Secondary source: a summary linked by the agency, not the rule itself."
+   "notes": "contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text. Secondary source: a summary linked by the agency, not the rule itself."
   },
   {
    "id": "ga-guide-border",
@@ -1221,16 +1246,16 @@
    "title": "Agreements with Bordering States (2026-27 Georgia guide)",
    "section": "page updated 2026-08-27",
    "revision": "2026-27 guide",
-   "retrievedAt": "2026-12-27T03:05:07Z",
+   "retrievedAt": "2026-12-27T03:16:52Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-26",
    "updateIntervalDays": 30,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "All rights reserved by eRegulations. Facts and links only; do not copy text, tables or images.",
-   "contentHash": "sha256:aaec536a4848724339122144570da68019c2dfda4f235478004086226d58c8b5",
+   "contentHash": "sha256:6c728f5692fb358be90d50337131d2e5645115c8ee75650314fb4821b8095eb8",
    "reviewStatus": "pendingReview",
-   "notes": "contentHash is SHA-256 of the page's visible text with whitespace collapsed, as rendered in a browser. It is not a hash of the original file. Secondary source: a summary linked by the agency, not the rule itself. The interstate agreements themselves were not read."
+   "notes": "contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text. Secondary source: a summary linked by the agency, not the rule itself. The interstate agreements themselves were not read."
   },
   {
    "id": "ga-guide-general",
@@ -1240,15 +1265,16 @@
    "title": "General Regulations (2026-27 Georgia guide)",
    "section": "page updated 2026-08-27",
    "revision": "2026-27 guide",
-   "retrievedAt": "2026-12-27T02:55:42Z",
+   "retrievedAt": "2026-12-27T03:16:54Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-26",
    "updateIntervalDays": 30,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "All rights reserved by eRegulations. Facts and links only; do not copy text, tables or images.",
    "reviewStatus": "pendingReview",
-   "notes": "Secondary source: a summary linked by the agency, not the rule itself."
+   "notes": "Secondary source: a summary linked by the agency, not the rule itself. contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text.",
+   "contentHash": "sha256:a7a6e9b3dba4efbef859c35220d7fc15f750551e1a2c1babc494ef1fe617a8ff"
   },
   {
    "id": "ga-guide-daily",
@@ -1258,15 +1284,16 @@
    "title": "Game Species Daily Limits (2026-27 Georgia guide)",
    "section": "page updated 2026-08-27",
    "revision": "2026-27 guide",
-   "retrievedAt": "2026-12-27T02:56:48Z",
+   "retrievedAt": "2026-12-27T03:16:56Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-26",
    "updateIntervalDays": 30,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "All rights reserved by eRegulations. Facts and links only; do not copy text, tables or images.",
    "reviewStatus": "pendingReview",
-   "notes": "Secondary source: a summary linked by the agency, not the rule itself."
+   "notes": "Secondary source: a summary linked by the agency, not the rule itself. contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text.",
+   "contentHash": "sha256:fd67f93e802ce215bc98385c732988a2f2a89ac1dfe91451324b75026cb0e185"
   },
   {
    "id": "ga-guide-trout",
@@ -1276,15 +1303,16 @@
    "title": "Trout Fishing (2026-27 Georgia guide)",
    "section": "page updated 2026-08-27",
    "revision": "2026-27 guide",
-   "retrievedAt": "2026-12-27T02:55:32Z",
+   "retrievedAt": "2026-12-27T03:16:58Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-26",
    "updateIntervalDays": 30,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "All rights reserved by eRegulations. Facts and links only; do not copy text, tables or images.",
    "reviewStatus": "pendingReview",
-   "notes": "Secondary source: a summary linked by the agency, not the rule itself."
+   "notes": "Secondary source: a summary linked by the agency, not the rule itself. contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text.",
+   "contentHash": "sha256:9297eadb4b49e1413310f5e5e6ed7dbdebf13ab07ea6e05e95d65ccb67b2db03"
   },
   {
    "id": "ga-guide-methods",
@@ -1294,15 +1322,16 @@
    "title": "Fishing Methods (2026-27 Georgia guide)",
    "section": "page updated 2026-08-27",
    "revision": "2026-27 guide",
-   "retrievedAt": "2026-12-27T02:55:42Z",
+   "retrievedAt": "2026-12-27T03:17:00Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-26",
    "updateIntervalDays": 30,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "All rights reserved by eRegulations. Facts and links only; do not copy text, tables or images.",
    "reviewStatus": "pendingReview",
-   "notes": "Secondary source: a summary linked by the agency, not the rule itself."
+   "notes": "Secondary source: a summary linked by the agency, not the rule itself. contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text.",
+   "contentHash": "sha256:b04233f19683195ddfcc4b015f5d3e730e041a992b42986a846c2dc81eb8e7d7"
   },
   {
    "id": "ga-guide-pfa",
@@ -1312,15 +1341,16 @@
    "title": "Public Fishing Areas (2026-27 Georgia guide)",
    "section": "page updated 2026-08-27",
    "revision": "2026-27 guide",
-   "retrievedAt": "2026-12-27T03:08:35Z",
+   "retrievedAt": "2026-12-27T03:17:03Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-26",
    "updateIntervalDays": 30,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "All rights reserved by eRegulations. Facts and links only; do not copy text, tables or images.",
    "reviewStatus": "pendingReview",
-   "notes": "Secondary source: a summary linked by the agency, not the rule itself."
+   "notes": "Secondary source: a summary linked by the agency, not the rule itself. contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text.",
+   "contentHash": "sha256:b52e341e181480b5cfc8e5872558b357be3e3315b06c718ed367c338f25f3dad"
   },
   {
    "id": "ga-guide-licence",
@@ -1330,15 +1360,16 @@
    "title": "License Requirements (2026-27 Georgia guide)",
    "section": "page updated 2026-08-27",
    "revision": "2026-27 guide",
-   "retrievedAt": "2026-12-27T03:09:02Z",
+   "retrievedAt": "2026-12-27T03:17:05Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-26",
    "updateIntervalDays": 30,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "All rights reserved by eRegulations. Facts and links only; do not copy text, tables or images.",
    "reviewStatus": "pendingReview",
-   "notes": "Secondary source: a summary linked by the agency, not the rule itself."
+   "notes": "Secondary source: a summary linked by the agency, not the rule itself. contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text.",
+   "contentHash": "sha256:68f5d15f274a3280c5c9fb351abfd351d18cd2895e4b63dab9d8fa6bf97a5101"
   },
   {
    "id": "ga-code-27-4-1",
@@ -1356,7 +1387,7 @@
    "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
    "rights": "Third-party copy of the Georgia Code (FindLaw). Facts and links only. The official code must be compared before review.",
    "reviewStatus": "pendingReview",
-   "notes": "FindLaw marks this copy as updated 2024-03-28, so later amendments may be missing."
+   "notes": "FindLaw marks this copy as updated 2024-03-28, so later amendments may be missing. NOT compared with an original: FindLaw and Justia refuse automated access and the official code is on a separate site. A person must open it."
   },
   {
    "id": "ga-code-27-4-5",
@@ -1374,7 +1405,7 @@
    "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
    "rights": "Third-party copy of the Georgia Code (FindLaw). Facts and links only. The official code must be compared before review.",
    "reviewStatus": "pendingReview",
-   "notes": "FindLaw marks this copy as updated 2024-03-28, so later amendments may be missing."
+   "notes": "FindLaw marks this copy as updated 2024-03-28, so later amendments may be missing. NOT compared with an original: FindLaw and Justia refuse automated access and the official code is on a separate site. A person must open it."
   },
   {
    "id": "ga-code-27-4-10",
@@ -1392,7 +1423,7 @@
    "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
    "rights": "Third-party copy of the Georgia Code (FindLaw). Facts and links only. The official code must be compared before review.",
    "reviewStatus": "pendingReview",
-   "notes": "FindLaw marks this copy as updated 2024-03-28, so later amendments may be missing."
+   "notes": "FindLaw marks this copy as updated 2024-03-28, so later amendments may be missing. NOT compared with an original: FindLaw and Justia refuse automated access and the official code is on a separate site. A person must open it."
   },
   {
    "id": "ga-code-27-4-11-1",
@@ -1410,7 +1441,7 @@
    "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
    "rights": "Third-party copy of the Georgia Code (FindLaw). Facts and links only. The official code must be compared before review.",
    "reviewStatus": "pendingReview",
-   "notes": "FindLaw marks this copy as updated 2024-03-28, so later amendments may be missing."
+   "notes": "FindLaw marks this copy as updated 2024-03-28, so later amendments may be missing. NOT compared with an original: FindLaw and Justia refuse automated access and the official code is on a separate site. A person must open it."
   },
   {
    "id": "ga-crd-shellfish-crab",
@@ -1419,14 +1450,16 @@
    "officialURL": "https://coastalgadnr.org/shrimpregs",
    "title": "Shrimp, Crab, Shellfish & Bait Minnow Regulations",
    "section": "whole page",
-   "retrievedAt": "2026-12-27T03:08:56Z",
+   "retrievedAt": "2026-12-27T03:17:15Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-02",
    "updateIntervalDays": 7,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Not cleared. No reuse licence is stated on the site. Facts and links only.",
-   "reviewStatus": "pendingReview"
+   "reviewStatus": "pendingReview",
+   "contentHash": "sha256:c5ccb8156268f09ea4204e9ca78f733b2de79b150ecea07ebb217a511c73700b",
+   "notes": "contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text."
   },
   {
    "id": "ga-crd-press",
@@ -1435,15 +1468,16 @@
    "officialURL": "https://coastalgadnr.org/recent-press-release-crd",
    "title": "Coastal Resources Division press releases",
    "section": "index page",
-   "retrievedAt": "2026-12-27T02:56:19Z",
+   "retrievedAt": "2026-12-27T03:17:18Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2026-12-28",
    "updateIntervalDays": 1,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Not cleared. No reuse licence is stated on the site. Facts and links only.",
    "reviewStatus": "pendingReview",
-   "notes": "Closure source for coastal waters."
+   "notes": "Closure source for coastal waters. contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text.",
+   "contentHash": "sha256:bb821858a3d231284d6f919c79a1a5100b3e32f00aa726b233138138b63eb2b3"
   },
   {
    "id": "ga-crd-oyster-reopen",
@@ -1452,14 +1486,16 @@
    "officialURL": "https://coastalgadnr.org/news/georgia-reopens-oyster-harvest-state-waters",
    "title": "Georgia reopens oyster harvest in state waters",
    "section": "press release",
-   "retrievedAt": "2026-12-27T02:56:19Z",
+   "retrievedAt": "2026-12-27T03:17:20Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2026-12-28",
    "updateIntervalDays": 1,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Not cleared. No reuse licence is stated on the site. Facts and links only.",
-   "reviewStatus": "pendingReview"
+   "reviewStatus": "pendingReview",
+   "contentHash": "sha256:2b5da5b58d356b62df6c72a887ce8d5c69d26b02013cabc5499c3bbfa100b14d",
+   "notes": "contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text."
   },
   {
    "id": "ga-wrd-closures",
@@ -1468,15 +1504,16 @@
    "officialURL": "https://georgiawildlife.com/closures",
    "title": "Alerts & Closures",
    "section": "WMA, PFA & hatchery; boat ramps",
-   "retrievedAt": "2026-12-27T03:07:28Z",
+   "retrievedAt": "2026-12-27T03:17:22Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2026-12-28",
    "updateIntervalDays": 1,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Not cleared. No reuse licence is stated on the site. Facts and links only.",
    "reviewStatus": "pendingReview",
-   "notes": "Closure source for inland waters and access. Page said it was last updated 2026-12-26 at 6:28 pm."
+   "notes": "Closure source for inland waters and access. Page said it was last updated 2026-12-26 at 6:28 pm. contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text.",
+   "contentHash": "sha256:c99549fa55f1d429e32b8e03c2dbface8fd08139d673dc28049f17447b1e40ab"
   },
   {
    "id": "ga-crd-red-snapper-2026",
@@ -1487,14 +1524,16 @@
    "section": "press release",
    "effectiveStart": "2026-12-01",
    "effectiveEnd": "2026-12-31",
-   "retrievedAt": "2026-12-27T02:56:47Z",
+   "retrievedAt": "2026-12-27T03:17:25Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2026-12-28",
    "updateIntervalDays": 1,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Not cleared. No reuse licence is stated on the site. Facts and links only.",
-   "reviewStatus": "pendingReview"
+   "reviewStatus": "pendingReview",
+   "contentHash": "sha256:5edde7c47872de6c3d3edc2a0348172e29951b49e5b05c6b92c25de11dc02970",
+   "notes": "contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text. Pack row compared with the page text."
   },
   {
    "id": "fed-50cfr622-187",
@@ -1504,14 +1543,16 @@
    "title": "50 CFR 622.187, Bag and possession limits",
    "section": "whole section",
    "revision": "eCFR up to date as of 2026-12-22",
-   "retrievedAt": "2026-12-27T02:56:25Z",
+   "retrievedAt": "2026-12-27T03:28:40Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-03",
    "updateIntervalDays": 7,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Federal government page. Works of the U.S. government are generally not subject to U.S. copyright; third-party content on the page is not covered.",
-   "reviewStatus": "pendingReview"
+   "reviewStatus": "pendingReview",
+   "contentHash": "sha256:f7a093c5aa2f3d37526904cf5447c8bc5ed5b5501146d6843aa5ebae2682d220",
+   "notes": "contentHash is SHA-256 of the section as cut from the official Title 50 XML at govinfo.gov, file dated 2026-12-23. ecfr.gov sends automated downloads to a blocked check page."
   },
   {
    "id": "fed-noaa-gag-2026",
@@ -1520,14 +1561,16 @@
    "officialURL": "https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-93-day-2026-recreational-fishing-season-gag-south-atlantic",
    "title": "2026 recreational fishing season for gag, South Atlantic",
    "section": "bulletin FB26-016",
-   "retrievedAt": "2026-12-27T03:00:32Z",
+   "retrievedAt": "2026-12-27T03:17:29Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2026-12-28",
    "updateIntervalDays": 1,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Federal government page. Works of the U.S. government are generally not subject to U.S. copyright; third-party content on the page is not covered.",
-   "reviewStatus": "pendingReview"
+   "reviewStatus": "pendingReview",
+   "contentHash": "sha256:ca6d51e58fc19233c1e5123e7046eddde18db9674f6c29fa3266710f47844a68",
+   "notes": "contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text."
   },
   {
    "id": "fed-noaa-bsb-2026",
@@ -1536,14 +1579,16 @@
    "officialURL": "https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-2027-recreational-fishing-season-black-sea-bass-south",
    "title": "2026-2027 recreational fishing season for black sea bass, South Atlantic",
    "section": "bulletin FB26-009",
-   "retrievedAt": "2026-12-27T03:00:32Z",
+   "retrievedAt": "2026-12-27T03:17:32Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2026-12-28",
    "updateIntervalDays": 1,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Federal government page. Works of the U.S. government are generally not subject to U.S. copyright; third-party content on the page is not covered.",
-   "reviewStatus": "pendingReview"
+   "reviewStatus": "pendingReview",
+   "contentHash": "sha256:a4c19848a04112ce8572bd0a5c0cf6236540e65247fcf704cbde8f460fc75e8e",
+   "notes": "contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text."
   },
   {
    "id": "fed-noaa-hms",
@@ -1552,15 +1597,16 @@
    "officialURL": "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/atlantic-highly-migratory-species-fishery-statuses-minimum-sizes",
    "title": "Atlantic highly migratory species: fishery statuses and minimum sizes",
    "section": "whole page",
-   "retrievedAt": "2026-12-27T03:00:32Z",
+   "retrievedAt": "2026-12-27T03:17:35Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2026-12-28",
    "updateIntervalDays": 1,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Federal government page. Works of the U.S. government are generally not subject to U.S. copyright; third-party content on the page is not covered.",
    "reviewStatus": "pendingReview",
-   "notes": "Controls billfish, and shortfin mako availability, in Georgia waters by reference from the state rule."
+   "notes": "Controls billfish, and shortfin mako availability, in Georgia waters by reference from the state rule. contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text.",
+   "contentHash": "sha256:613a47705cf37110d0d3179585e9f08494ccb7b35e7ec18d307749c8b38b8b52"
   },
   {
    "id": "fed-50cfr32-29",
@@ -1569,14 +1615,16 @@
    "officialURL": "https://www.ecfr.gov/current/title-50/chapter-I/subchapter-C/part-32/subpart-B/section-32.29",
    "title": "50 CFR 32.29, Georgia refuges",
    "section": "whole section",
-   "retrievedAt": "2026-12-27T03:04:00Z",
+   "retrievedAt": "2026-12-27T03:28:41Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-26",
    "updateIntervalDays": 30,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Federal government page. Works of the U.S. government are generally not subject to U.S. copyright; third-party content on the page is not covered.",
-   "reviewStatus": "pendingReview"
+   "reviewStatus": "pendingReview",
+   "contentHash": "sha256:3c2fda7276f7e406fc6ef3c89012cde9c5627d9a49277233814678063b9492ad",
+   "notes": "contentHash is SHA-256 of the section as cut from the official Title 50 XML at govinfo.gov, file dated 2026-12-23. ecfr.gov sends automated downloads to a blocked check page."
   },
   {
    "id": "fed-nps-chat",
@@ -1585,20 +1633,22 @@
    "officialURL": "https://www.nps.gov/chat/planyourvisit/fishing.htm",
    "title": "Fishing, Chattahoochee River National Recreation Area",
    "section": "whole page",
-   "retrievedAt": "2026-12-27T03:04:35Z",
+   "retrievedAt": "2026-12-27T03:17:39Z",
    "lastReviewedAt": null,
    "reviewer": null,
    "refreshBy": "2027-01-26",
    "updateIntervalDays": 30,
-   "ingestionMethod": "AI transcription of the rendered page, pending human comparison",
+   "ingestionMethod": "AI transcription, compared by AI with the downloaded original on 2026-12-27; pending human comparison",
    "rights": "Federal government page. Works of the U.S. government are generally not subject to U.S. copyright; third-party content on the page is not covered.",
-   "reviewStatus": "pendingReview"
+   "reviewStatus": "pendingReview",
+   "contentHash": "sha256:7236f7cc9a5c77670f1d09521e2b0f34d3b524a800c8cbde1daa42c93502e37e",
+   "notes": "contentHash is SHA-256 of the original file as downloaded. A page can be served with different code and the same text, so scripts/refresh.py compares the visible text."
   }
  ],
  "ruleSets": [
   {
    "id": "us-ga-coastal",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "name": "Georgia saltwater finfish",
    "jurisdictionID": "us-ga",
    "status": "draft",
@@ -1641,7 +1691,7 @@
      "overrides": [],
      "locator": "391-2-4-.04(3)(a), definition of open season (2)(h)",
      "sourceID": "ga-sos-391-2-4",
-     "notes": "The rule says \"amberjack\" without a scientific name. Other Seriola species are an open question."
+     "notes": "The limits rule says \"amberjack\" without a scientific name. The 2027 endorsement rule uses \"Amberjack (Seriola spp.)\". Whether the limits cover other Seriola species is an open question."
     },
     {
      "id": "ga-cw-amberjack-limit-daily",
@@ -2995,7 +3045,7 @@
       ]
      },
      "overrides": [],
-     "locator": "press release of 2026-12-15; amended row (3)(m) at Board memo p. A-18",
+     "locator": "press release of 2026-12-15; amended row (3)(m) at Board memo pp. A-12 and A-18",
      "sourceID": "ga-crd-red-drum-2027"
     },
     {
@@ -3021,7 +3071,7 @@
       "sizeRange": null
      },
      "overrides": [],
-     "locator": "press release of 2026-12-15; amended row (3)(m) at Board memo p. A-18",
+     "locator": "press release of 2026-12-15; amended row (3)(m) at Board memo pp. A-12 and A-18",
      "sourceID": "ga-crd-red-drum-2027",
      "notes": "The amended text was not yet on the Secretary of State site on 2026-12-27. Confirm it there on or after 2027-01-01."
     },
@@ -3048,7 +3098,7 @@
       "sizeRange": null
      },
      "overrides": [],
-     "locator": "press release of 2026-12-15; amended row (3)(m) at Board memo p. A-18",
+     "locator": "press release of 2026-12-15; amended row (3)(m) at Board memo pp. A-12 and A-18",
      "sourceID": "ga-crd-red-drum-2027",
      "notes": "Not counted in possession at a home or, where sale is allowed, a commercial storage facility. The amended text was not yet on the Secretary of State site on 2026-12-27. Confirm it there on or after 2027-01-01."
     },
@@ -3081,7 +3131,7 @@
       ]
      },
      "overrides": [],
-     "locator": "press release of 2026-12-15; amended row (3)(m) at Board memo p. A-18",
+     "locator": "press release of 2026-12-15; amended row (3)(m) at Board memo pp. A-12 and A-18",
      "sourceID": "ga-crd-red-drum-2027"
     },
     {
@@ -3564,7 +3614,7 @@
     },
     {
      "id": "ga-cw-other-sharks-season",
-     "type": "unparsed",
+     "type": "season",
      "taxa": {
       "taxonIDs": [],
       "groupIDs": [
@@ -3578,11 +3628,17 @@
      },
      "conditions": [],
      "value": {
-      "summary": "The season cell for other sharks is blank in the rendered rule, so the season is not established from the rule text."
+      "open": [
+       {
+        "start": "--01-01",
+        "end": "--12-31"
+       }
+      ]
      },
      "overrides": [],
-     "locator": "391-2-4-.04(3)(r.2)",
-     "sourceID": "ga-sos-391-2-4"
+     "locator": "391-2-4-.04(3)(r.1)-(r.3), one season cell for three rows",
+     "sourceID": "ga-sos-391-2-4",
+     "notes": "The \"All Year\" cell spans small sharks, other sharks and hammerheads. Read from the page source and the Board memo PDF, pp. A-12 and A-18."
     },
     {
      "id": "ga-cw-hammerheads-length",
@@ -3614,8 +3670,8 @@
      "sourceID": "ga-sos-391-2-4"
     },
     {
-     "id": "ga-cw-hammerheads-limit",
-     "type": "unparsed",
+     "id": "ga-cw-hammerheads-season",
+     "type": "season",
      "taxa": {
       "taxonIDs": [],
       "groupIDs": [
@@ -3629,11 +3685,121 @@
      },
      "conditions": [],
      "value": {
-      "summary": "The season and limit cells for hammerheads are blank in the rendered rule. They may share the 1 per person or boat limit of the row above."
+      "open": [
+       {
+        "start": "--01-01",
+        "end": "--12-31"
+       }
+      ]
      },
      "overrides": [],
-     "locator": "391-2-4-.04(3)(r.3)",
-     "sourceID": "ga-sos-391-2-4"
+     "locator": "391-2-4-.04(3)(r.1)-(r.3), one season cell for three rows",
+     "sourceID": "ga-sos-391-2-4",
+     "notes": "The \"All Year\" cell spans small sharks, other sharks and hammerheads."
+    },
+    {
+     "id": "ga-cw-hammerheads-person-daily",
+     "type": "count",
+     "taxa": {
+      "taxonIDs": [],
+      "groupIDs": [
+       "ga-hammerheads"
+      ]
+     },
+     "waterScope": {
+      "waterbodyIDs": [],
+      "excludedWaterbodyIDs": [],
+      "waterClasses": []
+     },
+     "conditions": [],
+     "value": {
+      "max": 1,
+      "period": "daily",
+      "per": "person",
+      "sizeRange": null
+     },
+     "overrides": [],
+     "locator": "391-2-4-.04(3)(r.2)-(r.4)",
+     "sourceID": "ga-sos-391-2-4",
+     "notes": "The rule prints \"1 per person or boat\" in one cell that spans other sharks, hammerheads and shortfin mako. Both the person row and the boat row apply."
+    },
+    {
+     "id": "ga-cw-hammerheads-person-possession",
+     "type": "count",
+     "taxa": {
+      "taxonIDs": [],
+      "groupIDs": [
+       "ga-hammerheads"
+      ]
+     },
+     "waterScope": {
+      "waterbodyIDs": [],
+      "excludedWaterbodyIDs": [],
+      "waterClasses": []
+     },
+     "conditions": [],
+     "value": {
+      "max": 1,
+      "period": "possession",
+      "per": "person",
+      "sizeRange": null
+     },
+     "overrides": [],
+     "locator": "391-2-4-.04(3)(r.2)-(r.4)",
+     "sourceID": "ga-sos-391-2-4",
+     "notes": "Not counted in possession at a home or, where sale is allowed, a commercial storage facility. The rule prints \"1 per person or boat\" in one cell that spans other sharks, hammerheads and shortfin mako. Both the person row and the boat row apply."
+    },
+    {
+     "id": "ga-cw-hammerheads-vessel-daily",
+     "type": "count",
+     "taxa": {
+      "taxonIDs": [],
+      "groupIDs": [
+       "ga-hammerheads"
+      ]
+     },
+     "waterScope": {
+      "waterbodyIDs": [],
+      "excludedWaterbodyIDs": [],
+      "waterClasses": []
+     },
+     "conditions": [],
+     "value": {
+      "max": 1,
+      "period": "daily",
+      "per": "vessel",
+      "sizeRange": null
+     },
+     "overrides": [],
+     "locator": "391-2-4-.04(3)(r.2)-(r.4)",
+     "sourceID": "ga-sos-391-2-4",
+     "notes": "The rule prints \"1 per person or boat\" in one cell that spans other sharks, hammerheads and shortfin mako. Both the person row and the boat row apply."
+    },
+    {
+     "id": "ga-cw-hammerheads-vessel-possession",
+     "type": "count",
+     "taxa": {
+      "taxonIDs": [],
+      "groupIDs": [
+       "ga-hammerheads"
+      ]
+     },
+     "waterScope": {
+      "waterbodyIDs": [],
+      "excludedWaterbodyIDs": [],
+      "waterClasses": []
+     },
+     "conditions": [],
+     "value": {
+      "max": 1,
+      "period": "possession",
+      "per": "vessel",
+      "sizeRange": null
+     },
+     "overrides": [],
+     "locator": "391-2-4-.04(3)(r.2)-(r.4)",
+     "sourceID": "ga-sos-391-2-4",
+     "notes": "Not counted in possession at a home or, where sale is allowed, a commercial storage facility. The rule prints \"1 per person or boat\" in one cell that spans other sharks, hammerheads and shortfin mako. Both the person row and the boat row apply."
     },
     {
      "id": "ga-cw-shortfin-mako-length",
@@ -3680,11 +3846,141 @@
      },
      "conditions": [],
      "value": {
-      "summary": "Open only when a federal quota is available. The state limit cell is blank. Check the current federal status of shortfin mako."
+      "summary": "Open only when a federal quota is available. Check the current federal status of shortfin mako."
      },
      "overrides": [],
      "locator": "391-2-4-.04(3)(r.4)",
      "sourceID": "ga-sos-391-2-4"
+    },
+    {
+     "id": "ga-cw-shortfin-mako-person-daily",
+     "type": "count",
+     "taxa": {
+      "taxonIDs": [
+       "itis-159924"
+      ],
+      "groupIDs": []
+     },
+     "waterScope": {
+      "waterbodyIDs": [],
+      "excludedWaterbodyIDs": [],
+      "waterClasses": []
+     },
+     "conditions": [],
+     "value": {
+      "max": 1,
+      "period": "daily",
+      "per": "person",
+      "sizeRange": null
+     },
+     "overrides": [],
+     "locator": "391-2-4-.04(3)(r.2)-(r.4)",
+     "sourceID": "ga-sos-391-2-4",
+     "notes": "The rule prints \"1 per person or boat\" in one cell that spans other sharks, hammerheads and shortfin mako. Both the person row and the boat row apply."
+    },
+    {
+     "id": "ga-cw-shortfin-mako-person-possession",
+     "type": "count",
+     "taxa": {
+      "taxonIDs": [
+       "itis-159924"
+      ],
+      "groupIDs": []
+     },
+     "waterScope": {
+      "waterbodyIDs": [],
+      "excludedWaterbodyIDs": [],
+      "waterClasses": []
+     },
+     "conditions": [],
+     "value": {
+      "max": 1,
+      "period": "possession",
+      "per": "person",
+      "sizeRange": null
+     },
+     "overrides": [],
+     "locator": "391-2-4-.04(3)(r.2)-(r.4)",
+     "sourceID": "ga-sos-391-2-4",
+     "notes": "Not counted in possession at a home or, where sale is allowed, a commercial storage facility. The rule prints \"1 per person or boat\" in one cell that spans other sharks, hammerheads and shortfin mako. Both the person row and the boat row apply."
+    },
+    {
+     "id": "ga-cw-shortfin-mako-vessel-daily",
+     "type": "count",
+     "taxa": {
+      "taxonIDs": [
+       "itis-159924"
+      ],
+      "groupIDs": []
+     },
+     "waterScope": {
+      "waterbodyIDs": [],
+      "excludedWaterbodyIDs": [],
+      "waterClasses": []
+     },
+     "conditions": [],
+     "value": {
+      "max": 1,
+      "period": "daily",
+      "per": "vessel",
+      "sizeRange": null
+     },
+     "overrides": [],
+     "locator": "391-2-4-.04(3)(r.2)-(r.4)",
+     "sourceID": "ga-sos-391-2-4",
+     "notes": "The rule prints \"1 per person or boat\" in one cell that spans other sharks, hammerheads and shortfin mako. Both the person row and the boat row apply."
+    },
+    {
+     "id": "ga-cw-shortfin-mako-vessel-possession",
+     "type": "count",
+     "taxa": {
+      "taxonIDs": [
+       "itis-159924"
+      ],
+      "groupIDs": []
+     },
+     "waterScope": {
+      "waterbodyIDs": [],
+      "excludedWaterbodyIDs": [],
+      "waterClasses": []
+     },
+     "conditions": [],
+     "value": {
+      "max": 1,
+      "period": "possession",
+      "per": "vessel",
+      "sizeRange": null
+     },
+     "overrides": [],
+     "locator": "391-2-4-.04(3)(r.2)-(r.4)",
+     "sourceID": "ga-sos-391-2-4",
+     "notes": "Not counted in possession at a home or, where sale is allowed, a commercial storage facility. The rule prints \"1 per person or boat\" in one cell that spans other sharks, hammerheads and shortfin mako. Both the person row and the boat row apply."
+    },
+    {
+     "id": "ga-cw-sharks-shared-limit",
+     "type": "unparsed",
+     "taxa": {
+      "taxonIDs": [
+       "itis-159924"
+      ],
+      "groupIDs": [
+       "ga-other-sharks",
+       "ga-hammerheads"
+      ]
+     },
+     "waterScope": {
+      "waterbodyIDs": [],
+      "excludedWaterbodyIDs": [],
+      "waterClasses": []
+     },
+     "conditions": [],
+     "value": {
+      "summary": "One limit cell covers other sharks, hammerheads and shortfin mako. The rule does not say whether that is one shark in total or one from each row."
+     },
+     "overrides": [],
+     "locator": "391-2-4-.04(3)(r.2)-(r.4)",
+     "sourceID": "ga-sos-391-2-4",
+     "notes": "Question 3 for the reviewer."
     },
     {
      "id": "ga-cw-shark-gear",
@@ -4694,6 +4990,56 @@
      "sourceID": "ga-sos-391-2-4"
     },
     {
+     "id": "ga-cw-no-gig",
+     "type": "requirement",
+     "taxa": {
+      "taxonIDs": [
+       "itis-168689",
+       "itis-169283",
+       "itis-169288",
+       "itis-167687",
+       "itis-168559",
+       "itis-168566",
+       "itis-168791",
+       "itis-167759",
+       "itis-172435",
+       "itis-169290",
+       "itis-169207",
+       "itis-168853",
+       "itis-159924",
+       "itis-169189",
+       "itis-172436",
+       "itis-169267",
+       "itis-169239",
+       "itis-161116",
+       "itis-169007",
+       "itis-169241",
+       "itis-161127"
+      ],
+      "groupIDs": [
+       "ga-small-shark-composite",
+       "ga-other-sharks",
+       "ga-hammerheads"
+      ]
+     },
+     "waterScope": {
+      "waterbodyIDs": [],
+      "excludedWaterbodyIDs": [],
+      "waterClasses": [
+       "saltwater"
+      ]
+     },
+     "conditions": [],
+     "value": {
+      "kind": "gear",
+      "question": "Was the fish caught without a gig?"
+     },
+     "overrides": [],
+     "locator": "391-2-4-.12(2)(a)",
+     "sourceID": "ga-sos-391-2-4",
+     "notes": "In salt water a gig may be used only for flounder."
+    },
+    {
      "id": "ga-cw-red-drum-pole-and-line",
      "type": "requirement",
      "taxa": {
@@ -4800,7 +5146,7 @@
      "overrides": [],
      "locator": "Rule 391-2-4-.17(2)(m), memo pp. A-12 to A-14",
      "sourceID": "ga-bnr-endorsement-memo",
-     "notes": "Applies to fish landed in Georgia wherever they were caught. Fee-exempt anglers still need it."
+     "notes": "Applies to fish landed in Georgia wherever they were caught. Fee-exempt anglers still need it. The amended rule also asks holders for a report within 24 hours of each trip; the agency plans to start mandatory reporting in 2028."
     },
     {
      "id": "ga-cw-striped-bass-st-marys",
@@ -4843,7 +5189,7 @@
      },
      "conditions": [],
      "value": {
-      "summary": "Recreational limit of 1 bushel per person and 2 bushels per boat in 24 hours. Minimum 5 inches spike to spike (3 inches for peelers); mature females are exempt from the 5-inch minimum; egg-bearing crabs may not be kept. Up to 6 traps with 2 escape rings of 2 3/8 inches and a green float."
+      "summary": "Recreational limit of 1 bushel per person and 2 bushels per boat with more than one person aboard, in 24 hours. Minimum 5 inches spike to spike (3 inches for peelers); mature females are exempt from the 5-inch minimum; egg-bearing crabs may not be kept. Up to 6 traps with 2 escape rings of 2 3/8 inches and a green float."
      },
      "overrides": [],
      "locator": "Blue Crabs; traps in 391-2-4-.07",
@@ -4854,7 +5200,7 @@
   },
   {
    "id": "us-ga-inland",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "name": "Georgia inland fishing",
    "jurisdictionID": "us-ga",
    "status": "draft",
@@ -4867,7 +5213,9 @@
     "ga-guide-licence",
     "ga-code-27-4-11-1",
     "ga-guide-pfa",
-    "ga-guide-border"
+    "ga-guide-border",
+    "ga-sos-391-2-4",
+    "ga-sos-dept-391-pdf"
    ],
    "rules": [
     {
@@ -5893,7 +6241,8 @@
      },
      "overrides": [],
      "locator": "391-4-3-.05(11)",
-     "sourceID": "ga-sos-391-4-3"
+     "sourceID": "ga-sos-391-4-3",
+     "notes": "Rule 391-2-4-.02(5)(c) gives the same limit."
     },
     {
      "id": "ga-fw-shad-limit-possession",
@@ -5920,6 +6269,30 @@
      "locator": "391-4-3-.05(11)",
      "sourceID": "ga-sos-391-4-3",
      "notes": "Not counted in possession at a home or, where sale is allowed, a commercial storage facility."
+    },
+    {
+     "id": "ga-fw-shad-two-poles",
+     "type": "requirement",
+     "taxa": {
+      "taxonIDs": [],
+      "groupIDs": [
+       "ga-river-shad"
+      ]
+     },
+     "waterScope": {
+      "waterbodyIDs": [],
+      "excludedWaterbodyIDs": [],
+      "waterClasses": []
+     },
+     "conditions": [],
+     "value": {
+      "kind": "gear",
+      "question": "Are you fishing for shad with no more than two poles and lines, or with a legal bow net?"
+     },
+     "overrides": [],
+     "locator": "391-2-4-.02(5)",
+     "sourceID": "ga-sos-391-2-4",
+     "notes": "More than two poles and lines counts as commercial shad fishing. A bow net needs at least 3 1/2 inches stretched mesh."
     },
     {
      "id": "ga-fw-total-possession",
@@ -6671,9 +7044,7 @@
      "type": "unparsed",
      "taxa": {
       "taxonIDs": [],
-      "groupIDs": [
-       "ga-mountain-trout"
-      ]
+      "groupIDs": []
      },
      "waterScope": {
       "waterbodyIDs": [
@@ -6685,11 +7056,12 @@
      },
      "conditions": [],
      "value": {
-      "summary": "During the delayed harvest period only single-hook artificial lures may be used."
+      "summary": "From November 1 to May 14 only artificial lures with single hooks may be used or possessed."
      },
      "overrides": [],
-     "locator": "391-4-3-.13",
-     "sourceID": "ga-sos-391-4-3"
+     "locator": "391-4-3-.13(3)",
+     "sourceID": "ga-sos-391-4-3",
+     "notes": "Applies to everyone fishing this stretch, whatever fish they are after."
     },
     {
      "id": "ga-fw-delayed-harvest-chattahoochee",
@@ -6727,9 +7099,7 @@
      "type": "unparsed",
      "taxa": {
       "taxonIDs": [],
-      "groupIDs": [
-       "ga-mountain-trout"
-      ]
+      "groupIDs": []
      },
      "waterScope": {
       "waterbodyIDs": [
@@ -6741,11 +7111,12 @@
      },
      "conditions": [],
      "value": {
-      "summary": "During the delayed harvest period only single-hook artificial lures may be used."
+      "summary": "From November 1 to May 14 only artificial lures with single hooks may be used or possessed."
      },
      "overrides": [],
-     "locator": "391-4-3-.13",
-     "sourceID": "ga-sos-391-4-3"
+     "locator": "391-4-3-.13(3)",
+     "sourceID": "ga-sos-391-4-3",
+     "notes": "Applies to everyone fishing this stretch, whatever fish they are after."
     },
     {
      "id": "ga-fw-delayed-harvest-chattooga",
@@ -6783,9 +7154,7 @@
      "type": "unparsed",
      "taxa": {
       "taxonIDs": [],
-      "groupIDs": [
-       "ga-mountain-trout"
-      ]
+      "groupIDs": []
      },
      "waterScope": {
       "waterbodyIDs": [
@@ -6797,11 +7166,12 @@
      },
      "conditions": [],
      "value": {
-      "summary": "During the delayed harvest period only single-hook artificial lures may be used."
+      "summary": "From November 1 to May 14 only artificial lures with single hooks may be used or possessed."
      },
      "overrides": [],
-     "locator": "391-4-3-.13",
-     "sourceID": "ga-sos-391-4-3"
+     "locator": "391-4-3-.13(3)",
+     "sourceID": "ga-sos-391-4-3",
+     "notes": "Applies to everyone fishing this stretch, whatever fish they are after."
     },
     {
      "id": "ga-fw-delayed-harvest-smith-creek",
@@ -6839,9 +7209,7 @@
      "type": "unparsed",
      "taxa": {
       "taxonIDs": [],
-      "groupIDs": [
-       "ga-mountain-trout"
-      ]
+      "groupIDs": []
      },
      "waterScope": {
       "waterbodyIDs": [
@@ -6853,11 +7221,12 @@
      },
      "conditions": [],
      "value": {
-      "summary": "During the delayed harvest period only single-hook artificial lures may be used."
+      "summary": "From November 1 to May 14 only artificial lures with single hooks may be used or possessed."
      },
      "overrides": [],
-     "locator": "391-4-3-.13",
-     "sourceID": "ga-sos-391-4-3"
+     "locator": "391-4-3-.13(3)",
+     "sourceID": "ga-sos-391-4-3",
+     "notes": "Applies to everyone fishing this stretch, whatever fish they are after."
     },
     {
      "id": "ga-fw-delayed-harvest-toccoa",
@@ -6895,9 +7264,7 @@
      "type": "unparsed",
      "taxa": {
       "taxonIDs": [],
-      "groupIDs": [
-       "ga-mountain-trout"
-      ]
+      "groupIDs": []
      },
      "waterScope": {
       "waterbodyIDs": [
@@ -6909,11 +7276,12 @@
      },
      "conditions": [],
      "value": {
-      "summary": "During the delayed harvest period only single-hook artificial lures may be used."
+      "summary": "From November 1 to May 14 only artificial lures with single hooks may be used or possessed."
      },
      "overrides": [],
-     "locator": "391-4-3-.13",
-     "sourceID": "ga-sos-391-4-3"
+     "locator": "391-4-3-.13(3)",
+     "sourceID": "ga-sos-391-4-3",
+     "notes": "Applies to everyone fishing this stretch, whatever fish they are after."
     },
     {
      "id": "ga-fw-dukes-creek-release",
@@ -6958,9 +7326,35 @@
       "summary": "Some trout streams allow only artificial lures, daylight fishing or certain anglers. The streams are listed in the rule and are not mapped here."
      },
      "overrides": [],
-     "locator": "391-4-3-.07, .13 and .15",
+     "locator": "391-4-3-.07(1), .13(1) and .15",
      "sourceID": "ga-sos-391-4-3",
-     "notes": "Applies until every listed stream has a waterbody record. Text of .15(1) is garbled on the site."
+     "notes": "Applies until every listed stream has a waterbody record. The official PDF completes .15(1): waters designated in .03(3) are open 24 hours a day except the Conasauga River above Tennessee, Smith Creek in Unicoi State Park and the Chattahoochee River below Lake Lanier. Dockery and Rock Creek lakes are daylight only."
+    },
+    {
+     "id": "ga-fw-hours-lures-all-fish",
+     "type": "unparsed",
+     "taxa": {
+      "taxonIDs": [],
+      "groupIDs": []
+     },
+     "waterScope": {
+      "waterbodyIDs": [
+       "us-ga-chattahoochee-river",
+       "us-ga-smith-creek",
+       "us-ga-noontootla-creek"
+      ],
+      "excludedWaterbodyIDs": [],
+      "waterClasses": [],
+      "areaDescription": "Chattahoochee River downstream of Lake Lanier, with artificial lures only from GA 20 to the Medlock Bridge ramp; Smith Creek in Unicoi State Park; Noontootla Creek and tributaries on Blue Ridge Wildlife Management Area"
+     },
+     "conditions": [],
+     "value": {
+      "summary": "The Chattahoochee below Lake Lanier and Smith Creek in Unicoi State Park are open only from 30 minutes before sunrise to 30 minutes after sunset. Noontootla Creek and part of the Chattahoochee allow artificial lures only."
+     },
+     "overrides": [],
+     "locator": "391-4-3-.13(1)(a)-(b) and .15(1)",
+     "sourceID": "ga-sos-391-4-3",
+     "notes": "These limits apply whatever fish is caught. The older row covered trout only."
     },
     {
      "id": "ga-fw-trout-one-pole",
@@ -7043,6 +7437,30 @@
      "notes": "Shad, channel catfish and flathead catfish are excepted in the section and are left out here."
     },
     {
+     "id": "ga-fw-live-blueback-herring",
+     "type": "requirement",
+     "taxa": {
+      "taxonIDs": [],
+      "groupIDs": []
+     },
+     "waterScope": {
+      "waterbodyIDs": [],
+      "excludedWaterbodyIDs": [],
+      "waterClasses": [
+       "freshwater"
+      ]
+     },
+     "conditions": [],
+     "value": {
+      "kind": "gear",
+      "question": "Are you fishing without live blueback herring, or on a water where the state rule allows them?"
+     },
+     "overrides": [],
+     "locator": "391-4-3-.13(4)",
+     "sourceID": "ga-sos-391-4-3",
+     "notes": "Allowed on lakes Allatoona, Bartletts Ferry, Blue Ridge, Chatuge, Goat Rock, Juliette, Lanier, Nottely, Oliver and West Point, in the lower Altamaha watershed, and in other streams that flow directly to the Atlantic."
+    },
+    {
      "id": "ga-fw-licence",
      "type": "requirement",
      "taxa": {
@@ -7099,7 +7517,8 @@
      },
      "overrides": [],
      "locator": "License Requirements, trout",
-     "sourceID": "ga-guide-licence"
+     "sourceID": "ga-guide-licence",
+     "notes": "The guide also requires a trout licence to fish for anything in designated trout waters. Those waters are not mapped. The national recreation area page gives ages 16 to 64 for residents; the guide says 16 and older."
     },
     {
      "id": "ga-fw-pfa-bream-daily",
@@ -7387,7 +7806,7 @@
      "conditions": [],
      "value": {
       "kind": "gear",
-      "question": "Are you using no more than two poles and lines?"
+      "question": "Are you fishing only with pole and line, and with no more than two of them?"
      },
      "overrides": [],
      "locator": "391-4-3-.09(5)",
@@ -7649,7 +8068,8 @@
        "ga-temperate-bass",
        "ga-bream",
        "ga-pickerel",
-       "ga-crappie"
+       "ga-crappie",
+       "ga-river-shad"
       ]
      },
      "waterScope": {
@@ -7669,12 +8089,12 @@
      },
      "conditions": [],
      "value": {
-      "summary": "The guide lists different limits for waters shared with South Carolina: trout 5; black bass 10 with a 12-inch largemouth minimum; walleye or sauger 8; 40 game fish in total; and separate striped, hybrid and white bass limits by lake."
+      "summary": "The guide lists different limits for waters shared with South Carolina: trout 5; black bass 10 with a 12-inch largemouth minimum; walleye or sauger 8; white bass 10, except below Clarks Hill dam; 40 game fish in total; and separate striped, hybrid and white bass limits by lake."
      },
      "overrides": [],
      "locator": "South Carolina agreement",
      "sourceID": "ga-guide-border",
-     "notes": "The guide says agreement limits apply where they differ. The agreement itself was not read, so no override is recorded. Striped and hybrid bass per guide: Hartwell and Clarks Hill 10, only 3 over 26 inches; Russell 2, only 1 over 34 inches; Savannah River below Clarks Hill 2, minimum 27 inches."
+     "notes": "The guide says agreement limits apply where they differ. The agreement itself was not read, so no override is recorded. Striped and hybrid bass per guide: Hartwell and Clarks Hill 10, only 3 over 26 inches; Russell 2, only 1 over 34 inches; Savannah River below Clarks Hill 2, minimum 27 inches, shared with white bass. The guide also says South Carolina rules differ for crappie and bream."
     },
     {
      "id": "ga-fw-border-alabama",
@@ -7751,9 +8171,7 @@
      "type": "unparsed",
      "taxa": {
       "taxonIDs": [],
-      "groupIDs": [
-       "ga-mountain-trout"
-      ]
+      "groupIDs": []
      },
      "waterScope": {
       "waterbodyIDs": [
@@ -7764,10 +8182,10 @@
      },
      "conditions": [],
      "value": {
-      "summary": "The upper Conasauga River has lure, bait and daylight restrictions that change with the date (from the last Saturday in March to October 31)."
+      "summary": "Upstream of the Tennessee line, fishing is allowed only from 30 minutes before sunrise to 30 minutes after sunset. Only artificial lures may be used, except from the last Saturday in March to October 31."
      },
      "overrides": [],
-     "locator": "391-4-3-.13 and .15",
+     "locator": "391-4-3-.13(1)(i) and .15(1)",
      "sourceID": "ga-sos-391-4-3",
      "notes": "\"Last Saturday in March\" cannot be expressed. The guide excludes the Jacks River and the rule text does not say so."
     },
@@ -7787,18 +8205,18 @@
      },
      "conditions": [],
      "value": {
-      "summary": "Non-game fish taken by minnow seine or trap: no more than 50 per licensed angler per day, for use as bait only."
+      "summary": "Non-game fish taken by minnow seine or trap: no more than 50 per licensed angler per day, and they may only be used as bait or released where they were caught."
      },
      "overrides": [],
      "locator": "391-4-3-.16(5)",
      "sourceID": "ga-sos-391-4-3",
-     "notes": "Restricts a method. The species covered are not listed."
+     "notes": "Restricts a method. The species covered are not listed. The guide adds a 5-inch maximum length, which the rule does not state."
     }
    ]
   },
   {
    "id": "us-fed-south-atlantic",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "name": "Federal waters off Georgia, reference",
    "jurisdictionID": "us-fed-south-atlantic-eez",
    "status": "draft",
@@ -7817,7 +8235,8 @@
        "itis-168689",
        "itis-167687",
        "itis-167759",
-       "itis-169207"
+       "itis-169207",
+       "itis-168853"
       ],
       "groupIDs": []
      },
@@ -7830,7 +8249,7 @@
      },
      "conditions": [],
      "value": {
-      "summary": "Federal waters have their own bag, size, season and gear rules for snapper-grouper species. The bag limits are lower than Georgia's for black sea bass (7), red porgy (1) and gag (1). Size limits were not read."
+      "summary": "Federal waters have their own bag, size, season and gear rules for snapper-grouper species. The bag limits are lower than Georgia's for black sea bass (7), red porgy (1), red snapper (1) and gag (1, with no more than 2 gag or black grouper per vessel). Gag also counts toward 3 grouper and tilefish combined. Size limits were not read."
      },
      "overrides": [],
      "locator": "50 CFR 622.187(b)",
@@ -7877,7 +8296,7 @@
      },
      "conditions": [],
      "value": {
-      "summary": "Red snapper is closed except for special seasons. Georgia's second 2026 season runs December 1 to 31 in federal waters: 1 per person, no minimum size, with trip authorization and a report within 24 hours."
+      "summary": "Red snapper is closed except for special seasons. Georgia's second 2026 season runs December 1 to 31 in federal waters: 1 per person, no minimum size, with trip authorization and a report within 24 hours of the trip's departure."
      },
      "overrides": [],
      "locator": "press release",
@@ -7979,7 +8398,7 @@
      },
      "conditions": [],
      "value": {
-      "summary": "Piedmont refuge: open March 15 to September 30 in daylight with a permit. Per day: 5 bass, 5 channel catfish, 15 sunfish and 15 crappie. Grass carp may not be kept."
+      "summary": "Piedmont refuge: open March 15 to September 30 in daylight with a permit. Per day: 5 bass, 5 channel catfish, 15 sunfish and 15 crappie. Pole and line or rod and reel only. No fish may be used as bait. Grass carp may not be kept."
      },
      "overrides": [],
      "locator": "50 CFR 32.29, Piedmont",
@@ -7989,7 +8408,7 @@
   },
   {
    "id": "us-park-chat",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "name": "Chattahoochee River NRA, reference",
    "jurisdictionID": "us-park-chattahoochee-river-nra",
    "status": "draft",
@@ -8012,7 +8431,7 @@
      },
      "conditions": [],
      "value": {
-      "summary": "Georgia rules apply. Fishing is allowed from 30 minutes before sunrise to 30 minutes after sunset, and a trout licence is needed on the river."
+      "summary": "Georgia rules apply. Fishing is allowed from 30 minutes before sunrise to 30 minutes after sunset. On the river everyone who needs a licence also needs a trout licence, may use one rod, and may not use live fish as bait."
      },
      "overrides": [],
      "locator": "whole page",
@@ -8188,7 +8607,7 @@
    "gaps": [
     "No human has compared these rows with the source.",
     "No boundary data for the 3 nautical mile line or the fresh and salt water line.",
-    "Season and limit cells are blank for some shark rows.",
+    "The rule does not say whether other sharks, hammerheads and shortfin mako share one limit.",
     "The other-sharks group is open ended.",
     "Shortfin mako depends on a federal quota."
    ]
@@ -8363,7 +8782,7 @@
    ],
    "gaps": [
     "Designated trout waters by county, artificial-lure streams and daylight streams are not mapped.",
-    "Part of the rule text is garbled on the official site."
+    "Item (d) of Rule 391-4-3-.03(3) is missing from both the site and the official PDF, so some trout waters are not listed."
    ]
   },
   {

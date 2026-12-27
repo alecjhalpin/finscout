@@ -271,8 +271,9 @@
   "Sheepshead": "itis-169189"
  },
  "closures": {
+  "openValidDays": 8,
   "url": "https://georgiawildlife.com/closures",
-  "comparedAt": "2026-12-27T03:14:22Z",
+  "comparedAt": "2026-12-27T03:29:01Z",
   "comparedBy": "AI; not human reviewed",
   "items": [
    {

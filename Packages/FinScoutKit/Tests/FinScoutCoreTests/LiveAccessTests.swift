@@ -26,7 +26,7 @@ import Testing
         #expect(!page.hasMore)
     }
     @Test func openExpiresWithTheClosureComparison() throws {
-        let later = Self.fetched.addingTimeInterval(8 * 86_400)
+        let later = Self.fetched.addingTimeInterval(9 * 86_400)
         let p = try LiveAccessParser(rules()).parse(sample("live-access-response.synthetic.json"), now: later).points
         #expect(!p.contains { $0.operation == .open })
         #expect(p.contains { $0.operation == .closed })
@@ -75,7 +75,7 @@ import Testing
         return (LiveAccessService(loader: CachedLoader(fetcher: r, cache: ResponseCache(directory: dir), now: { now }), rules: try rules()), r)
     }
     private func update(_ comparedAt: String, enabled: Bool = true, url: String = "https://georgiawildlife.com/closures", match: String = "Jones Bridge") -> [String: Any] {
-        ["schemaVersion": 1, "sourceEnabled": enabled, "closures": ["url": url, "comparedAt": comparedAt, "items": [["match": match, "operation": "closed", "note": "Test."]]]]
+        ["schemaVersion": 1, "sourceEnabled": enabled, "closures": ["url": url, "comparedAt": comparedAt, "openValidDays": 90, "items": [["match": match, "operation": "closed", "note": "Test."]]]]
     }
     @Test func refreshedClosuresRestoreOpenAndCloseNewPlaces() async throws {
         let now = Self.fetched.addingTimeInterval(10 * 86_400)
@@ -93,6 +93,8 @@ import Testing
             let (s, _) = try service(bad, now: now)
             #expect(try await s.currentRules()?.closures.comparedAt == rules().closures.comparedAt)
         }
+        let (s, _) = try service(update("2027-01-05T00:00:00Z"), now: now)
+        #expect(try await s.currentRules()?.closures.openValidDays == 8)
     }
     @Test func sourceCanBeSwitchedOff() async throws {
         let (s, _) = try service(update("2027-01-05T00:00:00Z", enabled: false), now: Self.fetched.addingTimeInterval(10 * 86_400))

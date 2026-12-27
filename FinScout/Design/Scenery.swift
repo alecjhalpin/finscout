@@ -12,7 +12,7 @@ struct RiverScene: View {
                 return Color(red: v.0, green: v.1, blue: v.2)
             }
             context.fill(Path(CGRect(origin: .zero, size: size)), with: .linearGradient(
-                Gradient(colors: [c((0.80, 0.88, 0.84), (0.05, 0.10, 0.10)), c((0.98, 0.93, 0.84), (0.13, 0.22, 0.20))]),
+                Gradient(colors: [c((0.80, 0.88, 0.84), (0.07, 0.14, 0.15)), c((0.98, 0.93, 0.84), (0.24, 0.38, 0.35))]),
                 startPoint: .zero, endPoint: CGPoint(x: 0, y: h * 0.7)))
             let sun = CGRect(x: w * 0.68, y: h * 0.16, width: 46, height: 46)
             context.fill(Path(ellipseIn: sun), with: .color(c((0.96, 0.75, 0.50), (0.80, 0.82, 0.74))))
@@ -29,8 +29,8 @@ struct RiverScene: View {
                 p.closeSubpath()
                 context.fill(p, with: .color(color))
             }
-            ridge(0.52, 22, 0.4, c((0.62, 0.75, 0.70), (0.14, 0.24, 0.22)))
-            ridge(0.62, 16, 3.1, c((0.40, 0.58, 0.52), (0.11, 0.20, 0.18)))
+            ridge(0.52, 22, 0.4, c((0.62, 0.75, 0.70), (0.19, 0.33, 0.30)))
+            ridge(0.62, 16, 3.1, c((0.40, 0.58, 0.52), (0.15, 0.28, 0.25)))
 
             func trees(_ base: Double, _ height: Double, _ step: Double, _ seed: Double, _ color: Color) {
                 var p = Path()
@@ -52,7 +52,7 @@ struct RiverScene: View {
                 p.addRect(CGRect(x: 0, y: h * base - height * 0.16, width: w, height: height * 0.2))
                 context.fill(p, with: .color(color))
             }
-            trees(0.76, 44, 13, 2, c((0.20, 0.40, 0.33), (0.07, 0.15, 0.13)))
+            trees(0.76, 44, 13, 2, c((0.20, 0.40, 0.33), (0.10, 0.22, 0.18)))
             let water = CGRect(x: 0, y: h * 0.755, width: w, height: h * 0.25)
             context.fill(Path(water), with: .linearGradient(
                 Gradient(colors: [c((0.42, 0.63, 0.60), (0.12, 0.25, 0.24)), c((0.20, 0.45, 0.42), (0.06, 0.13, 0.12))]),

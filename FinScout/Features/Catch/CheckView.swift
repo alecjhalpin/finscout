@@ -6,6 +6,7 @@ struct CheckView: View {
     @Environment(AppModel.self) private var model
     @Bindable var session: CatchSession
     @State private var sheet: Sheet?
+    @ScaledMetric(relativeTo: .subheadline) private var iconWidth = 26.0
     enum Sheet: String, Identifiable { case species, place, length, weight; var id: String { rawValue } }
 
     var body: some View {
@@ -59,6 +60,7 @@ struct CheckView: View {
             row("Weight", session.draft.weight.map(Format.weight) ?? "Not weighed", "scalemass", missing: e.missingInputs.contains(.weight), .weight)
             Divider()
             DatePicker(selection: Binding(get: { session.draft.caughtAt }, set: { session.draft.setCaughtAt($0) }), in: ...model.now()) { Label("Caught", systemImage: "clock").font(.subheadline) }
+                .environment(\.timeZone, model.timeZone(of: session.draft))
                 .padding(.vertical, 8)
         }
         .panel(padding: 14)
@@ -73,7 +75,7 @@ struct CheckView: View {
     private func row(_ title: String, _ value: String, _ icon: String, missing: Bool, _ target: Sheet) -> some View {
         Button { sheet = target } label: {
             HStack(spacing: 12) {
-                Image(systemName: icon).foregroundStyle(Palette.teal).frame(width: 26)
+                Image(systemName: icon).foregroundStyle(Palette.teal).frame(width: iconWidth)
                 VStack(alignment: .leading, spacing: 1) {
                     Text(title).font(.footnote).foregroundStyle(Palette.muted)
                     Text(value).font(.subheadline.weight(.semibold))
@@ -181,6 +183,17 @@ struct VerdictPanel: View {
                     Text(evaluation.verdict.title).font(.title2.weight(.bold)).accessibilityAddTraits(.isHeader)
                         .accessibilityIdentifier("verdict")
                     Text(style.text).font(.subheadline)
+                }
+            }
+            let failed = evaluation.constraints.filter { !$0.referenceOnly && $0.outcome == .fail }
+            if !failed.isEmpty {
+                Divider()
+                ForEach(failed) { c in
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(c.requirement).font(.subheadline.weight(.bold))
+                        Text(c.explanation).font(.subheadline)
+                    }
+                    .accessibilityElement(children: .combine)
                 }
             }
             if !evaluation.reasons.isEmpty {

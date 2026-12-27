@@ -7,6 +7,8 @@ mkdir -p build/screenshots
 entry="$(python3 scripts/pick_simulators.py "$size")" || exit 1
 udid="${entry%%|*}"; name="${entry#*|}"
 echo "== $name ($udid)"
+# The large phone runs on Georgia time. The small one stays on UTC, so mistakes with time zones still show.
+[ "$size" = large ] && [ -n "${CI:-}" ] && sudo systemsetup -settimezone America/New_York > /dev/null 2>&1
 # Boot while the build runs: a first boot can take minutes.
 (xcrun simctl boot "$udid"; xcrun simctl bootstatus "$udid" -b) > build/boot.log 2>&1 &
 xcodebuild build-for-testing -project FinScout.xcodeproj -scheme FinScout -destination "id=$udid" \

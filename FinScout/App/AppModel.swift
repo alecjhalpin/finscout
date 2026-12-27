@@ -97,6 +97,12 @@ final class AppModel {
         if let live = state.value { accessPoints = LiveAccessParser.join(bundled: data.access?.points ?? [], live: live) }
     }
 
+    /// The clock the fishing day follows: that of the state the fish was caught in, or the draft's own.
+    func timeZone(of draft: CatchDraft) -> TimeZone {
+        let state = data.rules?.jurisdictions.first { $0.id == draft.place.jurisdictionID }
+        return state.flatMap { TimeZone(identifier: $0.timeZone) } ?? TimeZone(identifier: draft.timeZoneID) ?? .current
+    }
+
     /// Where a place's data came from, whether bundled or live.
     func accessSource(_ id: String) -> Source? {
         if let s = data.access?.sources.first(where: { $0.id == id }) { return s }

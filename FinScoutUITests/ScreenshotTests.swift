@@ -29,12 +29,12 @@ final class ScreenshotTests: XCTestCase {
 
     private func tour(_ app: XCUIApplication, prefix: String) {
         tab(app, "Explore"); sleep(4); shot(app, "\(prefix)-01-explore-map")
-        tap(app.buttons["toggleList"], "list button")
+        tap(app.buttons["toggleList"], "list button"); sleep(1)
         shot(app, "\(prefix)-02-explore-list")
         tab(app, "Forecast")
         XCTAssertTrue(app.staticTexts["Hour by hour"].waitForExistence(timeout: 15))
         sleep(1); shot(app, "\(prefix)-03-forecast")
-        app.swipeUp(); shot(app, "\(prefix)-04-forecast-hours")
+        app.swipeUp(); sleep(1); shot(app, "\(prefix)-04-forecast-hours")
         tab(app, "Scan"); sleep(1); shot(app, "\(prefix)-05-scan")
         tab(app, "Journal"); sleep(1); shot(app, "\(prefix)-06-journal")
         app.buttons["Stats"].tap(); sleep(1); shot(app, "\(prefix)-07-stats")

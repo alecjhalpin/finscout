@@ -2,6 +2,7 @@ import FinScoutCore
 import SwiftUI
 
 struct ProfileView: View {
+    @ScaledMetric(relativeTo: .body) private var iconWidth = 28.0
     @Environment(AppModel.self) private var model
     var body: some View {
         @Bindable var model = model
@@ -14,7 +15,7 @@ struct ProfileView: View {
                             link("Species guide", "\(model.data.species.taxa.count) species, works offline", "fish") { SpeciesGuideView() }
                             link("Rule coverage", "What FinScout has, state by state", "text.book.closed") { CoverageView() }
                             link("Licence reminders", model.journal.licences.isEmpty ? "None set" : "\(model.journal.licences.count) set", "calendar.badge.clock") { LicencesView() }
-                            link("My gear", model.journal.gear.isEmpty ? "Nothing added" : "\(model.journal.gear.count) items", "backpack") { GearView() }
+                            link("My gear", model.journal.gear.isEmpty ? "Nothing added" : model.journal.gear.count == 1 ? "1 item" : "\(model.journal.gear.count) items", "backpack") { GearView() }
                         }
                         group("Settings") {
                             Toggle(isOn: $model.preferences.usesMetric) { Label("Metric units", systemImage: "ruler") }.frame(minHeight: 48)
@@ -50,12 +51,12 @@ struct ProfileView: View {
     private func link<V: View>(_ title: String, _ detail: String, _ icon: String, @ViewBuilder to: @escaping () -> V) -> some View {
         NavigationLink(destination: to) {
             HStack(spacing: 14) {
-                Image(systemName: icon).foregroundStyle(Palette.teal).frame(width: 28)
+                Image(systemName: icon).foregroundStyle(Palette.teal).frame(width: iconWidth)
                 VStack(alignment: .leading, spacing: 1) { Text(title).font(.body.weight(.semibold)); Text(detail).font(.footnote).foregroundStyle(Palette.muted) }.multilineTextAlignment(.leading)
                 Spacer()
                 Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(Palette.muted)
             }
-            .frame(minHeight: 58).contentShape(.rect)
+            .padding(.vertical, 6).frame(minHeight: 58).contentShape(.rect)
         }
         .buttonStyle(.plain)
     }
@@ -85,7 +86,7 @@ struct CoverageView: View {
                     .listRowBackground(Palette.raised)
                 }
             }
-            Section("Official links for every state") {
+            if !(model.data.directory?.states ?? []).isEmpty { Section("Official links for every state") {
                 ForEach((model.data.directory?.states ?? []).filter { query.isEmpty || $0.name.localizedCaseInsensitiveContains(query) }) { s in
                     DisclosureGroup(s.name) {
                         OfficialLinkRow(title: s.agency, subtitle: "Fishing rules", url: s.regulationsURL)
@@ -95,11 +96,11 @@ struct CoverageView: View {
                     }
                 }
             }
-            .listRowBackground(Palette.raised)
-            if query.isEmpty { Section("Federal waters") { ForEach(model.data.directory?.federal ?? []) { OfficialLinkRow(title: $0.name, subtitle: nil, url: $0.url) } }.listRowBackground(Palette.raised) }
+            .listRowBackground(Palette.raised) }
+            if query.isEmpty, model.data.directory != nil { Section("Federal waters") { ForEach(model.data.directory?.federal ?? []) { OfficialLinkRow(title: $0.name, subtitle: nil, url: $0.url) } }.listRowBackground(Palette.raised) }
         }
         .scrollContentBackground(.hidden).screenBackground()
-        .searchable(text: $query, prompt: "Find a state")
+        .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: "Find a state")
         .navigationTitle("Rule coverage").navigationBarTitleDisplayMode(.inline)
     }
     private func title(_ c: Coverage, _ pack: RulePack) -> String {

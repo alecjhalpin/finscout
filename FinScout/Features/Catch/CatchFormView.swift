@@ -19,6 +19,7 @@ struct CatchFormView: View {
                 fact("Length", session.draft.length.map(Format.length) ?? "Not measured", .length)
                 fact("Weight", session.draft.weight.map(Format.weight) ?? "Not weighed", .weight)
                 DatePicker("Caught", selection: Binding(get: { session.draft.caughtAt }, set: { session.draft.setCaughtAt($0) }), in: ...model.now())
+                    .environment(\.timeZone, model.timeZone(of: session.draft))
             }
             Section {
                 Picker("Kept or released", selection: $session.draft.disposition) { ForEach(Disposition.allCases, id: \.self) { Text($0.title).tag($0) } }

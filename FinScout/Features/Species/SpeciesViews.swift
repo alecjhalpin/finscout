@@ -104,7 +104,7 @@ struct SpeciesGuideView: View {
         }
         .scrollContentBackground(.hidden)
         .screenBackground()
-        .searchable(text: $query, prompt: "Name or scientific name")
+        .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: "Name or scientific name")
         .navigationTitle("Species guide")
         .toolbar { ToolbarItem(placement: .primaryAction) { WaterMenu(water: $water) } }
     }

@@ -41,6 +41,15 @@ struct RootView: View {
 
     var body: some View {
         @Bindable var model = model
+        VStack(spacing: 0) {
+        if model.isDemo {
+            Text("DEMO DATA: invented species, rules and places")
+                .font(.caption.weight(.bold)).lineLimit(1).minimumScaleFactor(0.4)
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 4)
+                .foregroundStyle(.white)
+                .background(Color(red: 0.65, green: 0.21, blue: 0.19).ignoresSafeArea(edges: .top))
+        }
         TabView(selection: $model.tab) {
             Tab("Explore", systemImage: "map", value: AppTab.explore) { ExploreView() }
             Tab("Forecast", systemImage: "cloud.sun", value: AppTab.forecast) { ForecastView() }
@@ -48,15 +57,6 @@ struct RootView: View {
             Tab("Journal", systemImage: "book.closed", value: AppTab.journal) { JournalView() }
             Tab("Profile", systemImage: "person.crop.circle", value: AppTab.profile) { ProfileView() }
         }
-        .safeAreaInset(edge: .top, spacing: 0) {
-            if model.isDemo {
-                Text("DEMO DATA: invented species, rules and places")
-                    .font(.caption.weight(.bold))
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 4)
-                    .foregroundStyle(Palette.onFill)
-                    .background(Palette.failure.ignoresSafeArea(edges: .top))
-            }
         }
         .onAppear { showsIntro = !model.preferences.hasSeenIntro }
         .sheet(isPresented: $showsIntro) { IntroView().interactiveDismissDisabled(false) }

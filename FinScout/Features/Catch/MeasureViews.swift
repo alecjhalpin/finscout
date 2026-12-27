@@ -144,7 +144,8 @@ struct PhotoMeasureView: View {
                 } else {
                     StateMessage(icon: "photo", title: "Choose a photo", message: "Take it straight from above, with a ruler lying flat beside the fish.")
                 }
-                PhotosPicker(selection: $item, matching: .images) { Label(image == nil ? "Choose a photo" : "Use another photo", systemImage: "photo.on.rectangle") }.buttonStyle(.secondary)
+                let pickerTitle = image == nil ? "Choose a photo" : "Use another photo"
+                PhotosPicker(selection: $item, matching: .images) { Label(pickerTitle, systemImage: "photo.on.rectangle") }.buttonStyle(.secondary)
             }
             .foregroundStyle(Palette.text)
             .padding(Space.gutter)

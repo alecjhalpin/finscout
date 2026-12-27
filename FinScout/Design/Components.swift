@@ -99,12 +99,13 @@ struct SectionTitle: View {
 }
 
 struct StatTile: View {
+    @ScaledMetric(relativeTo: .headline) private var iconHeight = 24.0
     var value: String
     var label: String
     var icon: String?
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
-            if let icon { Image(systemName: icon).font(.headline).foregroundStyle(Palette.teal).accessibilityHidden(true) }
+            if let icon { Image(systemName: icon).font(.headline).foregroundStyle(Palette.teal).frame(height: iconHeight).accessibilityHidden(true) }
             Text(value).font(.title3.weight(.bold)).minimumScaleFactor(0.7).lineLimit(2)
             Text(label).font(.footnote).foregroundStyle(Palette.muted)
         }

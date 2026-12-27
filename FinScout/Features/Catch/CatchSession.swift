@@ -58,6 +58,7 @@ final class CatchSession: Identifiable {
         }
         draft.photoIDs += ids
         newPhotos = []
+        draft.timeZoneID = model.timeZone(of: draft).identifier
         model.save(draft, evaluation: draft.taxonID == nil ? nil : model.evaluate(draft))
         return nil
     }

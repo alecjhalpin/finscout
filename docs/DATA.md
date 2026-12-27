@@ -5,7 +5,7 @@
 |---|---|---|
 | Rules | Georgia fresh and salt water, 239 rows, 51 named waters | Drafted by software from official pages. **None reviewed by a person.** |
 | Rule links | 50 states and 8 federal pages | Found by search. Not all opened and checked |
-| Species | 199 fish of Georgia, salt and fresh | Drafted by software from cited sources. No pictures yet |
+| Species | 204 fish of Georgia, 187 with photos | Drafted by software from cited sources. Photos are CC0 or CC BY 4.0, named by community members, not checked by an expert |
 | Access, bundled | 66 federal places in Georgia, 9 confirmed public | US government work |
 | Access, live | Georgia DNR map service, about 820 places | Loaded by the app. No licence stated by DNR |
 | Stations | 433 tide and river stations in and near Georgia | US government work |

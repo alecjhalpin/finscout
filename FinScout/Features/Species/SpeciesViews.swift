@@ -119,8 +119,10 @@ struct SpeciesDetailView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.m) {
-                SpeciesImage(taxon: taxon).frame(height: 210).clipShape(.rect(cornerRadius: Space.corner))
-                if let i = taxon.primaryImage { Text(credit(i)).font(.caption).foregroundStyle(Palette.muted) } else { Text("No licensed reference picture yet.").font(.caption).foregroundStyle(Palette.muted) }
+                if taxon.images.isEmpty {
+                    SpeciesImage(taxon: taxon).frame(height: 160).clipShape(.rect(cornerRadius: Space.corner))
+                    Text("No photo yet that FinScout may use.").font(.footnote).foregroundStyle(Palette.muted)
+                } else { SpeciesGallery(images: taxon.images, name: taxon.name) }
                 VStack(alignment: .leading, spacing: 4) {
                     Text(taxon.name).font(.title.weight(.bold)).accessibilityAddTraits(.isHeader)
                     Text(taxon.scientificName).font(.title3).italic().foregroundStyle(Palette.muted)
@@ -134,6 +136,7 @@ struct SpeciesDetailView: View {
                     SectionTitle(text: "How to recognise it")
                     VStack(alignment: .leading, spacing: 10) { ForEach(taxon.idClues, id: \.self) { Label($0, systemImage: "eye") } }.font(.subheadline).panel()
                 }
+                if taxon.idClues.isEmpty { Banner(message: "No sourced clues for telling this fish apart yet. Check with the agency if you are not sure.") }
                 if !taxon.lookAlikes.isEmpty {
                     SectionTitle(text: "Easy to confuse with")
                     ForEach(taxon.lookAlikes, id: \.self) { l in
@@ -183,5 +186,40 @@ struct SpeciesDetailView: View {
         let range = [l.minInches, l.maxInches].compactMap { $0.map { $0.formatted(.number.precision(.fractionLength(0...1))) } }.joined(separator: " to ")
         return [range.nilIfEmpty.map { "\($0) in" }, l.note].compactMap { $0 }.joined(separator: ". ").nilIfEmpty
     }
-    private func credit(_ i: Taxon.Image) -> String { [i.caption, "Picture: \(i.creator), \(i.licence)", i.modifications].compactMap { $0 }.joined(separator: ". ") }
+}
+
+/// Every picture with its maker, licence and changes, as the licences ask.
+struct SpeciesGallery: View {
+    var images: [Taxon.Image]
+    var name: String
+    @State private var index = 0
+    var body: some View {
+        let shown = images[min(index, images.count - 1)]
+        VStack(alignment: .leading, spacing: 8) {
+            TabView(selection: $index) {
+                ForEach(images.indices, id: \.self) { i in
+                    ZStack {
+                        Palette.teal.opacity(0.12)
+                        if let u = SpeciesImage.load(images[i].file) { Image(uiImage: u).resizable().scaledToFill() }
+                    }
+                    .frame(maxWidth: .infinity).frame(height: 250).clipped().tag(i)
+                    .accessibilityElement().accessibilityLabel("Photo \(i + 1) of \(images.count), \(name)")
+                }
+            }
+            .tabViewStyle(.page(indexDisplayMode: images.count > 1 ? .always : .never))
+            .frame(height: 250)
+            .clipShape(.rect(cornerRadius: Space.corner))
+            VStack(alignment: .leading, spacing: 2) {
+                Text("Photo: \(shown.creator)")
+                if let m = shown.modifications { Text(m) }
+                HStack(spacing: Space.m) {
+                    if let u = shown.licenceURL.flatMap(URL.init(string:)) { Link(shown.licence, destination: u) } else { Text(shown.licence) }
+                    if let u = shown.sourceURL.flatMap(URL.init(string:)) { Link("Original", destination: u) }
+                }
+                .fontWeight(.semibold).foregroundStyle(Palette.teal).frame(minHeight: 44)
+                Text("Named by community members, not checked by a fisheries expert.")
+            }
+            .font(.footnote).foregroundStyle(Palette.muted)
+        }
+    }
 }

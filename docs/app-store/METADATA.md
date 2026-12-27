@@ -10,7 +10,7 @@ Find public fishing access, see what the water and weather are doing, and keep a
 - Places that agencies list as public, with the date they were checked
 - Hourly forecasts, tides and river readings from US government services
 - Georgia fishing rules with links to the official source
-- A guide to 199 Georgia fish that works without a signal
+- A guide to 204 Georgia fish that works without a signal
 - A journal with photos, sizes, trips and personal bests
 - No account, no ads, no tracking
 

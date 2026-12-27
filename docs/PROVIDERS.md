@@ -14,4 +14,4 @@ No provider needs a key, so there is nothing to configure. If one is added, put 
 **Running cost today:** none. **Expected before launch:** Apple Developer Program, 99 USD a year; a domain and simple web hosting for the support and privacy pages; a paid Georgia rules reviewer and a legal check, for which no quotes exist yet.
 
 ## Attribution
-State outlines: US Census Bureau through us-atlas (ISC licence). The app has no third-party code. App icon and scenery are original drawings in this repository.
+Fish photos: CC0 or CC BY 4.0, credited one by one in the app and in `data/species.json`. State outlines: US Census Bureau through us-atlas (ISC licence). The app has no third-party code. App icon and scenery are original drawings in this repository.

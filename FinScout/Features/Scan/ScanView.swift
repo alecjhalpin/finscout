@@ -19,7 +19,7 @@ struct ScanView: View {
     @State private var showsHelp = false
     @State private var problem: String?
 
-    enum CameraState: Equatable { case starting, needsPermission, denied, unavailable, ready(hasTorch: Bool, zooms: [Double]) }
+    enum CameraState: Equatable { case starting, needsPermission, denied, unavailable, ready(hasTorch: Bool, zooms: [Double]), demo }
 
     var body: some View {
         ZStack {

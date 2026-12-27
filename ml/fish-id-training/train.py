@@ -94,8 +94,10 @@ def main():
     if os.path.exists(done) and not a.speed_test: log(f'{a.stage}: already finished'); return 0
     torch.manual_seed(0); torch.backends.cuda.matmul.allow_tf32 = True
     if dev == 'cuda':
-        free, total = torch.cuda.mem_get_info(); log(f'{a.stage}: {torch.cuda.get_device_name()}, {free / 1e9:.1f} of {total / 1e9:.1f} GB graphics memory free')
-        torch.cuda.set_per_process_memory_fraction(min(.97, max(.3, (free - 2e8) / total)))   # fail cleanly instead of spilling into slow system memory
+        free, total = torch.cuda.mem_get_info(); g = gpu()
+        if g: free = min(free, max(0, g['total'] - g['used'] - 450) * 2**20)     # Windows tells PyTorch that memory used by other apps is free, then swaps, which is very slow
+        log(f'{a.stage}: {torch.cuda.get_device_name()}, {free / 1e9:.1f} of {total / 1e9:.1f} GB graphics memory free')
+        torch.cuda.set_per_process_memory_fraction(min(.97, max(.2, free / total)))   # fail cleanly instead of spilling into slow system memory
     elif not a.random_weights and not a.every: log('No NVIDIA card is available to PyTorch. Stopping.'); return 1
     data, classes = load_data(a.every); tr = data['train']; N = min(a.epoch_photos, len(tr['pid'])) // EFF * EFF; log(f"{a.stage}: {len(classes) - 1} fish, {len(tr['pid'])} training, {len(data['val']['pid'])} tuning and {len(data['test']['pid'])} test photos")
     C = load_ckpt(ck) if not a.speed_test else None
@@ -146,7 +148,7 @@ def main():
     def lr_at(s, total): w = max(1, min(total // 20, N // EFF)); return s / w if s < w else .02 + .98 * .5 * (1 + math.cos(math.pi * (s - w) / max(1, total - w)))
     def ckpt():
         save_ckpt(ck, dict(net=net.state_dict(), ema=ema.module.state_dict(), opt=opt.state_dict(), step=step, epochs=None if provisional else E, hist=hist, spent=spent, epoch_photos=N, classes=classes, ema_steps=ema_steps, stage=a.stage))
-    last = tick = time.time(); lastgpu = last; run = collections.deque(maxlen=200); speed = collections.deque(maxlen=200); bad = 0; warm = 40 if dev == 'cuda' else 3; t_meas = None; provisional = E is None; E = E or S['epochs']; seen = 0
+    last = tick = time.time(); lastgpu = last; rest = 0.; run = collections.deque(maxlen=200); speed = collections.deque(maxlen=200); bad = 0; warm = 40 if dev == 'cuda' else 3; t_meas = None; provisional = E is None; E = E or S['epochs']; seen = 0
     while step < E * N // EFF:
         ep, skip = step * EFF // N, step * EFF % N; it = iter(loader(ep, skip)); interrupted = False
         try:
@@ -166,18 +168,21 @@ def main():
                 opt.zero_grad(set_to_none=True); step += 1; seen += 1; now = time.time(); speed.append(now - tick); spent += min(now - tick, 60); tick = now
                 if seen == warm: t_meas = now
                 if a.speed_test and seen >= warm + a.speed_test:
-                    r = dict(stage=a.stage, photos_per_second=round(a.speed_test * EFF / (now - t_meas), 1), micro=micro, peak_gb=round(torch.cuda.max_memory_reserved() / 1e9, 2) if dev == 'cuda' else None, gpu=gpu()); log('SPEED ' + json.dumps(r)); write_json(os.path.join(D, 'speed.json'), r); return 0
+                    r = dict(stage=a.stage, photos_per_second=round(a.speed_test * EFF / (now - t_meas), 1), micro=micro, peak_gb=round(torch.cuda.max_memory_reserved() / 1e9, 2) if dev == 'cuda' else None, gpu=gpu(), rest_per_step=round(rest, 3)); log('SPEED ' + json.dumps(r)); write_json(os.path.join(D, 'speed.json'), r); return 0
                 if provisional and seen == warm + (150 if dev == 'cuda' else 3):     # now that the real speed is known, choose how many passes fit the time
                     v = 150 * EFF / (now - t_meas) if dev == 'cuda' else 3 * EFF / (now - t_meas); fit = int(a.hours * S['share'] * 3600 * .92 * v / N); E = max(3, min(S['epochs'], fit)); provisional = False; log(f'{a.stage}: {v:.0f} photos a second, so {E} passes, about {E * N / v / 3600:.1f} hours'); ckpt()
                 if step % 25 == 0 or a.every:
                     sp = EFF * len(speed) / sum(speed); left = (E * N // EFF - step) * EFF / sp / 3600; status(f'{a.stage}: pass {step * EFF // N + 1} of {E}, step {step} of {E * N // EFF}, {sp:.0f} photos a second, about {left:.1f} hours left in this stage')
                     if step % 200 == 0: log(f'{a.stage} step {step}/{E * N // EFF} loss {np.mean(run):.3f} {sp:.0f} photos/s, {left:.1f} h left')
-                if now - lastgpu > 60:
+                if now - lastgpu > 10:                                  # stay cool by resting briefly after each step
                     lastgpu = now; g = gpu()
-                    if g and g['temp'] >= 86:
-                        log(f"Card at {g['temp']:.0f} C. Pausing to cool."); 
-                        while g and g['temp'] > 72: time.sleep(15); g = gpu()
-                    tick = time.time()
+                    if g:
+                        st = max(.02, float(np.median(list(speed)[-20:])) - rest); rest = min(2 * st, rest + .06 * st * (g['temp'] - 81)) if g['temp'] > 82 else max(0., rest - .04 * st) if g['temp'] < 79 else rest
+                        if g['temp'] >= 88:
+                            log(f"Card at {g['temp']:.0f} C. Pausing to cool.")
+                            while g and g['temp'] > 72: time.sleep(10); g = gpu()
+                            tick = time.time()
+                if rest: time.sleep(rest)
                 if os.path.exists(STOP): interrupted = True; break
                 if now - last > a.save_minutes * 60 and not provisional: ckpt(); last = tick = time.time()
         except KeyboardInterrupt: interrupted = True

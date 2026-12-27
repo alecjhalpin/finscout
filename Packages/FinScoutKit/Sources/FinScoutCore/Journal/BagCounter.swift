@@ -24,8 +24,10 @@ public enum BagCounter {
             case .possession: guard CalendarDate(c.caughtAt, in: zone) == day else { continue }
             }
             if let j = c.place.jurisdictionID, j != jurisdictionID, period != .possession { continue }
-            guard let t = c.taxonID else { undecided += 1; continue }
-            guard taxa.contains(t) else { continue }
+            if !rule.taxa.isEveryFish {
+                guard let t = c.taxonID else { undecided += 1; continue }
+                guard taxa.contains(t) else { continue }
+            }
             if let size {
                 guard let l = c.length, l.source == .physical, l.method == size.method else { undecided += 1; continue }
                 guard size.range.contains(l.millimeters, factor: size.unit.millimeters) else { continue }
@@ -34,7 +36,7 @@ public enum BagCounter {
         }
         if let trip = journal.trips.first(where: { $0.id == tripID }) {
             let sameDay = CalendarDate(trip.startedAt, in: zone) == day
-            for p in trip.priorKept where taxa.contains(p.taxonID) {
+            for p in trip.priorKept where rule.taxa.isEveryFish || taxa.contains(p.taxonID) {
                 let counts = period == .possession || (p.keptToday && (period == .trip || sameDay))
                 guard counts else { continue }
                 if size != nil { undecided += p.count } else { count += p.count }

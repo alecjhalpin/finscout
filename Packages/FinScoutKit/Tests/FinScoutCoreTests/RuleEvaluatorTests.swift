@@ -248,6 +248,13 @@ private func outcome(_ e: Evaluation, _ id: String) -> ConstraintOutcome? { e.co
         #expect(check(S.pack(coverage: [S.coverage(.partial)])) { $0.length = S.length("5") }.verdict == .doesNotMeet)
     }
 
+    @Test("A rule for every fish applies, but never affirms an uncovered species") func everyFish() {
+        let release = Rule(id: "all", type: .retentionProhibited, taxa: TaxonScope(), waterScope: WaterScope(waterbodyIDs: [S.specialLake]), value: .retentionProhibited(reason: "Release all fish"), sourceID: "src")
+        let pack = S.pack(rules: [S.season(), release])
+        #expect(check(pack) { $0.place.waterbodyID = S.specialLake; $0.identity = .confirmed(S.sturgeon) }.verdict == .doesNotMeet)
+        #expect(check(pack) { $0.identity = .confirmed(S.sturgeon) }.verdict == .cannotVerify)
+    }
+
     @Test("Unparsed rules block a pass") func unparsed() {
         let r = Rule(id: "x", type: .unparsed, taxa: TaxonScope(taxonIDs: [S.bass]), value: .unparsed(summary: "Something odd"), sourceID: "src")
         #expect(check(S.pack(rules: [S.season(), r])).verdict == .cannotVerify)
@@ -274,6 +281,7 @@ private func outcome(_ e: Evaluation, _ id: String) -> ConstraintOutcome? { e.co
         #expect(!errors { $0.sources[0].reviewer = nil }.isEmpty)
         #expect(!errors { $0.sources[0].officialURL = "http://example.com" }.isEmpty)
         #expect(!errors { $0.coverage[0].gaps = ["gap"] }.isEmpty)
+        #expect(!errors { $0.coverage[0].taxa = TaxonScope() }.isEmpty)
         #expect(!errors { $0.coverage[0].ruleTypes = [.length] }.isEmpty)
         #expect(!errors { $0.ruleSets[0].rules.append($0.ruleSets[0].rules[0]) }.isEmpty)
         #expect(!errors { $0.ruleSets[0].rules[1].overrides = ["bag"] }.isEmpty)

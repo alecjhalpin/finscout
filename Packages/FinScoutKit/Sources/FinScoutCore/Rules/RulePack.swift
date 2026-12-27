@@ -89,8 +89,9 @@ public struct TaxonGroup: Codable, Hashable, Sendable, Identifiable {
     public var name: String
     public var taxonIDs: [TaxonID]
     public var sourceID: String?
-    public init(id: String, name: String, taxonIDs: [TaxonID], sourceID: String? = nil) {
-        self.id = id; self.name = name; self.taxonIDs = taxonIDs; self.sourceID = sourceID
+    public var notes: String?
+    public init(id: String, name: String, taxonIDs: [TaxonID], sourceID: String? = nil, notes: String? = nil) {
+        self.id = id; self.name = name; self.taxonIDs = taxonIDs; self.sourceID = sourceID; self.notes = notes
     }
 }
 
@@ -148,10 +149,12 @@ public struct WaterScope: Codable, Hashable, Sendable {
     }
 }
 
+/// Empty means every fish.
 public struct TaxonScope: Codable, Hashable, Sendable {
     public var taxonIDs: [TaxonID]
     public var groupIDs: [String]
     public init(taxonIDs: [TaxonID] = [], groupIDs: [String] = []) { self.taxonIDs = taxonIDs; self.groupIDs = groupIDs }
+    public var isEveryFish: Bool { taxonIDs.isEmpty && groupIDs.isEmpty }
     enum CodingKeys: String, CodingKey { case taxonIDs, groupIDs }
     public init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
@@ -446,7 +449,7 @@ public struct RulePack: Codable, Hashable, Sendable {
     public func waterbody(_ id: String) -> Waterbody? { waterbodies.first { $0.id == id } }
 
     public func matches(_ scope: TaxonScope, taxon: TaxonID) -> Bool {
-        scope.taxonIDs.contains(taxon) || scope.groupIDs.contains { g in
+        scope.isEveryFish || scope.taxonIDs.contains(taxon) || scope.groupIDs.contains { g in
             taxonGroups.first { $0.id == g }?.taxonIDs.contains(taxon) ?? false
         }
     }

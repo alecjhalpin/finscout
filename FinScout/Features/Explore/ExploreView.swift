@@ -1,0 +1,279 @@
+import FinScoutCore
+import MapKit
+import SwiftUI
+
+struct ExploreView: View {
+    @Environment(AppModel.self) private var model
+    @State private var filter = AccessFilter()
+    @State private var showsList = false
+    @State private var showsFilters = false
+    @State private var selectedID: String?
+    @State private var detail: AccessPoint?
+    @State private var camera: MapCameraPosition = .region(ExploreView.georgia)
+    @State private var visible: MKCoordinateRegion = ExploreView.georgia
+    @State private var origin: Coordinate?
+    @State private var locationNote: String?
+
+    static let georgia = MKCoordinateRegion(center: .init(latitude: 32.9, longitude: -83.4), span: .init(latitudeDelta: 5.4, longitudeDelta: 5.0))
+    /// More pins than this are unreadable; the list still shows everything.
+    private static let maximumPins = 120
+
+    private var points: [AccessPoint] {
+        var all = model.data.access?.points ?? []
+        let known = Set(all.map(\.id))
+        all += model.journal.savedAccess.filter { !known.contains($0.id) }
+        return all
+    }
+    private var results: [(point: AccessPoint, meters: Double?)] {
+        filter.apply(to: points, from: origin, saved: Set(model.journal.savedAccess.map(\.id)), today: model.today)
+    }
+    private func pins(_ r: [(point: AccessPoint, meters: Double?)]) -> [AccessPoint] {
+        let c = visible.center, s = visible.span
+        let inside = r.map(\.point).filter { abs($0.latitude - c.latitude) < s.latitudeDelta * 0.6 && abs($0.longitude - c.longitude) < s.longitudeDelta * 0.6 }
+        let middle = Coordinate(latitude: c.latitude, longitude: c.longitude)
+        return Array(inside.sorted { middle.meters(to: $0.coordinate) < middle.meters(to: $1.coordinate) }.prefix(Self.maximumPins))
+    }
+
+    var body: some View {
+        let results = results
+        NavigationStack {
+            VStack(spacing: 0) {
+                header
+                if points.isEmpty {
+                    ScrollView { NoAccessData() }
+                } else if showsList {
+                    list(results)
+                } else {
+                    map(results)
+                }
+            }
+            .screenBackground()
+            .toolbar(.hidden, for: .navigationBar)
+            .navigationDestination(item: $detail) { AccessDetailView(point: $0) }
+            .sheet(isPresented: $showsFilters) { AccessFilterView(filter: $filter, hasOrigin: origin != nil) }
+        }
+        .onChange(of: filter) { if let id = selectedID, !self.results.contains(where: { $0.point.id == id }) { selectedID = nil } }
+    }
+
+    private var header: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(alignment: .firstTextBaseline) {
+                Text("Explore").font(.largeTitle.weight(.bold)).accessibilityAddTraits(.isHeader)
+                Spacer()
+                Button { withAnimation(.snappy) { showsList.toggle() } } label: {
+                    Label(showsList ? "Map" : "List", systemImage: showsList ? "map" : "list.bullet").font(.subheadline.weight(.semibold)).frame(minHeight: 44)
+                }
+                .accessibilityIdentifier("toggleList")
+            }
+            HStack(spacing: Space.s) {
+                HStack {
+                    Image(systemName: "magnifyingglass").foregroundStyle(Palette.muted).accessibilityHidden(true)
+                    TextField("Find a lake, river or pier", text: $filter.text).submitLabel(.search).autocorrectionDisabled()
+                    if !filter.text.isEmpty {
+                        Button { filter.text = "" } label: { Image(systemName: "xmark.circle.fill").frame(width: 32, height: 44) }.foregroundStyle(Palette.muted).accessibilityLabel("Clear search")
+                    }
+                }
+                .padding(.horizontal, 12)
+                .frame(minHeight: 48)
+                .background(Palette.raised, in: .rect(cornerRadius: 14))
+                .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Palette.border))
+                Button { showsFilters = true } label: {
+                    Image(systemName: "slider.horizontal.3").font(.headline).frame(width: 48, height: 48)
+                        .background(filter.activeCount > 0 ? Palette.pine : Palette.raised, in: .rect(cornerRadius: 14))
+                        .foregroundStyle(filter.activeCount > 0 ? Palette.onFill : Palette.pine)
+                        .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Palette.border))
+                }
+                .accessibilityLabel(filter.activeCount > 0 ? "Filters, \(filter.activeCount) on" : "Filters")
+                .accessibilityIdentifier("filters")
+            }
+            ScrollView(.horizontal) {
+                HStack(spacing: Space.s) {
+                    Chip(title: "Saved", icon: "bookmark", isOn: filter.savedOnly) { filter.savedOnly.toggle() }
+                    ForEach([AccessPoint.Kind.boatRamp, .bank, .pier, .carryInLaunch], id: \.self) { k in
+                        Chip(title: k.title, icon: k.icon, isOn: filter.kinds.contains(k)) {
+                            if filter.kinds.remove(k) == nil { filter.kinds.insert(k) }
+                        }
+                    }
+                }
+                .padding(.vertical, 1)
+            }
+            .scrollIndicators(.hidden)
+        }
+        .foregroundStyle(Palette.text)
+        .padding(.horizontal, Space.gutter)
+        .padding(.vertical, 10)
+    }
+
+    private func map(_ results: [(point: AccessPoint, meters: Double?)]) -> some View {
+        Map(position: $camera, selection: $selectedID) {
+            UserAnnotation()
+            ForEach(pins(results)) { p in
+                Marker(p.name, systemImage: p.primaryKind.icon, coordinate: p.coordinate.clLocation)
+                    .tint(p.standing(on: model.today) == .verifiedPublic ? Palette.pine : Palette.attention)
+                    .tag(p.id)
+            }
+        }
+        .mapStyle(.standard(elevation: .realistic, pointsOfInterest: .excludingAll))
+        .onMapCameraChange(frequency: .onEnd) { visible = $0.region }
+        .overlay(alignment: .topTrailing) {
+            Button { Task { await recenter() } } label: {
+                Image(systemName: model.location.isLocating ? "ellipsis" : "location.fill").font(.headline).frame(width: 48, height: 48)
+                    .background(Palette.raised, in: .circle).overlay(Circle().strokeBorder(Palette.border))
+            }
+            .foregroundStyle(Palette.pine)
+            .padding(12)
+            .accessibilityLabel("Show my location")
+        }
+        .overlay(alignment: .top) {
+            if let locationNote {
+                Banner(kind: .attention, message: locationNote).background(Palette.surface, in: .rect(cornerRadius: 12))
+                    .padding(12).padding(.trailing, 56)
+                    .onTapGesture { self.locationNote = nil }
+            }
+        }
+        .safeAreaInset(edge: .bottom) { mapPanel(results).padding(.horizontal, 12).padding(.bottom, 10) }
+    }
+
+    @ViewBuilder private func mapPanel(_ results: [(point: AccessPoint, meters: Double?)]) -> some View {
+        if let hit = results.first(where: { $0.point.id == selectedID }) {
+            VStack(alignment: .leading, spacing: 12) {
+                AccessSummary(point: hit.point, meters: hit.meters)
+                HStack(spacing: Space.s) {
+                    Button("Details") { detail = hit.point }.buttonStyle(.primary)
+                    Button { model.edit { $0.toggleSaved(hit.point) } } label: {
+                        Label(model.journal.isSaved(hit.point.id) ? "Saved" : "Save", systemImage: model.journal.isSaved(hit.point.id) ? "bookmark.fill" : "bookmark")
+                    }
+                    .buttonStyle(.secondary)
+                }
+            }
+            .panel()
+            .transition(.move(edge: .bottom).combined(with: .opacity))
+        } else if results.isEmpty {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("No places match").font(.headline)
+                Text("Try fewer filters or another name.").font(.subheadline).foregroundStyle(Palette.muted)
+                Button("Clear filters") { filter = AccessFilter() }.buttonStyle(.secondary)
+            }
+            .panel()
+        } else {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(results.count == 1 ? "1 place" : "\(results.count) places").font(.headline)
+                Text("Listed as public by the agency that manages them. Coverage is still small, so a missing place does not mean there is no access.")
+                    .font(.footnote).foregroundStyle(Palette.muted)
+            }
+            .panel(padding: 14)
+        }
+    }
+
+    private func list(_ results: [(point: AccessPoint, meters: Double?)]) -> some View {
+        ScrollView {
+            LazyVStack(spacing: 12) {
+                if results.isEmpty {
+                    StateMessage(icon: "line.3.horizontal.decrease.circle", title: "No places match", message: "Try fewer filters or another name.") {
+                        Button("Clear filters") { filter = AccessFilter() }.buttonStyle(.secondary)
+                    }
+                }
+                ForEach(results, id: \.point.id) { r in
+                    Button { detail = r.point } label: { AccessSummary(point: r.point, meters: r.meters).panel() }.buttonStyle(.plain)
+                }
+            }
+            .padding(Space.gutter)
+        }
+    }
+
+    private func recenter() async {
+        locationNote = nil
+        if let f = await model.location.locate() {
+            origin = f.coordinate
+            withAnimation { camera = .region(.init(center: f.coordinate.clLocation, latitudinalMeters: 60_000, longitudinalMeters: 60_000)) }
+        } else { locationNote = model.location.problem?.message }
+    }
+}
+
+private struct NoAccessData: View {
+    @Environment(AppModel.self) private var model
+    var body: some View {
+        StateMessage(icon: "mappin.slash", title: "No access list yet", message: model.data.problems[AppData.accessFile] ?? "This version of FinScout has no reviewed public access places.") {
+            if let s = model.data.directory?.states.first(where: { $0.jurisdictionID == (model.preferences.homeJurisdictionID ?? "us-ga") }) {
+                OfficialLinkRow(title: s.agency, subtitle: "Official fishing page for \(s.name)", url: s.regulationsURL).panel()
+            }
+        }
+    }
+}
+
+struct AccessSummary: View {
+    @Environment(AppModel.self) private var model
+    var point: AccessPoint
+    var meters: Double?
+    var body: some View {
+        HStack(alignment: .top, spacing: 12) {
+            Image(systemName: point.primaryKind.icon).font(.title3).frame(width: 44, height: 44)
+                .foregroundStyle(Palette.onFill).background(Palette.pine, in: .rect(cornerRadius: 12)).accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 4) {
+                Text(point.name).font(.headline).multilineTextAlignment(.leading)
+                Text([point.kinds.map(\.title).joined(separator: ", "), point.waterbodyName].compactMap { $0?.nilIfEmpty }.joined(separator: " on "))
+                    .font(.subheadline).foregroundStyle(Palette.muted).multilineTextAlignment(.leading)
+                AccessBadge(standing: point.standing(on: model.today))
+                if let meters { Text("\(Format.distance(meters, metric: model.preferences.usesMetric)) in a straight line").font(.footnote).foregroundStyle(Palette.muted) }
+            }
+            Spacer(minLength: 0)
+        }
+        .foregroundStyle(Palette.text)
+        .contentShape(.rect)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+struct AccessBadge: View {
+    var standing: AccessStanding
+    var body: some View {
+        switch standing {
+        case .verifiedPublic: StatusBadge(icon: "checkmark.seal.fill", text: standing.title, tint: Palette.positive)
+        case .checkOverdue: StatusBadge(icon: "clock.badge.exclamationmark", text: standing.title, tint: Palette.attention)
+        case .closed: StatusBadge(icon: "xmark.octagon.fill", text: standing.title, tint: Palette.failure)
+        case .restricted: StatusBadge(icon: "lock.fill", text: standing.title, tint: Palette.failure)
+        case .unverified: StatusBadge(icon: "questionmark.circle.fill", text: standing.title, tint: Palette.attention)
+        }
+    }
+}
+
+struct AccessFilterView: View {
+    @Binding var filter: AccessFilter
+    var hasOrigin: Bool
+    @Environment(\.dismiss) private var dismiss
+    var body: some View {
+        NavigationStack {
+            Form {
+                Section("Water") {
+                    Picker("Type", selection: $filter.water) {
+                        Text("Any").tag(WaterClass?.none)
+                        ForEach(WaterClass.allCases, id: \.self) { Text($0.title).tag(WaterClass?.some($0)) }
+                    }
+                }
+                Section {
+                    Toggle("Wheelchair accessible", isOn: $filter.wheelchairAccessible)
+                    Toggle("No entry fee", isOn: $filter.noFee)
+                } header: { Text("Facilities") } footer: { Text("Only places whose agency states this are shown. Unknown is not treated as yes.") }
+                Section {
+                    Picker("Distance", selection: $filter.withinMeters) {
+                        Text("Any").tag(Double?.none)
+                        ForEach([10.0, 25, 50, 100], id: \.self) { Text("\(Int($0)) miles").tag(Double?.some($0 * 1_609.344)) }
+                    }
+                    .disabled(!hasOrigin)
+                } footer: { if !hasOrigin { Text("Tap the location button on the map first.") } }
+                Section {
+                    Toggle("Include places not verified", isOn: $filter.includeUnverified)
+                } footer: { Text("Also shows closed, restricted and unconfirmed places, each labelled. Do not assume you may enter them.") }
+            }
+            .scrollContentBackground(.hidden)
+            .screenBackground()
+            .navigationTitle("Filters")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) { Button("Reset") { let t = filter.text; filter = AccessFilter(); filter.text = t } }
+                ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } }
+            }
+        }
+        .presentationDetents([.large])
+    }
+}

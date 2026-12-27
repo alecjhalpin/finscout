@@ -46,7 +46,6 @@ public struct RulePackValidator: Sendable {
             for id in s.waterbodyIDs + s.excludedWaterbodyIDs where !waters.contains(id) { error(path, "unknown waterbody \(id)") }
         }
         func checkTaxa(_ s: TaxonScope, _ path: String) {
-            if s.taxonIDs.isEmpty && s.groupIDs.isEmpty { error(path, "covers no species") }
             for id in s.groupIDs where !groups.contains(id) { error(path, "unknown taxon group \(id)") }
             if let known = knownTaxa { for id in s.taxonIDs where !known.contains(id) { warn(path, "taxon \(id) has no species record") } }
         }
@@ -138,6 +137,8 @@ public struct RulePackValidator: Sendable {
             for s in c.sourceIDs { checkSource(s, path) }
             if c.status == .verified {
                 if !c.isComplete { error(path, "marked verified but has gaps or missing rule types") }
+                // "Every fish, verified" would affirm species nobody looked at.
+                if c.taxa.isEveryFish { error(path, "marked verified for every fish; name the species") }
                 if c.sourceIDs.isEmpty { error(path, "marked verified without a source") }
                 if c.effectiveStart == nil || c.effectiveEnd == nil { error(path, "marked verified without an effective range") }
                 for s in c.sourceIDs where pack.source(s)?.reviewStatus != .humanReviewed {

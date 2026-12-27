@@ -1,11 +1,21 @@
 {
  "schemaVersion": 1,
- "version": "9488918c52",
+ "version": "81c36dca8b",
  "files": [
+  {
+   "file": "access-us-ga.json",
+   "sha256": "21b2f0fdf7d40eda16552feb01a566af2bdc47ed04e14bc67773b15aadd32030",
+   "bytes": 60694
+  },
   {
    "file": "official-directory.json",
    "sha256": "c7f9dd5a35208161a33114947bca3353ac29bc394531d376f2226348e855225a",
    "bytes": 20539
+  },
+  {
+   "file": "rulepack-us-ga.json",
+   "sha256": "8a4145a27ccc34864ce9633ee054e7b36b0ba0d6f3d61d8cfef74197cfad13d4",
+   "bytes": 166142
   },
   {
    "file": "state-outlines.json",
@@ -14,8 +24,8 @@
   },
   {
    "file": "stations-us-ga.json",
-   "sha256": "2b2d89d90387be29374c9ca3bb0a90b49a0c26511a0a5da4dc939d3feff44de7",
-   "bytes": 1312
+   "sha256": "e66bd308b76ea414187fac25376eba45366ba989efb82576e9e60aca944d803c",
+   "bytes": 134744
   }
  ]
 }

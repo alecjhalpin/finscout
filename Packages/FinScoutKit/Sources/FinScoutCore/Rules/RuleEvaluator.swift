@@ -376,7 +376,7 @@ public struct RuleEvaluator: Sendable {
             return a.value != b.value
         case (.count(let max1, let period1, let per1, let size1), .count(let max2, let period2, let per2, let size2)):
             // Limits on different species groups or periods add up; they do not conflict.
-            return period1 == period2 && per1 == per2 && size1 == size2 && max1 != max2 && pack.taxa(in: a.taxa) == pack.taxa(in: b.taxa)
+            return period1 == period2 && per1 == per2 && size1 == size2 && max1 != max2 && a.taxa.isEveryFish == b.taxa.isEveryFish && pack.taxa(in: a.taxa) == pack.taxa(in: b.taxa)
         default:
             return false
         }
@@ -393,7 +393,7 @@ public struct RuleEvaluator: Sendable {
             if hits.contains(nil) { return .init(outcome: .unknown, explanation: "The season dates could not be read.") }
             let inside = hits.contains(true)
             let ok = open.isEmpty ? !inside : inside
-            return .init(outcome: ok ? .pass : .fail, explanation: ok ? "\(context.harvestDay) is in season." : "\(context.harvestDay) is outside the open season.")
+            return .init(outcome: ok ? .pass : .fail, explanation: ok ? "Keeping is allowed on \(context.harvestDay)." : "Keeping is not allowed on \(context.harvestDay).")
 
         case .length(let unit, let method, let permitted):
             switch lengthTest(request.length, unit: unit, method: method, ranges: permitted) {
@@ -497,7 +497,7 @@ public struct RuleEvaluator: Sendable {
         case .retentionProhibited: return "May not be kept"
         case .season(let open, let closed):
             let text = (open.isEmpty ? closed : open).map { "\(Self.day($0.start)) to \(Self.day($0.end))" }.joined(separator: ", ")
-            return (open.isEmpty ? "Closed " : "Open ") + text
+            return (open.isEmpty ? "May not be kept " : "May be kept ") + text
         case .length(let unit, let method, let ranges):
             return ranges.map { Self.range($0, unit.rawValue) }.joined(separator: ", or ") + " (\(method.title.lowercased()))"
         case .weight(let unit, let ranges):

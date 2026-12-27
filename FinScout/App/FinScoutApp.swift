@@ -1,0 +1,54 @@
+import FinScoutCore
+import SwiftUI
+
+@main
+struct FinScoutApp: App {
+    @State private var model = AppModel.launch()
+    var body: some Scene {
+        WindowGroup {
+            RootView()
+                .environment(model)
+                .tint(Palette.pine)
+        }
+    }
+}
+
+extension AppModel {
+    static func launch() -> AppModel {
+        #if DEBUG
+        if let demo = Demo.model() { return demo }
+        #endif
+        let support = URL.applicationSupportDirectory.appending(path: "FinScout")
+        return AppModel(data: AppData.load(from: Bundle.main.resourceURL ?? Bundle.main.bundleURL), identifier: IdentifierFactory.make(),
+                        evaluator: RuleEvaluator(environment: .production), fetcher: URLSessionFetcher(), directory: support, defaults: .standard, isDemo: false)
+    }
+}
+
+struct RootView: View {
+    @Environment(AppModel.self) private var model
+    @State private var showsIntro = false
+
+    var body: some View {
+        @Bindable var model = model
+        TabView(selection: $model.tab) {
+            Tab("Explore", systemImage: "map", value: AppTab.explore) { ExploreView() }
+            Tab("Forecast", systemImage: "cloud.sun", value: AppTab.forecast) { ForecastView() }
+            Tab("Scan", systemImage: "camera.viewfinder", value: AppTab.scan) { ScanView() }
+            Tab("Journal", systemImage: "book.closed", value: AppTab.journal) { JournalView() }
+            Tab("Profile", systemImage: "person.crop.circle", value: AppTab.profile) { ProfileView() }
+        }
+        .safeAreaInset(edge: .top, spacing: 0) {
+            if model.isDemo {
+                Text("DEMO DATA: invented species, rules and places")
+                    .font(.caption.weight(.bold))
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 4)
+                    .foregroundStyle(Palette.onFill)
+                    .background(Palette.failure.ignoresSafeArea(edges: .top))
+            }
+        }
+        .onAppear { showsIntro = !model.preferences.hasSeenIntro }
+        .sheet(isPresented: $showsIntro) { IntroView().interactiveDismissDisabled(false) }
+        .onChange(of: showsIntro) { _, shown in if !shown { model.preferences.hasSeenIntro = true } }
+    }
+}

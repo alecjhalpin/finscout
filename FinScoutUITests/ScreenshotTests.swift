@@ -138,6 +138,13 @@ final class ScreenshotTests: XCTestCase {
         tap(app.navigationBars.buttons["Done"], "done")
         XCTAssertTrue(app.staticTexts["5 places"].waitForExistence(timeout: 10))
         sleep(3); shot(app, "state-places-all")
+        tap(app.buttons["searchPlaces"], "search")
+        let search = app.textFields["searchField"]
+        tap(search, "search field"); search.typeText("Pier Park\n")
+        XCTAssertTrue(app.staticTexts["1 place"].waitForExistence(timeout: 10))
+        sleep(3); shot(app, "state-places-search")
+        tap(app.buttons["searchPlaces"], "close search")
+        XCTAssertTrue(app.staticTexts["5 places"].waitForExistence(timeout: 10))
         tap(app.buttons["toggleList"], "list button")
         XCTAssertTrue(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Demo Closed Ramp' AND label CONTAINS 'Closed'")).firstMatch.waitForExistence(timeout: 10))
         XCTAssertTrue(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Demo Old Landing' AND label CONTAINS 'Access not verified'")).firstMatch.exists)
@@ -202,16 +209,23 @@ final class ScreenshotTests: XCTestCase {
         let number = Int(count.filter(\.isNumber)) ?? 0
         print("LIVE ACCESS: \(count)")
         XCTAssertGreaterThan(number, 200)
+        let began = Date()
+        func step(_ s: String) { print("REAL STEP: \(s) at \(Int(Date().timeIntervalSince(began))) s") }
         // The bundled coastal list stands beside the live places.
         tap(app.buttons["searchPlaces"], "search")
         let search = app.textFields["searchField"]
         tap(search, "search field"); search.typeText("Harris Neck Creek Fishing Dock\n")
         XCTAssertTrue(app.staticTexts["1 place"].waitForExistence(timeout: 10), "the coastal list is missing")
+        step("coast found")
         app.buttons["Clear search"].tap()
+        step("search cleared")
         tap(search, "search field"); search.typeText("Tybee Ocean Pier\n")
+        step("second search")
         tap(app.buttons["showUnverified"], "show places without verified access")
         XCTAssertTrue(app.staticTexts["1 place"].waitForExistence(timeout: 10), "a search hides that a place is unverified")
+        step("unverified shown")
         tab(app, "Scan"); sleep(1); shot(app, "real-02-scan")
+        step("scan open")
         tap(app.buttons["closeScan"], "close the camera")
         tab(app, "Profile")
         tap(app.buttons["segment-Profile"], "profile"); shot(app, "real-03-profile")

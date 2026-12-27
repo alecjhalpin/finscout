@@ -27,7 +27,7 @@ public struct PackStore: Sendable {
     public let manifest: PackManifest?
     public init(directory: URL) {
         self.directory = directory
-        manifest = (try? Data(contentsOf: directory.appendingPathComponent("manifest.json"))).flatMap { try? FinScoutJSON.decoder().decode(PackManifest.self, from: $0) }
+        manifest = (try? Data(contentsOf: directory.appendingPathComponent("data-manifest.json"))).flatMap { try? FinScoutJSON.decoder().decode(PackManifest.self, from: $0) }
     }
 
     public func load<T: Decodable>(_ type: T.Type, _ file: String) throws -> T {

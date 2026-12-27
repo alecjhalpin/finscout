@@ -24,7 +24,7 @@ public struct StateBoundaries: Sendable {
     public let outlines: [Outline]
     /// The outlines are generalised, so anything this close to an edge is treated as uncertain.
     public let toleranceMeters: Double
-    public init(outlines: [Outline], toleranceMeters: Double = 3_000) { self.outlines = outlines; self.toleranceMeters = toleranceMeters }
+    public init(outlines: [Outline], toleranceMeters: Double = 5_000) { self.outlines = outlines; self.toleranceMeters = toleranceMeters }
 
     public struct Match: Hashable, Sendable {
         public var state: String?

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "version": "2026-07-31",
+ "dataClass": "production",
+ "sources": [
+  {
+   "id": "noaa-coops-mdapi",
+   "jurisdictionID": "us-ga",
+   "authority": "NOAA CO-OPS",
+   "officialURL": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json",
+   "title": "CO-OPS station metadata",
+   "retrievedAt": "2026-07-31T08:17:39Z",
+   "updateIntervalDays": 30,
+   "refreshBy": "2026-08-30",
+   "ingestionMethod": "build_stations.py",
+   "rights": "Public domain unless annotated otherwise. NOS asks for attribution.",
+   "contentHash": "sha256:314ee863cf2d6e25bfd3e1836e980ffde503cd7dadd8e716872f0275eb7e7844",
+   "reviewStatus": "unreviewed",
+   "notes": "INTERIM: water-level stations only, from a response recorded by the noaa-coops package tests. Tide prediction and USGS stations are missing until the live build runs."
+  }
+ ],
+ "stations": [
+  {
+   "id": "noaa-8670870",
+   "provider": "noaaTides",
+   "name": "Fort Pulaski",
+   "latitude": 32.034695,
+   "longitude": -80.90303,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterLevel"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8670870"
+  },
+  {
+   "id": "noaa-8679598",
+   "provider": "noaaTides",
+   "name": "Kings Bay MSF Pier",
+   "latitude": 30.7781,
+   "longitude": -81.4914,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterLevel"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8679598"
+  }
+ ]
+}

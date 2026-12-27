@@ -137,7 +137,7 @@ private typealias S = Synthetic
         try data.write(to: dir.appendingPathComponent("rules.json"))
         #expect(throws: PackError.notListed("rules.json")) { try PackStore(directory: dir).loadRules("rules.json") }
         let m = PackManifest(version: "1", files: [.init(file: "rules.json", sha256: SHA256Digest.hex(data), bytes: data.count)])
-        try FinScoutJSON.encoder().encode(m).write(to: dir.appendingPathComponent("manifest.json"))
+        try FinScoutJSON.encoder().encode(m).write(to: dir.appendingPathComponent("data-manifest.json"))
         #expect(try PackStore(directory: dir).loadRules("rules.json") == S.pack())
         var text = String(decoding: data, as: UTF8.self); text = text.replacingOccurrences(of: "\"12\"", with: "\"10\"")
         try Data(text.utf8).write(to: dir.appendingPathComponent("rules.json"))

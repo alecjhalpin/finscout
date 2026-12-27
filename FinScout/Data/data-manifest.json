@@ -1,0 +1,21 @@
+{
+ "schemaVersion": 1,
+ "version": "9488918c52",
+ "files": [
+  {
+   "file": "official-directory.json",
+   "sha256": "c7f9dd5a35208161a33114947bca3353ac29bc394531d376f2226348e855225a",
+   "bytes": 20539
+  },
+  {
+   "file": "state-outlines.json",
+   "sha256": "24d85c0ce0e7ff0e8ace3d0647f576acc5b04b721ace7b1b23e62205b377eb78",
+   "bytes": 247730
+  },
+  {
+   "file": "stations-us-ga.json",
+   "sha256": "2b2d89d90387be29374c9ca3bb0a90b49a0c26511a0a5da4dc939d3feff44de7",
+   "bytes": 1312
+  }
+ ]
+}

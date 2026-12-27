@@ -1,0 +1,613 @@
+{
+ "schemaVersion": 1,
+ "version": "2026.12.27",
+ "dataClass": "production",
+ "states": [
+  {
+   "jurisdictionID": "us-al",
+   "state": "AL",
+   "name": "Alabama",
+   "agency": "Department of Conservation and Natural Resources",
+   "regulationsURL": "https://www.outdooralabama.com/fishing/freshwater-creel-and-size-limits",
+   "saltwaterAgency": "Alabama DCNR Marine Resources Division",
+   "saltwaterURL": "https://outdooralabama.com/articles/saltwater-bag-and-creel-limits-updated-2025",
+   "licenseURL": "https://www.outdooralabama.com/license-information",
+   "checkedAt": "2026-12-27T02:59:36Z",
+   "note": "The saltwater link is a dated summary. Check for newer limits."
+  },
+  {
+   "jurisdictionID": "us-ak",
+   "state": "AK",
+   "name": "Alaska",
+   "agency": "Department of Fish and Game",
+   "regulationsURL": "https://www.adfg.alaska.gov/?adfg=fishregulations.sport",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://www.adfg.alaska.gov/index.cfm?adfg=sportlicense.main",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-az",
+   "state": "AZ",
+   "name": "Arizona",
+   "agency": "Game and Fish Department",
+   "regulationsURL": "https://www.azgfd.com/fishing-2/licenses-and-regulations/",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://www.azgfd.com/fishing-2/licenses-and-regulations/",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ar",
+   "state": "AR",
+   "name": "Arkansas",
+   "agency": "Game and Fish Commission",
+   "regulationsURL": "https://www.agfc.com/regulations/general-fishing-regulations/",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://www.agfc.com/resources/licensing/fishing-license-descriptions-and-fees/",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ca",
+   "state": "CA",
+   "name": "California",
+   "agency": "Department of Fish and Wildlife",
+   "regulationsURL": "https://wildlife.ca.gov/fishing/inland",
+   "saltwaterAgency": "California Department of Fish and Wildlife (ocean)",
+   "saltwaterURL": "https://wildlife.ca.gov/Fishing/Ocean",
+   "licenseURL": "https://wildlife.ca.gov/LIcensing/Fishing",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-co",
+   "state": "CO",
+   "name": "Colorado",
+   "agency": "Colorado Parks and Wildlife",
+   "regulationsURL": "https://cpw.state.co.us/rules-and-regulations",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ct",
+   "state": "CT",
+   "name": "Connecticut",
+   "agency": "Department of Energy and Environmental Protection",
+   "regulationsURL": "https://portal.ct.gov/deep/fishing/regulations/fishing-regulations",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://portal.ct.gov/deep/fishing/general-information/fisheries-licenses-and-permits",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-de",
+   "state": "DE",
+   "name": "Delaware",
+   "agency": "DNREC Division of Fish and Wildlife",
+   "regulationsURL": "https://dnrec.delaware.gov/fish-wildlife/fishing/regulations/",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://dnrec.delaware.gov/fish-wildlife/licenses/fishing-license/",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-fl",
+   "state": "FL",
+   "name": "Florida",
+   "agency": "Fish and Wildlife Conservation Commission",
+   "regulationsURL": "https://myfwc.com/fishing/freshwater/regulations/",
+   "saltwaterAgency": "Florida Fish and Wildlife Conservation Commission (saltwater)",
+   "saltwaterURL": "https://myfwc.com/fishing/saltwater/recreational/",
+   "licenseURL": "https://myfwc.com/license/recreational/",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ga",
+   "state": "GA",
+   "name": "Georgia",
+   "agency": "DNR Wildlife Resources Division",
+   "regulationsURL": "https://georgiawildlife.com/regulations",
+   "saltwaterAgency": "DNR Coastal Resources Division",
+   "saltwaterURL": "https://coastalgadnr.org/RecreationalFishing",
+   "licenseURL": "https://georgiawildlife.com/licenses-permits-passes/choose",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-hi",
+   "state": "HI",
+   "name": "Hawaii",
+   "agency": "DLNR Division of Aquatic Resources",
+   "regulationsURL": "https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://dar.hawaii.gov/fishing/non-commercial-fishing/non-resident-fishing-licenses/",
+   "checkedAt": "2026-12-27T02:59:36Z",
+   "note": "The licence link covers nonresident licences."
+  },
+  {
+   "jurisdictionID": "us-id",
+   "state": "ID",
+   "name": "Idaho",
+   "agency": "Department of Fish and Game",
+   "regulationsURL": "https://idfg.idaho.gov/rules/fishing",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://idfg.idaho.gov/licenses/fees-resident",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-il",
+   "state": "IL",
+   "name": "Illinois",
+   "agency": "Department of Natural Resources",
+   "regulationsURL": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000953.pdf",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://dnr.illinois.gov/lpr/fishinglicensesfees.html",
+   "checkedAt": "2026-12-27T02:59:36Z",
+   "note": "Opens a PDF. Check that it is the current edition."
+  },
+  {
+   "jurisdictionID": "us-in",
+   "state": "IN",
+   "name": "Indiana",
+   "agency": "DNR Division of Fish and Wildlife",
+   "regulationsURL": "https://www.in.gov/dnr/fish-and-wildlife/fishing/fishing-guide-and-regulations/",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ia",
+   "state": "IA",
+   "name": "Iowa",
+   "agency": "Department of Natural Resources",
+   "regulationsURL": "https://www.iowadnr.gov/fishing/fishing-licenses-laws",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://www.iowadnr.gov/things-do/fishing/fishing-licenses",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ks",
+   "state": "KS",
+   "name": "Kansas",
+   "agency": "Department of Wildlife and Parks",
+   "regulationsURL": "https://ksoutdoors.gov/Fishing/Fishing-Regulations",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://ksoutdoors.gov/Fishing/Fishing-Regulations/License-Requirements",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ky",
+   "state": "KY",
+   "name": "Kentucky",
+   "agency": "Department of Fish and Wildlife Resources",
+   "regulationsURL": "https://fw.ky.gov/FishBoatGuide",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://fw.ky.gov/Licenses/Pages/How-to-Buy-Licenses-and-Permits.aspx",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-la",
+   "state": "LA",
+   "name": "Louisiana",
+   "agency": "Department of Wildlife and Fisheries",
+   "regulationsURL": "https://www.wlf.louisiana.gov/page/recreational-freshwater-finfish-and-crawfish",
+   "saltwaterAgency": "Louisiana Department of Wildlife and Fisheries (saltwater)",
+   "saltwaterURL": "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish",
+   "licenseURL": "https://www.wlf.louisiana.gov/page/recreational-fishing-licenses-and-permits",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-me",
+   "state": "ME",
+   "name": "Maine",
+   "agency": "Department of Inland Fisheries and Wildlife",
+   "regulationsURL": "https://www.maine.gov/ifw/fishing-boating/fishing/laws-rules",
+   "saltwaterAgency": "Department of Marine Resources",
+   "saltwaterURL": "https://www.maine.gov/dmr/marine-patrol/fishing-regulations",
+   "licenseURL": "https://www.maine.gov/IFW/fishing-boating/fishing/licenses-permits/fishing-licenses.html",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-md",
+   "state": "MD",
+   "name": "Maryland",
+   "agency": "Department of Natural Resources",
+   "regulationsURL": "https://dnr.maryland.gov/fisheries/pages/regulations/index.aspx",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://dnr.maryland.gov/pages/service_fishing_license.aspx",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ma",
+   "state": "MA",
+   "name": "Massachusetts",
+   "agency": "Division of Fisheries and Wildlife (MassWildlife)",
+   "regulationsURL": "https://mass.gov/info-details/freshwater-fishing-regulations",
+   "saltwaterAgency": "Division of Marine Fisheries",
+   "saltwaterURL": "https://www.mass.gov/saltwater-regulations",
+   "licenseURL": "https://www.mass.gov/how-to/buy-your-freshwater-fishing-license",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-mi",
+   "state": "MI",
+   "name": "Michigan",
+   "agency": "Department of Natural Resources",
+   "regulationsURL": "https://www.michigan.gov/dnr/things-to-do/fishing/fishing-regulations",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://www.michigan.gov/dnr/things-to-do/fishing/license-info",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-mn",
+   "state": "MN",
+   "name": "Minnesota",
+   "agency": "Department of Natural Resources",
+   "regulationsURL": "https://www.dnr.state.mn.us/regulations/fishing/index.html",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://www.dnr.state.mn.us/licenses/fishing/index.html",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ms",
+   "state": "MS",
+   "name": "Mississippi",
+   "agency": "Department of Wildlife, Fisheries, and Parks",
+   "regulationsURL": "https://www.mdwfp.com/fishing-boating/rules-regulations/",
+   "saltwaterAgency": "Department of Marine Resources",
+   "saltwaterURL": "https://dmr.ms.gov/recreational-catch-limits/",
+   "licenseURL": "https://mdwfp.com/fishing-boating/fishing-license-regulations",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-mo",
+   "state": "MO",
+   "name": "Missouri",
+   "agency": "Department of Conservation",
+   "regulationsURL": "https://mdc.mo.gov/fishing/regulations",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://mdc.mo.gov/permits/fishing-permits",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-mt",
+   "state": "MT",
+   "name": "Montana",
+   "agency": "Fish, Wildlife and Parks",
+   "regulationsURL": "https://fwp.mt.gov/fish/regulations/",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://fwp.mt.gov/buyandapply/fishinglicenses",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ne",
+   "state": "NE",
+   "name": "Nebraska",
+   "agency": "Game and Parks Commission",
+   "regulationsURL": "https://outdoornebraska.gov/guides-maps/fishing-guides-reports/fishing-guide/",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://outdoornebraska.gov/permits/fishing-permits/",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-nv",
+   "state": "NV",
+   "name": "Nevada",
+   "agency": "Department of Wildlife",
+   "regulationsURL": "https://www.ndow.org/wp-content/uploads/2025/09/24-A-CR-25-16-Fishing-Seasons-and-Regulations-for-January-1-2026-through-December-31-2027.pdf",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://www.ndow.org/apply-buy/fishing/",
+   "checkedAt": "2026-12-27T02:59:36Z",
+   "note": "Opens a PDF for 2026 and 2027."
+  },
+  {
+   "jurisdictionID": "us-nh",
+   "state": "NH",
+   "name": "New Hampshire",
+   "agency": "Fish and Game Department",
+   "regulationsURL": "https://wildlife.nh.gov/fishing-new-hampshire/fishing-seasons-nh",
+   "saltwaterAgency": "New Hampshire Fish and Game Department (marine)",
+   "saltwaterURL": "https://wildlife.nh.gov/saltwater-fisheries-new-hampshire/recreational-saltwater-fishing",
+   "licenseURL": "https://www.wildlife.nh.gov/licenses-and-permits/nh-license-requirements",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-nj",
+   "state": "NJ",
+   "name": "New Jersey",
+   "agency": "DEP Fish and Wildlife",
+   "regulationsURL": "https://dep.nj.gov/wp-content/uploads/njfw/digest-freshwater-fishing-2027-complete.pdf",
+   "saltwaterAgency": "DEP Fish and Wildlife (marine)",
+   "saltwaterURL": "https://dep.nj.gov/wp-content/uploads/njfw/digest-marine-2026-complete.pdf",
+   "licenseURL": "https://dep.nj.gov/njfw/licenses-and-permits/fishing-and-hunting-license-and-permit-information/",
+   "checkedAt": "2026-12-27T02:59:36Z",
+   "note": "Opens PDFs for a specific year. Check for a newer edition."
+  },
+  {
+   "jurisdictionID": "us-nm",
+   "state": "NM",
+   "name": "New Mexico",
+   "agency": "Department of Game and Fish",
+   "regulationsURL": "https://wildlife.dgf.nm.gov/fishing/fishing-regulations",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://wildlife.dgf.nm.gov/?p=9454",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ny",
+   "state": "NY",
+   "name": "New York",
+   "agency": "Department of Environmental Conservation",
+   "regulationsURL": "https://www.dec.ny.gov/things-to-do/freshwater-fishing/regulations",
+   "saltwaterAgency": "DEC Marine Resources",
+   "saltwaterURL": "https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations",
+   "licenseURL": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-nc",
+   "state": "NC",
+   "name": "North Carolina",
+   "agency": "Wildlife Resources Commission",
+   "regulationsURL": "https://www.ncwildlife.gov/hunt/fishing-hunting-trapping-regulations",
+   "saltwaterAgency": "DEQ Division of Marine Fisheries",
+   "saltwaterURL": "https://deq.nc.gov/recreational-size-bag-limits",
+   "licenseURL": "https://www.ncwildlife.gov/hunt/license-types-and-fees",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-nd",
+   "state": "ND",
+   "name": "North Dakota",
+   "agency": "Game and Fish Department",
+   "regulationsURL": "https://gf.nd.gov/regulations/fishing",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://gf.nd.gov/fishing/licensing",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-oh",
+   "state": "OH",
+   "name": "Ohio",
+   "agency": "DNR Division of Wildlife",
+   "regulationsURL": "https://ohiodnr.gov/wps/wcm/connect/gov/ohio+content+english/odnr/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-regulations",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://ohiodnr.gov/wps/wcm/connect/gov/ohio+content+english/odnr/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-licenses",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ok",
+   "state": "OK",
+   "name": "Oklahoma",
+   "agency": "Department of Wildlife Conservation",
+   "regulationsURL": "https://wildlifedepartment.com/fishing/regs",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://www.wildlifedepartment.com/licensing/regs/license-requirements",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-or",
+   "state": "OR",
+   "name": "Oregon",
+   "agency": "Department of Fish and Wildlife",
+   "regulationsURL": "https://myodfw.com/node/1048",
+   "saltwaterAgency": "Oregon Department of Fish and Wildlife (marine zone)",
+   "saltwaterURL": "https://myodfw.com/fishing/marine-zone",
+   "licenseURL": "https://myodfw.com/fishing/licensing-info",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-pa",
+   "state": "PA",
+   "name": "Pennsylvania",
+   "agency": "Fish and Boat Commission",
+   "regulationsURL": "https://pa.gov/agencies/fishandboat/fishing/regulations",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://www.pa.gov/agencies/fishandboat/fishing/buy-fishing-license-permit",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ri",
+   "state": "RI",
+   "name": "Rhode Island",
+   "agency": "DEM Division of Fish and Wildlife",
+   "regulationsURL": "https://dem.ri.gov/programs/fish-wildlife/freshwater-fisheries/fwsizes.php",
+   "saltwaterAgency": "DEM Division of Marine Fisheries",
+   "saltwaterURL": "https://dem.ri.gov/programs/marine-fisheries/mfsizes.php",
+   "licenseURL": "https://dem.ri.gov/natural-resources-bureau/natural-resources-divisions/fish-wildlife/freshwater-fishing/licenses-0",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-sc",
+   "state": "SC",
+   "name": "South Carolina",
+   "agency": "Department of Natural Resources",
+   "regulationsURL": "https://www.dnr.sc.gov/regs/fishing.html",
+   "saltwaterAgency": "DNR Marine Resources",
+   "saltwaterURL": "https://saltwaterfishing.sc.gov/rulesandregs.html",
+   "licenseURL": "https://www.dnr.sc.gov/purchase.html",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-sd",
+   "state": "SD",
+   "name": "South Dakota",
+   "agency": "Game, Fish and Parks",
+   "regulationsURL": "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://gfp.sd.gov/fish-requirements/",
+   "checkedAt": "2026-12-27T02:59:36Z",
+   "note": "Opens the 2026 handbook. Check for a newer edition."
+  },
+  {
+   "jurisdictionID": "us-tn",
+   "state": "TN",
+   "name": "Tennessee",
+   "agency": "Wildlife Resources Agency",
+   "regulationsURL": "https://www.tn.gov/twra/fishing-regs.html",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://www.tn.gov/twra/license-sales/fishing-licenses.html",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-tx",
+   "state": "TX",
+   "name": "Texas",
+   "agency": "Parks and Wildlife Department",
+   "regulationsURL": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/freshwater-fishing-landing-page",
+   "saltwaterAgency": "Texas Parks and Wildlife Department (saltwater)",
+   "saltwaterURL": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/",
+   "licenseURL": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-ut",
+   "state": "UT",
+   "name": "Utah",
+   "agency": "Division of Wildlife Resources",
+   "regulationsURL": "https://wildlife.utah.gov/fishing/fishing-regulations.html",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://wildlife.utah.gov/licenses/differences",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-vt",
+   "state": "VT",
+   "name": "Vermont",
+   "agency": "Fish and Wildlife Department",
+   "regulationsURL": "https://www.vtfishandwildlife.com/fish/fishing-regulations",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://www.vtfishandwildlife.com/licenses-and-lotteries/license-center/license-buying-faqs",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-va",
+   "state": "VA",
+   "name": "Virginia",
+   "agency": "Department of Wildlife Resources",
+   "regulationsURL": "https://dwr.virginia.gov/fishing/regulations/",
+   "saltwaterAgency": "Marine Resources Commission",
+   "saltwaterURL": "https://www.mrc.virginia.gov/Recreational",
+   "licenseURL": "https://dwr.virginia.gov/fishing/regulations/licenses/",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-wa",
+   "state": "WA",
+   "name": "Washington",
+   "agency": "Department of Fish and Wildlife",
+   "regulationsURL": "https://wdfw.wa.gov/fishing/regulations",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://wdfw.wa.gov/licenses/fishing",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-wv",
+   "state": "WV",
+   "name": "West Virginia",
+   "agency": "Division of Natural Resources",
+   "regulationsURL": "https://wvdnr.gov/fishing/fishing-regulations/",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://wvdnr.gov/buy-a-license/",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-wi",
+   "state": "WI",
+   "name": "Wisconsin",
+   "agency": "Department of Natural Resources",
+   "regulationsURL": "https://dnr.wisconsin.gov/topic/Fishing/regulations",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "jurisdictionID": "us-wy",
+   "state": "WY",
+   "name": "Wyoming",
+   "agency": "Game and Fish Department",
+   "regulationsURL": "https://wgfd.wyo.gov/regulations?nid=198",
+   "saltwaterAgency": null,
+   "saltwaterURL": null,
+   "licenseURL": "https://wgfd.wyo.gov/licenses-applications",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  }
+ ],
+ "federal": [
+  {
+   "id": "noaa-greater-atlantic",
+   "name": "NOAA Fisheries: Greater Atlantic recreational regulations",
+   "url": "https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "id": "noaa-southeast",
+   "name": "NOAA Fisheries: Southeast recreational fishing",
+   "url": "https://www.fisheries.noaa.gov/recreational-fishing/recreational-fishing-southeast",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "id": "noaa-west-coast",
+   "name": "NOAA Fisheries: West Coast recreational fisheries",
+   "url": "https://www.fisheries.noaa.gov/west-coast/recreational-fishing/recreational-fisheries-west-coast",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "id": "noaa-alaska",
+   "name": "NOAA Fisheries: Sport halibut fishing in Alaska",
+   "url": "https://www.fisheries.noaa.gov/alaska/resources-fishing/sport-halibut-fishing-alaska",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "id": "noaa-pacific-islands",
+   "name": "NOAA Fisheries: Pacific Islands recreational and non-commercial fishing",
+   "url": "https://www.fisheries.noaa.gov/pacific-islands/resources-fishing/recreational-and-non-commercial-fishing-pacific-islands",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "id": "usfws-refuge-fishing",
+   "name": "U.S. Fish and Wildlife Service: fishing",
+   "url": "https://www.fws.gov/activity/fishing",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "id": "nps-fishing",
+   "name": "National Park Service: fishing",
+   "url": "https://www.nps.gov/subjects/fishing/fishing.htm",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  },
+  {
+   "id": "bia-tribal-directory",
+   "name": "Bureau of Indian Affairs: Tribal Leaders Directory",
+   "url": "https://www.bia.gov/service/tribal-leaders-directory",
+   "checkedAt": "2026-12-27T02:59:36Z"
+  }
+ ]
+}

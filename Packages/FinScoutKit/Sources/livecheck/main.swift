@@ -3,7 +3,8 @@ import Foundation
 
 // Calls the real US government services through the app's own code, for two fixed public places.
 // Usage: livecheck <stations.json>. Exits with 1 if any service that should answer does not.
-let stations = try JSONDecoder().decode(StationPack.self, from: Data(contentsOf: URL(filePath: CommandLine.arguments[1]))).stations
+let file = URL(filePath: CommandLine.arguments[1])
+let stations = try PackStore(directory: file.deletingLastPathComponent()).load(StationPack.self, file.lastPathComponent).stations
 let folder = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
 let service = ConditionsService(loader: CachedLoader(fetcher: URLSessionFetcher(), cache: ResponseCache(directory: folder)))
 var failures = 0

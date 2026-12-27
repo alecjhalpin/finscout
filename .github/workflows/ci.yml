@@ -25,7 +25,7 @@ jobs:
     container: swift:6.4-noble
     steps:
       - uses: actions/checkout@v4
-      - run: swift run --package-path Packages/FinScoutKit livecheck "$PWD/data/stations-us-ga.json"
+      - run: swift run --package-path Packages/FinScoutKit livecheck "$PWD/FinScout/Data/stations-us-ga.json"
 
   app-release:
     name: Release build
@@ -45,27 +45,27 @@ jobs:
         run: du -sh build/dd/Build/Products/Release-iphoneos/FinScout.app
 
   app-ui:
-    name: UI tests and screenshots (${{ matrix.size }})
+    name: UI tests and screenshots (${{ matrix.set }})
     runs-on: xcode-27
     timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
-        size: [small, large]
+        set: [small, large tours, large flows]
     steps:
       - uses: actions/checkout@v4
       - name: Build, test and capture
-        run: scripts/ci_simulator.sh ${{ matrix.size }}
+        run: scripts/ci_simulator.sh ${{ matrix.set }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: screenshots-${{ matrix.size }}
+          name: screenshots-${{ matrix.set }}
           path: build/screenshots
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: logs-${{ matrix.size }}
+          name: logs-${{ matrix.set }}
           path: build/*.log
 
   publish-screenshots:

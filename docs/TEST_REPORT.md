@@ -7,10 +7,10 @@ Every push to `main` runs these checks on GitHub's standard hosted machines. Res
 |---|---|---|
 | Logic tests | `swift test --package-path Packages/FinScoutKit` | Linux |
 | Data check | `swift run --package-path Packages/FinScoutKit packcheck "$PWD/data"` | By hand, before data is committed |
-| Live weather, tide and river services | `swift run --package-path Packages/FinScoutKit livecheck "$PWD/data/stations-us-ga.json"` | Linux |
+| Live weather, tide and river services | `swift run --package-path Packages/FinScoutKit livecheck "$PWD/FinScout/Data/stations-us-ga.json"` | Linux |
 | Release build | `xcodebuild build -configuration Release` for `generic/platform=iOS`, unsigned | Mac, Xcode 27 |
 | Screen tests, small phone | `scripts/ci_simulator.sh small` | iPhone 17e simulator, UTC |
-| Screen tests, large phone | `scripts/ci_simulator.sh large` | iPhone 18 Pro Max simulator, Georgia time |
+| Screen tests, large phone | `scripts/ci_simulator.sh large`, split over two machines as `large tours` and `large flows` | iPhone 18 Pro Max simulator, Georgia time |
 
 ## Baseline: 27 December 2026, commit b828630, [run 52058574214](https://github.com/alecjhalpin/finscout/actions/runs/52058574214)
 | Check | Result |

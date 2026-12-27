@@ -1,8 +1,10 @@
 #!/bin/bash
-# Builds the app, runs the UI tests on one simulator and exports screenshots. Usage: scripts/ci_simulator.sh small|large
+# Builds the app, runs the UI tests on one simulator and exports screenshots. Usage: scripts/ci_simulator.sh small|large [tours|flows]
+# "tours" and "flows" split the large set in two, so two machines can run it at once. Together they are the full set.
 set -uo pipefail
 cd "$(dirname "$0")/.."
 size="${1:-large}"
+part="${2:-all}"
 mkdir -p build/screenshots
 entry="$(python3 scripts/pick_simulators.py "$size")" || exit 1
 udid="${entry%%|*}"; name="${entry#*|}"
@@ -20,6 +22,11 @@ wait
 date
 # The full set runs on the large phone. The small one checks layout.
 only=(-skip-testing:FinScoutUITests/ScreenshotTests/testRealAppAndLiveAccess)
+tests=FinScoutUITests/ScreenshotTests
+case "$part" in
+  tours) only=(-only-testing:$tests/testTourLight -only-testing:$tests/testTourDark -only-testing:$tests/testTourLargeText) ;;
+  flows) only+=(-skip-testing:$tests/testTourLight -skip-testing:$tests/testTourDark -skip-testing:$tests/testTourLargeText) ;;
+esac
 if [ "$size" = small ]; then only=(-only-testing:FinScoutUITests/ScreenshotTests/testTourLight -only-testing:FinScoutUITests/ScreenshotTests/testTourLargeText -only-testing:FinScoutUITests/ScreenshotTests/testCatchFlow); fi
 xcodebuild test-without-building -project FinScout.xcodeproj -scheme FinScout -destination "id=$udid" -derivedDataPath build/dd \
   -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 240 -maximum-test-execution-time-allowance 300 \
@@ -30,7 +37,7 @@ xcrun xcresulttool export attachments --path build/run.xcresult --output-path bu
 # If the filter fails, publish nothing.
 python3 scripts/name_screenshots.py build/screenshots || { echo "error: screenshot filter failed"; rm -rf build/screenshots; status=1; }
 # The live test runs alone. Its full log and result stay on the runner, because they can hold Georgia DNR data.
-if [ "$size" = large ]; then
+if [ "$size" = large ] && [ "$part" != tours ]; then
   live_dir="${RUNNER_TEMP:-$(mktemp -d)}"
   xcodebuild test-without-building -project FinScout.xcodeproj -scheme FinScout -destination "id=$udid" -derivedDataPath build/dd \
     -parallel-testing-enabled NO -test-timeouts-enabled YES -maximum-test-execution-time-allowance 300 \

@@ -7,6 +7,7 @@ struct AppData: Sendable {
     var species = SpeciesIndex([])
     var speciesSources: [Source] = []
     var access: AccessPack?
+    var liveAccess: LiveAccessRules?
     var stations: StationPack?
     var directory: OfficialDirectory?
     var resolver = LocationResolver(boundaries: StateBoundaries(outlines: []))
@@ -34,6 +35,7 @@ struct AppData: Sendable {
             d.speciesSources = s.sources
         }
         d.access = attempt(accessFile) { try store.load(AccessPack.self, accessFile) }.flatMap { $0.dataClass == .production ? $0 : nil }
+        d.liveAccess = attempt("live-access-us-ga.json") { try store.load(LiveAccessRules.self, "live-access-us-ga.json") }
         d.stations = attempt(stationsFile) { try store.load(StationPack.self, stationsFile) }
         d.directory = attempt("official-directory.json") { try store.load(OfficialDirectory.self, "official-directory.json") }
         if let b = attempt("state-outlines.json", { try store.load(StateBoundaries.File.self, "state-outlines.json") }) {

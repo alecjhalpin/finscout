@@ -34,6 +34,13 @@ final class AppModel {
     /// The clock. Fixed in demo mode so screenshots do not change from day to day.
     let now: () -> Date
 
+    /// Georgia DNR places, read from its own map service. Kept on this device only.
+    private(set) var liveAccess: LoadState<[AccessPoint]> = .idle
+    private(set) var accessPoints: [AccessPoint]
+    private(set) var closuresComparedAt: Date?
+    private let liveService: LiveAccessService?
+    private var lastLiveRequest: Date?
+
     private(set) var journal = Journal()
     private(set) var journalProblem: String?
     private(set) var journalIsReadOnly = false
@@ -46,15 +53,19 @@ final class AppModel {
     }
     private let defaults: UserDefaults
 
-    init(data: AppData, identifier: any FishIdentifying, evaluator: RuleEvaluator, fetcher: any HTTPFetching, directory: URL, defaults: UserDefaults, isDemo: Bool, now: @escaping @Sendable () -> Date = { Date() }) {
+    init(data: AppData, identifier: any FishIdentifying, evaluator: RuleEvaluator, fetcher: any HTTPFetching, directory: URL, caches: URL, defaults: UserDefaults, isDemo: Bool, now: @escaping @Sendable () -> Date = { Date() }) {
         self.data = data
         self.identifier = identifier
         self.evaluator = evaluator
         self.isDemo = isDemo
         self.now = now
         self.defaults = defaults
-        responseCache = ResponseCache(directory: directory.appending(path: "ProviderCache"))
-        conditions = ConditionsService(loader: CachedLoader(fetcher: fetcher, cache: responseCache, now: now))
+        // Caches can be cleared by the system and are never backed up. Everything there can be fetched again.
+        responseCache = ResponseCache(directory: caches.appending(path: "ProviderCache"))
+        let loader = CachedLoader(fetcher: fetcher, cache: responseCache, now: now)
+        conditions = ConditionsService(loader: loader)
+        liveService = data.liveAccess.map { LiveAccessService(loader: loader, rules: $0) }
+        accessPoints = data.access?.points ?? []
         photos = PhotoStore(directory: directory.appending(path: "Photos"))
         location = LocationService()
         file = JournalFile(url: directory.appending(path: "journal.json"))
@@ -70,6 +81,27 @@ final class AppModel {
             journalIsReadOnly = true
             journalProblem = "The journal could not be read. The files were left as they are, and new changes will not be saved."
         }
+    }
+
+    /// Called when Explore first opens, and on request. Never at launch and never in the background.
+    func loadLiveAccess(force: Bool = false) async {
+        guard let liveService else { return }
+        if case .loading = liveAccess { return }
+        if let last = lastLiveRequest, now().timeIntervalSince(last) < 600, liveAccess.value != nil { return }
+        let previous = liveAccess
+        liveAccess = .loading
+        guard let state = try? await liveService.load(force: force) else { liveAccess = previous; return }
+        lastLiveRequest = now()
+        liveAccess = state
+        closuresComparedAt = (try? await liveService.currentRules())??.closures.comparedAt
+        if let live = state.value { accessPoints = LiveAccessParser.join(bundled: data.access?.points ?? [], live: live) }
+    }
+
+    /// Where a place's data came from, whether bundled or live.
+    func accessSource(_ id: String) -> Source? {
+        if let s = data.access?.sources.first(where: { $0.id == id }) { return s }
+        guard let l = data.liveAccess?.source, l.id == id else { return nil }
+        return Source(id: l.id, jurisdictionID: "us-ga", authority: l.authority, officialURL: l.officialURL, title: l.title, rights: l.rights, reviewStatus: .unreviewed)
     }
 
     /// The only way the journal changes. Saves after every edit.
@@ -111,6 +143,9 @@ final class AppModel {
         await writer.deleteAll(file)
         photos.deleteAll()
         await responseCache.clear()
+        liveAccess = .idle
+        lastLiveRequest = nil
+        accessPoints = data.access?.points ?? []
         preferences = Preferences(hasSeenIntro: true)
         journalIsReadOnly = false
         journalProblem = nil

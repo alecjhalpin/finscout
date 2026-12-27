@@ -20,7 +20,7 @@ for entry in "${devices[@]}"; do
   echo "== $name ($udid)"
   xcodebuild test-without-building -project FinScout.xcodeproj -scheme FinScout -destination "id=$udid" \
     -derivedDataPath build/dd -resultBundlePath "build/run$n.xcresult" > "build/test$n.log" 2>&1 || status=1
-  grep -E "error:|Test Case.*(passed|failed)|Executed|TEST " "build/test$n.log" | tail -80
+  grep -E "error:|Test Case.*(passed|failed)|Executed|TEST |LIVE ACCESS|XCTAssert" "build/test$n.log" | tail -80
   out="build/screenshots/${name// /-}"; mkdir -p "$out"
   xcrun xcresulttool export attachments --path "build/run$n.xcresult" --output-path "$out" || true
   python3 scripts/name_screenshots.py "$out" || true

@@ -19,7 +19,7 @@ struct ExploreView: View {
     private static let maximumPins = 120
 
     private var points: [AccessPoint] {
-        var all = model.data.access?.points ?? []
+        var all = model.accessPoints
         let known = Set(all.map(\.id))
         all += model.journal.savedAccess.filter { !known.contains($0.id) }
         return all
@@ -39,6 +39,7 @@ struct ExploreView: View {
         NavigationStack {
             VStack(spacing: 0) {
                 header
+                liveStatus
                 if points.isEmpty {
                     ScrollView { NoAccessData() }
                 } else if showsList {
@@ -50,6 +51,7 @@ struct ExploreView: View {
             .screenBackground()
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(item: $detail) { AccessDetailView(point: $0) }
+            .task { await model.loadLiveAccess() }
             .sheet(isPresented: $showsFilters) { AccessFilterView(filter: $filter, hasOrigin: origin != nil) }
         }
         .onChange(of: filter) { if let id = selectedID, !self.results.contains(where: { $0.point.id == id }) { selectedID = nil } }
@@ -102,6 +104,27 @@ struct ExploreView: View {
         .foregroundStyle(Palette.text)
         .padding(.horizontal, Space.gutter)
         .padding(.vertical, 10)
+    }
+
+    /// A failed load must never look like an empty map.
+    @ViewBuilder private var liveStatus: some View {
+        switch model.liveAccess {
+        case .loading:
+            HStack(spacing: 8) { ProgressView(); Text("Loading Georgia DNR places").font(.footnote) }.padding(.bottom, 8)
+        case .failed(let e, let last):
+            VStack(alignment: .leading, spacing: 6) {
+                Banner(kind: .attention, title: last == nil ? "Georgia DNR places can't be loaded right now" : "Showing DNR places saved \(last!.fetchedAt.formatted(date: .abbreviated, time: .omitted))", message: "\(e.message) This map is not complete.")
+                HStack {
+                    Button("Try again") { Task { await model.loadLiveAccess(force: true) } }
+                    Spacer()
+                    if let u = model.data.liveAccess.flatMap({ URL(string: $0.source.officialURL) }) { Link("DNR map", destination: u) }
+                }
+                .font(.subheadline.weight(.semibold)).foregroundStyle(Palette.teal).frame(minHeight: 44)
+            }
+            .padding(.horizontal, Space.gutter)
+        case .unavailable(let m): Banner(message: m).padding(.horizontal, Space.gutter)
+        default: EmptyView()
+        }
     }
 
     private func map(_ results: [(point: AccessPoint, meters: Double?)]) -> some View {
@@ -158,8 +181,10 @@ struct ExploreView: View {
         } else {
             VStack(alignment: .leading, spacing: 4) {
                 Text(results.count == 1 ? "1 place" : "\(results.count) places").font(.headline)
-                Text("Listed as public by the agency that manages them. Coverage is still small, so a missing place does not mean there is no access.")
-                    .font(.footnote).foregroundStyle(Palette.muted)
+                Text("Listed as public by the agencies. A missing place does not mean there is no access.").font(.footnote).foregroundStyle(Palette.muted)
+                if case .loaded(let f, _) = model.liveAccess, let s = model.data.liveAccess?.source {
+                    Text("Access data: \(s.authority), read \(f.fetchedAt.formatted(date: .abbreviated, time: .omitted)), and US federal agencies.").font(.footnote).foregroundStyle(Palette.muted)
+                }
             }
             .panel(padding: 14)
         }
@@ -179,6 +204,7 @@ struct ExploreView: View {
             }
             .padding(Space.gutter)
         }
+        .refreshable { await model.loadLiveAccess(force: true) }
     }
 
     private func recenter() async {

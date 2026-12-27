@@ -8,7 +8,7 @@ struct AccessDetailView: View {
     @State private var confirmsDirections = false
 
     private var standing: AccessStanding { point.standing(on: model.today) }
-    private var source: Source? { model.data.access?.sources.first { $0.id == point.sourceID } }
+    private var source: Source? { model.accessSource(point.sourceID) }
 
     var body: some View {
         ScrollView {
@@ -61,6 +61,9 @@ struct AccessDetailView: View {
                 if let notes = point.notes { Text(notes).font(.footnote).foregroundStyle(Palette.muted) }
                 if let url = point.officialURL { OfficialLinkRow(title: "Agency page for this place", subtitle: "Closures, hours and rules", url: url).panel() }
                 if let source { SectionTitle(text: "Source"); SourceStrip(source: source) }
+                if let c = model.data.liveAccess?.closures, point.state == "GA" || point.id.hasPrefix("ga-") {
+                    OfficialLinkRow(title: "Georgia DNR closures", subtitle: "FinScout last compared this page on \((model.closuresComparedAt ?? c.comparedAt).formatted(date: .abbreviated, time: .omitted)). Check it before you go.", url: c.url).panel()
+                }
                 rulesCard
                 Button { UIPasteboard.general.string = "FinScout place report\nID: \(point.id)\nName: \(point.name)\nData version: \(model.data.access?.version ?? "unknown")\nWhat is wrong: " } label: {
                     Label("Copy a correction report", systemImage: "doc.on.clipboard")

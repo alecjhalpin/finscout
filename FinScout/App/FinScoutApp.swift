@@ -7,9 +7,20 @@ struct FinScoutApp: App {
     var body: some Scene {
         WindowGroup {
             RootView()
+                .preferredColorScheme(Self.testScheme)
                 .environment(model)
                 .tint(Palette.pine)
         }
+    }
+}
+
+extension FinScoutApp {
+    /// UI tests ask for a scheme with "-dark". Everyone else follows the system.
+    static var testScheme: ColorScheme? {
+        #if DEBUG
+        if ProcessInfo.processInfo.arguments.contains("-dark") { return .dark }
+        #endif
+        return nil
     }
 }
 
@@ -20,7 +31,7 @@ extension AppModel {
         #endif
         let support = URL.applicationSupportDirectory.appending(path: "FinScout")
         return AppModel(data: AppData.load(from: Bundle.main.resourceURL ?? Bundle.main.bundleURL), identifier: IdentifierFactory.make(),
-                        evaluator: RuleEvaluator(environment: .production), fetcher: URLSessionFetcher(), directory: support, defaults: .standard, isDemo: false)
+                        evaluator: RuleEvaluator(environment: .production), fetcher: URLSessionFetcher(), directory: support, caches: URL.cachesDirectory.appending(path: "FinScout"), defaults: .standard, isDemo: false)
     }
 }
 

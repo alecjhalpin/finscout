@@ -1,0 +1,381 @@
+{
+ "dataClass": "synthetic",
+ "fetchedAt": "2026-12-27T03:00:00Z",
+ "dropped": {
+  "marina (business)": 1,
+  "South Carolina": 1,
+  "outside Georgia bounds": 1,
+  "no fishing or boating access type": 1
+ },
+ "points": [
+  {
+   "id": "ga-dnr-00000000-0000-0000-0000-000000000001",
+   "sourceID": "wrd",
+   "sourceFeatureID": "00000000-0000-0000-0000-000000000001",
+   "mergedFrom": [],
+   "name": "Test Landing",
+   "kinds": [
+    "boatRamp"
+   ],
+   "waterClasses": [
+    "freshwater"
+   ],
+   "waterbodyName": "Test Lake",
+   "waterbodyID": null,
+   "latitude": 33.0,
+   "longitude": -83.5,
+   "coordinateQuality": "approximate",
+   "access": "public",
+   "operation": "open",
+   "managingAgency": "Georgia DNR, Wildlife Resources Division",
+   "county": "Jasper",
+   "state": "GA",
+   "amenities": {
+    "parking": "unknown",
+    "restrooms": "no",
+    "wheelchairAccessible": "unknown",
+    "lighting": "unknown",
+    "fishCleaning": "unknown"
+   },
+   "fee": "no",
+   "feeDescription": null,
+   "permitRequired": "unknown",
+   "permitDescription": null,
+   "hours": null,
+   "targetTaxonIDs": [
+    "itis-168141"
+   ],
+   "officialURL": "https://georgiawildlife.com/test",
+   "lastCheckedAt": "2026-12-27T03:00:00Z",
+   "refreshBy": "2027-01-26",
+   "verification": "verified",
+   "notes": "DNR lists accessible parking (Y)."
+  },
+  {
+   "id": "ga-dnr-00000000-0000-0000-0000-000000000002",
+   "sourceID": "wrd",
+   "sourceFeatureID": "00000000-0000-0000-0000-000000000002",
+   "mergedFrom": [],
+   "name": "Test Landing",
+   "kinds": [
+    "boatRamp"
+   ],
+   "waterClasses": [
+    "freshwater"
+   ],
+   "waterbodyName": "Test Lake",
+   "waterbodyID": null,
+   "latitude": 33.0,
+   "longitude": -83.5,
+   "coordinateQuality": "approximate",
+   "access": "unknown",
+   "operation": "unknown",
+   "managingAgency": "US Army Corps of Engineers",
+   "county": "Jasper",
+   "state": "GA",
+   "amenities": {
+    "parking": "unknown",
+    "restrooms": "no",
+    "wheelchairAccessible": "unknown",
+    "lighting": "unknown",
+    "fishCleaning": "unknown"
+   },
+   "fee": "no",
+   "feeDescription": null,
+   "permitRequired": "unknown",
+   "permitDescription": null,
+   "hours": null,
+   "targetTaxonIDs": [],
+   "officialURL": "https://georgiawildlife.com/boating/boater-resources",
+   "lastCheckedAt": "2026-12-27T03:00:00Z",
+   "refreshBy": "2027-01-26",
+   "verification": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "ga-dnr-00000000-0000-0000-0000-000000000003",
+   "sourceID": "wrd",
+   "sourceFeatureID": "00000000-0000-0000-0000-000000000003",
+   "mergedFrom": [],
+   "name": "Test Landing",
+   "kinds": [
+    "boatRamp"
+   ],
+   "waterClasses": [
+    "freshwater"
+   ],
+   "waterbodyName": "Test Lake",
+   "waterbodyID": null,
+   "latitude": 33.0,
+   "longitude": -83.5,
+   "coordinateQuality": "approximate",
+   "access": "unknown",
+   "operation": "closed",
+   "managingAgency": "US Army Corps of Engineers",
+   "county": "Jasper",
+   "state": "GA",
+   "amenities": {
+    "parking": "unknown",
+    "restrooms": "no",
+    "wheelchairAccessible": "unknown",
+    "lighting": "unknown",
+    "fishCleaning": "unknown"
+   },
+   "fee": "no",
+   "feeDescription": null,
+   "permitRequired": "unknown",
+   "permitDescription": null,
+   "hours": null,
+   "targetTaxonIDs": [],
+   "officialURL": "https://georgiawildlife.com/boating/boater-resources",
+   "lastCheckedAt": "2026-12-27T03:00:00Z",
+   "refreshBy": "2027-01-26",
+   "verification": "pendingReview",
+   "notes": null
+  },
+  {
+   "id": "ga-dnr-00000000-0000-0000-0000-000000000004",
+   "sourceID": "wrd",
+   "sourceFeatureID": "00000000-0000-0000-0000-000000000004",
+   "mergedFrom": [],
+   "name": "Test Landing",
+   "kinds": [
+    "boatRamp"
+   ],
+   "waterClasses": [
+    "freshwater"
+   ],
+   "waterbodyName": "Test Lake",
+   "waterbodyID": null,
+   "latitude": 33.0,
+   "longitude": -83.5,
+   "coordinateQuality": "approximate",
+   "access": "restricted",
+   "operation": "unknown",
+   "managingAgency": "US Army Corps of Engineers",
+   "county": "Jasper",
+   "state": "GA",
+   "amenities": {
+    "parking": "unknown",
+    "restrooms": "no",
+    "wheelchairAccessible": "unknown",
+    "lighting": "unknown",
+    "fishCleaning": "unknown"
+   },
+   "fee": "no",
+   "feeDescription": null,
+   "permitRequired": "unknown",
+   "permitDescription": null,
+   "hours": null,
+   "targetTaxonIDs": [],
+   "officialURL": "https://georgiawildlife.com/boating/boater-resources",
+   "lastCheckedAt": "2026-12-27T03:00:00Z",
+   "refreshBy": "2027-01-26",
+   "verification": "pendingReview",
+   "notes": "DNR note: Access is restricted to campers"
+  },
+  {
+   "id": "ga-dnr-00000000-0000-0000-0000-000000000005",
+   "sourceID": "wrd",
+   "sourceFeatureID": "00000000-0000-0000-0000-000000000005",
+   "mergedFrom": [],
+   "name": "Test PFA - Pond",
+   "kinds": [
+    "bank"
+   ],
+   "waterClasses": [
+    "freshwater"
+   ],
+   "waterbodyName": "Test Lake",
+   "waterbodyID": null,
+   "latitude": 33.0,
+   "longitude": -83.5,
+   "coordinateQuality": "approximate",
+   "access": "public",
+   "operation": "open",
+   "managingAgency": "Georgia DNR, Wildlife Resources Division",
+   "county": "Jasper",
+   "state": "GA",
+   "amenities": {
+    "parking": "unknown",
+    "restrooms": "no",
+    "wheelchairAccessible": "unknown",
+    "lighting": "unknown",
+    "fishCleaning": "unknown"
+   },
+   "fee": "no",
+   "feeDescription": null,
+   "permitRequired": "yes",
+   "permitDescription": "For property access, DNR requires one of: a hunting licence, a fishing licence or a Lands Pass. A fishing licence is required to fish.",
+   "hours": null,
+   "targetTaxonIDs": [],
+   "officialURL": "https://georgiawildlife.com/boating/boater-resources",
+   "lastCheckedAt": "2026-12-27T03:00:00Z",
+   "refreshBy": "2027-01-26",
+   "verification": "verified",
+   "notes": null
+  },
+  {
+   "id": "ga-dnr-00000000-0000-0000-0000-000000000006",
+   "sourceID": "wrd",
+   "sourceFeatureID": "00000000-0000-0000-0000-000000000006",
+   "mergedFrom": [],
+   "name": "Test Landing",
+   "kinds": [
+    "boatRamp"
+   ],
+   "waterClasses": [
+    "freshwater"
+   ],
+   "waterbodyName": "Test Lake",
+   "waterbodyID": null,
+   "latitude": 33.0,
+   "longitude": -83.5,
+   "coordinateQuality": "approximate",
+   "access": "public",
+   "operation": "seasonal",
+   "managingAgency": "Georgia DNR, Wildlife Resources Division",
+   "county": "Jasper",
+   "state": "GA",
+   "amenities": {
+    "parking": "unknown",
+    "restrooms": "no",
+    "wheelchairAccessible": "unknown",
+    "lighting": "unknown",
+    "fishCleaning": "unknown"
+   },
+   "fee": "yes",
+   "feeDescription": null,
+   "permitRequired": "unknown",
+   "permitDescription": null,
+   "hours": null,
+   "targetTaxonIDs": [],
+   "officialURL": "https://georgiawildlife.com/boating/boater-resources",
+   "lastCheckedAt": "2026-12-27T03:00:00Z",
+   "refreshBy": "2027-01-26",
+   "verification": "verified",
+   "notes": null
+  },
+  {
+   "id": "ga-dnr-00000000-0000-0000-0000-000000000007",
+   "sourceID": "wrd",
+   "sourceFeatureID": "00000000-0000-0000-0000-000000000007",
+   "mergedFrom": [],
+   "name": "US Highway 1 (SR4)",
+   "kinds": [
+    "boatRamp"
+   ],
+   "waterClasses": [
+    "freshwater"
+   ],
+   "waterbodyName": "Ogeechee River",
+   "waterbodyID": null,
+   "latitude": 33.0,
+   "longitude": -83.5,
+   "coordinateQuality": "approximate",
+   "access": "public",
+   "operation": "closed",
+   "managingAgency": "Georgia DNR, Wildlife Resources Division",
+   "county": "Jefferson",
+   "state": "GA",
+   "amenities": {
+    "parking": "unknown",
+    "restrooms": "no",
+    "wheelchairAccessible": "unknown",
+    "lighting": "unknown",
+    "fishCleaning": "unknown"
+   },
+   "fee": "no",
+   "feeDescription": null,
+   "permitRequired": "unknown",
+   "permitDescription": null,
+   "hours": null,
+   "targetTaxonIDs": [],
+   "officialURL": "https://georgiawildlife.com/boating/boater-resources",
+   "lastCheckedAt": "2026-12-27T03:00:00Z",
+   "refreshBy": "2027-01-26",
+   "verification": "verified",
+   "notes": "Closed for bridge replacement; no reopening date (page item updated 8/10/23). Source: https://georgiawildlife.com/closures"
+  },
+  {
+   "id": "ga-dnr-00000000-0000-0000-0000-000000000008",
+   "sourceID": "wrd",
+   "sourceFeatureID": "00000000-0000-0000-0000-000000000008",
+   "mergedFrom": [],
+   "name": "Test Landing",
+   "kinds": [
+    "boatRamp"
+   ],
+   "waterClasses": [],
+   "waterbodyName": "Test Lake",
+   "waterbodyID": null,
+   "latitude": 33.0,
+   "longitude": -83.5,
+   "coordinateQuality": "approximate",
+   "access": "public",
+   "operation": "open",
+   "managingAgency": "Georgia DNR, Wildlife Resources Division",
+   "county": "Glynn",
+   "state": "GA",
+   "amenities": {
+    "parking": "unknown",
+    "restrooms": "no",
+    "wheelchairAccessible": "unknown",
+    "lighting": "unknown",
+    "fishCleaning": "unknown"
+   },
+   "fee": "no",
+   "feeDescription": null,
+   "permitRequired": "unknown",
+   "permitDescription": null,
+   "hours": null,
+   "targetTaxonIDs": [],
+   "officialURL": "https://georgiawildlife.com/boating/boater-resources",
+   "lastCheckedAt": "2026-12-27T03:00:00Z",
+   "refreshBy": "2027-01-26",
+   "verification": "verified",
+   "notes": null
+  },
+  {
+   "id": "ga-dnr-00000000-0000-0000-0000-000000000012",
+   "sourceID": "wrd",
+   "sourceFeatureID": "00000000-0000-0000-0000-000000000012",
+   "mergedFrom": [],
+   "name": "Jones Bridge",
+   "kinds": [
+    "boatRamp"
+   ],
+   "waterClasses": [
+    "freshwater"
+   ],
+   "waterbodyName": "Test Lake",
+   "waterbodyID": null,
+   "latitude": 33.0,
+   "longitude": -83.5,
+   "coordinateQuality": "approximate",
+   "access": "public",
+   "operation": "unknown",
+   "managingAgency": "National Park Service",
+   "county": "Jasper",
+   "state": "GA",
+   "amenities": {
+    "parking": "unknown",
+    "restrooms": "no",
+    "wheelchairAccessible": "unknown",
+    "lighting": "unknown",
+    "fishCleaning": "unknown"
+   },
+   "fee": "no",
+   "feeDescription": null,
+   "permitRequired": "unknown",
+   "permitDescription": null,
+   "hours": "30 minutes before sunrise to 30 minutes after sunset (National Park Service rule for boating and fishing on this river)",
+   "targetTaxonIDs": [],
+   "officialURL": "https://www.nps.gov/chat/planyourvisit/boating.htm",
+   "lastCheckedAt": "2026-12-27T03:00:00Z",
+   "refreshBy": "2027-01-26",
+   "verification": "verified",
+   "notes": null
+  }
+ ]
+}

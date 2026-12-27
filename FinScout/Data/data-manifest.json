@@ -1,11 +1,16 @@
 {
  "schemaVersion": 1,
- "version": "81c36dca8b",
+ "version": "016c9f7ef2",
  "files": [
   {
    "file": "access-us-ga.json",
-   "sha256": "21b2f0fdf7d40eda16552feb01a566af2bdc47ed04e14bc67773b15aadd32030",
+   "sha256": "b25b80acc328f00cde5364157b6028d197fa73e97e86765e964d6836cb732ca7",
    "bytes": 60694
+  },
+  {
+   "file": "live-access-us-ga.json",
+   "sha256": "94e53632dd2bcdb4b123ed3bf601be2da4e9e5d08e8b237320055e5b850cf0f7",
+   "bytes": 8029
   },
   {
    "file": "official-directory.json",
@@ -16,6 +21,11 @@
    "file": "rulepack-us-ga.json",
    "sha256": "8a4145a27ccc34864ce9633ee054e7b36b0ba0d6f3d61d8cfef74197cfad13d4",
    "bytes": 166142
+  },
+  {
+   "file": "species.json",
+   "sha256": "359ac09e513369437aee4b2bcc7ee4d161af65ceba0673ac85bad164350cff4e",
+   "bytes": 178921
   },
   {
    "file": "state-outlines.json",

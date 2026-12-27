@@ -89,7 +89,7 @@ def load_ckpt(path):
 
 def main():
     a = argparse.ArgumentParser(); a.add_argument('stage', choices=STAGES); a.add_argument('--hours', type=float, default=16, help='total for all stages'); a.add_argument('--epochs', type=int); a.add_argument('--epoch-photos', type=int, default=60000)
-    a.add_argument('--workers', type=int, default=8); a.add_argument('--save-minutes', type=float, default=10); a.add_argument('--every', type=int, default=0, help='testing: use one photo in N'); a.add_argument('--random-weights', action='store_true', help='testing only'); a.add_argument('--speed-test', type=int, default=0, help='run N steps, report speed and memory, save nothing'); a.add_argument('--out', default=RUNS); a.add_argument('--size', type=int); a.add_argument('--micro', type=int); a = a.parse_args()
+    a.add_argument('--workers', type=int, default=8); a.add_argument('--save-minutes', type=float, default=10); a.add_argument('--every', type=int, default=0, help='testing: use one photo in N'); a.add_argument('--random-weights', action='store_true', help='testing only'); a.add_argument('--speed-test', type=int, default=0, help='run N steps, report speed and memory, save nothing'); a.add_argument('--out', default=RUNS); a.add_argument('--size', type=int); a.add_argument('--micro', type=int); a.add_argument('--head-lr', type=float, default=5.); a = a.parse_args()
     keep_awake(); S = dict(STAGES[a.stage]); S['size'] = a.size or S['size']; dev = 'cuda' if torch.cuda.is_available() else 'cpu'; D = os.path.join(a.out, a.stage); os.makedirs(D, exist_ok=True); done = os.path.join(D, 'results.json'); ck = os.path.join(D, 'progress.pt')
     if os.path.exists(done) and not a.speed_test: log(f'{a.stage}: already finished'); return 0
     torch.manual_seed(0); torch.backends.cuda.matmul.allow_tf32 = True
@@ -103,7 +103,10 @@ def main():
     make = lambda name, pre, dp=0., size=S['size']: timm.create_model(name, pretrained=pre, num_classes=len(classes), img_size=size, drop_path_rate=dp)
     net = make(S['model'], not a.random_weights and not C, S['drop_path']); torch.nn.init.trunc_normal_(net.head.weight, std=.01); torch.nn.init.zeros_(net.head.bias)
     ema = ModelEmaV3(net, decay=.9998, use_warmup=True, device=dev); net.to(dev)
-    opt = torch.optim.AdamW(param_groups_layer_decay(net, weight_decay=.05, no_weight_decay_list=net.no_weight_decay(), layer_decay=.75), lr=S['lr'], betas=(.9, .999)); base = [g.get('lr_scale', 1.) for g in opt.param_groups]
+    G = param_groups_layer_decay(net, weight_decay=.05, no_weight_decay_list=net.no_weight_decay(), layer_decay=.75); hd = list(net.head.parameters()); hid = {id(p) for p in hd}
+    for g in G: g['params'] = [p for p in g['params'] if id(p) not in hid]
+    G = [g for g in G if g['params']] + [dict(params=hd, weight_decay=.01, lr_scale=a.head_lr)]     # the new last layer starts from nothing, so it learns faster than the rest
+    opt = torch.optim.AdamW(G, lr=S['lr'], betas=(.9, .999)); base = [g.get('lr_scale', 1.) for g in opt.param_groups]
     teach = None
     if S.get('teacher'):
         q = os.path.join(a.out, S['teacher'], 'final.pt')

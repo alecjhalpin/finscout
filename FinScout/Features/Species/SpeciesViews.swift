@@ -96,7 +96,7 @@ struct SpeciesGuideView: View {
     var body: some View {
         let found = model.data.species.search(query, water: water).filter { !favouritesOnly || model.journal.favouriteTaxa.contains($0.id) }
         List {
-            Toggle("Favourites only", isOn: $favouritesOnly).listRowBackground(Palette.raised)
+            Toggle("Favorites only", isOn: $favouritesOnly).listRowBackground(Palette.raised)
             if found.isEmpty {
                 StateMessage(icon: "fish", title: model.data.species.taxa.isEmpty ? "No species guide" : "No match", message: model.data.species.taxa.isEmpty ? "This version of FinScout has no species list." : "Try another name or turn off a filter.").listRowBackground(Color.clear)
             }
@@ -134,7 +134,7 @@ struct SpeciesDetailView: View {
                 }
                 if let n = taxon.taxonNote { Banner(message: n) }
                 if !taxon.idClues.isEmpty {
-                    SectionTitle(text: "How to recognise it")
+                    SectionTitle(text: "How to recognize it")
                     VStack(alignment: .leading, spacing: 10) { ForEach(taxon.idClues, id: \.self) { Label($0, systemImage: "eye") } }.font(.subheadline).panel()
                 }
                 if taxon.idClues.isEmpty { Banner(message: "No sourced clues for telling this fish apart yet. Check with the agency if you are not sure.") }
@@ -171,7 +171,7 @@ struct SpeciesDetailView: View {
             ToolbarItem(placement: .primaryAction) {
                 let on = model.journal.favouriteTaxa.contains(taxon.id)
                 Button { model.edit { if $0.favouriteTaxa.remove(taxon.id) == nil { $0.favouriteTaxa.insert(taxon.id) } } } label: { Image(systemName: on ? "heart.fill" : "heart") }
-                    .accessibilityLabel(on ? "Remove from favourites" : "Add to favourites")
+                    .accessibilityLabel(on ? "Remove from favorites" : "Add to favorites")
             }
         }
         .safeAreaInset(edge: .bottom) {

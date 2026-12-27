@@ -289,7 +289,7 @@ struct AccessFilterView: View {
                 } footer: { if !hasOrigin { Text("Tap the location button on the map first.") } }
                 Section {
                     Toggle("Include places not verified", isOn: $filter.includeUnverified)
-                } footer: { Text("Also shows closed, restricted and unconfirmed places, each labelled. Do not assume you may enter them.") }
+                } footer: { Text("Also shows closed, restricted and unconfirmed places, each labeled. Do not assume you may enter them.") }
             }
             .scrollContentBackground(.hidden)
             .screenBackground()

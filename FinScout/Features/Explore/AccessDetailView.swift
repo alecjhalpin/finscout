@@ -123,7 +123,7 @@ extension AccessPoint.Kind {
     }
 }
 extension AccessPoint.CoordinateQuality {
-    var title: String { switch self { case .entrance: "Entrance"; case .facility: "The facility"; case .approximate: "Approximate"; case .centroid: "Centre of the area" } }
+    var title: String { switch self { case .entrance: "Entrance"; case .facility: "The facility"; case .approximate: "Approximate"; case .centroid: "Center of the area" } }
 }
 extension TriState {
     func text(yes: String, no: String) -> String? { switch self { case .yes: yes; case .no: no; case .unknown: nil } }

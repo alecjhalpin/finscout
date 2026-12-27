@@ -64,7 +64,7 @@ enum Demo {
     private static func fill(_ model: AppModel) {
         let start = Synthetic.now
         let place = RecordedPlace(jurisdictionID: Synthetic.state, waterbodyID: Synthetic.lake, name: "Demo Lake", waterClass: .freshwater)
-        let trip = Trip(name: "Demo morning on the lake", startedAt: start.addingTimeInterval(-4 * 3_600), timeZoneID: "America/New_York", place: place, checklist: [.init(text: "Fishing licence", isDone: true), .init(text: "Ruler and scale", isDone: true), .init(text: "Check closures and weather")])
+        let trip = Trip(name: "Demo morning on the lake", startedAt: start.addingTimeInterval(-4 * 3_600), timeZoneID: "America/New_York", place: place, checklist: [.init(text: "Fishing license", isDone: true), .init(text: "Ruler and scale", isDone: true), .init(text: "Check closures and weather")])
         let photo = try? model.photos.save(picture().jpegData(compressionQuality: 0.9) ?? Data())
         model.edit { j in
             j.start(trip)
@@ -78,7 +78,7 @@ enum Demo {
             }
             j.toggleSaved(places[0])
             j.gear = [GearItem(name: "Silver spinner", kind: .lure)]
-            j.licences = [LicenceReminder(name: "Demo licence", expires: Synthetic.day("2026-12-31"))]
+            j.licences = [LicenceReminder(name: "Demo license", expires: Synthetic.day("2026-12-31"))]
         }
     }
 

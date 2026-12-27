@@ -38,7 +38,7 @@ struct ForecastView: View {
     }
 
     private var choosePlace: some View {
-        StateMessage(icon: "cloud.sun", title: "Choose a place", message: "Pick a saved spot, search for one, or use your location. FinScout sends the weather service a position rounded to about a kilometre.") {
+        StateMessage(icon: "cloud.sun", title: "Choose a place", message: "Pick a saved spot, search for one, or use your location. FinScout sends the weather service a position rounded to about a kilometer.") {
             Button("Choose a place") { picksPlace = true }.buttonStyle(.action)
         }
         .panel()

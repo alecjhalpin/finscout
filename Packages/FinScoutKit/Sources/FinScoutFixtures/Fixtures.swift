@@ -46,7 +46,7 @@ public enum Synthetic {
                             status: RuleSet.Status = .published, dataClass: DataClass = .synthetic) -> RulePack {
         RulePack(packID: "synthetic", version: "synthetic-1", dataClass: dataClass, publishedAt: date("2026-06-01T00:00:00Z"),
                  jurisdictions: [Jurisdiction(id: state, name: "Synthetic State", type: .state, authority: "Synthetic Test Agency", timeZone: "America/New_York", officialURL: "https://example.com"),
-                                 Jurisdiction(id: "synthetic-neighbour", name: "Synthetic Neighbour", type: .state, authority: "Other Test Agency", timeZone: "America/New_York")],
+                                 Jurisdiction(id: "synthetic-neighbour", name: "Synthetic Neighbor", type: .state, authority: "Other Test Agency", timeZone: "America/New_York")],
                  waterbodies: [Waterbody(id: lake, name: "Demo Lake", jurisdictionIDs: [state], kind: .lake, waterClasses: [.freshwater]),
                                Waterbody(id: specialLake, name: "Demo Special Lake", jurisdictionIDs: [state], kind: .lake, waterClasses: [.freshwater]),
                                Waterbody(id: borderLake, name: "Demo Border Lake", jurisdictionIDs: [state, "synthetic-neighbour"], kind: .lake, waterClasses: [.freshwater], coManaged: true)],

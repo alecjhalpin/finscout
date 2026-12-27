@@ -36,6 +36,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Project file is up to date
         run: python3 scripts/make_project.py && git diff --exit-code FinScout.xcodeproj
+      - name: Text uses US spelling
+        run: python3 scripts/us_spelling.py --check
       - name: Release build compiles
         run: |
           set -o pipefail

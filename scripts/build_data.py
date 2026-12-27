@@ -2,13 +2,14 @@
 """Copies data/ into the app bundle folder and writes the hash manifest the app checks at launch.
 Every file is compacted, so the hash covers exactly the bytes that ship. Run after any change in data/."""
 import hashlib, json, pathlib, shutil
+from us_spelling import convert_data
 root = pathlib.Path(__file__).resolve().parent.parent
 src, out = root / "data", root / "FinScout/Data"
 if out.exists(): shutil.rmtree(out)
 out.mkdir(parents=True)
 files = []
 for p in sorted(src.glob("*.json")):
-    b = json.dumps(json.loads(p.read_text()), separators=(",", ":"), ensure_ascii=False, sort_keys=True).encode()
+    b = json.dumps(convert_data(json.loads(p.read_text())), separators=(",", ":"), ensure_ascii=False, sort_keys=True).encode()
     (out / p.name).write_bytes(b)
     files.append({"file": p.name, "sha256": hashlib.sha256(b).hexdigest(), "bytes": len(b)})
 images = src / "species-images"

@@ -14,6 +14,6 @@ Find public fishing access, see what the water and weather are doing, and keep a
 - A journal with photos, sizes, trips and personal bests
 - No account, no ads, no tracking
 
-FinScout tells you when it cannot be certain. It is an aid, not legal advice, and it does not check your licence. Always follow the official rules.
+FinScout tells you when it cannot be certain. It is an aid, not legal advice, and it does not check your license. Always follow the official rules.
 
 **What's new:** First version.

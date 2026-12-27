@@ -29,7 +29,7 @@ struct CatchFormView: View {
                     Text("FinScout has not confirmed that this fish may be kept.").font(.footnote).foregroundStyle(Palette.attention)
                 }
                 if !session.path.contains(.check) || session.path.last == .check { Button("Check the rules") { session.path.append(.check) } }
-            } header: { Text("What happened") } footer: { Text("Kept fish count towards your bag in later checks.") }
+            } header: { Text("What happened") } footer: { Text("Kept fish count toward your bag in later checks.") }
             Section("Photos") {
                 ForEach(Array(session.newPhotos.enumerated()), id: \.offset) { i, d in
                     HStack {

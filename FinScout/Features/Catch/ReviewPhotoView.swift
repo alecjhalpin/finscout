@@ -54,7 +54,7 @@ struct ReviewPhotoView: View {
                 Text("These fish look alike, and their rules may differ. Open each one and compare.").font(.subheadline).foregroundStyle(Palette.muted)
                 candidates(r, limit: 3)
             case .notRecognised:
-                StateMessage(icon: "questionmark.circle", title: "Not recognised", message: "The model does not know this fish or cannot see it well enough.").panel()
+                StateMessage(icon: "questionmark.circle", title: "Not recognized", message: "The model does not know this fish or cannot see it well enough.").panel()
             }
         }
     }

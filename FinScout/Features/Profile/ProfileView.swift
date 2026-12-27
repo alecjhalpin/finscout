@@ -14,7 +14,7 @@ struct ProfileView: View {
                         group("Fishing") {
                             link("Species guide", "\(model.data.species.taxa.count) species, works offline", "fish") { SpeciesGuideView() }
                             link("Rule coverage", "What FinScout has, state by state", "text.book.closed") { CoverageView() }
-                            link("Licence reminders", model.journal.licences.isEmpty ? "None set" : "\(model.journal.licences.count) set", "calendar.badge.clock") { LicencesView() }
+                            link("License reminders", model.journal.licences.isEmpty ? "None set" : "\(model.journal.licences.count) set", "calendar.badge.clock") { LicencesView() }
                             link("My gear", model.journal.gear.isEmpty ? "Nothing added" : model.journal.gear.count == 1 ? "1 item" : "\(model.journal.gear.count) items", "backpack") { GearView() }
                         }
                         group("Settings") {
@@ -91,7 +91,7 @@ struct CoverageView: View {
                     DisclosureGroup(s.name) {
                         OfficialLinkRow(title: s.agency, subtitle: "Fishing rules", url: s.regulationsURL)
                         if s.saltwaterURL != s.regulationsURL { OfficialLinkRow(title: s.saltwaterAgency ?? "Saltwater rules", subtitle: "Saltwater rules", url: s.saltwaterURL) }
-                        OfficialLinkRow(title: "Licences", subtitle: nil, url: s.licenseURL)
+                        OfficialLinkRow(title: "Licenses", subtitle: nil, url: s.licenseURL)
                         if let n = s.note { Text(n).font(.footnote).foregroundStyle(Palette.muted) }
                     }
                 }
@@ -163,9 +163,9 @@ struct LicencesView: View {
             Section { ForEach(model.journal.licences) { l in FactRow(label: l.name, value: l.expires.startOfDay(in: .current).formatted(date: .abbreviated, time: .omitted)) }
                     .onDelete { i in let gone = i.map { model.journal.licences[$0].id }; gone.forEach(LicenceNotifications.cancel); model.edit { $0.licences.remove(atOffsets: i) } }
                 if model.journal.licences.isEmpty { Text("No reminders yet").foregroundStyle(Palette.muted) }
-            } footer: { Text("FinScout does not check licences with any agency and does not know if yours is valid. Do not enter a licence number.") }
+            } footer: { Text("FinScout does not check licenses with any agency and does not know if yours is valid. Do not enter a license number.") }
             Section("Add a reminder") {
-                TextField("Name, such as Georgia fishing licence", text: $name)
+                TextField("Name, such as Georgia fishing license", text: $name)
                 DatePicker("Expires", selection: $expires, displayedComponents: .date)
                 Stepper("Remind me \(days) days before", value: $days, in: 1...90)
                 Button("Add") {
@@ -178,7 +178,7 @@ struct LicencesView: View {
                 if let note { Text(note).font(.footnote).foregroundStyle(Palette.attention) }
             }
         }
-        .scrollContentBackground(.hidden).screenBackground().navigationTitle("Licence reminders").navigationBarTitleDisplayMode(.inline)
+        .scrollContentBackground(.hidden).screenBackground().navigationTitle("License reminders").navigationBarTitleDisplayMode(.inline)
     }
 }
 
@@ -209,9 +209,9 @@ struct PrivacyView: View {
     @State private var done = false
     var body: some View {
         Form {
-            Section("Stays on this iPhone") { Text("Your photos, catches, places, notes, gear and licence dates. FinScout has no account and no server of its own. An iPhone backup may include your journal.") }
+            Section("Stays on this iPhone") { Text("Your photos, catches, places, notes, gear and license dates. FinScout has no account and no server of its own. An iPhone backup may include your journal.") }
             Section("What is sent, and to whom") {
-                Text("National Weather Service: a forecast position rounded to about a kilometre.")
+                Text("National Weather Service: a forecast position rounded to about a kilometer.")
                 Text("NOAA and the U.S. Geological Survey: the ID of the station you see.")
                 Text("Georgia DNR: a request for its whole public access list. Your position is not included.")
                 Text("GitHub: a request for FinScout's public list of access closures.")
@@ -256,7 +256,7 @@ struct SourcesView: View {
 struct HelpView: View {
     var body: some View {
         List {
-            item("Can FinScout tell me I may keep a fish?", "It can tell you that a fish meets the rules it checked. It does not check your licence, and it says so when a rule, a place or a measurement is missing.")
+            item("Can FinScout tell me I may keep a fish?", "It can tell you that a fish meets the rules it checked. It does not check your license, and it says so when a rule, a place or a measurement is missing.")
             item("Why does it say Cannot verify?", "Something is not confirmed: the species, the water, a measurement, your bag count, or the rule data itself. The screen lists the reasons.")
             item("Why must I use a ruler?", "A camera estimate can be off by an inch or more. That is too much near a size limit.")
             item("Is the activity rating a prediction?", "No. It is a simple rule of thumb from light, cloud and wind, marked as an experiment.")

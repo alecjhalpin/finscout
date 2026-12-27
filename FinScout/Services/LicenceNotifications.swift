@@ -14,7 +14,7 @@ enum LicenceNotifications {
         guard let expiry = calendar.date(from: DateComponents(year: l.expires.year, month: l.expires.month, day: l.expires.day, hour: 9)),
               let fire = calendar.date(byAdding: .day, value: -l.remindDaysBefore, to: expiry), fire > Date() else { return true }
         let content = UNMutableNotificationContent()
-        content.title = "Licence reminder"
+        content.title = "License reminder"
         content.body = "\(l.name) expires on \(expiry.formatted(date: .long, time: .omitted)), by the date you entered."
         content.sound = .default
         let when = calendar.dateComponents([.year, .month, .day, .hour], from: fire)

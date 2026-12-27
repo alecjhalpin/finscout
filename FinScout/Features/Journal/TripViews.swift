@@ -54,7 +54,7 @@ struct NewTripView: View {
                     Button("Start") {
                         let now = model.now()
                         let title = name.trimmingCharacters(in: .whitespaces).nilIfEmpty ?? "Trip on \(now.formatted(date: .abbreviated, time: .omitted))"
-                        let items = ["Fishing licence", "Ruler and scale", "Life jackets", "Check closures and weather"].map { Trip.ChecklistItem(text: $0) }
+                        let items = ["Fishing license", "Ruler and scale", "Life jackets", "Check closures and weather"].map { Trip.ChecklistItem(text: $0) }
                         model.edit { $0.start(Trip(name: title, startedAt: now, timeZoneID: TimeZone.current.identifier, place: { var p = draft.place; if !draft.keepsPosition { p.fix = nil }; return p }(), checklist: items)) }
                         dismiss()
                     }

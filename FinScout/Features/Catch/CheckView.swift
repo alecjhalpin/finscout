@@ -19,7 +19,7 @@ struct CheckView: View {
                 constraints(e, reference: false)
                 constraints(e, reference: true)
                 sources(e)
-                Text("FinScout is an aid, not legal advice or a licence check. The official rules decide.").font(.footnote).foregroundStyle(Palette.muted)
+                Text("FinScout is an aid, not legal advice or a license check. The official rules decide.").font(.footnote).foregroundStyle(Palette.muted)
             }
             .padding(Space.gutter)
         }
@@ -158,7 +158,7 @@ struct CheckView: View {
             VStack(alignment: .leading, spacing: 0) {
                 OfficialLinkRow(title: "\(state.name) fishing rules", subtitle: state.agency, url: state.regulationsURL)
                 if state.saltwaterURL != state.regulationsURL { OfficialLinkRow(title: "\(state.name) saltwater rules", subtitle: state.saltwaterAgency, url: state.saltwaterURL) }
-                OfficialLinkRow(title: "Licences", subtitle: nil, url: state.licenseURL)
+                OfficialLinkRow(title: "Licenses", subtitle: nil, url: state.licenseURL)
             }
             .panel()
         }
@@ -171,7 +171,7 @@ struct VerdictPanel: View {
     private var style: (icon: String, tint: Color, text: String) {
         switch evaluation.verdict {
         case .doesNotMeet: ("xmark.octagon.fill", Palette.failure, "At least one verified rule is not met. Do not keep this fish.")
-        case .meetsChecked: ("checkmark.seal.fill", Palette.positive, "Every rule FinScout checked is met. It has not checked your licence, or any rule outside its coverage.")
+        case .meetsChecked: ("checkmark.seal.fill", Palette.positive, "Every rule FinScout checked is met. It has not checked your license, or any rule outside its coverage.")
         case .cannotVerify: ("questionmark.diamond.fill", Palette.attention, "Not enough is confirmed to say. Release the fish or check the official rules.")
         }
     }

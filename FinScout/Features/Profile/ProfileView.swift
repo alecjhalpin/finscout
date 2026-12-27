@@ -168,7 +168,7 @@ struct CoverageView: View {
                             DisclosureGroup {
                                 if let n = c.notes { Text(n).font(.footnote) }
                                 ForEach(c.gaps, id: \.self) { Label($0, systemImage: "exclamationmark.circle").font(.footnote) }
-                            } label: { VStack(alignment: .leading, spacing: 4) { Text(title(c, pack)).font(.subheadline.weight(.semibold)); StatusBadge(icon: c.status == .verified ? "checkmark.seal.fill" : "hourglass", text: c.status.title, tint: c.status == .verified ? Palette.positive : Palette.attention) } }
+                            } label: { VStack(alignment: .leading, spacing: 4) { Text(title(c, pack)).font(.subheadline.weight(.semibold)); if model.isDemo { StatusBadge(icon: "theatermasks.fill", text: "Invented for the demo", tint: Palette.attention) } else { StatusBadge(icon: c.status == .verified ? "checkmark.seal.fill" : "hourglass", text: c.status.title, tint: c.status == .verified ? Palette.positive : Palette.attention) } } }
                         }
                         NavigationLink("Browse the rules") { RuleBrowser(pack: pack, jurisdiction: j) }
                     }
@@ -222,7 +222,7 @@ struct RuleBrowser: View {
     var body: some View {
         let rules = pack.ruleSets.filter { $0.jurisdictionID == jurisdiction.id }.flatMap(\.rules).filter { query.isEmpty || "\(name($0)) \(waters($0) ?? "")".localizedCaseInsensitiveContains(query) }
         List {
-            Banner(kind: .attention, title: "For reference", message: "These rows were copied from official pages. Unless a source is marked reviewed, no person has checked the copy.").listRowBackground(Color.clear).listRowInsets(EdgeInsets())
+            Banner(kind: .attention, title: model.isDemo ? "Invented demo rules, not real law" : "For reference", message: model.isDemo ? "Every row here was made up to show how the app works." : "These rows were copied from official pages. Unless a source is marked reviewed, no person has checked the copy.").listRowBackground(Color.clear).listRowInsets(EdgeInsets())
             if rules.isEmpty { Text(query.isEmpty ? "FinScout has no rows here yet." : "No rule matches.").listRowBackground(Palette.raised) }
             ForEach(rules) { r in
                 VStack(alignment: .leading, spacing: 4) {

@@ -178,6 +178,7 @@ final class ScreenshotTests: XCTestCase {
         tab(app, "Profile")
         tap(app.buttons["segment-Profile"], "profile")
         tap(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Rule coverage'")).firstMatch, "rule coverage")
+        XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'Invented for the demo'")).firstMatch.waitForExistence(timeout: 10), "demo rules could pass for reviewed ones")
         sleep(1); shot(app, "state-coverage")
         app.navigationBars.buttons.firstMatch.tap()
         tap(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Species guide'")).firstMatch, "species guide")

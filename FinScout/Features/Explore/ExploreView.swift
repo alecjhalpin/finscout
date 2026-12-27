@@ -287,7 +287,9 @@ struct ExploreView: View {
     }
     private func zoom(to group: PlaceCluster) {
         let lat = group.points.map(\.latitude), lon = group.points.map(\.longitude)
-        let span = MKCoordinateSpan(latitudeDelta: max(0.0015, (lat.max()! - lat.min()!) * 1.7), longitudeDelta: max(0.0015, (lon.max()! - lon.min()!) * 1.7))
+        // One place needs its surroundings. A group needs only enough room to pull its pins apart.
+        let least = group.points.count == 1 ? 0.05 : 0.0015
+        let span = MKCoordinateSpan(latitudeDelta: max(least, (lat.max()! - lat.min()!) * 1.7), longitudeDelta: max(least, (lon.max()! - lon.min()!) * 1.7))
         let middle = CLLocationCoordinate2D(latitude: (lat.max()! + lat.min()!) / 2, longitude: (lon.max()! + lon.min()!) / 2)
         withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.5)) { camera = .region(.init(center: middle, span: span)) }
     }

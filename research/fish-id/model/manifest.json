@@ -1,0 +1,1139 @@
+{
+ "schemaVersion": 1,
+ "modelID": "finscout-fish-head-on-fishial-0.10.2",
+ "version": "0.1.0-research",
+ "file": null,
+ "sha256": null,
+ "format": "coreml",
+ "inputWidth": 434,
+ "inputHeight": 154,
+ "preprocessing": "Crop to the fish with a 3% margin, letterbox to 434x154 on RGB (124,116,104), scale to 0-1, ImageNet mean and standard deviation",
+ "labels": [
+  {
+   "index": 0,
+   "name": "Mud Sunfish",
+   "taxonID": "itis-168095",
+   "isReject": false
+  },
+  {
+   "index": 1,
+   "name": "Wahoo",
+   "taxonID": "itis-172451",
+   "isReject": false
+  },
+  {
+   "index": 2,
+   "name": "Shortnose Sturgeon",
+   "taxonID": "itis-161069",
+   "isReject": false
+  },
+  {
+   "index": 3,
+   "name": "Lake Sturgeon",
+   "taxonID": "itis-161071",
+   "isReject": false
+  },
+  {
+   "index": 4,
+   "name": "Atlantic Sturgeon",
+   "taxonID": "itis-553269",
+   "isReject": false
+  },
+  {
+   "index": 5,
+   "name": "Bonefish",
+   "taxonID": "itis-161121",
+   "isReject": false
+  },
+  {
+   "index": 6,
+   "name": "Bigeye Thresher",
+   "taxonID": "itis-159921",
+   "isReject": false
+  },
+  {
+   "index": 7,
+   "name": "Common Thresher Shark",
+   "taxonID": "itis-159916",
+   "isReject": false
+  },
+  {
+   "index": 8,
+   "name": "Blueback Herring",
+   "taxonID": "itis-161703",
+   "isReject": false
+  },
+  {
+   "index": 9,
+   "name": "Hickory Shad",
+   "taxonID": "itis-161704",
+   "isReject": false
+  },
+  {
+   "index": 10,
+   "name": "American Shad",
+   "taxonID": "itis-161702",
+   "isReject": false
+  },
+  {
+   "index": 11,
+   "name": "Rock Bass",
+   "taxonID": "itis-168097",
+   "isReject": false
+  },
+  {
+   "index": 12,
+   "name": "Snail Bullhead",
+   "taxonID": "itis-164035",
+   "isReject": false
+  },
+  {
+   "index": 13,
+   "name": "White Catfish",
+   "taxonID": "itis-164037",
+   "isReject": false
+  },
+  {
+   "index": 14,
+   "name": "Black Bullhead",
+   "taxonID": "itis-164039",
+   "isReject": false
+  },
+  {
+   "index": 15,
+   "name": "Yellow Bullhead",
+   "taxonID": "itis-164041",
+   "isReject": false
+  },
+  {
+   "index": 16,
+   "name": "Brown Bullhead",
+   "taxonID": "itis-164043",
+   "isReject": false
+  },
+  {
+   "index": 17,
+   "name": "Flat Bullhead",
+   "taxonID": "itis-164045",
+   "isReject": false
+  },
+  {
+   "index": 18,
+   "name": "Bowfin",
+   "taxonID": "itis-161104",
+   "isReject": false
+  },
+  {
+   "index": 19,
+   "name": "American Eel",
+   "taxonID": "itis-161127",
+   "isReject": false
+  },
+  {
+   "index": 20,
+   "name": "Freshwater Drum",
+   "taxonID": "itis-169364",
+   "isReject": false
+  },
+  {
+   "index": 21,
+   "name": "Sheepshead",
+   "taxonID": "itis-169189",
+   "isReject": false
+  },
+  {
+   "index": 22,
+   "name": "Hardhead Catfish",
+   "taxonID": "itis-680665",
+   "isReject": false
+  },
+  {
+   "index": 23,
+   "name": "Gafftopsail Catfish",
+   "taxonID": "itis-164159",
+   "isReject": false
+  },
+  {
+   "index": 24,
+   "name": "Silver Perch",
+   "taxonID": "itis-169259",
+   "isReject": false
+  },
+  {
+   "index": 25,
+   "name": "Gray Triggerfish",
+   "taxonID": "itis-173138",
+   "isReject": false
+  },
+  {
+   "index": 26,
+   "name": "Atlantic Menhaden",
+   "taxonID": "itis-161732",
+   "isReject": false
+  },
+  {
+   "index": 27,
+   "name": "Blue Runner",
+   "taxonID": "itis-168612",
+   "isReject": false
+  },
+  {
+   "index": 28,
+   "name": "Crevalle Jack",
+   "taxonID": "itis-168609",
+   "isReject": false
+  },
+  {
+   "index": 29,
+   "name": "Goldfish",
+   "taxonID": "itis-163350",
+   "isReject": false
+  },
+  {
+   "index": 30,
+   "name": "Blacknose Shark",
+   "taxonID": "itis-160304",
+   "isReject": false
+  },
+  {
+   "index": 31,
+   "name": "Narrowtooth Shark",
+   "taxonID": "itis-160346",
+   "isReject": false
+  },
+  {
+   "index": 32,
+   "name": "Spinner Shark",
+   "taxonID": "itis-160401",
+   "isReject": false
+  },
+  {
+   "index": 33,
+   "name": "Silky Shark",
+   "taxonID": "itis-160310",
+   "isReject": false
+  },
+  {
+   "index": 34,
+   "name": "Galapagos Shark",
+   "taxonID": "itis-160345",
+   "isReject": false
+  },
+  {
+   "index": 35,
+   "name": "Finetooth Shark",
+   "taxonID": "itis-160409",
+   "isReject": false
+  },
+  {
+   "index": 36,
+   "name": "Bull Shark",
+   "taxonID": "itis-160275",
+   "isReject": false
+  },
+  {
+   "index": 37,
+   "name": "Blacktip Shark",
+   "taxonID": "itis-160318",
+   "isReject": false
+  },
+  {
+   "index": 38,
+   "name": "Oceanic Whitetip Shark",
+   "taxonID": "itis-160330",
+   "isReject": false
+  },
+  {
+   "index": 39,
+   "name": "Dusky Shark",
+   "taxonID": "itis-160268",
+   "isReject": false
+  },
+  {
+   "index": 40,
+   "name": "Caribbean Reef Shark",
+   "taxonID": "itis-160336",
+   "isReject": false
+  },
+  {
+   "index": 41,
+   "name": "Sandbar Shark",
+   "taxonID": "itis-160289",
+   "isReject": false
+  },
+  {
+   "index": 42,
+   "name": "Smalltail Shark",
+   "taxonID": "itis-160340",
+   "isReject": false
+  },
+  {
+   "index": 43,
+   "name": "Sand Tiger",
+   "taxonID": "itis-159888",
+   "isReject": false
+  },
+  {
+   "index": 44,
+   "name": "White Shark",
+   "taxonID": "itis-159903",
+   "isReject": false
+  },
+  {
+   "index": 45,
+   "name": "Quillback",
+   "taxonID": "itis-163917",
+   "isReject": false
+  },
+  {
+   "index": 46,
+   "name": "Flier",
+   "taxonID": "itis-168102",
+   "isReject": false
+  },
+  {
+   "index": 47,
+   "name": "Common Snook",
+   "taxonID": "itis-167648",
+   "isReject": false
+  },
+  {
+   "index": 48,
+   "name": "Black Sea Bass",
+   "taxonID": "itis-167687",
+   "isReject": false
+  },
+  {
+   "index": 49,
+   "name": "Basking Shark",
+   "taxonID": "itis-159907",
+   "isReject": false
+  },
+  {
+   "index": 50,
+   "name": "Atlantic Spadefish",
+   "taxonID": "itis-169539",
+   "isReject": false
+  },
+  {
+   "index": 51,
+   "name": "Northern Snakehead",
+   "taxonID": "itis-166680",
+   "isReject": false
+  },
+  {
+   "index": 52,
+   "name": "Dolphinfish",
+   "taxonID": "itis-168791",
+   "isReject": false
+  },
+  {
+   "index": 53,
+   "name": "Grass Carp",
+   "taxonID": "itis-163537",
+   "isReject": false
+  },
+  {
+   "index": 54,
+   "name": "Spotted Seatrout",
+   "taxonID": "itis-169239",
+   "isReject": false
+  },
+  {
+   "index": 55,
+   "name": "Weakfish",
+   "taxonID": "itis-169241",
+   "isReject": false
+  },
+  {
+   "index": 56,
+   "name": "Common Carp",
+   "taxonID": "itis-163344",
+   "isReject": false
+  },
+  {
+   "index": 57,
+   "name": "Gizzard Shad",
+   "taxonID": "itis-161737",
+   "isReject": false
+  },
+  {
+   "index": 58,
+   "name": "Threadfin Shad",
+   "taxonID": "itis-161738",
+   "isReject": false
+  },
+  {
+   "index": 59,
+   "name": "Sharksucker",
+   "taxonID": "itis-168575",
+   "isReject": false
+  },
+  {
+   "index": 60,
+   "name": "Ladyfish",
+   "taxonID": "itis-161111",
+   "isReject": false
+  },
+  {
+   "index": 61,
+   "name": "Atlantic Goliath Grouper",
+   "taxonID": "itis-167695",
+   "isReject": false
+  },
+  {
+   "index": 62,
+   "name": "Red Grouper",
+   "taxonID": "itis-167702",
+   "isReject": false
+  },
+  {
+   "index": 63,
+   "name": "Redfin Pickerel",
+   "taxonID": "itis-162140",
+   "isReject": false
+  },
+  {
+   "index": 64,
+   "name": "Northern Pike",
+   "taxonID": "itis-162139",
+   "isReject": false
+  },
+  {
+   "index": 65,
+   "name": "Muskellunge",
+   "taxonID": "itis-162144",
+   "isReject": false
+  },
+  {
+   "index": 66,
+   "name": "Chain Pickerel",
+   "taxonID": "itis-162143",
+   "isReject": false
+  },
+  {
+   "index": 67,
+   "name": "Little Tunny",
+   "taxonID": "itis-172402",
+   "isReject": false
+  },
+  {
+   "index": 68,
+   "name": "Tiger Shark",
+   "taxonID": "itis-160189",
+   "isReject": false
+  },
+  {
+   "index": 69,
+   "name": "Nurse Shark",
+   "taxonID": "itis-159977",
+   "isReject": false
+  },
+  {
+   "index": 70,
+   "name": "White Grunt",
+   "taxonID": "itis-613026",
+   "isReject": false
+  },
+  {
+   "index": 71,
+   "name": "Sharpnose Sevengill Shark",
+   "taxonID": "itis-159844",
+   "isReject": false
+  },
+  {
+   "index": 72,
+   "name": "Bluntnose Sixgill Shark",
+   "taxonID": "itis-159819",
+   "isReject": false
+  },
+  {
+   "index": 73,
+   "name": "Southern Stingray",
+   "taxonID": "itis-160951",
+   "isReject": false
+  },
+  {
+   "index": 74,
+   "name": "Atlantic Stingray",
+   "taxonID": "itis-160953",
+   "isReject": false
+  },
+  {
+   "index": 75,
+   "name": "Bluntnose Stingray",
+   "taxonID": "itis-160954",
+   "isReject": false
+  },
+  {
+   "index": 76,
+   "name": "Silver Carp",
+   "taxonID": "itis-163691",
+   "isReject": false
+  },
+  {
+   "index": 77,
+   "name": "Bighead Carp",
+   "taxonID": "itis-163692",
+   "isReject": false
+  },
+  {
+   "index": 78,
+   "name": "Blue Catfish",
+   "taxonID": "itis-163997",
+   "isReject": false
+  },
+  {
+   "index": 79,
+   "name": "Channel Catfish",
+   "taxonID": "itis-163998",
+   "isReject": false
+  },
+  {
+   "index": 80,
+   "name": "Smallmouth Buffalo",
+   "taxonID": "itis-163955",
+   "isReject": false
+  },
+  {
+   "index": 81,
+   "name": "Sailfish",
+   "taxonID": "itis-172488",
+   "isReject": false
+  },
+  {
+   "index": 82,
+   "name": "Shortfin Mako",
+   "taxonID": "itis-159924",
+   "isReject": false
+  },
+  {
+   "index": 83,
+   "name": "White Marlin",
+   "taxonID": "itis-768126",
+   "isReject": false
+  },
+  {
+   "index": 84,
+   "name": "Pinfish",
+   "taxonID": "itis-169187",
+   "isReject": false
+  },
+  {
+   "index": 85,
+   "name": "Spot",
+   "taxonID": "itis-169267",
+   "isReject": false
+  },
+  {
+   "index": 86,
+   "name": "Spotted Gar",
+   "taxonID": "itis-161095",
+   "isReject": false
+  },
+  {
+   "index": 87,
+   "name": "Longnose Gar",
+   "taxonID": "itis-161094",
+   "isReject": false
+  },
+  {
+   "index": 88,
+   "name": "Florida Gar",
+   "taxonID": "itis-161098",
+   "isReject": false
+  },
+  {
+   "index": 89,
+   "name": "Redbreast Sunfish",
+   "taxonID": "itis-168131",
+   "isReject": false
+  },
+  {
+   "index": 90,
+   "name": "Green Sunfish",
+   "taxonID": "itis-168132",
+   "isReject": false
+  },
+  {
+   "index": 91,
+   "name": "Pumpkinseed",
+   "taxonID": "itis-168144",
+   "isReject": false
+  },
+  {
+   "index": 92,
+   "name": "Warmouth",
+   "taxonID": "itis-168138",
+   "isReject": false
+  },
+  {
+   "index": 93,
+   "name": "Bluegill",
+   "taxonID": "itis-168141",
+   "isReject": false
+  },
+  {
+   "index": 94,
+   "name": "Dollar Sunfish",
+   "taxonID": "itis-168152",
+   "isReject": false
+  },
+  {
+   "index": 95,
+   "name": "Longear Sunfish",
+   "taxonID": "itis-168153",
+   "isReject": false
+  },
+  {
+   "index": 96,
+   "name": "Redear Sunfish",
+   "taxonID": "itis-168154",
+   "isReject": false
+  },
+  {
+   "index": 97,
+   "name": "Redspotted Sunfish",
+   "taxonID": "itis-168157",
+   "isReject": false
+  },
+  {
+   "index": 98,
+   "name": "Spotted Sunfish",
+   "taxonID": "itis-168155",
+   "isReject": false
+  },
+  {
+   "index": 99,
+   "name": "Tripletail",
+   "taxonID": "itis-169007",
+   "isReject": false
+  },
+  {
+   "index": 100,
+   "name": "Red Snapper",
+   "taxonID": "itis-168853",
+   "isReject": false
+  },
+  {
+   "index": 101,
+   "name": "Gray Snapper",
+   "taxonID": "itis-168848",
+   "isReject": false
+  },
+  {
+   "index": 102,
+   "name": "Lane Snapper",
+   "taxonID": "itis-168860",
+   "isReject": false
+  },
+  {
+   "index": 103,
+   "name": "Blue Marlin",
+   "taxonID": "itis-172491",
+   "isReject": false
+  },
+  {
+   "index": 104,
+   "name": "Tarpon",
+   "taxonID": "itis-161116",
+   "isReject": false
+  },
+  {
+   "index": 105,
+   "name": "Southern Kingfish",
+   "taxonID": "itis-169274",
+   "isReject": false
+  },
+  {
+   "index": 106,
+   "name": "Gulf Kingfish",
+   "taxonID": "itis-169275",
+   "isReject": false
+  },
+  {
+   "index": 107,
+   "name": "Northern Kingfish",
+   "taxonID": "itis-169276",
+   "isReject": false
+  },
+  {
+   "index": 108,
+   "name": "Atlantic Croaker",
+   "taxonID": "itis-169283",
+   "isReject": false
+  },
+  {
+   "index": 109,
+   "name": "Redeye Bass",
+   "taxonID": "itis-168163",
+   "isReject": false
+  },
+  {
+   "index": 110,
+   "name": "Smallmouth Bass",
+   "taxonID": "itis-550562",
+   "isReject": false
+  },
+  {
+   "index": 111,
+   "name": "Alabama Bass",
+   "taxonID": "itis-1159345",
+   "isReject": false
+  },
+  {
+   "index": 112,
+   "name": "Suwannee Bass",
+   "taxonID": "itis-168164",
+   "isReject": false
+  },
+  {
+   "index": 113,
+   "name": "Bartram's Bass",
+   "taxonID": "finscout-micropterus-pucpuggy",
+   "isReject": false
+  },
+  {
+   "index": 114,
+   "name": "Spotted Bass",
+   "taxonID": "itis-168161",
+   "isReject": false
+  },
+  {
+   "index": 115,
+   "name": "Largemouth Bass",
+   "taxonID": "itis-168160",
+   "isReject": false
+  },
+  {
+   "index": 116,
+   "name": "Tallapoosa Bass",
+   "taxonID": "itis-1159356",
+   "isReject": false
+  },
+  {
+   "index": 117,
+   "name": "Spotted Sucker",
+   "taxonID": "itis-163959",
+   "isReject": false
+  },
+  {
+   "index": 118,
+   "name": "Giant Manta Ray",
+   "taxonID": "itis-160992",
+   "isReject": false
+  },
+  {
+   "index": 119,
+   "name": "Asian Swamp Eel",
+   "taxonID": "itis-166697",
+   "isReject": false
+  },
+  {
+   "index": 120,
+   "name": "White Perch",
+   "taxonID": "itis-167678",
+   "isReject": false
+  },
+  {
+   "index": 121,
+   "name": "White Bass",
+   "taxonID": "itis-167682",
+   "isReject": false
+  },
+  {
+   "index": 122,
+   "name": "Yellow Bass",
+   "taxonID": "itis-167683",
+   "isReject": false
+  },
+  {
+   "index": 123,
+   "name": "Striped Bass",
+   "taxonID": "itis-167680",
+   "isReject": false
+  },
+  {
+   "index": 124,
+   "name": "Notchlip Redhorse",
+   "taxonID": "itis-201946",
+   "isReject": false
+  },
+  {
+   "index": 125,
+   "name": "Striped Jumprock",
+   "taxonID": "itis-163946",
+   "isReject": false
+  },
+  {
+   "index": 126,
+   "name": "Striped Mullet",
+   "taxonID": "itis-170335",
+   "isReject": false
+  },
+  {
+   "index": 127,
+   "name": "White Mullet",
+   "taxonID": "itis-170336",
+   "isReject": false
+  },
+  {
+   "index": 128,
+   "name": "Smooth Dogfish",
+   "taxonID": "itis-160230",
+   "isReject": false
+  },
+  {
+   "index": 129,
+   "name": "Black Grouper",
+   "taxonID": "itis-167760",
+   "isReject": false
+  },
+  {
+   "index": 130,
+   "name": "Gag",
+   "taxonID": "itis-167759",
+   "isReject": false
+  },
+  {
+   "index": 131,
+   "name": "Scamp",
+   "taxonID": "itis-167763",
+   "isReject": false
+  },
+  {
+   "index": 132,
+   "name": "Lemon Shark",
+   "taxonID": "itis-160433",
+   "isReject": false
+  },
+  {
+   "index": 133,
+   "name": "Golden Shiner",
+   "taxonID": "itis-163368",
+   "isReject": false
+  },
+  {
+   "index": 134,
+   "name": "Rainbow Trout",
+   "taxonID": "itis-161989",
+   "isReject": false
+  },
+  {
+   "index": 135,
+   "name": "Oyster Toadfish",
+   "taxonID": "itis-164423",
+   "isReject": false
+  },
+  {
+   "index": 136,
+   "name": "Blue Tilapia",
+   "taxonID": "itis-553308",
+   "isReject": false
+  },
+  {
+   "index": 137,
+   "name": "Nile Tilapia",
+   "taxonID": "itis-553310",
+   "isReject": false
+  },
+  {
+   "index": 138,
+   "name": "Pigfish",
+   "taxonID": "itis-169077",
+   "isReject": false
+  },
+  {
+   "index": 139,
+   "name": "Red Porgy",
+   "taxonID": "itis-169207",
+   "isReject": false
+  },
+  {
+   "index": 140,
+   "name": "Gulf Flounder",
+   "taxonID": "itis-172736",
+   "isReject": false
+  },
+  {
+   "index": 141,
+   "name": "Summer Flounder",
+   "taxonID": "itis-172735",
+   "isReject": false
+  },
+  {
+   "index": 142,
+   "name": "Southern Flounder",
+   "taxonID": "itis-172738",
+   "isReject": false
+  },
+  {
+   "index": 143,
+   "name": "Yellow Perch",
+   "taxonID": "itis-168469",
+   "isReject": false
+  },
+  {
+   "index": 144,
+   "name": "Black Drum",
+   "taxonID": "itis-169288",
+   "isReject": false
+  },
+  {
+   "index": 145,
+   "name": "Bluefish",
+   "taxonID": "itis-168559",
+   "isReject": false
+  },
+  {
+   "index": 146,
+   "name": "White Crappie",
+   "taxonID": "itis-168166",
+   "isReject": false
+  },
+  {
+   "index": 147,
+   "name": "Black Crappie",
+   "taxonID": "itis-168167",
+   "isReject": false
+  },
+  {
+   "index": 148,
+   "name": "Blue Shark",
+   "taxonID": "itis-160424",
+   "isReject": false
+  },
+  {
+   "index": 149,
+   "name": "Smalltooth Sawfish",
+   "taxonID": "itis-160809",
+   "isReject": false
+  },
+  {
+   "index": 150,
+   "name": "Flathead Catfish",
+   "taxonID": "itis-164029",
+   "isReject": false
+  },
+  {
+   "index": 151,
+   "name": "Cobia",
+   "taxonID": "itis-168566",
+   "isReject": false
+  },
+  {
+   "index": 152,
+   "name": "Whale Shark",
+   "taxonID": "itis-159857",
+   "isReject": false
+  },
+  {
+   "index": 153,
+   "name": "Cownose Ray",
+   "taxonID": "itis-160985",
+   "isReject": false
+  },
+  {
+   "index": 154,
+   "name": "Atlantic Sharpnose Shark",
+   "taxonID": "itis-160200",
+   "isReject": false
+  },
+  {
+   "index": 155,
+   "name": "Vermilion Snapper",
+   "taxonID": "itis-168909",
+   "isReject": false
+  },
+  {
+   "index": 156,
+   "name": "Brown Trout",
+   "taxonID": "itis-161997",
+   "isReject": false
+  },
+  {
+   "index": 157,
+   "name": "Brook Trout",
+   "taxonID": "itis-162003",
+   "isReject": false
+  },
+  {
+   "index": 158,
+   "name": "Sauger",
+   "taxonID": "itis-650171",
+   "isReject": false
+  },
+  {
+   "index": 159,
+   "name": "Walleye",
+   "taxonID": "itis-650173",
+   "isReject": false
+  },
+  {
+   "index": 160,
+   "name": "Red Drum",
+   "taxonID": "itis-169290",
+   "isReject": false
+  },
+  {
+   "index": 161,
+   "name": "King Mackerel",
+   "taxonID": "itis-172435",
+   "isReject": false
+  },
+  {
+   "index": 162,
+   "name": "Spanish Mackerel",
+   "taxonID": "itis-172436",
+   "isReject": false
+  },
+  {
+   "index": 163,
+   "name": "Cero",
+   "taxonID": "itis-172437",
+   "isReject": false
+  },
+  {
+   "index": 164,
+   "name": "Lookdown",
+   "taxonID": "itis-168680",
+   "isReject": false
+  },
+  {
+   "index": 165,
+   "name": "Creek Chub",
+   "taxonID": "itis-163376",
+   "isReject": false
+  },
+  {
+   "index": 166,
+   "name": "Greater Amberjack",
+   "taxonID": "itis-168689",
+   "isReject": false
+  },
+  {
+   "index": 167,
+   "name": "Almaco Jack",
+   "taxonID": "itis-168691",
+   "isReject": false
+  },
+  {
+   "index": 168,
+   "name": "Banded Rudderfish",
+   "taxonID": "itis-168693",
+   "isReject": false
+  },
+  {
+   "index": 169,
+   "name": "Northern Puffer",
+   "taxonID": "itis-173290",
+   "isReject": false
+  },
+  {
+   "index": 170,
+   "name": "Great Barracuda",
+   "taxonID": "itis-650251",
+   "isReject": false
+  },
+  {
+   "index": 171,
+   "name": "Scalloped Hammerhead",
+   "taxonID": "itis-160508",
+   "isReject": false
+  },
+  {
+   "index": 172,
+   "name": "Great Hammerhead",
+   "taxonID": "itis-160515",
+   "isReject": false
+  },
+  {
+   "index": 173,
+   "name": "Bonnethead",
+   "taxonID": "itis-160502",
+   "isReject": false
+  },
+  {
+   "index": 174,
+   "name": "Smooth Hammerhead",
+   "taxonID": "itis-160505",
+   "isReject": false
+  },
+  {
+   "index": 175,
+   "name": "Spiny Dogfish",
+   "taxonID": "itis-160617",
+   "isReject": false
+  },
+  {
+   "index": 176,
+   "name": "Atlantic Angel Shark",
+   "taxonID": "itis-160787",
+   "isReject": false
+  },
+  {
+   "index": 177,
+   "name": "Atlantic Needlefish",
+   "taxonID": "itis-165551",
+   "isReject": false
+  },
+  {
+   "index": 178,
+   "name": "Inshore Lizardfish",
+   "taxonID": "itis-162376",
+   "isReject": false
+  },
+  {
+   "index": 179,
+   "name": "Yellowfin Tuna",
+   "taxonID": "itis-172423",
+   "isReject": false
+  },
+  {
+   "index": 180,
+   "name": "Blackfin Tuna",
+   "taxonID": "itis-172427",
+   "isReject": false
+  },
+  {
+   "index": 181,
+   "name": "Florida Pompano",
+   "taxonID": "itis-168708",
+   "isReject": false
+  },
+  {
+   "index": 182,
+   "name": "Permit",
+   "taxonID": "itis-168709",
+   "isReject": false
+  },
+  {
+   "index": 183,
+   "name": "Atlantic Cutlassfish",
+   "taxonID": "itis-172385",
+   "isReject": false
+  },
+  {
+   "index": 184,
+   "name": "Not a supported fish",
+   "taxonID": null,
+   "isReject": true
+  }
+ ],
+ "calibration": {
+  "status": "calibrated",
+  "method": "temperature scaling on 4-fold training predictions; test ECE 0.045",
+  "temperature": 1.049,
+  "reportURL": "MODEL_EVALUATION.md"
+ },
+ "thresholds": {
+  "accept": 0.78,
+  "minimumMargin": null,
+  "reject": 0.35
+ },
+ "licence": "Not cleared: the base weights have no stated licence",
+ "provenance": "Linear head trained on 5,509 CC0 and CC BY iNaturalist photos, using features from Fishial classifier v0.10.2",
+ "geographicScope": "us-ga",
+ "approvedForProduction": false,
+ "notes": "No model file is included on purpose. The app must treat identification as unavailable."
+}

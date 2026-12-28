@@ -1,0 +1,623 @@
+{
+ "recordedBy": "record_samples.py",
+ "samples": [
+  {
+   "provider": "nws",
+   "file": "nws/points-inland.json",
+   "url": "https://api.weather.gov/points/34.20,-83.95",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:17Z",
+   "sha256": "sha256:9e057c45e5865878a3db2b3b91a6321bb2850861fc719ed7306a2319aae92c9a",
+   "bytes": 3924,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "Cache-Control": "public, max-age=86400, s-maxage=86400",
+    "Expires": "Mon, 28 Dec 2026 03:07:17 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:17 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/forecast-inland.json",
+   "url": "https://api.weather.gov/gridpoints/FFC/65,108/forecast",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:19Z",
+   "sha256": "sha256:e84a9e9323cc5680a01e010615b0a657f031124eea9afd2ecf77f4f26aceb294",
+   "bytes": 12962,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "Last-Modified": "Sun, 27 Dec 2026 02:06:41 GMT",
+    "Cache-Control": "public, max-age=3600, s-maxage=3600",
+    "Expires": "Sun, 27 Dec 2026 04:07:19 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:19 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/forecast-hourly-inland.json",
+   "url": "https://api.weather.gov/gridpoints/FFC/65,108/forecast/hourly",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:21Z",
+   "sha256": "sha256:ad8a81329f516b2fb454d5c2ac78fc501df9760c3020eb05492ffd37130a2a58",
+   "bytes": 162422,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "Last-Modified": "Sun, 27 Dec 2026 03:00:00 GMT",
+    "Cache-Control": "public, max-age=3600, s-maxage=3600",
+    "Expires": "Sun, 27 Dec 2026 04:07:21 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:21 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/grid-inland.json",
+   "url": "https://api.weather.gov/gridpoints/FFC/65,108",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:23Z",
+   "sha256": "sha256:4950788522ab4f1c00193699b9f56b7a73de61a612c72dec23697d6ec4650833",
+   "bytes": 230825,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "Last-Modified": "Sun, 27 Dec 2026 02:06:41 GMT",
+    "Cache-Control": "public, max-age=3600, s-maxage=3600",
+    "Expires": "Sun, 27 Dec 2026 04:07:23 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:23 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/stations-inland.json",
+   "url": "https://api.weather.gov/gridpoints/FFC/65,108/stations",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:25Z",
+   "sha256": "sha256:1bf8038ceac02e3241203079184deb18b260b9b1bed7d28ec0a6c057b4f6afce",
+   "bytes": 92705,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "Cache-Control": "public, max-age=86400, s-maxage=86400",
+    "Expires": "Mon, 28 Dec 2026 03:07:25 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:25 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/observation-latest-inland.json",
+   "url": "https://api.weather.gov/stations/KGVL/observations/latest",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:27Z",
+   "sha256": "sha256:5632c3c6bd6e2d861d7250ad4c7e5858201c50a703480ebe2ea075057b523c82",
+   "bytes": 4958,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "Last-Modified": "Sun, 27 Dec 2026 01:55:00 GMT",
+    "Cache-Control": "public, max-age=300, s-maxage=300",
+    "Expires": "Sun, 27 Dec 2026 03:12:27 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:27 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/points-coast.json",
+   "url": "https://api.weather.gov/points/32.0347,-80.903",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:29Z",
+   "sha256": "sha256:77336199f476ac6354b08a8c9affd84c066539ef8449be418dca80c50d9021da",
+   "bytes": 3933,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "Cache-Control": "public, max-age=86400, s-maxage=86400",
+    "Expires": "Mon, 28 Dec 2026 03:07:29 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:29 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/forecast-coast.json",
+   "url": "https://api.weather.gov/gridpoints/CHS/54,40/forecast",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:31Z",
+   "sha256": "sha256:1fb6380ccd031f6dfbadc1f8e69759f387540df06b2bcee0daeae9cfc185c6f1",
+   "bytes": 12932,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "Last-Modified": "Sun, 27 Dec 2026 00:31:58 GMT",
+    "Cache-Control": "public, max-age=3600, s-maxage=3600",
+    "Expires": "Sun, 27 Dec 2026 04:07:30 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:30 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/forecast-hourly-coast.json",
+   "url": "https://api.weather.gov/gridpoints/CHS/54,40/forecast/hourly",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:33Z",
+   "sha256": "sha256:c51f9e83ef7d48a97b11c1f286389a99f113dcee8617bd4ad00bbac8512779bf",
+   "bytes": 162193,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "Last-Modified": "Sun, 27 Dec 2026 03:00:00 GMT",
+    "Cache-Control": "public, max-age=3599, s-maxage=3600",
+    "Expires": "Sun, 27 Dec 2026 04:07:32 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:33 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/grid-coast.json",
+   "url": "https://api.weather.gov/gridpoints/CHS/54,40",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:34Z",
+   "sha256": "sha256:1004d0ed31788110c7a6bd7c55bcdac14583dfccae04dc83019da251c359f7a4",
+   "bytes": 182248,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "Last-Modified": "Sun, 27 Dec 2026 00:31:58 GMT",
+    "Cache-Control": "public, max-age=3600, s-maxage=3600",
+    "Expires": "Sun, 27 Dec 2026 04:07:34 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:34 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/stations-coast.json",
+   "url": "https://api.weather.gov/gridpoints/CHS/54,40/stations",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:36Z",
+   "sha256": "sha256:dc9fd1cf11386114e955282c53c572bdfc01d7a63e69686583022abacecb4444",
+   "bytes": 41640,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "Cache-Control": "public, max-age=86400, s-maxage=86400",
+    "Expires": "Mon, 28 Dec 2026 03:07:36 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:36 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/observation-latest-coast.json",
+   "url": "https://api.weather.gov/stations/KSVN/observations/latest",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:38Z",
+   "sha256": "sha256:55f8a16542523d5c6d6851f6251ac2359c6aae165d64b5fd4526cec40369b293",
+   "bytes": 4723,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "Last-Modified": "Sun, 27 Dec 2026 01:55:00 GMT",
+    "Cache-Control": "public, max-age=63, s-maxage=300",
+    "Expires": "Sun, 27 Dec 2026 03:08:41 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:38 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/openapi.json",
+   "url": "https://api.weather.gov/openapi.json",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:40Z",
+   "sha256": "sha256:0e2f7a9579e26062da8011de3a93d431beb57acfa611b986963ea522660d06d8",
+   "bytes": 125225,
+   "headers": {
+    "Content-Type": "application/vnd.oai.openapi+json;version=3.1",
+    "ETag": "\"c9c6a0d3d2fd71743b9063baad04920b0ca0076e\"",
+    "Cache-Control": "public, max-age=327838",
+    "Expires": "Wed, 30 Dec 2026 22:11:38 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:40 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/alerts-active-ga.json",
+   "url": "https://api.weather.gov/alerts/active?area=GA",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:42Z",
+   "sha256": "sha256:91536566c9e5f22c70354eb54bf28a967af36349e539f4d9f76a3f37d2fe58bb",
+   "bytes": 115695,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "ETag": "W/\"21776ef862e0a59719e40ea9018d07cc\"",
+    "Cache-Control": "public, max-age=5, s-maxage=5",
+    "Expires": "Sun, 27 Dec 2026 03:07:46 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:41 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/alerts-active-amz354.json",
+   "url": "https://api.weather.gov/alerts/active?zone=AMZ354",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:44Z",
+   "sha256": "sha256:ed35374c0b903873232060f091c53b3f73f706c7e3dc9edf5ccc347433edb803",
+   "bytes": 219,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "ETag": "W/\"46c9e5e6cb72be983df6e0ef454a02d4\"",
+    "Cache-Control": "public, max-age=5, s-maxage=5",
+    "Expires": "Sun, 27 Dec 2026 03:07:49 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:44 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/alerts-recent-ga.json",
+   "url": "https://api.weather.gov/alerts?area=GA&limit=25",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:46Z",
+   "sha256": "sha256:2c90ef86e45189cbe1eabe114ea12523ae6e2ebb6f73471f6f09d7cf5c09efc8",
+   "bytes": 163042,
+   "headers": {
+    "Content-Type": "application/geo+json",
+    "ETag": "W/\"37f234e94cf0971c27ee26118c147f76\"",
+    "Cache-Control": "public, max-age=5, s-maxage=5",
+    "Expires": "Sun, 27 Dec 2026 03:07:51 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:46 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/error-point-outside-us.json",
+   "url": "https://api.weather.gov/points/0,0",
+   "status": 404,
+   "expected": 404,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:48Z",
+   "sha256": "sha256:b861d08a377cbd761c6b5c205cc71791a5cd9cfdd5cd388752688d8b10d063e3",
+   "bytes": 291,
+   "headers": {
+    "Content-Type": "application/problem+json",
+    "Cache-Control": "private, max-age=86400",
+    "Expires": "Mon, 28 Dec 2026 03:07:48 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:48 GMT"
+   }
+  },
+  {
+   "provider": "nws",
+   "file": "nws/marine-zone-forecast-amz354.json",
+   "url": "https://api.weather.gov/zones/forecast/AMZ354/forecast",
+   "status": 404,
+   "expected": null,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:50Z",
+   "sha256": "sha256:6fd697680e6b9896813f8e82b198fc0fa277beb93bb6ccb7217ca21d8bcb5d91",
+   "bytes": 264,
+   "headers": {
+    "Content-Type": "application/problem+json",
+    "Cache-Control": "private, max-age=3600",
+    "Expires": "Sun, 27 Dec 2026 04:07:50 GMT",
+    "Date": "Sun, 27 Dec 2026 03:07:50 GMT"
+   }
+  },
+  {
+   "provider": "noaa-coops",
+   "file": "noaa-coops/stations-waterlevels.json",
+   "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json?type=waterlevels",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:52Z",
+   "sha256": "sha256:6aefd4dffbc6332d3f4f5108c76972efb7ad22cd6d6d54ec99b749ce84f98a06",
+   "bytes": 777387,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:07:51 GMT",
+    "Content-Type": "application/json"
+   }
+  },
+  {
+   "provider": "noaa-coops",
+   "file": "noaa-coops/stations-tidepredictions.json",
+   "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json?type=tidepredictions",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:53Z",
+   "sha256": "sha256:8d09fc8cc9281f029ca1833b9dd5a39517efb87a8cae2dfeda577bb74f304a65",
+   "bytes": 2042754,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:07:53 GMT",
+    "Content-Type": "application/json"
+   }
+  },
+  {
+   "provider": "noaa-coops",
+   "file": "noaa-coops/station-8670870.json",
+   "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870.json?expand=details,products,notices,disclaimers",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:55Z",
+   "sha256": "sha256:d5986c3132e0e1298a1c68a1f32b6785685d7d9f3773f7b30a542237f39b19ed",
+   "bytes": 5952,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:07:55 GMT",
+    "Content-Type": "application/json"
+   }
+  },
+  {
+   "provider": "noaa-coops",
+   "file": "noaa-coops/predictions-hilo-8670870.json",
+   "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?application=FinScout&format=json&time_zone=gmt&units=english&station=8670870&product=predictions&datum=MLLW&interval=hilo&date=today",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:57Z",
+   "sha256": "sha256:21c47567a4337980f1c8fdc456cecd1497fd22d19bf40581d81df5937fe7aea0",
+   "bytes": 225,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:07:57 GMT",
+    "Content-Type": "application/json;charset=UTF-8",
+    "Cache-Control": "no-cache, no-store, must-revalidate, max-age=0",
+    "Expires": "Thu, 01 Jan 1970 00:00:00 GMT"
+   }
+  },
+  {
+   "provider": "noaa-coops",
+   "file": "noaa-coops/water-level-latest-8670870.json",
+   "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?application=FinScout&format=json&time_zone=gmt&units=english&station=8670870&product=water_level&datum=MLLW&date=latest",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:07:59Z",
+   "sha256": "sha256:0dabe5b5934219ea7bd694cb43ac05930ebaea26254c457200d20f68b4c0ad72",
+   "bytes": 169,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:07:59 GMT",
+    "Content-Type": "application/json;charset=UTF-8",
+    "Cache-Control": "no-cache, no-store, must-revalidate, max-age=0",
+    "Expires": "Thu, 01 Jan 1970 00:00:00 GMT"
+   }
+  },
+  {
+   "provider": "noaa-coops",
+   "file": "noaa-coops/water-temperature-latest-8670870.json",
+   "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?application=FinScout&format=json&time_zone=gmt&units=english&station=8670870&product=water_temperature&date=latest",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:08:00Z",
+   "sha256": "sha256:b881a372d2111191a57a56fd3c6b69f2cae09eb665f3d80295a85f9a3e09e4a8",
+   "bytes": 144,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:08:00 GMT",
+    "Content-Type": "application/json;charset=UTF-8",
+    "Cache-Control": "no-cache, no-store, must-revalidate, max-age=0",
+    "Expires": "Thu, 01 Jan 1970 00:00:00 GMT"
+   }
+  },
+  {
+   "provider": "noaa-coops",
+   "file": "noaa-coops/wind-latest-8670870.json",
+   "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?application=FinScout&format=json&time_zone=gmt&units=english&station=8670870&product=wind&date=latest",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:08:02Z",
+   "sha256": "sha256:556c0c10d99245af2837566b2e64ad53ad373d7b68efdeda22080423feb36474",
+   "bytes": 177,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:08:02 GMT",
+    "Content-Type": "application/json;charset=UTF-8",
+    "Cache-Control": "no-cache, no-store, must-revalidate, max-age=0",
+    "Expires": "Thu, 01 Jan 1970 00:00:00 GMT"
+   }
+  },
+  {
+   "provider": "noaa-coops",
+   "file": "noaa-coops/error-unknown-station.json",
+   "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?application=FinScout&format=json&time_zone=gmt&units=english&station=0000000&product=water_level&datum=MLLW&date=latest",
+   "status": 400,
+   "expected": null,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:08:03Z",
+   "sha256": "sha256:a4858868af1f8bc976e38ae5b4ac1f9dd22cd8f31561e97df37c1b1c9b8d2d02",
+   "bytes": 90,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:08:03 GMT",
+    "Content-Type": "application/json;charset=UTF-8",
+    "Cache-Control": "no-cache, no-store, must-revalidate, max-age=0",
+    "Expires": "Thu, 01 Jan 1970 00:00:00 GMT"
+   }
+  },
+  {
+   "provider": "usgs",
+   "file": "usgs/schema-latest-continuous.json",
+   "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/latest-continuous/schema?f=json",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:08:05Z",
+   "sha256": "sha256:7c39c65eeaf0646a82a1eeadc36137279e9575ab3c69f53cc7be7556d9cfecac",
+   "bytes": 5390,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:08:05 GMT",
+    "Content-Type": "application/schema+json; charset=utf-8",
+    "Cache-Control": "no-cache, no-store, must-revalidate",
+    "Expires": "0"
+   }
+  },
+  {
+   "provider": "usgs",
+   "file": "usgs/latest-continuous-ga-temperature.json",
+   "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/latest-continuous/items?f=json&state_code=13&parameter_code=00010&limit=1000",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:08:08Z",
+   "sha256": "sha256:87b23bcffb5bdf34142c955324abad1006f9a083134f89e0118096cfbc2c9033",
+   "bytes": 63519,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:08:07 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Cache-Control": "no-cache, no-store, must-revalidate",
+    "Expires": "0"
+   }
+  },
+  {
+   "provider": "usgs",
+   "file": "usgs/latest-continuous-ga-flow.json",
+   "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/latest-continuous/items?f=json&state_code=13&parameter_code=00060&limit=1000",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:08:10Z",
+   "sha256": "sha256:4d9069f5dda2d32ad9adddd5fb3a5c35b1adce1a9fb85dfed6d90a9d3d2c4af1",
+   "bytes": 180728,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:08:10 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Cache-Control": "no-cache, no-store, must-revalidate",
+    "Expires": "0"
+   }
+  },
+  {
+   "provider": "usgs",
+   "file": "usgs/latest-continuous-ga-gage-height.json",
+   "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/latest-continuous/items?f=json&state_code=13&parameter_code=00065&limit=1000",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:08:12Z",
+   "sha256": "sha256:1f26d898554453a537b9980978616890194f5b7d2e18ec4872c0b9dae2f08ee1",
+   "bytes": 192797,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:08:12 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Cache-Control": "no-cache, no-store, must-revalidate",
+    "Expires": "0"
+   }
+  },
+  {
+   "provider": "usgs",
+   "file": "usgs/error-bad-parameter.json",
+   "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/latest-continuous/items?f=json&not_a_field=1",
+   "status": 400,
+   "expected": null,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:08:14Z",
+   "sha256": "sha256:0fbcd29603c66708d495ee18658c1809d642daab3949f08db93ed8f22887532b",
+   "bytes": 106,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:08:14 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Cache-Control": "no-cache, no-store, must-revalidate",
+    "Expires": "0"
+   }
+  },
+  {
+   "provider": "nwps",
+   "file": "nwps/docs.html",
+   "url": "https://api.water.noaa.gov/nwps/v1/docs/",
+   "status": 200,
+   "expected": null,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:08:16Z",
+   "sha256": "sha256:1b66c7cd0f7794ee38bc1e6244684e279e7a4b8c1d97c549809be18f358e2fac",
+   "bytes": 805,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:08:16 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Last-Modified": "Thu, 17 Sep 2026 22:25:17 GMT"
+   }
+  },
+  {
+   "provider": "ndbc",
+   "file": "ndbc/activestations.xml",
+   "url": "https://www.ndbc.noaa.gov/activestations.xml",
+   "status": 200,
+   "expected": null,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:08:17Z",
+   "sha256": "sha256:1ab2e2a7cf0a0a7de00276ac49b7cd7beb0a2906e9c1242fd8b85cbf16576de8",
+   "bytes": 273710,
+   "headers": {
+    "Content-Type": "text/xml",
+    "Date": "Sun, 27 Dec 2026 03:07:29 GMT",
+    "Last-Modified": "Sun, 27 Dec 2026 03:07:01 GMT",
+    "ETag": "\"42d2e-66394d9e073e4\"",
+    "Cache-Control": "max-age=60, must-revalidate"
+   }
+  },
+  {
+   "provider": "ndbc",
+   "file": "ndbc/realtime2-41008.txt",
+   "url": "https://www.ndbc.noaa.gov/data/realtime2/41008.txt",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:08:19Z",
+   "sha256": "sha256:f3ee91430ed32e3ce7a726a006db5207640f551f1ca11d9e7e90ba693204dcd5",
+   "bytes": 608368,
+   "headers": {
+    "Content-Type": "text/plain; charset=ISO-8859-1",
+    "Date": "Sun, 27 Dec 2026 03:00:23 GMT",
+    "Last-Modified": "Sun, 27 Dec 2026 02:50:26 GMT",
+    "ETag": "\"94870-663949e86c563\"",
+    "Cache-Control": "max-age=600, must-revalidate"
+   }
+  },
+  {
+   "provider": "usgs",
+   "file": "usgs/continuous-24h-temperature.json",
+   "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-02334654&parameter_code=00010&time=P1D",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:08:21Z",
+   "sha256": "sha256:e3a6b2efe3537ef28a272c9494168ed3ae2b6ee9e25c04ff981a3a679e6cc561",
+   "bytes": 6526,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:08:21 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Cache-Control": "no-cache, no-store, must-revalidate",
+    "Expires": "0"
+   }
+  },
+  {
+   "provider": "usgs",
+   "file": "usgs/monitoring-location.json",
+   "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/monitoring-locations/items/USGS-02334654?f=json",
+   "status": 200,
+   "expected": 200,
+   "asExpected": true,
+   "retrievedAt": "2026-12-27T03:08:23Z",
+   "sha256": "sha256:348b73f3577868bdba8c1d4eb27b6171a09c707c8c6f6a972ed5f79c70c12f98",
+   "bytes": 2558,
+   "headers": {
+    "Date": "Sun, 27 Dec 2026 03:08:23 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Cache-Control": "public, max-age=3600"
+   }
+  }
+ ]
+}

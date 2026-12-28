@@ -1,0 +1,112 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "s": "https://schema.org/",
+            "geo": "http://www.opengis.net/ont/geosparql#",
+            "unit": "http://codes.wmo.int/common/unit/",
+            "@vocab": "https://api.weather.gov/ontology#",
+            "geometry": {
+                "@id": "s:GeoCoordinates",
+                "@type": "geo:wktLiteral"
+            },
+            "city": "s:addressLocality",
+            "state": "s:addressRegion",
+            "distance": {
+                "@id": "s:Distance",
+                "@type": "s:QuantitativeValue"
+            },
+            "bearing": {
+                "@type": "s:QuantitativeValue"
+            },
+            "value": {
+                "@id": "s:value"
+            },
+            "unitCode": {
+                "@id": "s:unitCode",
+                "@type": "@id"
+            },
+            "forecastOffice": {
+                "@type": "@id"
+            },
+            "forecastGridData": {
+                "@type": "@id"
+            },
+            "publicZone": {
+                "@type": "@id"
+            },
+            "county": {
+                "@type": "@id"
+            }
+        }
+    ],
+    "id": "https://api.weather.gov/points/32.0347,-80.903",
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -80.903,
+            32.0347
+        ]
+    },
+    "properties": {
+        "@id": "https://api.weather.gov/points/32.0347,-80.903",
+        "@type": "wx:Point",
+        "cwa": "CHS",
+        "type": "land",
+        "forecastOffice": "https://api.weather.gov/offices/CHS",
+        "gridId": "CHS",
+        "gridX": 54,
+        "gridY": 40,
+        "forecast": "https://api.weather.gov/gridpoints/CHS/54,40/forecast",
+        "forecastHourly": "https://api.weather.gov/gridpoints/CHS/54,40/forecast/hourly",
+        "forecastGridData": "https://api.weather.gov/gridpoints/CHS/54,40",
+        "observationStations": "https://api.weather.gov/gridpoints/CHS/54,40/stations",
+        "relativeLocation": {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -80.8561745,
+                    32.0093758
+                ]
+            },
+            "properties": {
+                "city": "Tybee Island",
+                "state": "GA",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 2765.4617690778
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 302
+                }
+            }
+        },
+        "forecastZone": "https://api.weather.gov/zones/forecast/GAZ219",
+        "county": "https://api.weather.gov/zones/county/GAC051",
+        "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ219",
+        "timeZone": "America/New_York",
+        "radarStation": "KCLX",
+        "astronomicalData": {
+            "sunrise": "2026-12-26T07:22:23-05:00",
+            "sunset": "2026-12-26T17:26:09-05:00",
+            "transit": "2026-12-26T12:24:16-05:00",
+            "civilTwilightBegin": "2026-12-26T06:55:28-05:00",
+            "civilTwilightEnd": "2026-12-26T17:53:03-05:00",
+            "nauticalTwilightBegin": "2026-12-26T06:24:56-05:00",
+            "nauticalTwilightEnd": "2026-12-26T18:23:36-05:00",
+            "astronomicalTwilightBegin": "2026-12-26T05:55:05-05:00",
+            "astronomicalTwilightEnd": "2026-12-26T18:53:27-05:00"
+        },
+        "nwr": {
+            "transmitter": "KEC85",
+            "sameCode": "013051",
+            "areaBroadcast": "https://api.weather.gov/radio/KEC85/broadcast",
+            "pointBroadcast": "https://api.weather.gov/points/32.0347,-80.903/radio"
+        }
+    }
+}

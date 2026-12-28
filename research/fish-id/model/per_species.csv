@@ -1,0 +1,171 @@
+species,test_photos,fishial_supported,fishial_recall,fishial_precision,head_trained,head_recall,head_precision,head_most_confused_with
+Acantharchus pomotis,3,True,0.67,1.0,True,0.33,1.0,Lepomis miniatus
+Acanthocybium solandri,2,True,0.5,0.33,True,0.5,0.33,Pylodictis olivaris
+Acipenser fulvescens,7,True,0.29,0.4,True,0.29,1.0,Amia calva
+Acipenser oxyrinchus,4,False,0.0,,True,0.0,,Cetorhinus maximus
+Albula vulpes,3,True,0.67,0.4,True,0.67,1.0,Perca flavescens
+Alopias vulpinus,1,True,0.0,0.0,True,0.0,0.0,Elops saurus
+Alosa sapidissima,6,True,0.33,1.0,True,0.5,0.75,Mugil cephalus
+Ambloplites ariommus,1,True,0.0,0.0,False,0.0,,Ambloplites rupestris
+Ambloplites rupestris,20,True,0.8,0.84,True,0.85,0.94,Lepomis microlophus
+Ameiurus catus,3,True,0.67,0.29,True,0.33,0.2,Ameiurus natalis
+Ameiurus melas,19,True,0.47,0.75,True,0.53,0.5,Ictalurus punctatus
+Ameiurus natalis,20,True,0.75,0.79,True,0.75,0.58,Ameiurus melas
+Ameiurus nebulosus,20,True,0.45,0.69,True,0.7,0.58,Ameiurus natalis
+Ameiurus platycephalus,1,True,1.0,0.5,True,0.0,,Ameiurus natalis
+Amia calva,8,True,0.88,0.78,True,0.62,0.26,Micropterus dolomieu
+Anguilla rostrata,20,True,0.75,0.41,True,0.6,0.57,Monopterus albus
+Aplodinotus grunniens,20,True,0.4,1.0,True,0.5,0.53,Micropogonias undulatus
+Archosargus probatocephalus,13,True,0.69,0.47,True,0.69,0.64,Ameiurus nebulosus
+Ariopsis felis,20,True,0.45,0.3,True,0.5,0.38,Morone saxatilis
+Bagre marinus,15,True,0.8,0.38,True,0.67,0.67,Aplodinotus grunniens
+Bairdiella chrysoura,10,True,0.7,0.88,True,0.6,0.75,Lepomis gibbosus
+Balistes capriscus,14,True,0.93,0.87,True,1.0,0.88,
+Brevoortia tyrannus,19,True,0.63,0.8,True,0.74,0.74,Carassius auratus
+Caranx crysos,20,True,0.8,0.94,True,0.9,0.75,Coryphaena hippurus
+Caranx hippos,12,True,0.67,0.44,True,0.67,0.73,Seriola dumerili
+Carassius auratus,20,True,0.65,0.81,True,0.55,0.61,Lepomis macrochirus
+Carcharhinus acronotus,1,True,1.0,0.25,True,1.0,1.0,
+Carcharhinus brachyurus,2,True,0.0,0.0,True,0.0,,Carcharhinus limbatus
+Carcharhinus brevipinna,2,True,0.0,,True,0.0,,Rhizoprionodon terraenovae
+Carcharhinus falciformis,4,True,0.25,0.5,True,0.0,,Ictalurus punctatus
+Carcharhinus galapagensis,1,False,0.0,,True,1.0,1.0,
+Carcharhinus isodon,1,True,1.0,1.0,True,1.0,1.0,
+Carcharhinus leucas,4,True,0.25,0.11,True,0.5,0.5,Anguilla rostrata
+Carcharhinus limbatus,9,True,0.56,0.5,True,0.78,0.7,Carcharhinus leucas
+Carcharhinus longimanus,3,False,0.0,,True,0.0,,Oncorhynchus mykiss
+Carcharhinus perezi,3,True,0.33,1.0,True,1.0,0.75,
+Carcharhinus plumbeus,4,True,1.0,0.44,True,0.5,0.4,Rhizoprionodon terraenovae
+Carcharias taurus,4,True,0.25,0.5,True,0.5,1.0,Sphyrna lewini
+Carcharodon carcharias,2,True,0.5,0.25,True,0.5,0.2,Archosargus probatocephalus
+Carpiodes cyprinus,4,True,0.75,1.0,True,0.25,0.5,Ictiobus bubalus
+Centrarchus macropterus,3,True,1.0,0.6,True,0.67,1.0,Pomoxis nigromaculatus
+Centropomus undecimalis,2,True,0.5,0.33,True,0.5,1.0,Sphyrna tiburo
+Centropristis striata,6,True,1.0,0.55,True,0.83,0.71,Squalus acanthias
+Cetorhinus maximus,2,False,0.0,,True,0.5,0.25,Negaprion brevirostris
+Chaetodipterus faber,15,True,0.73,0.79,True,0.87,0.87,Balistes capriscus
+Channa argus,6,True,0.5,0.6,True,0.67,0.31,Lepisosteus oculatus
+Coryphaena equiselis,1,False,0.0,,False,0.0,,Coryphaena hippurus
+Coryphaena hippurus,13,True,0.54,0.78,True,0.77,0.77,Pomatomus saltatrix
+Ctenopharyngodon idella,20,True,0.65,0.48,True,0.55,0.58,Cyprinus carpio
+Cynoscion nebulosus,7,True,0.71,0.71,True,0.71,0.45,Monopterus albus
+Cynoscion regalis,6,True,0.33,1.0,True,0.33,1.0,Cynoscion nebulosus
+Cyprinus carpio,20,True,0.25,0.62,True,0.3,0.43,Carassius auratus
+Dorosoma cepedianum,20,True,0.35,1.0,True,0.45,0.5,Dorosoma petenense
+Dorosoma petenense,5,True,0.6,0.75,True,0.8,0.4,Pomatomus saltatrix
+Echeneis naucrates,20,True,0.45,0.53,True,0.7,0.7,Istiophorus platypterus
+Elops saurus,5,True,0.8,1.0,True,0.8,0.44,Strongylura marina
+Epinephelus itajara,2,True,0.5,0.11,True,0.5,1.0,Lepisosteus osseus
+Epinephelus morio,1,True,1.0,1.0,True,1.0,1.0,
+Esox americanus,13,True,0.23,0.75,True,0.62,0.57,Amia calva
+Esox lucius,20,True,0.3,0.67,True,0.35,0.39,Esox niger
+Esox masquinongy,4,True,0.5,0.5,True,0.5,1.0,Oreochromis niloticus
+Esox niger,15,True,0.6,0.6,True,0.6,0.53,Esox americanus
+Euthynnus alletteratus,3,True,1.0,0.6,True,1.0,1.0,
+Galeocerdo cuvier,1,True,0.0,0.0,True,0.0,,Negaprion brevirostris
+Ginglymostoma cirratum,15,True,0.6,0.6,True,0.67,0.67,Sphyrna lewini
+Haemulon plumierii,13,True,0.92,0.86,True,0.92,0.86,Esox lucius
+Hypanus americanus,11,True,0.91,0.77,True,0.82,0.75,Carcharhinus leucas
+Hypanus sabinus,10,True,1.0,0.62,True,0.9,0.9,Mustelus canis
+Hypanus say,1,True,0.0,0.0,True,0.0,,Hypanus sabinus
+Hypophthalmichthys molitrix,5,True,0.8,0.4,True,0.8,0.57,Dorosoma petenense
+Hypophthalmichthys nobilis,2,True,0.5,0.5,True,0.5,1.0,Megalops atlanticus
+Ictalurus furcatus,6,True,0.83,0.83,True,0.83,1.0,Hypophthalmichthys molitrix
+Ictalurus punctatus,20,True,0.15,0.5,True,0.15,0.25,Bagre marinus
+Ictiobus bubalus,5,True,0.8,0.4,True,0.8,0.8,Bairdiella chrysoura
+Istiophorus platypterus,1,True,0.0,0.0,True,0.0,0.0,Mobula birostris
+Isurus oxyrinchus,1,True,0.0,,True,0.0,0.0,Prionace glauca
+Lagodon rhomboides,20,True,0.9,1.0,True,0.9,0.9,Esox americanus
+Leiostomus xanthurus,11,True,0.45,1.0,True,0.73,0.89,Bairdiella chrysoura
+Lepisosteus oculatus,20,True,0.75,0.38,True,0.6,0.52,Lepisosteus platyrhincus
+Lepisosteus osseus,20,True,0.3,0.5,True,0.3,0.43,Lepisosteus platyrhincus
+Lepisosteus platyrhincus,16,True,0.12,0.5,True,0.38,0.35,Lepisosteus oculatus
+Lepomis auritus,20,True,0.7,0.93,True,0.8,0.73,Micropterus dolomieu
+Lepomis cyanellus,20,True,0.75,1.0,True,0.75,0.88,Salvelinus fontinalis
+Lepomis gibbosus,19,True,0.37,0.64,True,0.58,0.5,Lepomis microlophus
+Lepomis gulosus,20,True,0.7,0.64,True,0.75,0.79,Lepomis gibbosus
+Lepomis macrochirus,20,True,0.65,0.76,True,0.7,0.67,Lepomis gibbosus
+Lepomis marginatus,6,True,1.0,0.43,True,0.67,0.8,Lepomis megalotis
+Lepomis megalotis,20,True,0.85,0.94,True,0.75,0.68,Lepomis auritus
+Lepomis microlophus,20,True,0.6,0.71,True,0.65,0.68,Pogonias cromis
+Lepomis miniatus,9,True,0.56,0.45,True,0.33,0.75,Lepomis punctatus
+Lepomis punctatus,6,True,0.67,0.57,True,0.67,0.67,Lepomis gibbosus
+Lobotes surinamensis,3,True,0.67,0.29,True,1.0,0.75,
+Lutjanus griseus,20,True,0.55,0.73,True,0.75,0.6,Carcharodon carcharias
+Lutjanus synagris,3,True,0.67,1.0,True,0.67,0.67,Micropterus dolomieu
+Makaira nigricans,1,True,1.0,0.5,True,0.0,,Thunnus albacares
+Megalops atlanticus,19,True,0.68,0.81,True,0.58,0.85,Channa argus
+Menticirrhus americanus,6,True,0.5,0.43,True,0.5,0.6,Lagodon rhomboides
+Menticirrhus littoralis,9,True,0.89,0.89,True,0.67,0.75,Menticirrhus americanus
+Menticirrhus saxatilis,5,True,0.6,0.43,True,0.6,1.0,Pomatomus saltatrix
+Micropogonias undulatus,8,True,0.75,0.86,True,0.88,0.64,Lutjanus griseus
+Micropterus cataractae,1,True,0.0,,False,0.0,,Sander vitreus
+Micropterus coosae,2,True,1.0,0.14,True,1.0,0.67,
+Micropterus dolomieu,20,True,0.45,0.82,True,0.65,0.52,Micropterus salmoides
+Micropterus henshalli,4,True,0.25,0.5,True,0.0,,Micropterus punctulatus
+Micropterus notius,1,True,1.0,0.33,True,0.0,,Micropterus punctulatus
+Micropterus pucpuggy,2,False,0.0,,True,0.0,,Esox niger
+Micropterus punctulatus,16,True,0.69,0.61,True,0.62,0.67,Micropterus salmoides
+Micropterus salmoides,20,True,0.25,0.45,True,0.45,0.45,Micropterus dolomieu
+Minytrema melanops,5,True,0.4,0.5,True,0.4,0.67,Esox americanus
+Mobula birostris,2,False,0.0,,True,1.0,0.67,
+Monopterus albus,6,False,0.0,,True,0.33,0.25,Anguilla rostrata
+Morone americana,13,True,0.38,0.56,True,0.62,0.89,Ctenopharyngodon idella
+Morone chrysops,8,True,0.62,0.83,True,0.62,0.71,Negaprion brevirostris
+Morone mississippiensis,4,True,0.75,0.75,True,0.5,1.0,Morone chrysops
+Morone saxatilis,20,True,0.35,1.0,True,0.7,0.56,Aplodinotus grunniens
+Moxostoma collapsum,1,False,0.0,,True,0.0,,Minytrema melanops
+Mugil cephalus,20,True,0.6,0.46,True,0.4,0.42,Mugil curema
+Mugil curema,7,True,0.57,0.8,True,0.57,0.4,Mugil cephalus
+Mustelus canis,12,True,0.33,0.67,True,0.33,0.4,Squalus acanthias
+Mycteroperca bonaci,3,True,1.0,0.5,True,1.0,0.75,
+Negaprion brevirostris,4,True,1.0,0.19,True,1.0,0.4,
+Notemigonus crysoleucas,20,True,0.7,0.93,True,0.7,0.82,Ctenopharyngodon idella
+Oncorhynchus mykiss,20,True,0.55,0.79,True,0.55,0.61,Anguilla rostrata
+Opsanus tau,8,True,0.75,0.46,True,0.5,1.0,Chaetodipterus faber
+Oreochromis aureus,10,True,0.4,0.36,True,0.5,0.56,Oreochromis niloticus
+Oreochromis niloticus,20,True,0.55,0.55,True,0.6,0.57,Lutjanus griseus
+Orthopristis chrysoptera,9,True,0.89,0.8,True,0.78,0.88,Oreochromis aureus
+Pagrus pagrus,7,True,1.0,1.0,True,1.0,1.0,
+Paralichthys albigutta,1,True,1.0,0.5,True,1.0,0.33,
+Paralichthys dentatus,9,True,0.67,0.75,True,0.44,1.0,Paralichthys albigutta
+Paralichthys lethostigma,4,True,0.5,0.5,True,0.75,0.75,Centropristis striata
+Perca flavescens,20,True,0.75,0.94,True,0.8,0.7,Salvelinus fontinalis
+Pogonias cromis,8,True,0.5,0.17,True,0.5,0.31,Dorosoma cepedianum
+Pomatomus saltatrix,14,True,0.64,0.43,True,0.36,0.29,Mugil cephalus
+Pomoxis annularis,8,True,0.75,0.67,True,0.75,0.67,Ameiurus nebulosus
+Pomoxis nigromaculatus,20,True,0.75,0.94,True,0.7,0.88,Oreochromis niloticus
+Prionace glauca,6,True,0.67,0.44,True,0.83,0.56,Carcharodon carcharias
+Pristis pectinata,1,False,0.0,,True,0.0,,Rhinoptera bonasus
+Pylodictis olivaris,13,True,0.31,0.33,True,0.15,0.33,Esox lucius
+Rachycentron canadum,3,True,0.33,0.5,True,0.33,1.0,Elops saurus
+Rhincodon typus,10,True,0.8,0.8,True,0.6,0.75,Prionace glauca
+Rhinoptera bonasus,5,True,0.4,0.67,True,0.8,0.4,Ctenopharyngodon idella
+Rhizoprionodon terraenovae,8,True,0.5,0.57,True,0.5,0.57,Hexanchus griseus
+Rhomboplites aurorubens,1,True,1.0,0.5,True,1.0,1.0,
+Salmo trutta,20,True,0.7,0.93,True,0.8,0.84,Channa argus
+Salvelinus fontinalis,19,True,0.68,0.87,True,0.74,0.64,Micropterus dolomieu
+Sander canadensis,3,True,0.67,0.67,True,0.33,0.33,Perca flavescens
+Sander vitreus,20,True,0.6,0.86,True,0.7,0.5,Sander canadensis
+Sciaenops ocellatus,8,True,0.62,0.56,True,0.88,0.58,Sander vitreus
+Scomberomorus cavalla,1,True,0.0,,True,0.0,,Acanthocybium solandri
+Scomberomorus maculatus,3,True,1.0,0.6,True,1.0,1.0,
+Scomberomorus regalis,4,True,1.0,0.8,True,1.0,1.0,
+Selene vomer,7,True,1.0,0.64,True,0.71,1.0,Lutjanus synagris
+Semotilus atromaculatus,20,True,0.55,0.85,True,0.65,0.81,Dorosoma cepedianum
+Seriola dumerili,11,True,0.82,0.82,True,0.82,0.9,Mugil cephalus
+Seriola rivoliana,2,True,1.0,0.29,True,1.0,0.67,
+Sphoeroides maculatus,6,True,1.0,0.86,True,0.83,1.0,Carassius auratus
+Sphyraena barracuda,20,True,0.75,0.52,True,0.7,1.0,Ariopsis felis
+Sphyrna lewini,1,True,1.0,0.5,True,1.0,0.11,
+Sphyrna mokarran,2,True,0.5,0.2,True,0.0,,Sphyrna lewini
+Sphyrna tiburo,4,True,0.5,0.29,True,0.5,0.4,Mustelus canis
+Sphyrna zygaena,4,True,0.5,0.14,True,0.5,0.25,Prionace glauca
+Squalus acanthias,7,True,0.43,0.38,True,0.43,0.33,Mustelus canis
+Strongylura marina,14,True,0.79,0.34,True,0.86,0.67,Trichiurus lepturus
+Synodus foetens,8,True,1.0,1.0,True,0.88,1.0,Esox americanus
+Thunnus albacares,5,True,0.8,0.57,True,0.6,0.6,Morone saxatilis
+Thunnus atlanticus,1,True,1.0,1.0,True,0.0,,Ariopsis felis
+Trachinotus carolinus,20,True,0.65,0.93,True,0.85,0.94,Caranx hippos
+Trachinotus falcatus,9,True,1.0,0.56,True,0.89,1.0,Trachinotus carolinus
+Trichiurus lepturus,5,True,0.4,0.5,True,0.4,0.5,Pogonias cromis

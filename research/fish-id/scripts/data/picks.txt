@@ -1,0 +1,189 @@
+Micropterus salmoides 5 1 9
+Micropterus punctulatus 3 2 1
+Micropterus henshalli 5 1 3
+Micropterus dolomieu 1 3 6
+Micropterus coosae 1 2 4
+Micropterus cataractae 1
+Micropterus notius 1 3
+Micropterus tallapoosae 1 3
+Micropterus chattahoochae 1
+Micropterus calliurus 1
+Micropterus pucpuggy 1 3
+Morone chrysops 4 3 1
+Morone saxatilis 1 9
+Morone mississippiensis 2 6 7
+Morone americana 3 2 1
+Amia calva 3 9 2
+Channa argus 1 3
+Ameiurus melas 2 3
+Ameiurus nebulosus 1 2 6
+Ameiurus natalis 3 1 2
+Ameiurus catus 1 8
+Ameiurus platycephalus 1
+Ameiurus brunneus 1 2
+Ictalurus punctatus 1 5 4
+Ictalurus furcatus 2 1 4
+Pylodictis olivaris 5 9
+Cyprinus carpio 2 3 1
+Ctenopharyngodon idella 2 4
+Hypophthalmichthys molitrix 5 6 1
+Hypophthalmichthys nobilis 3 2
+Carassius auratus 1 3
+Pomoxis nigromaculatus 4 3 2
+Pomoxis annularis 2 5 6
+Anguilla rostrata 1 5
+Monopterus albus 1 2
+Aplodinotus grunniens 2 9 6
+Lepisosteus osseus 2 8 5
+Lepisosteus oculatus 9 4
+Lepisosteus platyrhincus 2 5
+Esox niger 2 1 4
+Esox americanus 2 5 1
+Esox lucius 1 7
+Esox masquinongy 8 4 9
+Alosa sapidissima 4 3 7
+Alosa mediocris 2 1
+Alosa aestivalis 2 1
+Dorosoma cepedianum 6 7 1
+Dorosoma petenense 1 3 4
+Ictiobus bubalus 1 9 2
+Carpiodes cyprinus 2 6 5
+Moxostoma collapsum 1 4
+Moxostoma rupiscartes 2 1
+Minytrema melanops 6 2 3
+Lepomis macrochirus 6 3 2
+Lepomis cyanellus 3 5 2
+Lepomis megalotis 4 5 6
+Lepomis microlophus 5 7 4
+Lepomis auritus 2 5 1
+Lepomis punctatus 4 2 5
+Lepomis miniatus 7 1 3
+Lepomis gulosus 2 3 4
+Lepomis marginatus 1 5 7
+Lepomis gibbosus 5 2 3
+Centrarchus macropterus 2 7 3
+Ambloplites rupestris 1 5 3
+Ambloplites ariommus 3 2 1
+Acantharchus pomotis 1 5 2
+Salvelinus fontinalis 8 2 1
+Salmo trutta 3 2 4
+Oncorhynchus mykiss 3 2 7
+Sander vitreus 7 2 1
+Sander canadensis 8 2 7
+Perca flavescens 3 5 1
+Oreochromis niloticus 2 1 3
+Oreochromis aureus 1 2
+Acipenser brevirostrum 1 4
+Acipenser oxyrinchus 2 5
+Acipenser fulvescens 1 6
+Mugil cephalus 1 2
+Mugil curema 2 6 3
+Notemigonus crysoleucas 7 5 2
+Semotilus atromaculatus 1 6 3
+Seriola dumerili 1 5 4
+Seriola rivoliana 3 1 4
+Seriola fasciata 1
+Seriola zonata 1 2
+Micropogonias undulatus 2 1 7
+Makaira nigricans 5
+Kajikia albida 1
+Istiophorus platypterus 1 2
+Pogonias cromis 3 5 9
+Centropristis striata 1 3 5
+Pomatomus saltatrix 1 9
+Rachycentron canadum 3 1
+Coryphaena hippurus 3 1 2
+Coryphaena equiselis 1
+Paralichthys lethostigma 1 2 3
+Paralichthys dentatus 9 2 4
+Paralichthys albigutta 2 1 4
+Mycteroperca microlepis 1 3
+Mycteroperca bonaci 1 8 7
+Mycteroperca phenax 2 3
+Epinephelus morio 2 1
+Epinephelus itajara 5 4 1
+Scomberomorus cavalla 2 3 1
+Scomberomorus maculatus 1 5 2
+Scomberomorus regalis 4 9 3
+Acanthocybium solandri 2 3
+Sciaenops ocellatus 1 3 7
+Pagrus pagrus 1 3 7
+Lutjanus campechanus 2 9 1
+Lutjanus griseus 1 4 2
+Lutjanus synagris 1 2 4
+Rhomboplites aurorubens 2 5
+Archosargus probatocephalus 4 7 5
+Leiostomus xanthurus 2 6 1
+Cynoscion nebulosus 9 8 6
+Cynoscion regalis 1 4
+Megalops atlanticus 3 2
+Lobotes surinamensis 5 2
+Menticirrhus americanus 3 2 4
+Menticirrhus littoralis 4 5 7
+Menticirrhus saxatilis 3 1 4
+Bairdiella chrysoura 5 4
+Elops saurus 1 8 4
+Albula vulpes 6 4
+Trachinotus carolinus 4 5 9
+Trachinotus falcatus 3 5 9
+Caranx hippos 3 1 2
+Caranx crysos 5 2 3
+Chaetodipterus faber 4 6
+Lagodon rhomboides 1 2 4
+Orthopristis chrysoptera 1 2 7
+Haemulon plumierii 1 4 5
+Balistes capriscus 6 3
+Ariopsis felis 2 9 7
+Bagre marinus 5 3 4
+Opsanus tau 1 2 6
+Sphoeroides maculatus 8 6 1
+Euthynnus alletteratus 9 8
+Thunnus atlanticus 1 6
+Thunnus albacares 1 8 4
+Sphyraena barracuda 7 3
+Echeneis naucrates 3 9 5
+Brevoortia tyrannus 3 4 6
+Synodus foetens 3 5 1
+Trichiurus lepturus 1 4
+Strongylura marina 1 7 9
+Selene vomer 3 6
+Centropomus undecimalis 1 5
+Rhizoprionodon terraenovae 3 2
+Sphyrna tiburo 7 2
+Sphyrna lewini 7 1
+Sphyrna mokarran 3 1 5
+Sphyrna zygaena 5 8
+Squalus acanthias 1 9 2
+Mustelus canis 8 6 4
+Isurus oxyrinchus 1 4
+Carcharias taurus 5 3 8
+Carcharhinus plumbeus 1 3
+Carcharhinus falciformis 3 2 8
+Carcharhinus obscurus 1 3
+Carcharhinus galapagensis 2 6 4
+Carcharhinus perezi 4 6 3
+Carcharhinus brachyurus 8 3
+Carcharhinus longimanus 3 1
+Carcharhinus leucas 8 1 4
+Carcharhinus limbatus 1 6 8
+Carcharhinus brevipinna 4 2
+Carcharhinus acronotus 5 4 2
+Carcharhinus isodon 3 2 1
+Rhincodon typus 3 1 4
+Cetorhinus maximus 2 7
+Carcharodon carcharias 5 3
+Squatina dumeril 1
+Alopias superciliosus 1
+Alopias vulpinus 4 3
+Heptranchias perlo 1
+Hexanchus griseus 1 2
+Galeocerdo cuvier 2 1
+Negaprion brevirostris 4 2 3
+Ginglymostoma cirratum 1 2 4
+Prionace glauca 4 8 1
+Hypanus americanus 3 1 4
+Hypanus sabinus 6 8 3
+Hypanus say 5 9 7
+Rhinoptera bonasus 6 2 8
+Mobula birostris 2 4 1
+Pristis pectinata 3 1

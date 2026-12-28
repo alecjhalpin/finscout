@@ -1,0 +1,8 @@
+{
+    "correlationId": "1a942f84",
+    "title": "Zone Does Not Exist",
+    "type": "https://api.weather.gov/problems/InvalidZone",
+    "status": 404,
+    "detail": "forecast zone AMZ354 does not exist",
+    "instance": "https://api.weather.gov/requests/1a942f84"
+}

@@ -1,0 +1,2286 @@
+pid,species,guess,p,ok,within3
+751075248,Lepomis macrochirus,Lepomis macrochirus,0.6576,True,True
+761779651,Cyprinus carpio,Lepisosteus osseus,0.2642,False,False
+642565419,Euthynnus alletteratus,Sphyrna lewini,0.3248,False,False
+644937493,Oncorhynchus mykiss,Oncorhynchus mykiss,0.9965,True,True
+725666036,Salmo trutta,Salvelinus fontinalis,0.8656,False,True
+672496847,Lepomis gibbosus,Lepomis cyanellus,0.503,False,False
+723816078,Morone americana,Morone americana,0.9606,True,True
+690812636,Lepomis gulosus,Ambloplites rupestris,0.65,False,True
+640393160,Perca flavescens,Perca flavescens,0.9941,True,True
+716220960,Micropterus salmoides,Micropterus salmoides,0.5958,True,True
+699260609,Lepomis auritus,Lepomis auritus,0.9994,True,True
+757363463,Cyprinus carpio,Cyprinus carpio,0.6293,True,True
+677432254,Lepomis macrochirus,Lepomis macrochirus,0.7743,True,True
+715872723,Sphoeroides maculatus,Sphoeroides maculatus,0.9984,True,True
+651630023,Oncorhynchus mykiss,Carassius auratus,0.1567,False,False
+715391317,Ambloplites rupestris,Ambloplites rupestris,0.9982,True,True
+662766260,Oncorhynchus mykiss,Oncorhynchus mykiss,0.9908,True,True
+663483992,Ariopsis felis,Ariopsis felis,0.5173,True,True
+636074582,Salmo trutta,Salmo trutta,0.9963,True,True
+720276885,Lagodon rhomboides,Lagodon rhomboides,0.9992,True,True
+752552333,Lepomis megalotis,Lepomis macrochirus,0.4273,False,True
+736734874,Lepisosteus platyrhincus,Lepisosteus oculatus,0.7241,False,True
+748853065,Oreochromis niloticus,Lepomis megalotis,0.94,False,False
+751829333,Cyprinus carpio,Cyprinus carpio,0.9593,True,True
+727543575,Esox lucius,Esox niger,0.1812,False,False
+725139659,Perca flavescens,Perca flavescens,0.752,True,True
+666689572,Ambloplites rupestris,Ambloplites rupestris,0.9846,True,True
+675568923,Coryphaena hippurus,Coryphaena hippurus,0.9084,True,True
+695168980,Cyprinus carpio,Amia calva,0.8486,False,False
+731599815,Amia calva,Amia calva,0.8914,True,True
+677705783,Megalops atlanticus,Megalops atlanticus,0.6213,True,True
+709145323,Lepomis macrochirus,Lepomis macrochirus,0.994,True,True
+728694152,Lepomis macrochirus,Lepomis macrochirus,0.5527,True,True
+638703633,Lepomis macrochirus,Lepomis macrochirus,0.9622,True,True
+691085630,Lepomis cyanellus,Lepomis cyanellus,0.9857,True,True
+646812331,Micropterus salmoides,Micropterus salmoides,0.4618,True,True
+730737203,Lagodon rhomboides,Lagodon rhomboides,0.9786,True,True
+666782585,Esox lucius,Esox lucius,0.786,True,True
+651831812,Lepomis macrochirus,Lepomis macrochirus,0.9622,True,True
+669589032,Seriola dumerili,Seriola dumerili,0.7598,True,True
+709647288,Lepomis gibbosus,Lepomis gibbosus,0.9239,True,True
+705803838,Micropterus salmoides,Sphyraena barracuda,0.3182,False,True
+632954097,Lepomis auritus,Lepomis auritus,0.9897,True,True
+694607749,Brevoortia tyrannus,Hypophthalmichthys molitrix,0.372,False,True
+748571289,Aplodinotus grunniens,Morone saxatilis,0.1796,False,True
+654387910,Salmo trutta,Salvelinus fontinalis,0.2226,False,False
+689358664,Mycteroperca bonaci,Mycteroperca bonaci,0.9139,True,True
+683693905,Semotilus atromaculatus,Semotilus atromaculatus,0.9348,True,True
+636814893,Micropterus coosae,Micropterus coosae,0.9797,True,True
+754626901,Salmo trutta,Salmo trutta,0.9995,True,True
+711616681,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.99,True,True
+650044948,Cyprinus carpio,Cyprinus carpio,0.9714,True,True
+664826351,Cyprinus carpio,Cyprinus carpio,0.996,True,True
+730034768,Centropristis striata,Centropristis striata,0.8784,True,True
+706067683,Micropterus dolomieu,Micropterus dolomieu,0.8966,True,True
+696016907,Sphoeroides maculatus,Sphoeroides maculatus,0.9778,True,True
+687131484,Morone americana,Morone americana,0.7627,True,True
+703775045,Lepomis macrochirus,Lepomis microlophus,0.5732,False,True
+639310278,Lepomis macrochirus,Lepomis macrochirus,0.286,True,True
+670204127,Lepomis cyanellus,Lepomis cyanellus,0.4306,True,True
+659884405,Ameiurus nebulosus,Anguilla rostrata,0.0964,False,False
+638398501,Lepomis megalotis,Lepomis megalotis,0.8334,True,True
+705611495,Micropterus salmoides,Micropterus salmoides,0.9472,True,True
+674092536,Lepomis gibbosus,Lepomis gibbosus,0.9876,True,True
+683926810,Ameiurus nebulosus,Ameiurus nebulosus,0.502,True,True
+677894189,Lepomis macrochirus,Lepomis macrochirus,0.9571,True,True
+651131781,Lepomis macrochirus,Morone americana,0.2538,False,False
+697845294,Carassius auratus,Carassius auratus,0.5996,True,True
+757959428,Lagodon rhomboides,Lagodon rhomboides,0.9991,True,True
+657335039,Lepomis gibbosus,Lepomis gibbosus,0.701,True,True
+731241692,Ambloplites rupestris,Ambloplites rupestris,0.9879,True,True
+694710100,Chaetodipterus faber,Chaetodipterus faber,0.9707,True,True
+730671292,Lepomis auritus,Lepomis auritus,0.7191,True,True
+711622886,Lepomis megalotis,Lepomis megalotis,0.7954,True,True
+652756349,Lepomis macrochirus,Lepomis macrochirus,0.7654,True,True
+678725027,Lepomis auritus,Lepomis auritus,0.9588,True,True
+665907172,Opsanus tau,Sphoeroides maculatus,0.2156,False,True
+665071079,Channa argus,Channa argus,0.8123,True,True
+760874477,Chaetodipterus faber,Chaetodipterus faber,0.9966,True,True
+748540086,Lepomis marginatus,Lepomis marginatus,0.9733,True,True
+694765885,Haemulon plumierii,Haemulon plumierii,0.9687,True,True
+688065756,Lepomis macrochirus,Lepomis macrochirus,0.5909,True,True
+636388601,Esox lucius,Esox lucius,0.905,True,True
+643082454,Lepomis gulosus,Lepomis gulosus,0.9829,True,True
+647204182,Lepomis gibbosus,Lepomis gibbosus,0.9674,True,True
+652201659,Lepomis gibbosus,Lepomis microlophus,0.6707,False,True
+755739678,Lepomis gibbosus,Lepomis gibbosus,0.8306,True,True
+701910751,Carcharhinus plumbeus,Carcharhinus limbatus,0.8632,False,False
+725166535,Lepomis auritus,Lepomis auritus,0.4455,True,True
+681567483,Lepomis macrochirus,Lepomis macrochirus,0.962,True,True
+760821193,Lepomis macrochirus,Salvelinus fontinalis,0.2403,False,False
+670041784,Pogonias cromis,Pogonias cromis,0.8339,True,True
+744904140,Ambloplites rupestris,Ambloplites rupestris,0.6281,True,True
+670758360,Sphyrna mokarran,Sphyrna lewini,0.5748,False,False
+712756349,Salmo trutta,Oncorhynchus mykiss,0.8202,False,False
+695509843,Cyprinus carpio,Cyprinus carpio,0.9743,True,True
+766588945,Pristis pectinata,Lepisosteus osseus,0.9413,False,False
+706934082,Carcharhinus galapagensis,Carcharhinus perezi,0.434,False,True
+658860909,Salvelinus fontinalis,Salvelinus fontinalis,0.999,True,True
+767256740,Cynoscion nebulosus,Cynoscion nebulosus,0.5313,True,True
+756154120,Micropterus dolomieu,Micropterus dolomieu,0.9987,True,True
+687548180,Lutjanus griseus,Lutjanus griseus,0.9497,True,True
+764820938,Cyprinus carpio,Cyprinus carpio,0.1894,True,True
+731035869,Ictalurus punctatus,Ariopsis felis,0.5986,False,True
+648418404,Lepisosteus osseus,Lepisosteus osseus,0.6477,True,True
+727883162,Mugil cephalus,Mugil cephalus,0.9423,True,True
+735603642,Lepomis macrochirus,Lepomis macrochirus,0.4492,True,True
+731191208,Lepomis macrochirus,Lepomis macrochirus,0.3831,True,True
+766120661,Semotilus atromaculatus,Semotilus atromaculatus,0.9961,True,True
+728648913,Haemulon plumierii,Haemulon plumierii,0.9306,True,True
+762542550,Ameiurus natalis,Ameiurus natalis,0.9601,True,True
+647316324,Oncorhynchus mykiss,Oncorhynchus mykiss,0.887,True,True
+721396889,Dorosoma cepedianum,Dorosoma cepedianum,0.8606,True,True
+748924775,Micropterus dolomieu,Micropterus dolomieu,0.9505,True,True
+655160327,Morone chrysops,Morone saxatilis,0.2241,False,False
+754473291,Esox lucius,Esox lucius,0.8246,True,True
+670758450,Ginglymostoma cirratum,Ginglymostoma cirratum,0.5286,True,True
+691371547,Micropterus salmoides,Micropterus salmoides,0.8092,True,True
+710267972,Cyprinus carpio,Amia calva,0.3456,False,False
+650320941,Coryphaena hippurus,Coryphaena hippurus,0.8633,True,True
+746199019,Lepomis macrochirus,Lepomis macrochirus,0.5338,True,True
+697788614,Salmo trutta,Salmo trutta,0.9945,True,True
+768267181,Megalops atlanticus,Megalops atlanticus,0.8192,True,True
+667844200,Cyprinus carpio,Cyprinus carpio,0.3741,True,True
+766916000,Notemigonus crysoleucas,Notemigonus crysoleucas,0.9399,True,True
+639897106,Lepomis macrochirus,Lepomis macrochirus,0.9924,True,True
+645986359,Lepomis macrochirus,Lepomis macrochirus,0.9888,True,True
+656215860,Ameiurus catus,Ameiurus natalis,0.2886,False,True
+709962453,Seriola dumerili,Lutjanus griseus,0.0671,False,False
+712332988,Cyprinus carpio,Oncorhynchus mykiss,0.707,False,False
+754315246,Lepomis gibbosus,Lepomis gibbosus,0.2992,True,True
+721456718,Mugil cephalus,Mugil cephalus,0.5643,True,True
+746617534,Lepomis gibbosus,Lepomis gibbosus,0.9668,True,True
+717607821,Micropterus salmoides,Micropterus salmoides,0.9239,True,True
+732160599,Micropterus dolomieu,Micropterus dolomieu,0.9181,True,True
+653222469,Micropterus dolomieu,Micropterus salmoides,0.8259,False,True
+716351656,Lepomis cyanellus,Lepomis cyanellus,0.8229,True,True
+738504461,Carcharhinus perezi,Carcharhinus galapagensis,0.5532,False,True
+655675130,Micropterus salmoides,Micropterus salmoides,0.953,True,True
+632942661,Minytrema melanops,Oncorhynchus mykiss,0.5528,False,False
+661005610,Lepomis gulosus,Lepomis gulosus,0.9444,True,True
+711316219,Paralichthys lethostigma,Paralichthys lethostigma,0.8804,True,True
+689194136,Lepomis gulosus,Lepomis gulosus,0.8175,True,True
+704698619,Micropterus salmoides,Micropterus salmoides,0.8146,True,True
+715211094,Prionace glauca,Prionace glauca,0.9068,True,True
+659256638,Salmo trutta,Oncorhynchus mykiss,0.2314,False,True
+708323706,Semotilus atromaculatus,Semotilus atromaculatus,0.9417,True,True
+639288098,Lagodon rhomboides,Ameiurus natalis,0.0439,False,False
+754572711,Carcharhinus longimanus,Sphyrna zygaena,0.2826,False,False
+730377079,Oncorhynchus mykiss,Oncorhynchus mykiss,0.985,True,True
+660967026,Perca flavescens,Perca flavescens,0.9374,True,True
+677837536,Lutjanus griseus,Balistes capriscus,0.577,False,True
+687576054,Micropterus pucpuggy,Micropterus coosae,0.5014,False,False
+700109209,Lepomis macrochirus,Lepomis macrochirus,0.9853,True,True
+693654864,Alosa sapidissima,Alosa sapidissima,0.5761,True,True
+661874973,Lepomis auritus,Lepomis auritus,0.9985,True,True
+713801642,Micropterus dolomieu,Micropterus dolomieu,0.9124,True,True
+716830474,Sander vitreus,Sander vitreus,0.8168,True,True
+743675410,Balistes capriscus,Balistes capriscus,0.9888,True,True
+737470790,Echeneis naucrates,Echeneis naucrates,0.9592,True,True
+672696712,Caranx crysos,Caranx crysos,0.9282,True,True
+735023188,Lutjanus griseus,Lutjanus griseus,0.9964,True,True
+696015330,Archosargus probatocephalus,Archosargus probatocephalus,0.9985,True,True
+758506882,Carassius auratus,Carassius auratus,0.9923,True,True
+718219785,Micropterus salmoides,Micropterus dolomieu,0.7676,False,False
+660632400,Esox lucius,Esox lucius,0.7208,True,True
+717552258,Anguilla rostrata,Anguilla rostrata,0.9666,True,True
+651117761,Lepomis cyanellus,Lepomis cyanellus,0.9987,True,True
+656212662,Lepomis microlophus,Lepomis microlophus,0.6234,True,True
+690019445,Ameiurus nebulosus,Pylodictis olivaris,0.6102,False,True
+636308922,Oncorhynchus mykiss,Notemigonus crysoleucas,0.8438,False,True
+767068068,Micropterus punctulatus,Micropterus punctulatus,0.6754,True,True
+740981446,Oncorhynchus mykiss,Salvelinus fontinalis,0.4971,False,True
+704238358,Salmo trutta,Salmo trutta,0.838,True,True
+649908611,Ictalurus punctatus,Ictalurus punctatus,0.39,True,True
+658572962,Semotilus atromaculatus,Semotilus atromaculatus,0.9917,True,True
+728651347,Sphyraena barracuda,Sphyraena barracuda,0.998,True,True
+735878690,Hypanus sabinus,Hypanus sabinus,0.9854,True,True
+731285452,Cyprinus carpio,Cyprinus carpio,0.6555,True,True
+736170537,Esox niger,Esox niger,0.6954,True,True
+663867858,Lepomis gibbosus,Lepomis cyanellus,0.3099,False,True
+741658907,Lepomis auritus,Lepomis cyanellus,0.6368,False,True
+701125915,Cyprinus carpio,Cyprinus carpio,0.738,True,True
+752586606,Cyprinus carpio,Cyprinus carpio,0.9804,True,True
+674256162,Paralichthys dentatus,Paralichthys dentatus,0.5415,True,True
+734581799,Perca flavescens,Perca flavescens,0.9106,True,True
+719363461,Oncorhynchus mykiss,Oncorhynchus mykiss,0.9661,True,True
+641742604,Lepisosteus osseus,Megalops atlanticus,0.2612,False,False
+666659028,Lepomis cyanellus,Lepomis cyanellus,0.9961,True,True
+632975388,Salmo trutta,Salmo trutta,0.9816,True,True
+730798010,Salmo trutta,Salmo trutta,0.5643,True,True
+763525943,Dorosoma cepedianum,Dorosoma cepedianum,0.5226,True,True
+712923651,Lepomis cyanellus,Lepomis cyanellus,0.9982,True,True
+710000372,Sander vitreus,Sander vitreus,0.5292,True,True
+637992765,Mugil cephalus,Mugil cephalus,0.9959,True,True
+656865922,Morone chrysops,Morone chrysops,0.8666,True,True
+683474596,Micropterus dolomieu,Micropterus dolomieu,0.9731,True,True
+693506240,Semotilus atromaculatus,Semotilus atromaculatus,0.9864,True,True
+738504392,Trachinotus falcatus,Trachinotus falcatus,0.8349,True,True
+747922304,Lepisosteus platyrhincus,Lepisosteus platyrhincus,0.6416,True,True
+685699196,Micropterus salmoides,Micropterus salmoides,0.9912,True,True
+740751525,Semotilus atromaculatus,Semotilus atromaculatus,0.9982,True,True
+665968281,Esox lucius,Lepisosteus oculatus,0.5275,False,False
+688551055,Dorosoma cepedianum,Aplodinotus grunniens,0.2496,False,False
+753993811,Oncorhynchus mykiss,Oncorhynchus mykiss,0.7968,True,True
+648869044,Lepomis megalotis,Lepomis megalotis,0.7638,True,True
+753829998,Cyprinus carpio,Cyprinus carpio,0.9926,True,True
+738716573,Lepomis cyanellus,Lepomis cyanellus,0.55,True,True
+665764278,Ameiurus melas,Ameiurus melas,0.6768,True,True
+682985607,Morone saxatilis,Morone saxatilis,0.9932,True,True
+657073733,Lepomis gulosus,Lepomis gulosus,0.9991,True,True
+713044944,Lepomis gibbosus,Lepomis gibbosus,0.4897,True,True
+736236195,Brevoortia tyrannus,Ctenopharyngodon idella,0.7509,False,False
+672084263,Ameiurus melas,Ameiurus melas,0.6698,True,True
+716215709,Notemigonus crysoleucas,Notemigonus crysoleucas,0.9392,True,True
+711856096,Lepomis microlophus,Balistes capriscus,0.1525,False,False
+698317087,Carassius auratus,Oreochromis aureus,0.1996,False,True
+639245486,Micropterus salmoides,Micropterus salmoides,0.9445,True,True
+751864852,Salmo trutta,Lepisosteus platyrhincus,0.346,False,False
+738539536,Lepomis cyanellus,Lepomis cyanellus,0.9964,True,True
+705501686,Lepomis megalotis,Lepomis megalotis,0.9077,True,True
+756247847,Salmo trutta,Salmo trutta,0.9709,True,True
+716343248,Cyprinus carpio,Amia calva,0.4005,False,False
+714260163,Anguilla rostrata,Anguilla rostrata,0.9877,True,True
+639765973,Cyprinus carpio,Ctenopharyngodon idella,0.6883,False,True
+667563063,Pomoxis nigromaculatus,Morone americana,0.4575,False,True
+712282458,Lepomis megalotis,Lepomis megalotis,0.9324,True,True
+682982131,Cyprinus carpio,Cyprinus carpio,0.679,True,True
+751283780,Semotilus atromaculatus,Oncorhynchus mykiss,0.392,False,False
+699616749,Cyprinus carpio,Cyprinus carpio,0.9407,True,True
+698200821,Micropterus salmoides,Micropterus salmoides,0.9351,True,True
+675111396,Mugil cephalus,Mugil cephalus,0.9827,True,True
+716367969,Cynoscion regalis,Cynoscion regalis,0.9479,True,True
+720941836,Micropterus dolomieu,Micropterus dolomieu,0.9635,True,True
+711573705,Semotilus atromaculatus,Semotilus atromaculatus,0.5186,True,True
+658595914,Cyprinus carpio,Cyprinus carpio,0.9596,True,True
+723152639,Ginglymostoma cirratum,Ginglymostoma cirratum,0.9726,True,True
+747570271,Lepomis cyanellus,Lepomis cyanellus,0.6043,True,True
+707956886,Micropterus dolomieu,Micropterus dolomieu,0.9902,True,True
+669748914,Micropterus dolomieu,Micropterus dolomieu,0.6894,True,True
+682824061,Lepomis gibbosus,Lepomis gibbosus,0.9957,True,True
+711785207,Lepomis cyanellus,Lepomis cyanellus,0.9772,True,True
+672481429,Aplodinotus grunniens,Aplodinotus grunniens,0.5937,True,True
+731599393,Ameiurus nebulosus,Ameiurus nebulosus,0.903,True,True
+694297078,Esox americanus,Esox americanus,0.6088,True,True
+638247693,Scomberomorus regalis,Scomberomorus regalis,0.9185,True,True
+716524625,Echeneis naucrates,Echeneis naucrates,0.9057,True,True
+651819496,Carassius auratus,Carassius auratus,0.9905,True,True
+685993442,Sander canadensis,Sander vitreus,0.4759,False,False
+711315846,Cynoscion regalis,Cynoscion nebulosus,0.6067,False,True
+752051668,Lepisosteus osseus,Centropomus undecimalis,0.344,False,False
+753692642,Channa argus,Channa argus,0.8596,True,True
+728167058,Micropterus dolomieu,Micropterus dolomieu,0.6459,True,True
+674304245,Ambloplites rupestris,Ambloplites rupestris,0.9975,True,True
+708993091,Perca flavescens,Perca flavescens,0.9996,True,True
+741208124,Lepomis megalotis,Lepomis megalotis,0.9743,True,True
+703036982,Micropterus salmoides,Lutjanus griseus,0.2378,False,True
+664468964,Hypophthalmichthys molitrix,Hypophthalmichthys molitrix,0.8276,True,True
+752567104,Orthopristis chrysoptera,Lobotes surinamensis,0.7491,False,False
+694270271,Megalops atlanticus,Megalops atlanticus,0.9253,True,True
+665336261,Micropterus salmoides,Micropterus salmoides,0.3995,True,True
+704101157,Ictalurus punctatus,Esox masquinongy,0.2683,False,False
+681346127,Ameiurus melas,Ameiurus natalis,0.4261,False,True
+635522029,Esox lucius,Centropomus undecimalis,0.6526,False,False
+703738044,Micropterus salmoides,Micropterus salmoides,0.6775,True,True
+745055147,Esox lucius,Sander vitreus,0.3564,False,False
+706303031,Micropterus salmoides,Micropterus salmoides,0.4782,True,True
+690319599,Salmo trutta,Salmo trutta,0.2665,True,True
+735603801,Ambloplites rupestris,Ambloplites rupestris,0.2995,True,True
+711770373,Lepomis megalotis,Lepomis megalotis,0.9069,True,True
+745433614,Lepomis gibbosus,Lepomis gibbosus,0.9825,True,True
+691475517,Micropterus salmoides,Micropterus salmoides,0.9837,True,True
+650413828,Oncorhynchus mykiss,Oncorhynchus mykiss,0.9972,True,True
+731283690,Salmo trutta,Salmo trutta,0.7224,True,True
+764816942,Lepomis cyanellus,Lepomis cyanellus,0.9818,True,True
+698493845,Lepomis gibbosus,Lepomis gibbosus,0.5931,True,True
+669271219,Oreochromis aureus,Esox masquinongy,0.2184,False,False
+740542619,Lepomis miniatus,Lepomis miniatus,0.71,True,True
+696683924,Lepomis gibbosus,Lepomis gibbosus,0.9577,True,True
+685107151,Dorosoma cepedianum,Dorosoma cepedianum,0.8484,True,True
+633414726,Ambloplites rupestris,Ambloplites rupestris,0.9958,True,True
+764010537,Pomatomus saltatrix,Pomatomus saltatrix,0.9846,True,True
+709758829,Notemigonus crysoleucas,Ctenopharyngodon idella,0.5162,False,True
+767068008,Ictalurus punctatus,Ictalurus punctatus,0.9509,True,True
+696254920,Lepomis cyanellus,Lepomis cyanellus,0.9963,True,True
+742460643,Lepomis gibbosus,Lepomis gibbosus,0.4199,True,True
+763494392,Sphyraena barracuda,Sphyraena barracuda,0.9977,True,True
+746307312,Micropterus salmoides,Micropterus salmoides,0.9143,True,True
+680968052,Lepomis gibbosus,Lepomis macrochirus,0.252,False,False
+688671386,Sciaenops ocellatus,Sciaenops ocellatus,0.9866,True,True
+746206723,Micropterus dolomieu,Micropterus dolomieu,0.9557,True,True
+748979288,Lepomis auritus,Lepomis auritus,0.9824,True,True
+670339866,Lepomis gibbosus,Lepomis gibbosus,0.5368,True,True
+697832952,Lepomis auritus,Lepomis auritus,0.5988,True,True
+717433109,Micropterus salmoides,Channa argus,0.6114,False,False
+714320177,Esox lucius,Esox lucius,0.4942,True,True
+752002007,Lepomis cyanellus,Lepomis cyanellus,0.9428,True,True
+647427271,Mugil cephalus,Mugil cephalus,0.9398,True,True
+633350899,Morone mississippiensis,Morone mississippiensis,0.9255,True,True
+755092512,Lepomis cyanellus,Semotilus atromaculatus,0.3111,False,False
+706326726,Oncorhynchus mykiss,Oncorhynchus mykiss,0.5098,True,True
+684310148,Scomberomorus maculatus,Scomberomorus maculatus,0.9921,True,True
+707077335,Lepomis gibbosus,Lepomis gibbosus,0.9668,True,True
+728259702,Lutjanus griseus,Lutjanus griseus,0.6677,True,True
+763965470,Lepomis cyanellus,Lepomis cyanellus,0.9859,True,True
+768254951,Sphyraena barracuda,Caranx crysos,0.5797,False,False
+745016875,Esox niger,Esox niger,0.4513,True,True
+649813500,Ameiurus nebulosus,Ameiurus nebulosus,0.7976,True,True
+686571087,Anguilla rostrata,Anguilla rostrata,0.9693,True,True
+677894192,Micropterus salmoides,Micropterus salmoides,0.9869,True,True
+686035048,Oncorhynchus mykiss,Amia calva,0.1668,False,False
+690002313,Ariopsis felis,Ariopsis felis,0.8913,True,True
+685143886,Trachinotus carolinus,Trachinotus carolinus,0.9454,True,True
+714323160,Esox lucius,Esox niger,0.5848,False,True
+758211433,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.6068,True,True
+650792066,Carassius auratus,Carassius auratus,0.769,True,True
+750891065,Rachycentron canadum,Rachycentron canadum,0.3166,True,True
+715791777,Semotilus atromaculatus,Semotilus atromaculatus,0.8792,True,True
+738444006,Mycteroperca bonaci,Mycteroperca bonaci,0.9742,True,True
+698194008,Micropterus dolomieu,Leiostomus xanthurus,0.1712,False,True
+744923583,Esox americanus,Micropterus salmoides,0.2645,False,False
+704844644,Semotilus atromaculatus,Semotilus atromaculatus,0.7323,True,True
+755548725,Menticirrhus americanus,Menticirrhus americanus,0.9367,True,True
+635807777,Ictalurus punctatus,Ameiurus natalis,0.4326,False,False
+648844570,Carcharhinus brevipinna,Carcharhinus leucas,0.5109,False,False
+715215589,Brevoortia tyrannus,Brevoortia tyrannus,0.9979,True,True
+732407340,Echeneis naucrates,Echeneis naucrates,0.6834,True,True
+712264960,Pagrus pagrus,Pagrus pagrus,0.9812,True,True
+681499156,Sander vitreus,Sander vitreus,0.8066,True,True
+683735629,Ameiurus natalis,Ameiurus natalis,0.8149,True,True
+739596351,Lutjanus synagris,Lutjanus synagris,0.9979,True,True
+681569452,Lepomis cyanellus,Salvelinus fontinalis,0.4634,False,False
+688896352,Semotilus atromaculatus,Semotilus atromaculatus,0.9973,True,True
+704830289,Lepomis cyanellus,Lepomis cyanellus,0.1861,True,True
+658572813,Lepomis cyanellus,Lepomis cyanellus,0.9807,True,True
+677713220,Ctenopharyngodon idella,Ctenopharyngodon idella,0.4805,True,True
+717250551,Salmo trutta,Salmo trutta,0.7802,True,True
+685609367,Lepisosteus osseus,Lepisosteus osseus,0.747,True,True
+764020876,Sphyraena barracuda,Sphyraena barracuda,0.9092,True,True
+720968544,Cynoscion regalis,Bairdiella chrysoura,0.7839,False,True
+728259875,Lagodon rhomboides,Lagodon rhomboides,0.9992,True,True
+763834904,Mugil cephalus,Mugil curema,0.5122,False,True
+712600009,Perca flavescens,Salvelinus fontinalis,0.2213,False,False
+666661034,Ameiurus melas,Ameiurus natalis,0.5412,False,True
+662710497,Lepomis auritus,Lepomis auritus,0.8412,True,True
+687194768,Lepomis megalotis,Lepomis megalotis,0.9131,True,True
+740919252,Seriola dumerili,Seriola dumerili,0.5937,True,True
+696807906,Salmo trutta,Salmo trutta,0.9725,True,True
+712948845,Carcharhinus limbatus,Carcharias taurus,0.3151,False,False
+733325748,Lutjanus griseus,Lutjanus griseus,0.9772,True,True
+698769052,Lepomis auritus,Lepomis auritus,0.9562,True,True
+719063338,Ariopsis felis,Ariopsis felis,0.8468,True,True
+700968953,Perca flavescens,Perca flavescens,0.9995,True,True
+767902771,Sphyraena barracuda,Sphyraena barracuda,0.4962,True,True
+643161194,Esox niger,Esox lucius,0.3484,False,False
+728279006,Thunnus albacares,Aplodinotus grunniens,0.1391,False,False
+670758387,Hypanus americanus,Hypanus americanus,0.9672,True,True
+707239108,Mugil cephalus,Hypophthalmichthys molitrix,0.6298,False,False
+726525573,Oncorhynchus mykiss,Oncorhynchus mykiss,0.9979,True,True
+726317285,Sphyraena barracuda,Sphyraena barracuda,0.9953,True,True
+642824326,Oncorhynchus mykiss,Oncorhynchus mykiss,0.9603,True,True
+687731518,Monopterus albus,Monopterus albus,0.5492,True,True
+701821719,Hypanus sabinus,Hypanus sabinus,0.9858,True,True
+719162928,Ameiurus melas,Ameiurus melas,0.4738,True,True
+708810756,Pomatomus saltatrix,Pomatomus saltatrix,0.6285,True,True
+666977334,Ameiurus melas,Ameiurus melas,0.6836,True,True
+670331469,Bagre marinus,Bagre marinus,0.998,True,True
+709221372,Opsanus tau,Pylodictis olivaris,0.5833,False,True
+749058333,Seriola dumerili,Seriola dumerili,0.8108,True,True
+676378486,Rhincodon typus,Cetorhinus maximus,0.6905,False,True
+639356102,Anguilla rostrata,Anguilla rostrata,0.5748,True,True
+695565042,Semotilus atromaculatus,Semotilus atromaculatus,0.9282,True,True
+658857833,Semotilus atromaculatus,Semotilus atromaculatus,0.9754,True,True
+761482223,Lepomis punctatus,Lepomis cyanellus,0.3817,False,True
+717673656,Sphyraena barracuda,Sphyraena barracuda,0.9299,True,True
+745788499,Micropterus dolomieu,Salvelinus fontinalis,0.1889,False,False
+635615276,Ambloplites rupestris,Ambloplites rupestris,0.9775,True,True
+722859866,Strongylura marina,Strongylura marina,0.1279,True,True
+718187799,Oncorhynchus mykiss,Oncorhynchus mykiss,0.9698,True,True
+758207099,Semotilus atromaculatus,Oncorhynchus mykiss,0.157,False,False
+670505156,Lepomis cyanellus,Lepomis cyanellus,0.9916,True,True
+632955138,Lepomis megalotis,Lepomis megalotis,0.9341,True,True
+673108082,Micropterus dolomieu,Micropterus coosae,0.5195,False,True
+711308933,Centropristis striata,Centropristis striata,0.9977,True,True
+652844111,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.9277,True,True
+707520099,Pogonias cromis,Pogonias cromis,0.9977,True,True
+660167604,Thunnus atlanticus,Thunnus albacares,0.2402,False,False
+638325346,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.6617,True,True
+691476467,Micropterus punctulatus,Micropterus punctulatus,0.4838,True,True
+672913902,Moxostoma collapsum,Salmo trutta,0.2052,False,False
+678864895,Balistes capriscus,Balistes capriscus,0.9997,True,True
+751038237,Semotilus atromaculatus,Semotilus atromaculatus,0.9731,True,True
+659063060,Hypanus americanus,Hypanus americanus,0.9937,True,True
+658264988,Ambloplites rupestris,Ambloplites rupestris,0.9772,True,True
+650839974,Leiostomus xanthurus,Leiostomus xanthurus,0.3842,True,True
+648683796,Ariopsis felis,Ariopsis felis,0.8959,True,True
+641046130,Lepomis cyanellus,Morone americana,0.3115,False,True
+752543765,Semotilus atromaculatus,Salvelinus fontinalis,0.3496,False,False
+725887596,Esox lucius,Esox lucius,0.7182,True,True
+660408007,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.8859,True,True
+696733280,Lepisosteus osseus,Strongylura marina,0.6128,False,True
+724298170,Esox lucius,Esox lucius,0.4009,True,True
+755548837,Menticirrhus littoralis,Menticirrhus littoralis,0.5379,True,True
+652883985,Anguilla rostrata,Sander vitreus,0.1419,False,False
+706216174,Notemigonus crysoleucas,Notemigonus crysoleucas,0.9955,True,True
+752105146,Lepomis miniatus,Lepomis punctatus,0.4586,False,True
+696131290,Oncorhynchus mykiss,Oncorhynchus mykiss,0.9806,True,True
+682214935,Scomberomorus cavalla,Acanthocybium solandri,0.5439,False,True
+690502910,Carcharodon carcharias,Carcharodon carcharias,0.3355,True,True
+665826489,Salvelinus fontinalis,Salvelinus fontinalis,0.4531,True,True
+732093484,Ameiurus melas,Rhinoptera bonasus,0.1098,False,True
+716217882,Esox americanus,Esox niger,0.4838,False,True
+642726090,Lepomis gulosus,Lepomis gulosus,0.943,True,True
+752101714,Lepomis gulosus,Lepomis gulosus,0.9846,True,True
+710069302,Lepisosteus platyrhincus,Lepisosteus platyrhincus,0.6621,True,True
+633404160,Lepomis megalotis,Lepomis megalotis,0.8869,True,True
+656189708,Alosa sapidissima,Alosa sapidissima,0.5562,True,True
+701236053,Micropogonias undulatus,Micropogonias undulatus,0.9975,True,True
+698143078,Oreochromis niloticus,Micropterus salmoides,0.529,False,False
+655958046,Carassius auratus,Lepomis macrochirus,0.3804,False,False
+713554057,Strongylura marina,Strongylura marina,0.9974,True,True
+672848902,Mugil cephalus,Mugil cephalus,0.9616,True,True
+687501475,Aplodinotus grunniens,Aplodinotus grunniens,0.8056,True,True
+752453766,Perca flavescens,Perca flavescens,0.9281,True,True
+690492003,Esox americanus,Esox americanus,0.8947,True,True
+751834577,Seriola dumerili,Seriola dumerili,0.9962,True,True
+740499343,Lepomis megalotis,Lepomis megalotis,0.534,True,True
+661072756,Oncorhynchus mykiss,Channa argus,0.206,False,True
+753991399,Lepisosteus osseus,Lepisosteus oculatus,0.6072,False,True
+717245318,Balistes capriscus,Balistes capriscus,0.9993,True,True
+680037362,Archosargus probatocephalus,Ginglymostoma cirratum,0.139,False,True
+724862808,Oreochromis niloticus,Oreochromis niloticus,0.9897,True,True
+660233600,Caranx crysos,Caranx crysos,0.9557,True,True
+693089863,Perca flavescens,Perca flavescens,0.9996,True,True
+633816962,Lobotes surinamensis,Lobotes surinamensis,0.9903,True,True
+660230145,Haemulon plumierii,Haemulon plumierii,0.9923,True,True
+669102311,Esox lucius,Monopterus albus,0.032,False,False
+723882643,Micropterus dolomieu,Micropterus dolomieu,0.9078,True,True
+755205308,Bagre marinus,Bagre marinus,0.9878,True,True
+761482272,Archosargus probatocephalus,Archosargus probatocephalus,0.9353,True,True
+729111478,Caranx crysos,Caranx crysos,0.9499,True,True
+760911661,Orthopristis chrysoptera,Orthopristis chrysoptera,0.9891,True,True
+683476078,Salvelinus fontinalis,Salvelinus fontinalis,0.7636,True,True
+732266089,Lepomis megalotis,Lepomis megalotis,0.6029,True,True
+712480629,Selene vomer,Caranx hippos,0.4851,False,True
+756304853,Ctenopharyngodon idella,Megalops atlanticus,0.6844,False,True
+755548258,Bairdiella chrysoura,Bairdiella chrysoura,0.9957,True,True
+723812703,Perca flavescens,Perca flavescens,0.9988,True,True
+724882740,Salmo trutta,Salmo trutta,0.9988,True,True
+656344952,Acantharchus pomotis,Lepomis miniatus,0.7748,False,True
+726670564,Balistes capriscus,Balistes capriscus,0.5128,True,True
+747013412,Anguilla rostrata,Anguilla rostrata,0.6846,True,True
+641546671,Bagre marinus,Ictalurus furcatus,0.139,False,False
+731170952,Carassius auratus,Carassius auratus,0.9922,True,True
+703743845,Aplodinotus grunniens,Aplodinotus grunniens,0.992,True,True
+651790423,Morone saxatilis,Morone saxatilis,0.9764,True,True
+752105194,Lepomis megalotis,Lepomis megalotis,0.6801,True,True
+714743821,Ictalurus punctatus,Ictalurus punctatus,0.9732,True,True
+634431021,Carassius auratus,Carassius auratus,0.3368,True,True
+701258501,Anguilla rostrata,Anguilla rostrata,0.9694,True,True
+740234806,Oncorhynchus mykiss,Salvelinus fontinalis,0.4291,False,True
+735552325,Synodus foetens,Synodus foetens,0.5664,True,True
+758784390,Negaprion brevirostris,Negaprion brevirostris,0.4592,True,True
+738513453,Esox niger,Esox niger,0.9986,True,True
+704238514,Oncorhynchus mykiss,Oncorhynchus mykiss,0.9957,True,True
+726236278,Chaetodipterus faber,Chaetodipterus faber,0.9986,True,True
+642681673,Amia calva,Amia calva,0.992,True,True
+767042301,Lutjanus griseus,Lutjanus griseus,0.3862,True,True
+703741232,Ambloplites rupestris,Archosargus probatocephalus,0.5917,False,False
+696561794,Perca flavescens,Perca flavescens,0.9275,True,True
+650839282,Lepomis gulosus,Lepomis gulosus,0.9226,True,True
+697820926,Ambloplites rupestris,Ambloplites rupestris,0.9979,True,True
+714743426,Micropterus punctulatus,Micropterus punctulatus,0.8228,True,True
+675061747,Ambloplites rupestris,Ambloplites rupestris,0.9859,True,True
+671929523,Micropterus dolomieu,Micropterus coosae,0.2297,False,False
+696255480,Perca flavescens,Perca flavescens,0.996,True,True
+733323333,Lutjanus griseus,Megalops atlanticus,0.2298,False,True
+671055172,Carcharhinus plumbeus,Carcharhinus limbatus,0.7723,False,True
+670517807,Lepomis megalotis,Lepomis megalotis,0.8665,True,True
+724127107,Bairdiella chrysoura,Bairdiella chrysoura,0.9909,True,True
+692502413,Ctenopharyngodon idella,Ctenopharyngodon idella,0.9085,True,True
+725502026,Hypanus americanus,Hypanus americanus,0.9888,True,True
+689194101,Ameiurus natalis,Ameiurus melas,0.6065,False,True
+641525573,Ariopsis felis,Micropogonias undulatus,0.1592,False,True
+677940219,Ameiurus natalis,Ameiurus natalis,0.9311,True,True
+681276829,Perca flavescens,Perca flavescens,0.992,True,True
+761189869,Micropogonias undulatus,Aplodinotus grunniens,0.334,False,True
+652397264,Oncorhynchus mykiss,Pomatomus saltatrix,0.1551,False,False
+718514184,Esox lucius,Esox lucius,0.8299,True,True
+694247103,Salmo trutta,Salmo trutta,0.8863,True,True
+685699298,Micropterus punctulatus,Micropterus punctulatus,0.3474,True,True
+641554053,Prionace glauca,Prionace glauca,0.9189,True,True
+670600748,Leiostomus xanthurus,Lutjanus synagris,0.3162,False,True
+639673770,Perca flavescens,Perca flavescens,0.9091,True,True
+699951779,Ictalurus punctatus,Ictalurus punctatus,0.7529,True,True
+749904916,Oreochromis niloticus,Oreochromis niloticus,0.885,True,True
+710544471,Dorosoma cepedianum,Brevoortia tyrannus,0.3456,False,True
+741983078,Ambloplites rupestris,Ambloplites rupestris,0.0478,True,True
+692424656,Lepomis gulosus,Lepomis gulosus,0.8431,True,True
+724760986,Anguilla rostrata,Anguilla rostrata,0.945,True,True
+699884762,Ambloplites rupestris,Ambloplites rupestris,0.9995,True,True
+687187170,Lepisosteus osseus,Lepisosteus osseus,0.1973,True,True
+701816202,Micropterus dolomieu,Oncorhynchus mykiss,0.3434,False,True
+673517807,Micropterus dolomieu,Salmo trutta,0.2988,False,True
+763241264,Semotilus atromaculatus,Semotilus atromaculatus,0.8318,True,True
+638345073,Ginglymostoma cirratum,Ginglymostoma cirratum,0.1808,True,True
+705323013,Lepisosteus osseus,Lepisosteus osseus,0.8916,True,True
+692524957,Perca flavescens,Perca flavescens,0.9959,True,True
+687568603,Menticirrhus americanus,Menticirrhus americanus,0.3656,True,True
+722658492,Carcharhinus limbatus,Carcharhinus limbatus,0.9178,True,True
+681648525,Lepomis megalotis,Lepomis megalotis,0.9321,True,True
+750645323,Pomoxis annularis,Pomoxis annularis,0.9955,True,True
+671219258,Ictiobus bubalus,Ictiobus bubalus,0.9501,True,True
+636548611,Semotilus atromaculatus,Semotilus atromaculatus,0.9347,True,True
+739568821,Pomatomus saltatrix,Morone saxatilis,0.2191,False,False
+651417176,Caranx crysos,Caranx crysos,0.8214,True,True
+685491950,Mugil cephalus,Mugil cephalus,0.9933,True,True
+723401568,Lepomis auritus,Lepomis auritus,0.3714,True,True
+644535010,Ictalurus punctatus,Sander vitreus,0.1779,False,True
+647193598,Semotilus atromaculatus,Semotilus atromaculatus,0.988,True,True
+736058229,Lepomis megalotis,Lepomis megalotis,0.5715,True,True
+691844622,Bairdiella chrysoura,Bairdiella chrysoura,0.8215,True,True
+636774111,Esox niger,Esox lucius,0.7871,False,True
+718556936,Lepomis auritus,Lepomis auritus,0.9747,True,True
+738313376,Selene vomer,Selene vomer,0.9938,True,True
+669247487,Hypanus sabinus,Hypanus sabinus,0.9949,True,True
+653981707,Micropterus dolomieu,Micropterus dolomieu,0.9483,True,True
+692639717,Carassius auratus,Hypophthalmichthys molitrix,0.4527,False,False
+687801170,Aplodinotus grunniens,Aplodinotus grunniens,0.8043,True,True
+688845011,Sphyraena barracuda,Acanthocybium solandri,0.2585,False,False
+702972353,Ictalurus punctatus,Bagre marinus,0.3841,False,False
+654534318,Anguilla rostrata,Anguilla rostrata,0.2807,True,True
+701232344,Anguilla rostrata,Anguilla rostrata,0.1752,True,True
+727263998,Ameiurus natalis,Ameiurus natalis,0.5437,True,True
+698668842,Aplodinotus grunniens,Aplodinotus grunniens,0.9876,True,True
+734022614,Lagodon rhomboides,Lagodon rhomboides,0.9333,True,True
+723702872,Ameiurus natalis,Ameiurus natalis,0.8706,True,True
+755719665,Sander vitreus,Sander vitreus,0.9841,True,True
+658951120,Thunnus albacares,Thunnus albacares,0.9211,True,True
+717601083,Ameiurus melas,Ameiurus melas,0.9663,True,True
+701266912,Orthopristis chrysoptera,Orthopristis chrysoptera,0.9944,True,True
+634063278,Lepisosteus osseus,Oncorhynchus mykiss,0.311,False,False
+664328648,Bairdiella chrysoura,Leiostomus xanthurus,0.1905,False,True
+711839214,Aplodinotus grunniens,Hypophthalmichthys nobilis,0.1595,False,False
+690335799,Oreochromis aureus,Oreochromis niloticus,0.6146,False,False
+715722950,Ambloplites rupestris,Ambloplites rupestris,0.9906,True,True
+681819125,Esox lucius,Sander vitreus,0.4767,False,False
+689457440,Centrarchus macropterus,Lepomis microlophus,0.3258,False,True
+748104822,Ictalurus punctatus,Ameiurus catus,0.4438,False,True
+665315855,Mustelus canis,Mustelus canis,0.8805,True,True
+728920795,Ariopsis felis,Menticirrhus americanus,0.3509,False,True
+732656756,Seriola dumerili,Caranx crysos,0.436,False,True
+727551744,Carassius auratus,Carassius auratus,0.7167,True,True
+728576754,Mugil cephalus,Megalops atlanticus,0.3076,False,False
+671913365,Perca flavescens,Perca flavescens,0.9906,True,True
+676303640,Salmo trutta,Salmo trutta,0.9813,True,True
+725283243,Amia calva,Amia calva,0.9946,True,True
+710069229,Mugil cephalus,Lutjanus griseus,0.7116,False,True
+728675226,Menticirrhus saxatilis,Menticirrhus americanus,0.5069,False,True
+755535554,Ariopsis felis,Ariopsis felis,0.8767,True,True
+652096938,Esox lucius,Amia calva,0.2235,False,False
+685016996,Aplodinotus grunniens,Aplodinotus grunniens,0.8892,True,True
+668700942,Bagre marinus,Rhinoptera bonasus,0.6374,False,True
+698668798,Ambloplites rupestris,Ambloplites rupestris,0.9718,True,True
+736022102,Ariopsis felis,Ariopsis felis,0.542,True,True
+692401556,Ictalurus punctatus,Ariopsis felis,0.9224,False,False
+712809198,Archosargus probatocephalus,Archosargus probatocephalus,0.9657,True,True
+740661876,Notemigonus crysoleucas,Notemigonus crysoleucas,0.9942,True,True
+702329075,Lepomis punctatus,Lepomis punctatus,0.9346,True,True
+632648300,Brevoortia tyrannus,Brevoortia tyrannus,0.9916,True,True
+718731858,Rhizoprionodon terraenovae,Ginglymostoma cirratum,0.2266,False,False
+677834732,Salvelinus fontinalis,Salvelinus fontinalis,0.9927,True,True
+766056773,Salmo trutta,Cyprinus carpio,0.27,False,False
+689826799,Lepomis megalotis,Lepomis megalotis,0.8368,True,True
+736438100,Salvelinus fontinalis,Salvelinus fontinalis,0.82,True,True
+682984601,Esox lucius,Esox lucius,0.5173,True,True
+698668681,Lepomis megalotis,Lepomis megalotis,0.9078,True,True
+655710240,Carassius auratus,Carassius auratus,0.9838,True,True
+645903267,Centrarchus macropterus,Centrarchus macropterus,0.3732,True,True
+767042481,Scomberomorus maculatus,Scomberomorus maculatus,0.8016,True,True
+763006026,Mugil cephalus,Mugil cephalus,0.9829,True,True
+676773991,Lepisosteus oculatus,Esox lucius,0.443,False,True
+670589592,Orthopristis chrysoptera,Orthopristis chrysoptera,0.4049,True,True
+724945260,Strongylura marina,Strongylura marina,0.9138,True,True
+719268590,Mugil cephalus,Mugil cephalus,0.916,True,True
+677225235,Esox masquinongy,Esox masquinongy,0.4346,True,True
+717607742,Ambloplites rupestris,Ambloplites rupestris,0.9964,True,True
+653047321,Salvelinus fontinalis,Salvelinus fontinalis,0.9494,True,True
+687538519,Strongylura marina,Strongylura marina,0.9851,True,True
+719995239,Squalus acanthias,Squalus acanthias,0.8819,True,True
+737245796,Acipenser oxyrinchus,Lepisosteus osseus,0.3571,False,False
+684346976,Hypanus americanus,Hypanus americanus,0.9746,True,True
+693521031,Ictalurus punctatus,Notemigonus crysoleucas,0.4575,False,True
+651166420,Ambloplites rupestris,Lepomis microlophus,0.132,False,True
+693598848,Esox lucius,Micropterus salmoides,0.4615,False,False
+737235040,Aplodinotus grunniens,Aplodinotus grunniens,0.94,True,True
+651417034,Echeneis naucrates,Echeneis naucrates,0.9599,True,True
+641498297,Dorosoma cepedianum,Brevoortia tyrannus,0.3019,False,True
+719324241,Lepisosteus osseus,Lepisosteus osseus,0.7107,True,True
+701786408,Strongylura marina,Strongylura marina,0.9956,True,True
+740720909,Salvelinus fontinalis,Salvelinus fontinalis,0.9775,True,True
+703736186,Echeneis naucrates,Echeneis naucrates,0.9967,True,True
+661801549,Ictalurus punctatus,Ariopsis felis,0.4985,False,False
+667866391,Lepomis gulosus,Lepomis gulosus,0.9899,True,True
+649730865,Ameiurus nebulosus,Ameiurus nebulosus,0.6701,True,True
+736022107,Orthopristis chrysoptera,Orthopristis chrysoptera,0.9864,True,True
+653321809,Lepomis microlophus,Lepomis microlophus,0.9644,True,True
+640383192,Morone saxatilis,Aplodinotus grunniens,0.4364,False,False
+760116003,Salvelinus fontinalis,Salvelinus fontinalis,0.634,True,True
+731593609,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.8589,True,True
+650443217,Morone americana,Morone americana,0.7913,True,True
+687569286,Bagre marinus,Bagre marinus,0.9709,True,True
+744957372,Lepomis auritus,Lepomis auritus,0.7728,True,True
+693969746,Perca flavescens,Perca flavescens,0.9995,True,True
+666691719,Sander vitreus,Sander vitreus,0.9743,True,True
+664105689,Carcharhinus leucas,Carcharhinus leucas,0.2513,True,True
+706749269,Carassius auratus,Carassius auratus,0.9801,True,True
+723223427,Pomatomus saltatrix,Brevoortia tyrannus,0.2508,False,False
+641936450,Caranx crysos,Mugil cephalus,0.1802,False,False
+684204891,Lagodon rhomboides,Lagodon rhomboides,0.7783,True,True
+692374524,Morone saxatilis,Morone saxatilis,0.4067,True,True
+641498751,Lagodon rhomboides,Lagodon rhomboides,0.8344,True,True
+749747208,Caranx hippos,Caranx hippos,0.2502,True,True
+755762525,Lepomis microlophus,Lepomis macrochirus,0.1907,False,False
+728178529,Ambloplites rupestris,Ambloplites rupestris,0.9871,True,True
+705258369,Carcharhinus falciformis,Mustelus canis,0.2542,False,False
+712223613,Salvelinus fontinalis,Salvelinus fontinalis,0.986,True,True
+766296459,Lepisosteus platyrhincus,Lepisosteus oculatus,0.7441,False,True
+720694870,Ameiurus nebulosus,Ameiurus nebulosus,0.8878,True,True
+635206970,Pylodictis olivaris,Pylodictis olivaris,0.3668,True,True
+767639469,Ariopsis felis,Dorosoma cepedianum,0.2349,False,False
+753195748,Esox lucius,Esox lucius,0.5075,True,True
+668610519,Carcharhinus limbatus,Carcharhinus limbatus,0.9544,True,True
+670246402,Caranx crysos,Caranx crysos,0.9183,True,True
+684751733,Ameiurus nebulosus,Amia calva,0.326,False,False
+745732660,Esox americanus,Esox lucius,0.7106,False,True
+711313100,Pomatomus saltatrix,Pomatomus saltatrix,0.9735,True,True
+640271120,Dorosoma cepedianum,Dorosoma cepedianum,0.9638,True,True
+686870971,Amia calva,Ameiurus melas,0.7367,False,True
+638066676,Ameiurus nebulosus,Ameiurus nebulosus,0.7278,True,True
+739915172,Aplodinotus grunniens,Dorosoma cepedianum,0.2491,False,True
+715819580,Rhizoprionodon terraenovae,Rhizoprionodon terraenovae,0.4778,True,True
+690329631,Salvelinus fontinalis,Salvelinus fontinalis,0.9943,True,True
+744963272,Anguilla rostrata,Anguilla rostrata,0.5952,True,True
+711239772,Ictalurus punctatus,Ictalurus punctatus,0.4895,True,True
+757750948,Lepisosteus platyrhincus,Amia calva,0.5748,False,False
+666188288,Esox lucius,Amia calva,0.3745,False,True
+731328762,Caranx crysos,Caranx crysos,0.1563,True,True
+709284920,Aplodinotus grunniens,Aplodinotus grunniens,0.8921,True,True
+746307280,Semotilus atromaculatus,Morone americana,0.1659,False,True
+758227026,Mugil cephalus,Carassius auratus,0.275,False,True
+683062771,Anguilla rostrata,Anguilla rostrata,0.8638,True,True
+684533839,Salvelinus fontinalis,Salvelinus fontinalis,0.6592,True,True
+712160374,Ameiurus melas,Ameiurus melas,0.8086,True,True
+720863525,Mustelus canis,Sphyrna tiburo,0.0503,False,True
+687548005,Lagodon rhomboides,Lagodon rhomboides,0.9962,True,True
+747429982,Carpiodes cyprinus,Alosa sapidissima,0.6682,False,False
+663821326,Archosargus probatocephalus,Archosargus probatocephalus,0.9656,True,True
+703213271,Carassius auratus,Carassius auratus,0.4672,True,True
+706663090,Lepisosteus osseus,Ameiurus melas,0.4942,False,False
+691741048,Ictalurus furcatus,Ictalurus furcatus,0.9689,True,True
+706412442,Ambloplites rupestris,Ambloplites rupestris,0.9902,True,True
+712480420,Trachinotus falcatus,Trachinotus falcatus,0.8681,True,True
+762909855,Ariopsis felis,Elops saurus,0.3063,False,True
+661148355,Lepomis microlophus,Lepomis microlophus,0.4962,True,True
+763709257,Lepomis megalotis,Lepomis gibbosus,0.6006,False,False
+652340568,Lepomis microlophus,Mugil curema,0.1803,False,False
+684162934,Centropomus undecimalis,Centropomus undecimalis,0.9983,True,True
+712289097,Alosa sapidissima,Alosa sapidissima,0.9498,True,True
+717293930,Lepisosteus osseus,Lepisosteus osseus,0.8705,True,True
+669178216,Ameiurus nebulosus,Ameiurus nebulosus,0.7575,True,True
+731191230,Perca flavescens,Lepomis macrochirus,0.3752,False,False
+735169507,Aplodinotus grunniens,Bairdiella chrysoura,0.2774,False,False
+682456573,Channa argus,Channa argus,0.8582,True,True
+684207551,Balistes capriscus,Balistes capriscus,0.9976,True,True
+642725981,Lepomis miniatus,Lepomis miniatus,0.4074,True,True
+688405298,Acipenser oxyrinchus,Prionace glauca,0.367,False,False
+706751270,Notemigonus crysoleucas,Notemigonus crysoleucas,0.9923,True,True
+671965341,Micropterus henshalli,Micropterus punctulatus,0.4198,False,True
+640171628,Selene vomer,Selene vomer,0.9183,True,True
+672146306,Carassius auratus,Carassius auratus,0.9601,True,True
+655725199,Carassius auratus,Ambloplites rupestris,0.9246,False,False
+656345149,Lepomis gulosus,Lepomis gulosus,0.9953,True,True
+700501774,Hypophthalmichthys molitrix,Pomatomus saltatrix,0.2216,False,True
+723224893,Caranx hippos,Archosargus probatocephalus,0.82,False,True
+687064369,Leiostomus xanthurus,Cynoscion nebulosus,0.4113,False,False
+707069182,Pylodictis olivaris,Ameiurus natalis,0.7137,False,True
+664377635,Ctenopharyngodon idella,Ctenopharyngodon idella,0.9914,True,True
+701682825,Caranx hippos,Caranx hippos,0.9983,True,True
+659262298,Lepomis gulosus,Esox americanus,0.2994,False,False
+644197491,Rhizoprionodon terraenovae,Prionace glauca,0.2536,False,False
+696255827,Dorosoma cepedianum,Dorosoma petenense,0.7315,False,True
+711284270,Menticirrhus americanus,Menticirrhus americanus,0.8343,True,True
+698926548,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.8807,True,True
+641380000,Carcharhinus falciformis,Sphyrna lewini,0.2572,False,False
+722853064,Brevoortia tyrannus,Brevoortia tyrannus,0.8723,True,True
+749208316,Mugil cephalus,Mugil cephalus,0.532,True,True
+714743169,Sander canadensis,Sander canadensis,0.4907,True,True
+712662854,Synodus foetens,Synodus foetens,0.5989,True,True
+677162725,Ictalurus furcatus,Pylodictis olivaris,0.7996,False,True
+726670804,Thunnus albacares,Thunnus albacares,0.907,True,True
+756942161,Perca flavescens,Perca flavescens,0.5141,True,True
+711307263,Mugil cephalus,Mugil cephalus,0.6101,True,True
+697385401,Rachycentron canadum,Rachycentron canadum,0.5107,True,True
+732283889,Morone mississippiensis,Morone mississippiensis,0.4377,True,True
+696014077,Cynoscion nebulosus,Anguilla rostrata,0.3765,False,True
+757944186,Anguilla rostrata,Dorosoma cepedianum,0.3836,False,True
+659060995,Megalops atlanticus,Megalops atlanticus,0.8682,True,True
+706248731,Rhinoptera bonasus,Rhinoptera bonasus,0.9743,True,True
+663479915,Oreochromis niloticus,Cyprinus carpio,0.6251,False,False
+644270341,Esox niger,Esox niger,0.9967,True,True
+670713533,Lepisosteus oculatus,Lepisosteus platyrhincus,0.7102,False,True
+691788413,Ginglymostoma cirratum,Sciaenops ocellatus,0.3179,False,True
+680832742,Prionace glauca,Prionace glauca,0.8001,True,True
+698193436,Lepisosteus osseus,Lepisosteus osseus,0.939,True,True
+686879674,Aplodinotus grunniens,Aplodinotus grunniens,0.9028,True,True
+745039904,Carcharhinus leucas,Carcharodon carcharias,0.644,False,True
+650838979,Lepomis auritus,Lepomis auritus,0.9982,True,True
+668037821,Rhizoprionodon terraenovae,Anguilla rostrata,0.2439,False,False
+705010690,Brevoortia tyrannus,Brevoortia tyrannus,0.9902,True,True
+731128624,Caranx hippos,Caranx hippos,0.3423,True,True
+734582068,Notemigonus crysoleucas,Notemigonus crysoleucas,0.5495,True,True
+688862704,Caranx crysos,Caranx crysos,0.9353,True,True
+757969431,Leiostomus xanthurus,Leiostomus xanthurus,0.8642,True,True
+712053426,Sphyrna zygaena,Acanthocybium solandri,0.3818,False,False
+660342905,Scomberomorus maculatus,Scomberomorus maculatus,0.2751,True,True
+686901511,Trachinotus carolinus,Trachinotus carolinus,0.5893,True,True
+693655161,Lepisosteus platyrhincus,Lepisosteus platyrhincus,0.3969,True,True
+649066123,Ictalurus punctatus,Hypophthalmichthys molitrix,0.2144,False,True
+749594355,Sander vitreus,Sander vitreus,0.4245,True,True
+640515117,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.6787,True,True
+673343880,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.9917,True,True
+763498032,Lepomis auritus,Lepomis megalotis,0.6732,False,False
+687064336,Sphyrna tiburo,Sphyrna tiburo,0.9285,True,True
+662432450,Mustelus canis,Mustelus canis,0.8445,True,True
+712480473,Ariopsis felis,Ariopsis felis,0.7919,True,True
+666067468,Sander canadensis,Sander canadensis,0.5707,True,True
+765811794,Caranx crysos,Caranx crysos,0.9504,True,True
+695453660,Brevoortia tyrannus,Brevoortia tyrannus,0.5444,True,True
+718040057,Archosargus probatocephalus,Archosargus probatocephalus,0.7965,True,True
+710420729,Haemulon plumierii,Haemulon plumierii,0.2765,True,True
+662409495,Megalops atlanticus,Megalops atlanticus,0.6386,True,True
+745684978,Menticirrhus littoralis,Menticirrhus littoralis,0.6681,True,True
+707995998,Bagre marinus,Bagre marinus,0.9962,True,True
+643203719,Coryphaena hippurus,Coryphaena hippurus,0.8953,True,True
+765167428,Lepomis miniatus,Lepomis gulosus,0.6085,False,True
+666373800,Channa argus,Esox lucius,0.3198,False,True
+745886311,Sphyraena barracuda,Sphyraena barracuda,0.9818,True,True
+714451214,Brevoortia tyrannus,Hypophthalmichthys molitrix,0.2653,False,True
+648445964,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.979,True,True
+764370957,Ictalurus punctatus,Ictalurus punctatus,0.6999,True,True
+705608966,Sphoeroides maculatus,Sphoeroides maculatus,0.511,True,True
+633921105,Mugil cephalus,Mugil cephalus,0.4457,True,True
+633985560,Epinephelus morio,Epinephelus morio,0.7107,True,True
+634567776,Mugil cephalus,Mugil cephalus,0.5259,True,True
+708911772,Sphyrna zygaena,Sphyrna lewini,0.2382,False,False
+737058135,Cetorhinus maximus,Cetorhinus maximus,0.988,True,True
+653739505,Micropterus henshalli,Micropterus punctulatus,0.7678,False,True
+670907777,Haemulon plumierii,Haemulon plumierii,0.9992,True,True
+767681869,Micropterus henshalli,Micropterus punctulatus,0.6799,False,True
+664490887,Megalops atlanticus,Megalops atlanticus,0.272,True,True
+688546368,Lepomis microlophus,Lepomis microlophus,0.9968,True,True
+751989335,Ctenopharyngodon idella,Aplodinotus grunniens,0.2204,False,False
+762484739,Carassius auratus,Cyprinus carpio,0.2278,False,False
+711566474,Salvelinus fontinalis,Salvelinus fontinalis,0.9272,True,True
+658652538,Caranx crysos,Caranx crysos,0.7987,True,True
+664623951,Carassius auratus,Carassius auratus,0.88,True,True
+762249803,Scomberomorus regalis,Scomberomorus regalis,0.9636,True,True
+670764207,Ictalurus punctatus,Ictalurus punctatus,0.8059,True,True
+708644477,Morone saxatilis,Morone saxatilis,0.9513,True,True
+664492190,Ginglymostoma cirratum,Ginglymostoma cirratum,0.5024,True,True
+678617906,Sander vitreus,Sander vitreus,0.8538,True,True
+750929935,Anguilla rostrata,Anguilla rostrata,0.6814,True,True
+633114686,Ameiurus natalis,Ameiurus natalis,0.9678,True,True
+673473202,Lepomis microlophus,Ambloplites rupestris,0.5865,False,False
+748102754,Lepomis auritus,Lepomis auritus,0.9828,True,True
+689745001,Morone saxatilis,Morone saxatilis,0.9811,True,True
+718603578,Aplodinotus grunniens,Aplodinotus grunniens,0.9973,True,True
+670661061,Alosa sapidissima,Hypophthalmichthys molitrix,0.8098,False,True
+700512688,Morone saxatilis,Leiostomus xanthurus,0.1749,False,False
+768267006,Salvelinus fontinalis,Salvelinus fontinalis,0.7969,True,True
+695877076,Ameiurus natalis,Ameiurus natalis,0.9431,True,True
+644066707,Lepomis gulosus,Centropristis striata,0.1385,False,True
+691783805,Epinephelus itajara,Lobotes surinamensis,0.0664,False,False
+719403200,Ictalurus punctatus,Ictalurus punctatus,0.2556,True,True
+671941422,Ameiurus nebulosus,Pylodictis olivaris,0.5736,False,True
+767484014,Paralichthys dentatus,Paralichthys lethostigma,0.6694,False,True
+766499272,Albula vulpes,Albula vulpes,0.862,True,True
+669422936,Rhincodon typus,Rhincodon typus,0.9997,True,True
+697983809,Lepisosteus osseus,Lepisosteus osseus,0.661,True,True
+674231937,Oreochromis aureus,Oreochromis niloticus,0.971,False,True
+714743321,Pomoxis nigromaculatus,Pomoxis annularis,0.5862,False,True
+736031540,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.9959,True,True
+652062651,Ctenopharyngodon idella,Ctenopharyngodon idella,0.9735,True,True
+683592940,Leiostomus xanthurus,Leiostomus xanthurus,0.8835,True,True
+664218795,Lepomis gulosus,Pomoxis nigromaculatus,0.525,False,True
+761395836,Notemigonus crysoleucas,Notemigonus crysoleucas,0.963,True,True
+639845721,Lepisosteus oculatus,Lepisosteus oculatus,0.4925,True,True
+700197960,Lepomis auritus,Lepomis auritus,0.9933,True,True
+668539166,Ginglymostoma cirratum,Ginglymostoma cirratum,0.2666,True,True
+671399029,Lepomis marginatus,Lepomis macrochirus,0.4509,False,False
+685612159,Mugil cephalus,Mugil cephalus,0.6073,True,True
+694748964,Pylodictis olivaris,Pylodictis olivaris,0.8971,True,True
+729743155,Mugil cephalus,Mugil cephalus,0.9912,True,True
+766747917,Elops saurus,Elops saurus,0.9163,True,True
+742461035,Ameiurus nebulosus,Ameiurus nebulosus,0.4861,True,True
+718569763,Carcharhinus brevipinna,Carcharhinus limbatus,0.5531,False,False
+722178066,Pomoxis annularis,Pomoxis annularis,0.9865,True,True
+655615862,Ictalurus punctatus,Morone saxatilis,0.1845,False,False
+644410250,Lepisosteus osseus,Lepisosteus osseus,0.7276,True,True
+737798866,Ictalurus punctatus,Ictalurus punctatus,0.8156,True,True
+729083797,Micropogonias undulatus,Micropogonias undulatus,0.7964,True,True
+713267135,Lagodon rhomboides,Lagodon rhomboides,0.8891,True,True
+740494467,Lepomis gulosus,Lepomis gulosus,0.9965,True,True
+731593225,Sander vitreus,Sander vitreus,0.8935,True,True
+725980558,Rhinoptera bonasus,Rhinoptera bonasus,0.9942,True,True
+735566781,Esox masquinongy,Esox niger,0.5882,False,False
+654382721,Aplodinotus grunniens,Pogonias cromis,0.4192,False,True
+699126986,Paralichthys albigutta,Paralichthys lethostigma,0.7969,False,True
+709959718,Strongylura marina,Strongylura marina,0.9947,True,True
+691625291,Notemigonus crysoleucas,Notemigonus crysoleucas,0.9253,True,True
+651119194,Lepisosteus oculatus,Lepisosteus oculatus,0.9628,True,True
+685808360,Coryphaena hippurus,Coryphaena hippurus,0.8353,True,True
+710069047,Amia calva,Micropterus salmoides,0.3506,False,True
+675099935,Monopterus albus,Monopterus albus,0.641,True,True
+716279005,Carassius auratus,Carassius auratus,0.9961,True,True
+705398171,Opsanus tau,Opsanus tau,0.9937,True,True
+661656215,Anguilla rostrata,Anguilla rostrata,0.9953,True,True
+672901340,Sphyraena barracuda,Sphyraena barracuda,0.9972,True,True
+712116608,Dorosoma cepedianum,Dorosoma cepedianum,0.7321,True,True
+681315516,Lepisosteus osseus,Lepisosteus osseus,0.9066,True,True
+751550710,Ameiurus catus,Ameiurus catus,0.6163,True,True
+646812818,Lepomis auritus,Lepomis auritus,0.9519,True,True
+746840814,Carcharhinus leucas,Carcharhinus leucas,0.6135,True,True
+669984242,Ariopsis felis,Ariopsis felis,0.8815,True,True
+663483865,Orthopristis chrysoptera,Orthopristis chrysoptera,0.9574,True,True
+643397167,Carassius auratus,Carassius auratus,0.9732,True,True
+764600170,Lepomis punctatus,Lepomis punctatus,0.876,True,True
+654968678,Makaira nigricans,Makaira nigricans,0.2471,True,True
+692037795,Anguilla rostrata,Anguilla rostrata,0.984,True,True
+761467287,Trachinotus carolinus,Trachinotus carolinus,0.9357,True,True
+702329037,Lepomis marginatus,Lepomis marginatus,0.8127,True,True
+645918696,Ameiurus natalis,Ameiurus natalis,0.8938,True,True
+705560335,Ameiurus melas,Ameiurus melas,0.875,True,True
+737290330,Notemigonus crysoleucas,Esox lucius,0.4088,False,True
+716086150,Carcharhinus plumbeus,Carcharhinus plumbeus,0.3002,True,True
+672128836,Notemigonus crysoleucas,Notemigonus crysoleucas,0.9987,True,True
+737990719,Micropterus punctulatus,Micropterus punctulatus,0.7032,True,True
+755223480,Morone chrysops,Morone chrysops,0.991,True,True
+687855153,Lepomis auritus,Lepomis megalotis,0.4486,False,True
+648879018,Ameiurus nebulosus,Ameiurus nebulosus,0.5481,True,True
+677155013,Sander vitreus,Sander vitreus,0.9556,True,True
+720614415,Anguilla rostrata,Lobotes surinamensis,0.3731,False,False
+732746101,Sphyraena barracuda,Sphyraena barracuda,0.9989,True,True
+661030381,Monopterus albus,Monopterus albus,0.9865,True,True
+673027657,Coryphaena hippurus,Coryphaena hippurus,0.8336,True,True
+709254866,Menticirrhus littoralis,Menticirrhus littoralis,0.5583,True,True
+735365597,Sphyraena barracuda,Sphyraena barracuda,0.9795,True,True
+642708651,Anguilla rostrata,Anguilla rostrata,0.9762,True,True
+725825887,Morone saxatilis,Aplodinotus grunniens,0.5721,False,False
+712480491,Leiostomus xanthurus,Menticirrhus littoralis,0.1357,False,False
+752421628,Salvelinus fontinalis,Salvelinus fontinalis,0.6159,True,True
+651713028,Ctenopharyngodon idella,Ctenopharyngodon idella,0.9904,True,True
+735554697,Orthopristis chrysoptera,Orthopristis chrysoptera,0.6203,True,True
+678664338,Ameiurus melas,Ameiurus melas,0.8447,True,True
+702369884,Galeocerdo cuvier,Negaprion brevirostris,0.4494,False,False
+660363922,Elops saurus,Elops saurus,0.6074,True,True
+675692027,Oreochromis niloticus,Oreochromis aureus,0.4335,False,True
+693816578,Ameiurus natalis,Ameiurus natalis,0.7288,True,True
+674215891,Haemulon plumierii,Haemulon plumierii,0.9755,True,True
+732526861,Coryphaena hippurus,Acanthocybium solandri,0.4172,False,True
+735523083,Synodus foetens,Synodus foetens,0.9929,True,True
+758346693,Strongylura marina,Strongylura marina,0.946,True,True
+661801605,Aplodinotus grunniens,Aplodinotus grunniens,0.3127,True,True
+763526180,Ameiurus melas,Ameiurus melas,0.7444,True,True
+751075281,Lepomis microlophus,Lepomis microlophus,0.5919,True,True
+701344796,Acantharchus pomotis,Centropristis striata,0.61,False,False
+668537803,Hypanus americanus,Hypanus americanus,0.9933,True,True
+666157095,Bagre marinus,Ariopsis felis,0.5279,False,True
+683188481,Ameiurus nebulosus,Ameiurus nebulosus,0.4094,True,True
+766921751,Ctenopharyngodon idella,Cyprinus carpio,0.5988,False,True
+742813468,Lepomis punctatus,Lepomis punctatus,0.902,True,True
+732141094,Morone saxatilis,Morone saxatilis,0.9513,True,True
+742081342,Pylodictis olivaris,Pylodictis olivaris,0.5823,True,True
+690956986,Ameiurus catus,Ameiurus natalis,0.9552,False,False
+674422569,Lepomis microlophus,Lepomis auritus,0.9405,False,False
+674103968,Notemigonus crysoleucas,Notemigonus crysoleucas,0.9994,True,True
+685188032,Lepisosteus osseus,Lepisosteus osseus,0.5439,True,True
+641668597,Sphyraena barracuda,Sphyraena barracuda,0.768,True,True
+705766704,Coryphaena equiselis,Coryphaena hippurus,0.7479,False,False
+657026225,Ameiurus nebulosus,Ameiurus nebulosus,0.6618,True,True
+693570772,Menticirrhus americanus,Micropogonias undulatus,0.3746,False,False
+748014911,Megalops atlanticus,Megalops atlanticus,0.9951,True,True
+745011854,Lepomis microlophus,Lepomis microlophus,0.8866,True,True
+642741315,Lepomis microlophus,Lepomis microlophus,0.9722,True,True
+706751497,Ameiurus nebulosus,Ameiurus natalis,0.5472,False,True
+658008121,Lepomis miniatus,Lepomis gibbosus,0.4518,False,False
+685554706,Trachinotus carolinus,Trachinotus carolinus,0.9019,True,True
+714470437,Morone americana,Morone americana,0.8523,True,True
+672991034,Ameiurus melas,Ameiurus melas,0.7841,True,True
+735161921,Dorosoma cepedianum,Dorosoma cepedianum,0.7192,True,True
+755509478,Carcharhinus isodon,Rhizoprionodon terraenovae,0.5206,False,False
+738494755,Trachinotus carolinus,Trachinotus carolinus,0.9531,True,True
+708549887,Channa argus,Channa argus,0.7515,True,True
+718775337,Caranx hippos,Caranx hippos,0.8551,True,True
+639157613,Ginglymostoma cirratum,Ginglymostoma cirratum,0.9748,True,True
+705665930,Thunnus albacares,Coryphaena hippurus,0.3365,False,True
+689341377,Cynoscion regalis,Centropristis striata,0.2129,False,True
+716139282,Trachinotus carolinus,Caranx hippos,0.903,False,True
+687229351,Morone americana,Pogonias cromis,0.5984,False,False
+671219030,Morone mississippiensis,Morone mississippiensis,0.9567,True,True
+763891595,Pagrus pagrus,Pagrus pagrus,0.9982,True,True
+714366831,Esox niger,Esox lucius,0.6687,False,True
+717514174,Pomoxis nigromaculatus,Pomoxis annularis,0.4535,False,True
+711284350,Micropogonias undulatus,Micropogonias undulatus,0.9587,True,True
+669795283,Chaetodipterus faber,Chaetodipterus faber,0.9918,True,True
+712947543,Bagre marinus,Bagre marinus,0.9499,True,True
+728653724,Lepisosteus osseus,Lepisosteus osseus,0.4973,True,True
+713524272,Ameiurus natalis,Ameiurus natalis,0.8733,True,True
+666182551,Megalops atlanticus,Megalops atlanticus,0.6543,True,True
+680006963,Pomatomus saltatrix,Ariopsis felis,0.5518,False,False
+765324051,Sphyraena barracuda,Sphyraena barracuda,0.2267,True,True
+751994029,Morone saxatilis,Morone saxatilis,0.9328,True,True
+653196292,Salvelinus fontinalis,Salvelinus fontinalis,0.9579,True,True
+699474192,Carassius auratus,Carassius auratus,0.9979,True,True
+749152340,Mugil curema,Salvelinus fontinalis,0.4414,False,False
+634975213,Elops saurus,Elops saurus,0.9942,True,True
+751834692,Seriola dumerili,Pomatomus saltatrix,0.3613,False,True
+691263450,Hypophthalmichthys molitrix,Megalops atlanticus,0.5538,False,True
+656345350,Lepomis marginatus,Lepomis macrochirus,0.5022,False,False
+743532179,Pylodictis olivaris,Pylodictis olivaris,0.6139,True,True
+730058923,Aplodinotus grunniens,Aplodinotus grunniens,0.8333,True,True
+749402077,Minytrema melanops,Minytrema melanops,0.8495,True,True
+666782664,Sander vitreus,Sander vitreus,0.9963,True,True
+695413794,Lepisosteus oculatus,Lepisosteus oculatus,0.683,True,True
+756259761,Sphyraena barracuda,Sphyraena barracuda,0.9897,True,True
+728623017,Ginglymostoma cirratum,Ginglymostoma cirratum,0.9955,True,True
+722598620,Salvelinus fontinalis,Salvelinus fontinalis,0.9922,True,True
+687668510,Lepisosteus oculatus,Lepisosteus oculatus,0.7522,True,True
+735679482,Notemigonus crysoleucas,Notemigonus crysoleucas,0.9971,True,True
+719201792,Morone americana,Morone americana,0.9978,True,True
+714734349,Ameiurus nebulosus,Ameiurus melas,0.6483,False,True
+705562339,Synodus foetens,Synodus foetens,0.9501,True,True
+683806042,Carcharias taurus,Carcharias taurus,0.8419,True,True
+676921293,Echeneis naucrates,Rhincodon typus,0.9998,False,False
+661049799,Dorosoma cepedianum,Dorosoma cepedianum,0.985,True,True
+749791762,Lepomis microlophus,Lepomis microlophus,0.9901,True,True
+649834328,Lepisosteus oculatus,Lepisosteus oculatus,0.858,True,True
+729696197,Synodus foetens,Synodus foetens,0.9688,True,True
+734535711,Carpiodes cyprinus,Carpiodes cyprinus,0.4187,True,True
+734829003,Anguilla rostrata,Monopterus albus,0.5279,False,True
+729076405,Mustelus canis,Mustelus canis,0.8114,True,True
+709586828,Balistes capriscus,Balistes capriscus,0.9933,True,True
+685453300,Carcharhinus perezi,Carcharhinus perezi,0.4063,True,True
+695293608,Oreochromis niloticus,Oreochromis niloticus,0.9932,True,True
+762566407,Negaprion brevirostris,Sphyrna tiburo,0.423,False,True
+728675249,Sphoeroides maculatus,Sphoeroides maculatus,0.9981,True,True
+666759015,Pagrus pagrus,Pagrus pagrus,0.963,True,True
+683224338,Pomoxis annularis,Pomoxis annularis,0.6296,True,True
+751329180,Pogonias cromis,Pogonias cromis,0.8725,True,True
+662941598,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.9645,True,True
+651094483,Ameiurus natalis,Hypophthalmichthys molitrix,0.7345,False,False
+713325112,Centropristis striata,Centropristis striata,0.977,True,True
+738024857,Dorosoma cepedianum,Dorosoma cepedianum,0.6492,True,True
+700014892,Balistes capriscus,Balistes capriscus,0.7503,True,True
+696017124,Trachinotus falcatus,Trachinotus falcatus,0.9827,True,True
+684833701,Ameiurus melas,Ameiurus melas,0.9491,True,True
+660075193,Ameiurus nebulosus,Ameiurus nebulosus,0.9141,True,True
+688620659,Mobula birostris,Mobula birostris,0.902,True,True
+646495231,Lepomis microlophus,Lepomis macrochirus,0.6795,False,False
+642252997,Morone americana,Morone americana,0.953,True,True
+688818347,Mustelus canis,Mustelus canis,0.6431,True,True
+705981187,Ctenopharyngodon idella,Ctenopharyngodon idella,0.8892,True,True
+724242122,Ameiurus melas,Ameiurus melas,0.5956,True,True
+665635208,Salvelinus fontinalis,Salvelinus fontinalis,0.9892,True,True
+696016971,Paralichthys dentatus,Paralichthys lethostigma,0.4278,False,True
+716305577,Sciaenops ocellatus,Lutjanus griseus,0.9013,False,True
+661812634,Lutjanus griseus,Lutjanus griseus,0.99,True,True
+743464022,Selene vomer,Selene vomer,0.9771,True,True
+646039247,Ictiobus bubalus,Ictiobus bubalus,0.9351,True,True
+731552710,Carcharhinus limbatus,Carcharhinus limbatus,0.1106,True,True
+711478089,Lepomis microlophus,Lepomis gibbosus,0.8011,False,True
+705961513,Mugil curema,Mugil curema,0.9285,True,True
+760228778,Acanthocybium solandri,Acanthocybium solandri,0.1848,True,True
+736246368,Micropogonias undulatus,Micropogonias undulatus,0.9007,True,True
+746091990,Notemigonus crysoleucas,Notemigonus crysoleucas,0.7246,True,True
+697290030,Salvelinus fontinalis,Salvelinus fontinalis,0.8495,True,True
+641544964,Elops saurus,Elops saurus,0.3125,True,True
+724754247,Salvelinus fontinalis,Salvelinus fontinalis,0.9985,True,True
+680967308,Esox americanus,Esox americanus,0.8782,True,True
+695439733,Notemigonus crysoleucas,Notemigonus crysoleucas,0.8057,True,True
+737999084,Sciaenops ocellatus,Sciaenops ocellatus,0.9155,True,True
+674111888,Lepisosteus oculatus,Lepisosteus oculatus,0.7196,True,True
+641480347,Caranx crysos,Pomatomus saltatrix,0.5428,False,True
+670042077,Archosargus probatocephalus,Archosargus probatocephalus,0.984,True,True
+764433809,Ameiurus nebulosus,Ictalurus punctatus,0.6003,False,True
+662195396,Anguilla rostrata,Ameiurus natalis,0.2787,False,False
+646457756,Echeneis naucrates,Echeneis naucrates,0.9789,True,True
+658811032,Lutjanus griseus,Lutjanus griseus,0.8163,True,True
+728270689,Rhincodon typus,Rhincodon typus,0.6886,True,True
+666959565,Ariopsis felis,Ariopsis felis,0.3861,True,True
+700178130,Lepisosteus osseus,Lepisosteus osseus,0.5062,True,True
+670743384,Lutjanus griseus,Lutjanus griseus,0.7482,True,True
+731593295,Carpiodes cyprinus,Megalops atlanticus,0.3752,False,False
+669487959,Aplodinotus grunniens,Micropogonias undulatus,0.3715,False,False
+722776805,Pylodictis olivaris,Cyprinus carpio,0.6066,False,False
+712479927,Bairdiella chrysoura,Bairdiella chrysoura,0.9842,True,True
+702971549,Aplodinotus grunniens,Morone saxatilis,0.2156,False,False
+683178633,Echeneis naucrates,Echeneis naucrates,0.9632,True,True
+701480800,Lepisosteus platyrhincus,Lepisosteus platyrhincus,0.3986,True,True
+682724275,Dorosoma petenense,Elops saurus,0.2827,False,True
+760861754,Sphyraena barracuda,Sphyraena barracuda,0.8258,True,True
+712771997,Bagre marinus,Bagre marinus,0.9639,True,True
+660689866,Sander vitreus,Sander vitreus,0.872,True,True
+754989200,Pomatomus saltatrix,Elops saurus,0.2629,False,True
+641649073,Echeneis naucrates,Echeneis naucrates,0.3565,True,True
+713268233,Balistes capriscus,Orthopristis chrysoptera,0.3215,False,False
+697938632,Cynoscion regalis,Cynoscion regalis,0.5262,True,True
+650389686,Euthynnus alletteratus,Euthynnus alletteratus,0.8996,True,True
+761782354,Sphyrna tiburo,Sphyrna tiburo,0.9214,True,True
+718733031,Hypanus sabinus,Hypanus sabinus,0.7662,True,True
+688763024,Ginglymostoma cirratum,Carcharhinus leucas,0.4375,False,False
+662915616,Lepisosteus oculatus,Lepisosteus platyrhincus,0.8808,False,True
+655691246,Bairdiella chrysoura,Bairdiella chrysoura,0.9886,True,True
+701748533,Carcharhinus falciformis,Acanthocybium solandri,0.2772,False,False
+640909711,Lagodon rhomboides,Lagodon rhomboides,0.9977,True,True
+683867093,Lepisosteus osseus,Lepisosteus osseus,0.432,True,True
+680144575,Oreochromis niloticus,Carassius auratus,0.9955,False,True
+644089377,Synodus foetens,Synodus foetens,0.9747,True,True
+667498606,Lepisosteus platyrhincus,Esox lucius,0.4132,False,False
+658374957,Ginglymostoma cirratum,Ginglymostoma cirratum,0.9975,True,True
+703273593,Oreochromis niloticus,Oreochromis niloticus,0.9993,True,True
+763542874,Carcharhinus limbatus,Carcharhinus limbatus,0.8469,True,True
+758886596,Lutjanus synagris,Orthopristis chrysoptera,0.2114,False,True
+747186004,Ariopsis felis,Ariopsis felis,0.8674,True,True
+681329126,Ginglymostoma cirratum,Ginglymostoma cirratum,0.971,True,True
+650334198,Lepomis microlophus,Lepomis microlophus,0.9599,True,True
+738024882,Sander vitreus,Salvelinus fontinalis,0.2928,False,True
+660840137,Morone saxatilis,Morone saxatilis,0.5847,True,True
+758664180,Notemigonus crysoleucas,Micropterus salmoides,0.9395,False,False
+673476985,Ctenopharyngodon idella,Cyprinus carpio,0.5657,False,True
+731099823,Menticirrhus littoralis,Lutjanus griseus,0.2535,False,True
+762196832,Ameiurus natalis,Ameiurus natalis,0.6851,True,True
+765601050,Sphyraena barracuda,Sphyraena barracuda,0.5836,True,True
+745681173,Lepomis microlophus,Lepomis microlophus,0.7642,True,True
+657107356,Pogonias cromis,Pogonias cromis,0.9957,True,True
+683000305,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.9869,True,True
+670041422,Mugil curema,Mugil cephalus,0.71,False,True
+746593800,Balistes capriscus,Balistes capriscus,0.9985,True,True
+673516031,Oreochromis niloticus,Oreochromis niloticus,0.9967,True,True
+725280670,Ameiurus platycephalus,Ameiurus natalis,0.5378,False,False
+676573441,Echeneis naucrates,Echeneis naucrates,0.9954,True,True
+709894435,Caranx crysos,Caranx crysos,0.9888,True,True
+708609515,Ameiurus melas,Ameiurus melas,0.5095,True,True
+747922475,Amia calva,Micropterus salmoides,0.3959,False,True
+649704812,Dorosoma cepedianum,Dorosoma cepedianum,0.9657,True,True
+710426016,Pylodictis olivaris,Pylodictis olivaris,0.3348,True,True
+687558135,Morone mississippiensis,Morone americana,0.8279,False,False
+712480646,Bagre marinus,Bagre marinus,0.6027,True,True
+714947459,Lepomis microlophus,Lepomis microlophus,0.9139,True,True
+725129964,Lutjanus griseus,Lutjanus griseus,0.9967,True,True
+712694406,Mugil curema,Brevoortia tyrannus,0.5623,False,False
+636251139,Sphyrna zygaena,Echeneis naucrates,0.1163,False,False
+660424961,Bairdiella chrysoura,Bairdiella chrysoura,0.8178,True,True
+767370978,Micropogonias undulatus,Micropogonias undulatus,0.9813,True,True
+755680892,Aplodinotus grunniens,Aplodinotus grunniens,0.9772,True,True
+740158110,Micropterus punctulatus,Micropterus punctulatus,0.5439,True,True
+729810941,Lepisosteus oculatus,Lepisosteus oculatus,0.8723,True,True
+663483863,Lagodon rhomboides,Lagodon rhomboides,0.9893,True,True
+683355592,Lepomis gulosus,Lepomis microlophus,0.3247,False,True
+651827626,Morone americana,Morone americana,0.883,True,True
+758417477,Carcharias taurus,Carcharias taurus,0.444,True,True
+755346159,Carcharhinus brachyurus,Carcharodon carcharias,0.6939,False,False
+701743648,Mobula birostris,Mobula birostris,0.9919,True,True
+659349047,Sphyraena barracuda,Centropomus undecimalis,0.4741,False,True
+699134202,Trachinotus carolinus,Trachinotus carolinus,0.6695,True,True
+636044962,Squalus acanthias,Squalus acanthias,0.7854,True,True
+634515061,Brevoortia tyrannus,Brevoortia tyrannus,0.9944,True,True
+714088687,Carcharhinus leucas,Carcharhinus limbatus,0.2963,False,False
+725108140,Balistes capriscus,Balistes capriscus,0.9682,True,True
+730910497,Echeneis naucrates,Ginglymostoma cirratum,0.9956,False,False
+670327531,Micropogonias undulatus,Micropogonias undulatus,0.9932,True,True
+767256223,Bairdiella chrysoura,Bairdiella chrysoura,0.9626,True,True
+698194862,Ictiobus bubalus,Ictiobus bubalus,0.7744,True,True
+701346867,Ameiurus natalis,Ameiurus natalis,0.8502,True,True
+700923350,Seriola dumerili,Seriola dumerili,0.621,True,True
+700966437,Trachinotus carolinus,Trachinotus carolinus,0.9699,True,True
+658951297,Oreochromis niloticus,Oreochromis niloticus,0.9464,True,True
+729235535,Lepomis punctatus,Lepomis microlophus,0.3201,False,False
+688012105,Ctenopharyngodon idella,Ctenopharyngodon idella,0.7533,True,True
+673098693,Amia calva,Channa argus,0.4692,False,True
+709962163,Cynoscion regalis,Pomatomus saltatrix,0.618,False,True
+691374876,Oreochromis niloticus,Archosargus probatocephalus,0.1959,False,True
+658690563,Albula vulpes,Sphyraena barracuda,0.5525,False,True
+731019478,Caranx crysos,Caranx crysos,0.7511,True,True
+732238049,Caranx hippos,Caranx hippos,0.8645,True,True
+753600921,Caranx hippos,Mugil cephalus,0.1735,False,False
+765987507,Megalops atlanticus,Megalops atlanticus,0.8649,True,True
+651416896,Rachycentron canadum,Rachycentron canadum,0.9111,True,True
+764010085,Hypanus sabinus,Hypanus sabinus,0.9961,True,True
+735030157,Hypanus americanus,Hypanus say,0.6132,False,True
+679343730,Rhizoprionodon terraenovae,Rhizoprionodon terraenovae,0.8931,True,True
+703741090,Lepomis miniatus,Lepomis punctatus,0.5833,False,True
+678683571,Opsanus tau,Opsanus tau,0.9942,True,True
+759258619,Squalus acanthias,Squalus acanthias,0.7641,True,True
+634762636,Oreochromis niloticus,Oreochromis aureus,0.6223,False,True
+747711146,Lepisosteus oculatus,Lepisosteus osseus,0.4011,False,False
+646811714,Micropterus punctulatus,Micropterus coosae,0.3557,False,True
+748568368,Sander vitreus,Aplodinotus grunniens,0.35,False,True
+747894131,Echeneis naucrates,Echeneis naucrates,0.9991,True,True
+684208160,Centropristis striata,Centropristis striata,0.9701,True,True
+730910566,Hypanus americanus,Hypanus americanus,0.9085,True,True
+688869202,Megalops atlanticus,Megalops atlanticus,0.9503,True,True
+670763694,Morone chrysops,Morone chrysops,0.9057,True,True
+705672051,Seriola rivoliana,Trachinotus carolinus,0.3268,False,True
+662581200,Notemigonus crysoleucas,Lepomis macrochirus,0.9455,False,False
+735576373,Coryphaena hippurus,Seriola dumerili,0.5876,False,False
+706910011,Rhinoptera bonasus,Rhinoptera bonasus,0.9919,True,True
+721505818,Sphoeroides maculatus,Sphoeroides maculatus,0.1282,True,True
+761628032,Mugil curema,Mugil curema,0.352,True,True
+761641312,Euthynnus alletteratus,Euthynnus alletteratus,0.457,True,True
+755533586,Lagodon rhomboides,Lagodon rhomboides,0.9997,True,True
+733868993,Selene vomer,Selene vomer,0.9193,True,True
+710453872,Caranx hippos,Caranx hippos,0.6977,True,True
+661994912,Morone saxatilis,Morone saxatilis,0.9569,True,True
+713267785,Rhizoprionodon terraenovae,Carcharhinus plumbeus,0.2019,False,True
+691061179,Ariopsis felis,Ariopsis felis,0.7194,True,True
+700131782,Trichiurus lepturus,Trichiurus lepturus,0.9175,True,True
+655648951,Pomatomus saltatrix,Pomatomus saltatrix,0.9955,True,True
+767368452,Pogonias cromis,Pogonias cromis,0.395,True,True
+651164710,Perca flavescens,Perca flavescens,0.9993,True,True
+756397746,Lutjanus griseus,Lutjanus griseus,0.5438,True,True
+635402354,Negaprion brevirostris,Negaprion brevirostris,0.7595,True,True
+633496217,Lepomis gulosus,Lepomis gibbosus,0.5868,False,True
+700955034,Ameiurus melas,Brevoortia tyrannus,0.129,False,False
+761696938,Hypanus americanus,Micropterus salmoides,0.1343,False,False
+687166046,Sander vitreus,Sander vitreus,0.9931,True,True
+744704906,Monopterus albus,Anguilla rostrata,0.5102,False,True
+732084745,Balistes capriscus,Balistes capriscus,0.9973,True,True
+722097891,Caranx crysos,Caranx crysos,0.9673,True,True
+679802187,Notemigonus crysoleucas,Notemigonus crysoleucas,0.3877,True,True
+716171073,Lagodon rhomboides,Lagodon rhomboides,0.9669,True,True
+740860998,Ameiurus nebulosus,Amia calva,0.4737,False,False
+710421209,Trachinotus falcatus,Trachinotus falcatus,0.9985,True,True
+734481843,Seriola dumerili,Seriola dumerili,0.7166,True,True
+690049487,Ictalurus furcatus,Ictalurus furcatus,0.6055,True,True
+665911308,Pogonias cromis,Pogonias cromis,0.3915,True,True
+658333119,Bagre marinus,Bagre marinus,0.4767,True,True
+691062608,Cynoscion nebulosus,Cynoscion nebulosus,0.7396,True,True
+674074951,Haemulon plumierii,Haemulon plumierii,0.9997,True,True
+759834853,Mustelus canis,Sphyrna zygaena,0.1349,False,False
+635985955,Lepomis gulosus,Lepomis macrochirus,0.8539,False,False
+662484737,Lepisosteus oculatus,Lepisosteus osseus,0.7924,False,True
+665104878,Haemulon plumierii,Haemulon plumierii,0.8125,True,True
+709206564,Mustelus canis,Mustelus canis,0.8838,True,True
+756547499,Dorosoma cepedianum,Dorosoma cepedianum,0.5494,True,True
+685868547,Sciaenops ocellatus,Sciaenops ocellatus,0.9964,True,True
+717560755,Ariopsis felis,Ariopsis felis,0.4685,True,True
+715237724,Isurus oxyrinchus,Isurus oxyrinchus,0.8863,True,True
+694691348,Lutjanus griseus,Lutjanus griseus,0.9643,True,True
+700965826,Menticirrhus littoralis,Menticirrhus littoralis,0.6649,True,True
+752373081,Morone chrysops,Morone chrysops,0.9634,True,True
+716787368,Centropristis striata,Centropristis striata,0.9973,True,True
+687064343,Bagre marinus,Ariopsis felis,0.2219,False,False
+738348246,Megalops atlanticus,Megalops atlanticus,0.9427,True,True
+677154168,Notemigonus crysoleucas,Notemigonus crysoleucas,0.7078,True,True
+707243741,Thunnus albacares,Thunnus albacares,0.8767,True,True
+697938541,Morone chrysops,Pomatomus saltatrix,0.308,False,False
+660230128,Lutjanus griseus,Lutjanus griseus,0.9916,True,True
+647237883,Lutjanus griseus,Lutjanus griseus,0.9983,True,True
+727511366,Squalus acanthias,Mustelus canis,0.9373,False,True
+730059504,Archosargus probatocephalus,Archosargus probatocephalus,0.9962,True,True
+740857652,Esox niger,Esox niger,0.3578,True,True
+726170446,Echeneis naucrates,Echeneis naucrates,0.99,True,True
+734490869,Caranx crysos,Caranx crysos,0.6425,True,True
+666873950,Lagodon rhomboides,Lagodon rhomboides,0.9962,True,True
+659560650,Dorosoma cepedianum,Dorosoma cepedianum,0.9736,True,True
+711784579,Lepisosteus oculatus,Lepisosteus oculatus,0.6319,True,True
+767593008,Notemigonus crysoleucas,Notemigonus crysoleucas,0.998,True,True
+739008832,Dorosoma cepedianum,Dorosoma cepedianum,0.6366,True,True
+694624007,Caranx hippos,Seriola rivoliana,0.3105,False,False
+690957520,Squalus acanthias,Prionace glauca,0.3172,False,False
+640123925,Menticirrhus littoralis,Menticirrhus americanus,0.5939,False,True
+746793244,Carcharias taurus,Carcharhinus galapagensis,0.4994,False,False
+641378094,Carcharhinus plumbeus,Sphyrna lewini,0.339,False,False
+657086151,Oreochromis niloticus,Oreochromis aureus,0.4022,False,True
+713102782,Morone saxatilis,Morone saxatilis,0.945,True,True
+682942166,Carcharhinus limbatus,Carcharhinus limbatus,0.9226,True,True
+736430531,Acipenser oxyrinchus,Acipenser fulvescens,0.2625,False,False
+671810020,Archosargus probatocephalus,Archosargus probatocephalus,0.6005,True,True
+689046813,Epinephelus itajara,Epinephelus itajara,0.9714,True,True
+638858862,Megalops atlanticus,Esox lucius,0.4033,False,False
+715296853,Cynoscion nebulosus,Cynoscion nebulosus,0.8892,True,True
+717045962,Strongylura marina,Strongylura marina,0.9725,True,True
+755223899,Pomoxis annularis,Pomoxis annularis,0.9948,True,True
+652683741,Ctenopharyngodon idella,Cyprinus carpio,0.6216,False,True
+707779198,Seriola dumerili,Seriola dumerili,0.9251,True,True
+650916488,Lagodon rhomboides,Lagodon rhomboides,0.9731,True,True
+714450870,Bairdiella chrysoura,Bairdiella chrysoura,0.8376,True,True
+644083875,Lepomis gulosus,Lepomis gulosus,0.9994,True,True
+657303334,Hypanus sabinus,Hypanus sabinus,0.9615,True,True
+661316038,Lepisosteus oculatus,Lepisosteus oculatus,0.9349,True,True
+737331079,Ctenopharyngodon idella,Ctenopharyngodon idella,0.9743,True,True
+733905699,Prionace glauca,Prionace glauca,0.8134,True,True
+710257279,Dorosoma cepedianum,Aplodinotus grunniens,0.4344,False,False
+632710236,Pylodictis olivaris,Pylodictis olivaris,0.7177,True,True
+696255526,Minytrema melanops,Minytrema melanops,0.2592,True,True
+684967117,Chaetodipterus faber,Chaetodipterus faber,0.9986,True,True
+637804794,Coryphaena hippurus,Elops saurus,0.3684,False,False
+634515541,Trichiurus lepturus,Trichiurus lepturus,0.9234,True,True
+703361776,Ariopsis felis,Ariopsis felis,0.5099,True,True
+760999956,Lepisosteus platyrhincus,Lepisosteus osseus,0.5861,False,True
+756792577,Rhincodon typus,Prionace glauca,0.2605,False,False
+704203627,Micropterus punctulatus,Micropterus punctulatus,0.8555,True,True
+751124927,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.9755,True,True
+711308257,Micropogonias undulatus,Micropogonias undulatus,0.6579,True,True
+640231938,Pomoxis annularis,Pomoxis annularis,0.7644,True,True
+656232819,Ameiurus natalis,Pylodictis olivaris,0.5015,False,True
+759070199,Ctenopharyngodon idella,Cyprinus carpio,0.3892,False,False
+716639628,Morone saxatilis,Morone saxatilis,0.8386,True,True
+641641522,Cynoscion nebulosus,Cynoscion nebulosus,0.9407,True,True
+712385782,Centropristis striata,Centropristis striata,0.9997,True,True
+750238613,Hypanus sabinus,Ariopsis felis,0.2668,False,False
+713326783,Orthopristis chrysoptera,Orthopristis chrysoptera,0.9363,True,True
+759473298,Lepisosteus platyrhincus,Amia calva,0.5433,False,False
+705552411,Lagodon rhomboides,Lagodon rhomboides,0.999,True,True
+767042361,Caranx hippos,Caranx hippos,0.9425,True,True
+686445255,Sander vitreus,Sander vitreus,0.9713,True,True
+676806611,Ctenopharyngodon idella,Cyprinus carpio,0.2493,False,True
+684478241,Lutjanus griseus,Micropterus dolomieu,0.3778,False,False
+708994467,Sander vitreus,Sander vitreus,0.9922,True,True
+762062895,Micropterus punctulatus,Micropterus salmoides,0.8723,False,True
+717045797,Trachinotus carolinus,Trachinotus carolinus,0.8676,True,True
+733631986,Echeneis naucrates,Echeneis naucrates,0.5872,True,True
+739474001,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.986,True,True
+690070201,Lagodon rhomboides,Lagodon rhomboides,0.9998,True,True
+753926005,Pagrus pagrus,Pagrus pagrus,0.7396,True,True
+695148878,Ameiurus melas,Ameiurus melas,0.7343,True,True
+656180607,Mustelus canis,Mustelus canis,0.7819,True,True
+736990838,Acipenser fulvescens,Acipenser fulvescens,0.5897,True,True
+713024066,Leiostomus xanthurus,Leiostomus xanthurus,0.9715,True,True
+718735123,Menticirrhus saxatilis,Menticirrhus americanus,0.3268,False,True
+640776235,Lepisosteus platyrhincus,Ictalurus punctatus,0.1932,False,False
+728912150,Ameiurus melas,Ameiurus nebulosus,0.6125,False,False
+681698816,Ariopsis felis,Lobotes surinamensis,0.1808,False,False
+740741959,Paralichthys lethostigma,Paralichthys lethostigma,0.5718,True,True
+688011571,Hypophthalmichthys molitrix,Dorosoma cepedianum,0.5612,False,True
+768227115,Rhincodon typus,Sphyrna zygaena,0.3812,False,False
+646494885,Oreochromis aureus,Cyprinus carpio,0.5391,False,True
+662036865,Chaetodipterus faber,Chaetodipterus faber,0.9684,True,True
+732238647,Elops saurus,Elops saurus,0.856,True,True
+728650723,Mycteroperca bonaci,Mycteroperca bonaci,0.9955,True,True
+675635883,Morone saxatilis,Morone saxatilis,0.9453,True,True
+644041595,Lepomis microlophus,Lepomis microlophus,0.9551,True,True
+761833459,Megalops atlanticus,Megalops atlanticus,0.843,True,True
+759082856,Monopterus albus,Monopterus albus,0.9696,True,True
+729704217,Trachinotus carolinus,Trachinotus carolinus,0.9631,True,True
+634529346,Lepomis miniatus,Lepomis macrochirus,0.4913,False,False
+684883578,Pomatomus saltatrix,Pomatomus saltatrix,0.9517,True,True
+700340589,Leiostomus xanthurus,Leiostomus xanthurus,0.7067,True,True
+717452084,Morone saxatilis,Morone saxatilis,0.9984,True,True
+694624135,Megalops atlanticus,Carcharhinus perezi,0.4039,False,False
+700817899,Mustelus canis,Ariopsis felis,0.1973,False,False
+747751275,Rhincodon typus,Mobula birostris,0.5,False,True
+716787369,Paralichthys dentatus,Paralichthys lethostigma,0.6273,False,True
+673361268,Acipenser oxyrinchus,Acipenser oxyrinchus,0.2695,True,True
+661542964,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.9576,True,True
+718735939,Synodus foetens,Esox niger,0.6635,False,True
+728694408,Dorosoma petenense,Dorosoma petenense,0.8896,True,True
+727997962,Caranx hippos,Caranx hippos,0.9818,True,True
+720791985,Trachinotus carolinus,Trachinotus carolinus,0.6397,True,True
+731323503,Oreochromis niloticus,Oreochromis niloticus,0.9128,True,True
+745414295,Lepomis gulosus,Lepomis gibbosus,0.4562,False,True
+692368804,Dorosoma cepedianum,Morone saxatilis,0.4368,False,False
+660876335,Caranx crysos,Caranx crysos,0.9414,True,True
+714682627,Balistes capriscus,Balistes capriscus,0.9991,True,True
+704850103,Dorosoma cepedianum,Dorosoma petenense,0.4453,False,True
+649610525,Pagrus pagrus,Lagodon rhomboides,0.3645,False,True
+644019829,Strongylura marina,Strongylura marina,0.998,True,True
+673473165,Minytrema melanops,Micropterus dolomieu,0.4178,False,False
+639157687,Sphyraena barracuda,Sphyraena barracuda,0.9543,True,True
+767254670,Hypanus sabinus,Hypanus sabinus,0.9957,True,True
+640340017,Pagrus pagrus,Pagrus pagrus,0.9574,True,True
+695456705,Lepisosteus oculatus,Lepisosteus oculatus,0.5712,True,True
+644162615,Amia calva,Channa argus,0.3902,False,True
+724742603,Alopias vulpinus,Prionace glauca,0.5975,False,False
+728436641,Caranx crysos,Caranx crysos,0.9052,True,True
+755246724,Morone saxatilis,Morone saxatilis,0.998,True,True
+688426825,Echeneis naucrates,Carcharhinus limbatus,0.3735,False,False
+722650223,Acipenser fulvescens,Sphyrna zygaena,0.2896,False,False
+679551348,Rhincodon typus,Rhincodon typus,0.9983,True,True
+638754509,Acipenser fulvescens,Megalops atlanticus,0.2867,False,False
+636031842,Pagrus pagrus,Pagrus pagrus,0.8599,True,True
+659850360,Haemulon plumierii,Haemulon plumierii,0.8737,True,True
+700284738,Trachinotus carolinus,Trachinotus carolinus,0.9262,True,True
+733417470,Carcharhinus longimanus,Prionace glauca,0.4971,False,False
+667497990,Oreochromis aureus,Oreochromis aureus,0.9927,True,True
+760969105,Morone saxatilis,Sciaenops ocellatus,0.2735,False,True
+634673279,Oreochromis niloticus,Oreochromis niloticus,0.9242,True,True
+660663675,Strongylura marina,Strongylura marina,0.996,True,True
+685301391,Lepisosteus platyrhincus,Lepisosteus platyrhincus,0.4827,True,True
+640393239,Pomoxis nigromaculatus,Pomoxis nigromaculatus,0.9902,True,True
+762441319,Hypophthalmichthys nobilis,Hypophthalmichthys molitrix,0.353,False,True
+768197076,Carcharhinus longimanus,Prionace glauca,0.3021,False,False
+732739319,Echeneis naucrates,Echeneis naucrates,0.9071,True,True
+712382047,Paralichthys dentatus,Dorosoma cepedianum,0.2854,False,False
+762423806,Sphyrna zygaena,Carcharodon carcharias,0.156,False,True
+707039105,Prionace glauca,Prionace glauca,0.8386,True,True
+720812131,Hypanus say,Hypanus sabinus,0.5722,False,True
+688240802,Cynoscion nebulosus,Centropomus undecimalis,0.531,False,False
+689046607,Lutjanus griseus,Haemulon plumierii,0.3525,False,True
+752907248,Acipenser fulvescens,Acipenser fulvescens,0.3624,True,True
+720998410,Ameiurus natalis,Ameiurus natalis,0.1617,True,True
+685330796,Paralichthys dentatus,Paralichthys lethostigma,0.8322,False,True
+639130209,Oreochromis aureus,Oreochromis aureus,0.7847,True,True
+644909352,Pomoxis annularis,Pomoxis annularis,0.9959,True,True
+652847598,Ariopsis felis,Ariopsis felis,0.4101,True,True
+735592230,Dorosoma cepedianum,Carassius auratus,0.1768,False,True
+698492607,Trachinotus carolinus,Trachinotus carolinus,0.9392,True,True
+706890867,Esox americanus,Esox niger,0.8034,False,False
+650408796,Pomoxis annularis,Pomoxis annularis,0.985,True,True
+754989114,Trachinotus carolinus,Trachinotus carolinus,0.7351,True,True
+713368040,Opsanus tau,Opsanus tau,0.6752,True,True
+658672108,Oreochromis niloticus,Oreochromis niloticus,0.9869,True,True
+698194748,Micropterus punctulatus,Micropterus punctulatus,0.874,True,True
+761686242,Ariopsis felis,Ariopsis felis,0.8969,True,True
+658841780,Bagre marinus,Ictalurus punctatus,0.2998,False,True
+714655488,Rhinoptera bonasus,Carcharhinus leucas,0.2632,False,True
+715992954,Seriola dumerili,Seriola dumerili,0.8772,True,True
+687367160,Brevoortia tyrannus,Brevoortia tyrannus,0.9676,True,True
+709337243,Rhincodon typus,Mobula birostris,0.2751,False,False
+710409064,Lutjanus griseus,Lutjanus griseus,0.9987,True,True
+756397485,Megalops atlanticus,Megalops atlanticus,0.8647,True,True
+753307928,Acipenser fulvescens,Acipenser fulvescens,0.0995,True,True
+733366543,Brevoortia tyrannus,Brevoortia tyrannus,0.5769,True,True
+723817095,Lepomis microlophus,Lepomis microlophus,0.9426,True,True
+684217170,Rhizoprionodon terraenovae,Rhizoprionodon terraenovae,0.6183,True,True
+652584816,Cetorhinus maximus,Isurus oxyrinchus,0.2215,False,False
+645555569,Ginglymostoma cirratum,Hypanus americanus,0.4337,False,True
+698194461,Pylodictis olivaris,Ameiurus melas,0.1883,False,False
+645023616,Channa argus,Channa argus,0.8607,True,True
+762595931,Megalops atlanticus,Mugil curema,0.2971,False,False
+689185096,Pylodictis olivaris,Pylodictis olivaris,0.8976,True,True
+740728837,Lepisosteus oculatus,Lepisosteus oculatus,0.4828,True,True
+730945508,Ambloplites ariommus,Ambloplites rupestris,0.9902,False,False
+640488800,Hypanus sabinus,Hypanus sabinus,0.6715,True,True
+758130748,Paralichthys lethostigma,Paralichthys dentatus,0.5384,False,True
+691520654,Sphyraena barracuda,Sphyraena barracuda,0.9541,True,True
+724365907,Oreochromis niloticus,Oreochromis niloticus,0.4688,True,True
+683801041,Alosa sapidissima,Alosa sapidissima,0.6383,True,True
+642748521,Lepomis miniatus,Lepomis megalotis,0.3908,False,True
+738820018,Lagodon rhomboides,Lagodon rhomboides,0.5162,True,True
+742403356,Brevoortia tyrannus,Brevoortia tyrannus,0.9966,True,True
+752566715,Lutjanus griseus,Lutjanus griseus,0.3807,True,True
+711284126,Mustelus canis,Mustelus canis,0.63,True,True
+713775861,Brevoortia tyrannus,Brevoortia tyrannus,0.4788,True,True
+762051824,Trachinotus falcatus,Trachinotus falcatus,0.9975,True,True
+656941124,Menticirrhus littoralis,Menticirrhus littoralis,0.5693,True,True
+748503196,Hypanus sabinus,Hypanus sabinus,0.6901,True,True
+746425404,Pomatomus saltatrix,Albula vulpes,0.4789,False,True
+755107303,Lepisosteus platyrhincus,Lepisosteus oculatus,0.7044,False,True
+722012216,Opsanus tau,Opsanus tau,0.6788,True,True
+711033403,Morone americana,Morone americana,0.597,True,True
+669629174,Rhomboplites aurorubens,Lutjanus campechanus,0.6318,False,True
+752783957,Caranx crysos,Caranx crysos,0.8514,True,True
+764009612,Sphoeroides maculatus,Sphoeroides maculatus,0.9963,True,True
+686445294,Pomoxis annularis,Pomoxis annularis,0.999,True,True
+712480114,Chaetodipterus faber,Chaetodipterus faber,0.6592,True,True
+710189910,Paralichthys dentatus,Paralichthys dentatus,0.4243,True,True
+691783365,Megalops atlanticus,Megalops atlanticus,0.8982,True,True
+726926312,Ameiurus natalis,Ameiurus natalis,0.2057,True,True
+727459712,Rhincodon typus,Cetorhinus maximus,0.2785,False,True
+683072196,Lepisosteus oculatus,Channa argus,0.6731,False,True
+752480547,Caranx crysos,Caranx crysos,0.6544,True,True
+658935205,Oreochromis niloticus,Oreochromis niloticus,0.7716,True,True
+716506049,Lepisosteus oculatus,Lepisosteus platyrhincus,0.5102,False,True
+701486799,Archosargus probatocephalus,Megalops atlanticus,0.896,False,False
+701904789,Hypophthalmichthys nobilis,Ctenopharyngodon idella,0.2823,False,False
+695318209,Archosargus probatocephalus,Archosargus probatocephalus,0.9885,True,True
+690148980,Sphyrna mokarran,Prionace glauca,0.6211,False,False
+660408384,Dorosoma petenense,Brevoortia tyrannus,0.5243,False,True
+720237641,Ctenopharyngodon idella,Ctenopharyngodon idella,0.615,True,True
+751375710,Caranx crysos,Caranx crysos,0.8892,True,True
+681170793,Ictalurus furcatus,Ictalurus furcatus,0.5685,True,True
+655692738,Brevoortia tyrannus,Brevoortia tyrannus,0.9601,True,True
+767042240,Menticirrhus americanus,Mustelus canis,0.1524,False,False
+737221718,Lobotes surinamensis,Coryphaena hippurus,0.2069,False,False
+694746504,Esox americanus,Esox americanus,0.6609,True,True
+732744122,Istiophorus platypterus,Istiophorus platypterus,0.7371,True,True
+670758365,Echeneis naucrates,Echeneis naucrates,0.9594,True,True
+711307165,Dorosoma petenense,Dorosoma petenense,0.7705,True,True
+658953805,Lobotes surinamensis,Lobotes surinamensis,0.9812,True,True
+750253463,Chaetodipterus faber,Chaetodipterus faber,0.9927,True,True
+696015558,Menticirrhus saxatilis,Menticirrhus saxatilis,0.6994,True,True
+694624051,Lutjanus synagris,Lutjanus synagris,0.9677,True,True
+761394961,Ictiobus bubalus,Carassius auratus,0.3266,False,True
+712821319,Squalus acanthias,Squalus acanthias,0.4879,True,True
+642649996,Oreochromis niloticus,Oreochromis niloticus,0.9635,True,True
+694631077,Esox niger,Lepisosteus platyrhincus,0.6413,False,True
+720301246,Strongylura marina,Strongylura marina,0.9966,True,True
+758098909,Micropterus punctulatus,Micropterus punctulatus,0.6544,True,True
+697556159,Sphyrna lewini,Sphyrna lewini,0.8936,True,True
+662391930,Lepisosteus oculatus,Lepisosteus oculatus,0.9608,True,True
+728623944,Hypanus americanus,Hypanus americanus,0.9873,True,True
+650083189,Esox niger,Perca flavescens,0.1315,False,False
+679691120,Carcharhinus brachyurus,Carcharodon carcharias,0.6212,False,True
+733521835,Acanthocybium solandri,Acanthocybium solandri,0.4529,True,True
+663466730,Oreochromis aureus,Oreochromis niloticus,0.9605,False,True
+660408820,Strongylura marina,Strongylura marina,0.8652,True,True
+688675256,Rhizoprionodon terraenovae,Rhizoprionodon terraenovae,0.7214,True,True
+755762577,Trachinotus falcatus,Trachinotus falcatus,0.6436,True,True
+736964851,Trichiurus lepturus,Trichiurus lepturus,0.7399,True,True
+665406865,Morone saxatilis,Morone saxatilis,0.9138,True,True
+657105740,Sciaenops ocellatus,Sciaenops ocellatus,0.4447,True,True
+727203626,Micropterus punctulatus,Micropterus punctulatus,0.925,True,True
+692851826,Lepomis miniatus,Pomoxis annularis,0.2547,False,False
+654383894,Pomatomus saltatrix,Oreochromis niloticus,0.0216,False,False
+761487624,Lutjanus griseus,Lutjanus griseus,0.8896,True,True
+660167501,Megalops atlanticus,Megalops atlanticus,0.8512,True,True
+709456336,Megalops atlanticus,Megalops atlanticus,0.5151,True,True
+700491148,Centrarchus macropterus,Pomoxis nigromaculatus,0.6302,False,False
+703654219,Ameiurus natalis,Ameiurus natalis,0.7873,True,True
+642726575,Lepisosteus oculatus,Lepisosteus oculatus,0.7352,True,True
+723299584,Pylodictis olivaris,Pylodictis olivaris,0.9799,True,True
+691670921,Mugil curema,Brevoortia tyrannus,0.3144,False,True
+655000993,Negaprion brevirostris,Negaprion brevirostris,0.8349,True,True
+698701864,Trachinotus carolinus,Trachinotus carolinus,0.9728,True,True
+764459507,Micropterus notius,Micropterus punctulatus,0.5319,False,False
+728648066,Chaetodipterus faber,Chaetodipterus faber,0.9947,True,True
+655161944,Menticirrhus americanus,Micropogonias undulatus,0.5999,False,True
+743511604,Brevoortia tyrannus,Brevoortia tyrannus,0.9985,True,True
+689909380,Ameiurus natalis,Ameiurus natalis,0.9602,True,True
+683918089,Alosa sapidissima,Alosa sapidissima,0.8498,True,True
+758098911,Morone chrysops,Morone chrysops,0.8743,True,True
+737221762,Coryphaena hippurus,Coryphaena hippurus,0.9817,True,True
+711594673,Micropterus henshalli,Micropterus punctulatus,0.7419,False,True
+675130305,Pogonias cromis,Cyprinus carpio,0.7006,False,False
+766840258,Scomberomorus regalis,Scomberomorus regalis,0.8985,True,True
+710671541,Orthopristis chrysoptera,Orthopristis chrysoptera,0.7028,True,True
+698195129,Ictalurus furcatus,Ictalurus furcatus,0.617,True,True
+724010195,Pomatomus saltatrix,Pomatomus saltatrix,0.3644,True,True
+744956912,Micropterus cataractae,Micropterus punctulatus,0.503,False,False
+669201077,Rhinoptera bonasus,Rhinoptera bonasus,0.9516,True,True
+702857810,Morone saxatilis,Morone saxatilis,0.6494,True,True
+764832354,Micropterus punctulatus,Micropterus punctulatus,0.8174,True,True
+756614098,Carcharhinus limbatus,Carcharhinus limbatus,0.9972,True,True
+642721796,Minytrema melanops,Minytrema melanops,0.7115,True,True
+745674125,Trachinotus carolinus,Trachinotus carolinus,0.6833,True,True
+733234840,Ameiurus natalis,Ameiurus natalis,0.9544,True,True
+670747259,Ginglymostoma cirratum,Ginglymostoma cirratum,0.9527,True,True
+669692989,Haemulon plumierii,Haemulon plumierii,0.2893,True,True
+705672966,Carcharhinus falciformis,Rhizoprionodon terraenovae,0.6542,False,True
+718300518,Sciaenops ocellatus,Sciaenops ocellatus,0.9926,True,True
+691205070,Bagre marinus,Bagre marinus,0.9381,True,True
+680862534,Lagodon rhomboides,Esox lucius,0.0393,False,False
+685287885,Mustelus canis,Sphyrna zygaena,0.3345,False,True
+742010770,Esox masquinongy,Pylodictis olivaris,0.3185,False,False
+661750913,Brevoortia tyrannus,Brevoortia tyrannus,0.9933,True,True
+712835880,Esox niger,Esox niger,0.9845,True,True
+701217622,Morone americana,Dorosoma cepedianum,0.1497,False,False
+654108458,Echeneis naucrates,Echeneis naucrates,0.4312,True,True
+709487750,Ctenopharyngodon idella,Ctenopharyngodon idella,0.5738,True,True
+666796244,Oreochromis aureus,Oreochromis aureus,0.9926,True,True
+652759072,Monopterus albus,Monopterus albus,0.4955,True,True
+734535623,Esox americanus,Esox niger,0.8873,False,True
+668138855,Lepisosteus platyrhincus,Pogonias cromis,0.245,False,False
+720710133,Bairdiella chrysoura,Bairdiella chrysoura,0.9938,True,True
+698487626,Strongylura marina,Strongylura marina,0.9987,True,True
+740195282,Micropterus punctulatus,Micropterus punctulatus,0.4128,True,True
+633345261,Esox niger,Esox niger,0.9936,True,True
+688675452,Menticirrhus littoralis,Menticirrhus littoralis,0.7261,True,True
+679253307,Sphyrna tiburo,Sphyrna tiburo,0.9428,True,True
+712382028,Mustelus canis,Brevoortia tyrannus,0.0449,False,False
+664509297,Esox niger,Esox americanus,0.7697,False,True
+685051698,Acipenser fulvescens,Cyprinus carpio,0.2908,False,True
+759069687,Esox americanus,Lepisosteus platyrhincus,0.3362,False,False
+697223497,Hypophthalmichthys molitrix,Dorosoma cepedianum,0.6214,False,True
+710522499,Morone americana,Morone americana,0.9969,True,True
+674215808,Seriola rivoliana,Seriola rivoliana,0.5485,True,True
+647238861,Trachinotus falcatus,Trachinotus falcatus,0.9987,True,True
+703476375,Chaetodipterus faber,Chaetodipterus faber,0.7878,True,True
+694698468,Ictalurus furcatus,Ictalurus furcatus,0.505,True,True
+664682837,Lepisosteus platyrhincus,Lepisosteus platyrhincus,0.9084,True,True
+746744970,Morone americana,Morone americana,0.9375,True,True
+693471428,Ginglymostoma cirratum,Ginglymostoma cirratum,0.9445,True,True
+645252440,Ctenopharyngodon idella,Ctenopharyngodon idella,0.977,True,True
+759863326,Brevoortia tyrannus,Brevoortia tyrannus,0.9477,True,True
+732238608,Chaetodipterus faber,Chaetodipterus faber,0.9443,True,True
+738319900,Chaetodipterus faber,Chaetodipterus faber,0.4205,True,True
+701222995,Brevoortia tyrannus,Mugil cephalus,0.0338,False,False
+635718204,Echeneis naucrates,Echeneis naucrates,0.959,True,True
+711206104,Menticirrhus saxatilis,Menticirrhus americanus,0.6166,False,True
+663204298,Coryphaena hippurus,Coryphaena hippurus,0.95,True,True
+720635689,Micropterus pucpuggy,Micropterus coosae,0.5771,False,False
+739596639,Mugil curema,Mugil curema,0.9226,True,True
+752566983,Chaetodipterus faber,Chaetodipterus faber,0.9912,True,True
+653791903,Balistes capriscus,Balistes capriscus,0.9994,True,True
+749846078,Pomatomus saltatrix,Alosa sapidissima,0.0904,False,True
+767042390,Carcharhinus limbatus,Carcharhinus limbatus,0.9615,True,True
+767042350,Trachinotus carolinus,Trachinotus carolinus,0.7122,True,True
+674757834,Archosargus probatocephalus,Archosargus probatocephalus,0.982,True,True
+767884288,Sciaenops ocellatus,Sciaenops ocellatus,0.9966,True,True
+757739187,Squalus acanthias,Mustelus canis,0.4369,False,True
+745678756,Cynoscion nebulosus,Cynoscion nebulosus,0.988,True,True
+728648940,Scomberomorus regalis,Scomberomorus regalis,0.6828,True,True
+709817626,Synodus foetens,Synodus foetens,0.6586,True,True
+635826787,Esox masquinongy,Esox masquinongy,0.6413,True,True
+701510842,Albula vulpes,Albula vulpes,0.8671,True,True
+734022618,Leiostomus xanthurus,Lutjanus griseus,0.5034,False,False
+710995615,Pylodictis olivaris,Pylodictis olivaris,0.7461,True,True
+718600350,Carpiodes cyprinus,Carpiodes cyprinus,0.774,True,True
+728920281,Menticirrhus littoralis,Menticirrhus americanus,0.5408,False,True
+633063446,Carcharhinus perezi,Carcharhinus perezi,0.7767,True,True
+751432637,Paralichthys lethostigma,Paralichthys lethostigma,0.9337,True,True
+695529525,Brevoortia tyrannus,Brevoortia tyrannus,0.9691,True,True
+721820632,Sander vitreus,Sander vitreus,0.8996,True,True
+697794677,Micropterus punctulatus,Micropterus punctulatus,0.5393,True,True
+691204985,Hypanus americanus,Hypanus say,0.4791,False,True
+642702798,Opsanus tau,Opsanus tau,0.1738,True,True
+707944836,Pomatomus saltatrix,Pomatomus saltatrix,0.9416,True,True
+761763616,Coryphaena hippurus,Coryphaena hippurus,0.9381,True,True
+646358614,Haemulon plumierii,Haemulon plumierii,0.9689,True,True
+664066607,Micropterus coosae,Micropterus coosae,0.9656,True,True
+696052087,Trichiurus lepturus,Brevoortia tyrannus,0.0896,False,False
+709603705,Selene vomer,Selene vomer,0.8066,True,True
+732795111,Chaetodipterus faber,Chaetodipterus faber,0.8757,True,True
+709998507,Echeneis naucrates,Prionace glauca,0.2815,False,False
+693089439,Morone americana,Morone americana,0.992,True,True
+712821680,Ctenopharyngodon idella,Ctenopharyngodon idella,0.9938,True,True
+720959781,Selene vomer,Selene vomer,0.9943,True,True
+650389594,Rhincodon typus,Cetorhinus maximus,0.5156,False,True
+644180785,Pogonias cromis,Aplodinotus grunniens,0.5616,False,True
+654380114,Dorosoma petenense,Dorosoma petenense,0.3256,True,True
+666955538,Bagre marinus,Bagre marinus,0.9799,True,True
+728675206,Caranx hippos,Caranx hippos,0.5915,True,True
+745689559,Sphyrna tiburo,Sphyrna tiburo,0.9653,True,True
+738532440,Esox niger,Esox niger,0.8432,True,True
+746745551,Morone chrysops,Morone americana,0.5332,False,True
+669715461,Carcharhinus limbatus,Carcharhinus limbatus,0.4234,True,True
+755374107,Coryphaena hippurus,Morone saxatilis,0.2216,False,False
+731802969,Trachinotus carolinus,Trachinotus falcatus,0.6136,False,True
+645920162,Esox americanus,Esox americanus,0.8375,True,True
+688609136,Acipenser fulvescens,Cetorhinus maximus,0.5905,False,False
+737340065,Trachinotus carolinus,Brevoortia tyrannus,0.3695,False,False
+696018522,Lepomis marginatus,Lepomis gibbosus,0.1307,False,False
+663217095,Oreochromis aureus,Oreochromis niloticus,0.6261,False,True
+690959043,Hypanus americanus,Hypanus americanus,0.9959,True,True
+720968725,Menticirrhus saxatilis,Menticirrhus americanus,0.9047,False,True
+715293515,Trachinotus carolinus,Trachinotus carolinus,0.7576,True,True
+700914637,Opsanus tau,Opsanus tau,0.5967,True,True
+663533383,Strongylura marina,Strongylura marina,0.996,True,True
+637356508,Pylodictis olivaris,Pylodictis olivaris,0.912,True,True
+753041536,Leiostomus xanthurus,Oreochromis niloticus,0.2192,False,False
+763826516,Balistes capriscus,Balistes capriscus,0.9357,True,True
+750739513,Esox americanus,Esox niger,0.6563,False,True
+737369470,Micropterus punctulatus,Micropterus punctulatus,0.8077,True,True
+689033711,Ctenopharyngodon idella,Mugil cephalus,0.8364,False,True
+683520813,Paralichthys dentatus,Paralichthys lethostigma,0.8368,False,True
+718580847,Lepomis punctatus,Lepomis gibbosus,0.8214,False,False
+763602888,Ginglymostoma cirratum,Ginglymostoma cirratum,0.7825,True,True
+644187945,Coryphaena hippurus,Cetorhinus maximus,0.5653,False,False
+722501284,Sander vitreus,Dorosoma cepedianum,0.3115,False,False
+655693649,Chaetodipterus faber,Chaetodipterus faber,0.9998,True,True
+636047787,Lepisosteus platyrhincus,Lepisosteus platyrhincus,0.9152,True,True
+653275358,Sander vitreus,Amia calva,0.1663,False,False
+632649689,Lepomis marginatus,Lepomis megalotis,0.5415,False,True
+662036065,Centropomus undecimalis,Centropomus undecimalis,0.998,True,True
+669488377,Sander vitreus,Sander vitreus,0.9624,True,True
+640128763,Carcharhinus acronotus,Rhizoprionodon terraenovae,0.3667,False,True
+665425503,Trachinotus falcatus,Trachinotus falcatus,0.9991,True,True
+710069143,Esox niger,Lutjanus griseus,0.3837,False,False
+719326481,Ictiobus bubalus,Ictiobus bubalus,0.8323,True,True
+660348462,Haemulon plumierii,Haemulon plumierii,0.9986,True,True
+757774100,Carcharodon carcharias,Carcharodon carcharias,0.2979,True,True
+728028568,Trichiurus lepturus,Trichiurus lepturus,0.488,True,True
+761410979,Trachinotus falcatus,Trachinotus falcatus,0.8585,True,True
+709204174,Paralichthys dentatus,Paralichthys lethostigma,0.8566,False,True
+660564942,Prionace glauca,Prionace glauca,0.5848,True,True
+764010672,Sciaenops ocellatus,Sciaenops ocellatus,0.9297,True,True
+669790400,Archosargus probatocephalus,Archosargus probatocephalus,0.9781,True,True
+747462666,Oreochromis aureus,Lutjanus griseus,0.7239,False,True
+715884990,Carcharias taurus,Mustelus canis,0.2625,False,True
+744044817,Leiostomus xanthurus,Leiostomus xanthurus,0.6044,True,True
+689357564,Haemulon plumierii,Haemulon plumierii,0.9958,True,True
+711684236,Esox americanus,Notemigonus crysoleucas,0.3088,False,True
+671125457,Acantharchus pomotis,Lepomis gulosus,0.8155,False,True
+738593452,__nonfish__,Ameiurus natalis,0.0109,False,False
+696604832,__nonfish__,Ameiurus nebulosus,0.0001,False,False
+693150791,__nonfish__,Carassius auratus,0.0001,False,False
+728688724,__nonfish__,Perca flavescens,0.0023,False,False
+699749166,__nonfish__,Dorosoma cepedianum,0.0079,False,False
+660121336,__nonfish__,Carassius auratus,0.0003,False,False
+723672944,__nonfish__,Oncorhynchus mykiss,0.0304,False,False
+667861679,__nonfish__,Carassius auratus,0.0055,False,False
+744897356,__nonfish__,Lepisosteus osseus,0.0005,False,False
+695798936,__nonfish__,Esox lucius,0.0002,False,False
+679403472,__nonfish__,Lepomis macrochirus,0.0082,False,False
+742073309,__nonfish__,Esox lucius,0.0077,False,False
+649112805,__nonfish__,Oncorhynchus mykiss,0.0055,False,False
+761141313,__nonfish__,Esox lucius,0.0015,False,False
+670479743,__nonfish__,Bairdiella chrysoura,0.0453,False,False
+737333841,__nonfish__,Carcharodon carcharias,0.1257,False,False
+735327894,__nonfish__,Esox lucius,0.0027,False,False
+698412399,__nonfish__,Carassius auratus,0.0038,False,False
+670407519,__nonfish__,Esox lucius,0.0006,False,False
+673310245,__nonfish__,Sphyrna zygaena,0.0073,False,False
+712811702,__nonfish__,Lepomis macrochirus,0.1831,False,False
+745664597,__nonfish__,Perca flavescens,0.0027,False,False
+748711782,__nonfish__,Carassius auratus,0.0012,False,False
+720081304,__nonfish__,Anguilla rostrata,0.0009,False,False
+721182583,__nonfish__,Ameiurus natalis,0.2177,False,False
+636618882,__nonfish__,Esox lucius,0.0014,False,False
+751490215,__nonfish__,Lepisosteus osseus,0.0049,False,False
+658264549,__nonfish__,Dorosoma cepedianum,0.0205,False,False
+719832141,__nonfish__,Mugil cephalus,0.0102,False,False
+762668801,__nonfish__,Oncorhynchus mykiss,0.0017,False,False
+666794022,__nonfish__,Menticirrhus americanus,0.0018,False,False
+663379138,__nonfish__,Aplodinotus grunniens,0.0009,False,False
+652436457,__nonfish__,Micropterus salmoides,0.0021,False,False
+744468866,__nonfish__,Amia calva,0.001,False,False
+715665281,__nonfish__,Esox lucius,0.181,False,False
+701354429,__nonfish__,Sphyrna zygaena,0.1169,False,False
+721900752,__nonfish__,Lutjanus synagris,0.0,False,False
+749765339,__nonfish__,Amia calva,0.0015,False,False
+697784171,__nonfish__,Coryphaena hippurus,0.0003,False,False
+684991092,__nonfish__,Esox americanus,0.0009,False,False
+636804941,__nonfish__,Lepomis macrochirus,0.001,False,False
+676774314,__nonfish__,Sander vitreus,0.0062,False,False
+698168743,__nonfish__,Aplodinotus grunniens,0.001,False,False
+636969795,__nonfish__,Ameiurus melas,0.0055,False,False
+754845115,__nonfish__,Perca flavescens,0.0019,False,False
+721718183,__nonfish__,Lepisosteus osseus,0.0037,False,False
+735721751,__nonfish__,Aplodinotus grunniens,0.009,False,False
+717331820,__nonfish__,Esox lucius,0.0003,False,False
+750409732,__nonfish__,Oncorhynchus mykiss,0.0001,False,False
+702439365,__nonfish__,Isurus oxyrinchus,0.0,False,False
+662463135,__nonfish__,Carassius auratus,0.0109,False,False
+708280432,__nonfish__,Carcharhinus brachyurus,0.0002,False,False
+688763259,__nonfish__,Notemigonus crysoleucas,0.0,False,False
+649820215,__nonfish__,Carassius auratus,0.0731,False,False
+692102102,__nonfish__,Semotilus atromaculatus,0.0012,False,False
+702121463,__nonfish__,Lepomis megalotis,0.0015,False,False
+706953774,__nonfish__,Oncorhynchus mykiss,0.0012,False,False
+742819904,__nonfish__,Carassius auratus,0.0007,False,False
+713602343,__nonfish__,Opsanus tau,0.0044,False,False
+724033534,__nonfish__,Aplodinotus grunniens,0.0016,False,False
+726136702,__nonfish__,Ameiurus nebulosus,0.0412,False,False
+645234532,__nonfish__,Perca flavescens,0.0021,False,False
+696024980,__nonfish__,Micropterus salmoides,0.0013,False,False
+754920781,__nonfish__,Amia calva,0.0188,False,False
+742499363,__nonfish__,Sphyrna zygaena,0.2129,False,False
+678465730,__nonfish__,Carassius auratus,0.0036,False,False
+750516390,__nonfish__,Esox lucius,0.0637,False,False
+737600822,__nonfish__,Lepomis gibbosus,0.0003,False,False
+762576825,__nonfish__,Perca flavescens,0.0027,False,False
+733827114,__nonfish__,Carassius auratus,0.0026,False,False
+686168333,__nonfish__,Perca flavescens,0.0,False,False
+706719119,__nonfish__,Micropterus dolomieu,0.0001,False,False
+716557758,__nonfish__,Micropterus dolomieu,0.0049,False,False
+638800849,__nonfish__,Lagodon rhomboides,0.0001,False,False
+743904913,__nonfish__,Lepisosteus osseus,0.0035,False,False
+724241043,__nonfish__,Micropterus salmoides,0.013,False,False
+635112337,__nonfish__,Perca flavescens,0.0082,False,False
+729727425,__nonfish__,Caranx hippos,0.027,False,False
+687970135,__nonfish__,Lepomis macrochirus,0.0026,False,False
+703701234,__nonfish__,Lepomis cyanellus,0.0069,False,False
+674463981,__nonfish__,Carassius auratus,0.0002,False,False
+690699993,__nonfish__,Squalus acanthias,0.0668,False,False
+655627789,__nonfish__,Aplodinotus grunniens,0.0013,False,False
+648735298,__nonfish__,Monopterus albus,0.0353,False,False
+761541843,__nonfish__,Lepisosteus osseus,0.0006,False,False
+714793471,__nonfish__,Sphyrna zygaena,0.0008,False,False
+648279551,__nonfish__,Rhincodon typus,0.0004,False,False
+656947796,__nonfish__,Ameiurus nebulosus,0.0002,False,False
+672780696,__nonfish__,Oncorhynchus mykiss,0.0224,False,False
+767544254,__nonfish__,Carassius auratus,0.0306,False,False
+637863367,__nonfish__,Carassius auratus,0.0835,False,False
+639041206,__nonfish__,Lepomis macrochirus,0.0031,False,False
+670336283,__nonfish__,Aplodinotus grunniens,0.0029,False,False
+670142716,__nonfish__,Perca flavescens,0.0,False,False
+650307319,__nonfish__,Salvelinus fontinalis,0.0008,False,False
+663925884,__nonfish__,Ameiurus nebulosus,0.0,False,False
+643954681,__nonfish__,Lepomis cyanellus,0.002,False,False
+701359943,__nonfish__,Carassius auratus,0.0005,False,False
+731293964,__nonfish__,Coryphaena hippurus,0.0005,False,False
+744263311,__nonfish__,Esox americanus,0.0085,False,False
+710564139,__nonfish__,Lepomis macrochirus,0.0216,False,False
+742197779,__nonfish__,Aplodinotus grunniens,0.0122,False,False
+666342492,__nonfish__,Carassius auratus,0.0009,False,False
+635479780,__nonfish__,Amia calva,0.0007,False,False
+678299805,__nonfish__,Carassius auratus,0.0014,False,False
+693935201,__nonfish__,Oncorhynchus mykiss,0.0001,False,False
+667741491,__nonfish__,Carcharhinus limbatus,0.0203,False,False
+719523979,__nonfish__,Carassius auratus,0.0022,False,False
+648946401,__nonfish__,Lepisosteus osseus,0.0413,False,False
+749513633,__nonfish__,Oncorhynchus mykiss,0.0004,False,False
+748333538,__nonfish__,Oncorhynchus mykiss,0.0042,False,False
+705821963,__nonfish__,Carassius auratus,0.0102,False,False
+675861878,__nonfish__,Esox americanus,0.0003,False,False
+744264822,__nonfish__,Oncorhynchus mykiss,0.0268,False,False
+674121617,__nonfish__,Pogonias cromis,0.0027,False,False
+717795943,__nonfish__,Salmo trutta,0.0073,False,False
+662133330,__nonfish__,Salmo trutta,0.0003,False,False
+720418733,__nonfish__,Perca flavescens,0.0001,False,False
+734936735,__nonfish__,Ameiurus melas,0.0002,False,False
+766033169,__nonfish__,Perca flavescens,0.0,False,False
+644614430,__nonfish__,Oreochromis niloticus,0.0019,False,False
+711439361,__nonfish__,Amia calva,0.0316,False,False
+691606089,__nonfish__,Carassius auratus,0.0043,False,False
+647887318,__nonfish__,Oncorhynchus mykiss,0.0018,False,False
+737308850,__nonfish__,Haemulon plumierii,0.0005,False,False
+666515158,__nonfish__,Oreochromis niloticus,0.0001,False,False
+743848532,__nonfish__,Esox americanus,0.0025,False,False
+732266751,__nonfish__,Oncorhynchus mykiss,0.0013,False,False
+749338212,__nonfish__,Esox americanus,0.0136,False,False
+690993817,__nonfish__,Isurus oxyrinchus,0.0001,False,False
+730484736,__nonfish__,Esox americanus,0.0164,False,False
+688388537,__nonfish__,Hypanus sabinus,0.0038,False,False
+691109173,__nonfish__,Esox americanus,0.0015,False,False
+638204098,__nonfish__,Hypanus americanus,0.0981,False,False
+725221356,__nonfish__,Carcharodon carcharias,0.0,False,False
+691537180,__nonfish__,Esox lucius,0.019,False,False
+728857623,__nonfish__,Coryphaena hippurus,0.0005,False,False
+719373806,__nonfish__,Esox lucius,0.0004,False,False
+695764315,__nonfish__,Perca flavescens,0.0001,False,False
+656584279,__nonfish__,Aplodinotus grunniens,0.0004,False,False
+768087824,__nonfish__,Channa argus,0.0042,False,False
+710320886,__nonfish__,Amia calva,0.0008,False,False
+664475767,__nonfish__,Elops saurus,0.0011,False,False
+699541688,__nonfish__,Aplodinotus grunniens,0.0021,False,False
+670175436,__nonfish__,Perca flavescens,0.0011,False,False
+652113379,__nonfish__,Aplodinotus grunniens,0.0005,False,False
+667805811,__nonfish__,Lepomis macrochirus,0.0299,False,False
+652426796,__nonfish__,Perca flavescens,0.0,False,False
+712346596,__nonfish__,Carassius auratus,0.0055,False,False
+751650598,__nonfish__,Oreochromis niloticus,0.0005,False,False
+663014131,__nonfish__,Carassius auratus,0.0246,False,False
+672705055,__nonfish__,Channa argus,0.0003,False,False
+740271278,__nonfish__,Cyprinus carpio,0.0228,False,False
+765371214,__nonfish__,Esox niger,0.01,False,False
+647143129,__nonfish__,Micropterus salmoides,0.0268,False,False
+730397673,__nonfish__,Oncorhynchus mykiss,0.0058,False,False
+723410933,__nonfish__,Pomoxis annularis,0.001,False,False
+715350082,__nonfish__,Negaprion brevirostris,0.0046,False,False
+681429176,__nonfish__,Anguilla rostrata,0.1113,False,False
+745512917,__nonfish__,Lepomis macrochirus,0.0016,False,False
+715554116,__nonfish__,Esox lucius,0.001,False,False
+710909499,__nonfish__,Cyprinus carpio,0.0054,False,False
+761034124,__nonfish__,Carassius auratus,0.0014,False,False
+696496772,__nonfish__,Carassius auratus,0.0008,False,False
+666501522,__nonfish__,Micropterus salmoides,0.0001,False,False
+678130736,__nonfish__,Synodus foetens,0.0,False,False
+667751100,__nonfish__,Ameiurus nebulosus,0.0001,False,False
+671401924,__nonfish__,Lepomis punctatus,0.0002,False,False
+694011947,__nonfish__,Aplodinotus grunniens,0.0031,False,False
+637011288,__nonfish__,Esox lucius,0.0012,False,False
+644818054,__nonfish__,Esox americanus,0.0023,False,False
+743877882,__nonfish__,Dorosoma cepedianum,0.0032,False,False
+662035850,__nonfish__,Monopterus albus,0.0,False,False
+661438853,__nonfish__,Carcharodon carcharias,0.0003,False,False
+706280094,__nonfish__,Echeneis naucrates,0.0,False,False
+700146209,__nonfish__,Ameiurus melas,0.0654,False,False
+703199521,__nonfish__,Lobotes surinamensis,0.7813,False,False
+718503790,__nonfish__,Esox lucius,0.0004,False,False
+672885000,__nonfish__,Carassius auratus,0.0003,False,False
+653307536,__nonfish__,Cyprinus carpio,0.0,False,False
+709685222,__nonfish__,Pogonias cromis,0.0168,False,False
+669739684,__nonfish__,Notemigonus crysoleucas,0.0001,False,False
+669699728,__nonfish__,Carcharodon carcharias,0.0001,False,False
+727864705,__nonfish__,Mugil cephalus,0.0006,False,False
+709131750,__nonfish__,Alopias vulpinus,0.0,False,False
+765624383,__nonfish__,Cyprinus carpio,0.0125,False,False
+737804718,__nonfish__,Pomatomus saltatrix,0.0011,False,False
+744385544,__nonfish__,Brevoortia tyrannus,0.0132,False,False
+670138452,__nonfish__,Ameiurus melas,0.0014,False,False
+663805943,__nonfish__,Esox americanus,0.0,False,False
+678607696,__nonfish__,Strongylura marina,0.0,False,False
+682887862,__nonfish__,Perca flavescens,0.0015,False,False
+640898748,__nonfish__,Lepisosteus osseus,0.0012,False,False
+684795577,__nonfish__,Carassius auratus,0.0,False,False
+655387451,__nonfish__,Seriola dumerili,0.0001,False,False
+730516207,__nonfish__,Brevoortia tyrannus,0.0102,False,False
+669934479,__nonfish__,Lepisosteus osseus,0.0008,False,False
+670309975,__nonfish__,Salvelinus fontinalis,0.0007,False,False
+663921305,__nonfish__,Ameiurus nebulosus,0.004,False,False
+711473630,__nonfish__,Micropterus salmoides,0.0131,False,False
+663278479,__nonfish__,Ameiurus nebulosus,0.0052,False,False
+644700807,__nonfish__,Carcharodon carcharias,0.0002,False,False
+692017215,__nonfish__,Cyprinus carpio,0.0002,False,False
+710698847,__nonfish__,Lepomis cyanellus,0.0863,False,False
+712805311,__nonfish__,Coryphaena hippurus,0.0005,False,False
+659734507,__nonfish__,Lepomis macrochirus,0.0021,False,False
+643993711,__nonfish__,Perca flavescens,0.0002,False,False
+744922192,__nonfish__,Esox americanus,0.0013,False,False
+693998293,__nonfish__,Caranx hippos,0.0004,False,False
+763357946,__nonfish__,Lepisosteus osseus,0.0003,False,False
+648299778,__nonfish__,Amia calva,0.0139,False,False
+750661261,__nonfish__,Brevoortia tyrannus,0.1405,False,False
+736853922,__nonfish__,Oreochromis niloticus,0.0018,False,False
+676440895,__nonfish__,Perca flavescens,0.0015,False,False
+665109832,__nonfish__,Dorosoma cepedianum,0.0005,False,False
+729460692,__nonfish__,Cyprinus carpio,0.0006,False,False
+677749516,__nonfish__,Semotilus atromaculatus,0.0273,False,False
+695289192,__nonfish__,Lepomis gibbosus,0.0013,False,False
+746441861,__nonfish__,Ameiurus melas,0.0001,False,False
+659683358,__nonfish__,Lepomis gibbosus,0.0001,False,False
+667687115,__nonfish__,Oncorhynchus mykiss,0.0003,False,False
+669752006,__nonfish__,Esox lucius,0.0006,False,False
+757368654,__nonfish__,Coryphaena hippurus,0.0399,False,False
+644565076,__nonfish__,Micropterus salmoides,0.0064,False,False
+696717789,__nonfish__,Lepomis macrochirus,0.007,False,False
+736259900,__nonfish__,Ameiurus natalis,0.0004,False,False
+676727559,__nonfish__,Lobotes surinamensis,0.0004,False,False
+675516599,__nonfish__,Esox niger,0.0012,False,False
+693557642,__nonfish__,Ameiurus melas,0.0003,False,False
+715178979,__nonfish__,Aplodinotus grunniens,0.0005,False,False
+641973032,__nonfish__,Oncorhynchus mykiss,0.0078,False,False
+690755728,__nonfish__,Perca flavescens,0.0023,False,False
+744374058,__nonfish__,Coryphaena hippurus,0.0015,False,False
+706214698,__nonfish__,Oncorhynchus mykiss,0.0009,False,False
+640277991,__nonfish__,Lepomis microlophus,0.0039,False,False
+688096496,__nonfish__,Carcharodon carcharias,0.0042,False,False
+686741735,__nonfish__,Aplodinotus grunniens,0.0,False,False
+733355224,__nonfish__,Lepisosteus osseus,0.0037,False,False
+751149290,__nonfish__,Cyprinus carpio,0.0025,False,False
+760641774,__nonfish__,Sphyrna lewini,0.0002,False,False
+746124073,__nonfish__,Esox lucius,0.0006,False,False
+688924225,__nonfish__,Oncorhynchus mykiss,0.0001,False,False
+644616553,__nonfish__,Salvelinus fontinalis,0.0005,False,False
+700702912,__nonfish__,Esox lucius,0.0022,False,False
+759123497,__nonfish__,Sphyrna zygaena,0.0594,False,False
+734361381,__nonfish__,Carassius auratus,0.0,False,False
+765445852,__nonfish__,Esox lucius,0.0005,False,False
+702602698,__nonfish__,Mugil cephalus,0.0015,False,False
+707163796,__nonfish__,Aplodinotus grunniens,0.0019,False,False
+643021858,__nonfish__,Ameiurus nebulosus,0.0016,False,False
+671210908,__nonfish__,Aplodinotus grunniens,0.0,False,False
+676694337,__nonfish__,Ameiurus natalis,0.0016,False,False
+674771783,__nonfish__,Carcharias taurus,0.0003,False,False
+762764432,__nonfish__,Carcharodon carcharias,0.0001,False,False
+760903528,__nonfish__,Carassius auratus,0.0006,False,False
+658113213,__nonfish__,Brevoortia tyrannus,0.0112,False,False
+634952544,__nonfish__,Carassius auratus,0.0003,False,False
+754809660,__nonfish__,Brevoortia tyrannus,0.0014,False,False
+655303918,__nonfish__,Perca flavescens,0.0178,False,False
+715961012,__nonfish__,Balistes capriscus,0.0089,False,False
+735190774,__nonfish__,Esox lucius,0.0426,False,False
+712790503,__nonfish__,Aplodinotus grunniens,0.0001,False,False
+647011988,__nonfish__,Lepisosteus osseus,0.0023,False,False
+633421776,__nonfish__,Amia calva,0.0087,False,False
+661457210,__nonfish__,Esox americanus,0.0808,False,False
+730398450,__nonfish__,Esox americanus,0.0013,False,False
+758281305,__nonfish__,Rhomboplites aurorubens,0.0,False,False
+633600348,__nonfish__,Oncorhynchus mykiss,0.0002,False,False
+764366042,__nonfish__,Cyprinus carpio,0.0411,False,False
+696284784,__nonfish__,Ameiurus nebulosus,0.0055,False,False
+736366460,__nonfish__,Oreochromis niloticus,0.0095,False,False
+647402647,__nonfish__,Mugil cephalus,0.0015,False,False
+709214894,__nonfish__,Coryphaena hippurus,0.039,False,False
+742269169,__nonfish__,Oncorhynchus mykiss,0.0025,False,False
+760420328,__nonfish__,Coryphaena hippurus,0.0038,False,False
+694938531,__nonfish__,Channa argus,0.0373,False,False
+680005119,__nonfish__,Lagodon rhomboides,0.0328,False,False
+701308021,__nonfish__,Acipenser fulvescens,0.001,False,False
+633178208,__nonfish__,Carassius auratus,0.0001,False,False
+691476023,__nonfish__,Anguilla rostrata,0.015,False,False
+669965214,__nonfish__,Esox americanus,0.0,False,False
+675167202,__nonfish__,Cyprinus carpio,0.007,False,False
+693843984,__nonfish__,Carassius auratus,0.0042,False,False
+734328550,__nonfish__,Lepisosteus osseus,0.0001,False,False
+734193296,__nonfish__,Amia calva,0.001,False,False
+702339419,__nonfish__,Carassius auratus,0.0011,False,False
+693296492,__nonfish__,Salmo trutta,0.0023,False,False
+644212255,__nonfish__,Cyprinus carpio,0.0049,False,False
+761542721,__nonfish__,Aplodinotus grunniens,0.0004,False,False
+657173566,__nonfish__,Oncorhynchus mykiss,0.0011,False,False
+767685294,__nonfish__,Lepisosteus osseus,0.0176,False,False
+709490043,__nonfish__,Salmo trutta,0.024,False,False
+710967711,__nonfish__,Ameiurus natalis,0.0047,False,False
+671408488,__nonfish__,Ameiurus natalis,0.0007,False,False
+685600584,__nonfish__,Sphyrna zygaena,0.0034,False,False
+727439977,__nonfish__,Lepomis gibbosus,0.0038,False,False
+655249311,__nonfish__,Aplodinotus grunniens,0.0001,False,False
+735567071,__nonfish__,Micropterus salmoides,0.0156,False,False
+749839731,__nonfish__,Salvelinus fontinalis,0.001,False,False
+641186413,__nonfish__,Esox americanus,0.0,False,False
+677051144,__nonfish__,Oncorhynchus mykiss,0.0,False,False
+765274964,__nonfish__,Carassius auratus,0.0,False,False
+741499561,__nonfish__,Lepomis miniatus,0.0036,False,False
+650780797,__nonfish__,Ameiurus melas,0.0038,False,False
+743356565,__nonfish__,Carassius auratus,0.0005,False,False
+634244969,__nonfish__,Aplodinotus grunniens,0.0022,False,False
+747241452,__nonfish__,Micropterus salmoides,0.0174,False,False
+708333116,__nonfish__,Oncorhynchus mykiss,0.0002,False,False
+759943251,__nonfish__,Amia calva,0.0001,False,False
+718865679,__nonfish__,Pogonias cromis,0.0002,False,False
+678072505,__nonfish__,Micropterus salmoides,0.0004,False,False
+658840319,__nonfish__,Salvelinus fontinalis,0.0,False,False
+748759351,__nonfish__,Aplodinotus grunniens,0.0637,False,False
+688936453,__nonfish__,Ctenopharyngodon idella,0.0103,False,False
+652343449,__nonfish__,Alopias vulpinus,0.0006,False,False
+757216498,__nonfish__,Thunnus albacares,0.0503,False,False
+683014477,__nonfish__,Lepomis gibbosus,0.0004,False,False
+674544138,__nonfish__,Esox niger,0.0007,False,False
+723615750,__nonfish__,Esox americanus,0.0041,False,False
+713629613,__nonfish__,Strongylura marina,0.0002,False,False
+737232919,__nonfish__,Oreochromis niloticus,0.0433,False,False
+670431469,__nonfish__,Salvelinus fontinalis,0.0001,False,False
+650987437,__nonfish__,Amia calva,0.0073,False,False
+686663405,__nonfish__,Cyprinus carpio,0.003,False,False
+696325859,__nonfish__,Amia calva,0.0057,False,False
+641541231,__nonfish__,Esox americanus,0.0008,False,False
+711767053,__nonfish__,Pogonias cromis,0.0002,False,False
+762928310,__nonfish__,Lepomis microlophus,0.0,False,False
+695904833,__nonfish__,Negaprion brevirostris,0.0054,False,False
+759878662,__nonfish__,Cyprinus carpio,0.0,False,False
+758017962,__nonfish__,Carassius auratus,0.0007,False,False
+681177367,__nonfish__,Carassius auratus,0.0192,False,False
+729166432,__nonfish__,Carcharhinus brachyurus,0.0001,False,False
+765686193,__nonfish__,Dorosoma cepedianum,0.0023,False,False
+744557591,__nonfish__,Oncorhynchus mykiss,0.0544,False,False
+685851632,__nonfish__,Salmo trutta,0.0756,False,False
+636724569,__nonfish__,Aplodinotus grunniens,0.0002,False,False
+662565047,__nonfish__,Mugil curema,0.0131,False,False
+656451059,__nonfish__,Aplodinotus grunniens,0.0001,False,False
+711355480,__nonfish__,Cyprinus carpio,0.0004,False,False
+735394796,__nonfish__,Lepisosteus osseus,0.0002,False,False
+758913170,__nonfish__,Carassius auratus,0.0024,False,False
+688152984,__nonfish__,Oncorhynchus mykiss,0.0002,False,False
+714449936,__nonfish__,Thunnus albacares,0.0047,False,False
+758111721,__nonfish__,Channa argus,0.0031,False,False
+766570813,__nonfish__,Thunnus albacares,0.0011,False,False
+707760649,__nonfish__,Centropristis striata,0.0267,False,False
+686344899,__nonfish__,Lepisosteus osseus,0.0001,False,False
+651002116,__nonfish__,Esox lucius,0.0005,False,False
+732272487,__nonfish__,Carassius auratus,0.0003,False,False
+709986957,__nonfish__,Lepomis macrochirus,0.0014,False,False
+754793416,__nonfish__,Lepomis gibbosus,0.0205,False,False
+670192716,__nonfish__,Esox lucius,0.0007,False,False
+671783196,__nonfish__,Esox lucius,0.0034,False,False
+710336651,__nonfish__,Salmo trutta,0.0543,False,False
+640783248,__nonfish__,Esox americanus,0.0,False,False
+647050302,__nonfish__,Perca flavescens,0.002,False,False
+688737162,__nonfish__,Lepisosteus osseus,0.0075,False,False
+706524500,__nonfish__,Perca flavescens,0.0003,False,False
+735727080,__nonfish__,Carassius auratus,0.0006,False,False
+655202845,__nonfish__,Rhincodon typus,0.0061,False,False
+749827324,__nonfish__,Oreochromis niloticus,0.0021,False,False
+675099059,__nonfish__,Oncorhynchus mykiss,0.0006,False,False
+635862598,__nonfish__,Brevoortia tyrannus,0.0014,False,False
+712130744,__nonfish__,Lutjanus synagris,0.0002,False,False
+678589722,__nonfish__,Oncorhynchus mykiss,0.0007,False,False
+657536139,__nonfish__,Aplodinotus grunniens,0.0003,False,False
+722825935,__nonfish__,Brevoortia tyrannus,0.0051,False,False
+734497192,__nonfish__,Esox lucius,0.0001,False,False
+737147226,__nonfish__,Monopterus albus,0.0038,False,False
+670498948,__nonfish__,Anguilla rostrata,0.0,False,False
+678327320,__nonfish__,Salvelinus fontinalis,0.0137,False,False
+679554547,__nonfish__,Carassius auratus,0.0059,False,False
+734393292,__nonfish__,Haemulon plumierii,0.0369,False,False
+698522906,__nonfish__,Brevoortia tyrannus,0.0289,False,False
+700344481,__nonfish__,Aplodinotus grunniens,0.0093,False,False
+681759022,__nonfish__,Carassius auratus,0.0,False,False
+689737043,__nonfish__,Carassius auratus,0.001,False,False
+678016205,__nonfish__,Lobotes surinamensis,0.0109,False,False
+645923199,__nonfish__,Ameiurus natalis,0.0009,False,False
+661828283,__nonfish__,Dorosoma cepedianum,0.0099,False,False
+695072947,__nonfish__,Esox lucius,0.0048,False,False
+690104599,__nonfish__,Lepisosteus osseus,0.0003,False,False
+691599734,__nonfish__,Carassius auratus,0.0005,False,False
+653590626,__nonfish__,Ameiurus nebulosus,0.065,False,False
+661085389,__nonfish__,Coryphaena hippurus,0.0006,False,False
+744759783,__nonfish__,Pogonias cromis,0.0024,False,False
+717979094,__nonfish__,Anguilla rostrata,0.0021,False,False
+736435927,__nonfish__,Salmo trutta,0.0144,False,False
+661133255,__nonfish__,Lepisosteus osseus,0.102,False,False
+727645431,__nonfish__,Negaprion brevirostris,0.0004,False,False
+740347624,__nonfish__,Esox americanus,0.0351,False,False
+712405465,__nonfish__,Anguilla rostrata,0.0027,False,False
+731885814,__nonfish__,Carassius auratus,0.0553,False,False
+691981824,__nonfish__,Perca flavescens,0.0075,False,False
+659701450,__nonfish__,Micropterus coosae,0.0002,False,False
+693077459,__nonfish__,Carassius auratus,0.0021,False,False
+685562771,__nonfish__,Lepomis cyanellus,0.04,False,False
+648545266,__nonfish__,Lepisosteus osseus,0.0088,False,False
+19947184,__otherfish__,Coryphaena hippurus,0.0013,False,False
+142287409,__otherfish__,Oreochromis niloticus,0.3,False,False
+172789168,__otherfish__,Oreochromis niloticus,0.4393,False,False
+25617644,__otherfish__,Lutjanus griseus,0.0022,False,False
+213420036,__otherfish__,Ginglymostoma cirratum,0.1364,False,False
+8485063,__otherfish__,Perca flavescens,0.0102,False,False
+105909451,__otherfish__,Hypanus sabinus,0.525,False,False
+185872642,__otherfish__,Opsanus tau,0.007,False,False
+137466097,__otherfish__,Centropristis striata,0.0146,False,False
+1736257,__otherfish__,Pogonias cromis,0.0648,False,False
+161727933,__otherfish__,Monopterus albus,0.0034,False,False
+137456705,__otherfish__,Centropristis striata,0.2711,False,False
+32111496,__otherfish__,Lobotes surinamensis,0.2858,False,False
+204214709,__otherfish__,Brevoortia tyrannus,0.9257,False,False
+57507766,__otherfish__,Opsanus tau,0.6517,False,False
+106871931,__otherfish__,Semotilus atromaculatus,0.265,False,False
+83544288,__otherfish__,Alosa sapidissima,0.2133,False,False
+1524790,__otherfish__,Mugil cephalus,0.0315,False,False
+1323202,__otherfish__,Centropristis striata,0.5973,False,False
+185393667,__otherfish__,Menticirrhus americanus,0.4297,False,False
+15018953,__otherfish__,Semotilus atromaculatus,0.1644,False,False
+58785694,__otherfish__,Coryphaena hippurus,0.4182,False,False
+108683435,__otherfish__,Sphyrna zygaena,0.184,False,False
+13425731,__otherfish__,Sphoeroides maculatus,0.0561,False,False
+66420784,__otherfish__,Sphoeroides maculatus,0.0034,False,False
+169260559,__otherfish__,Morone chrysops,0.8845,False,False
+35701037,__otherfish__,Amia calva,0.2416,False,False
+28094513,__otherfish__,Notemigonus crysoleucas,0.3229,False,False
+161908383,__otherfish__,Albula vulpes,0.0643,False,False
+117730621,__otherfish__,Semotilus atromaculatus,0.6001,False,False
+55109329,__otherfish__,Caranx crysos,0.5405,False,False
+59629245,__otherfish__,Archosargus probatocephalus,0.3654,False,False
+85185516,__otherfish__,Centropristis striata,0.0855,False,False
+31467233,__otherfish__,Albula vulpes,0.6796,False,False
+206870009,__otherfish__,Notemigonus crysoleucas,0.5882,False,False
+53801486,__otherfish__,Echeneis naucrates,0.4032,False,False
+138472016,__otherfish__,Minytrema melanops,0.8678,False,False
+179388853,__otherfish__,Esox americanus,0.1539,False,False
+42455134,__otherfish__,Anguilla rostrata,0.8286,False,False
+187770280,__otherfish__,Opsanus tau,0.0153,False,False
+36099846,__otherfish__,Esox americanus,0.0072,False,False
+183027311,__otherfish__,Pomoxis annularis,0.0078,False,False
+215991786,__otherfish__,Minytrema melanops,0.1704,False,False
+152589813,__otherfish__,Centropristis striata,0.2216,False,False
+181050621,__otherfish__,Centropristis striata,0.002,False,False
+91549447,__otherfish__,Carcharhinus plumbeus,0.1872,False,False
+161536968,__otherfish__,Opsanus tau,0.0024,False,False
+176801529,__otherfish__,Haemulon plumierii,0.0491,False,False
+209931982,__otherfish__,Ameiurus melas,0.5939,False,False
+161757414,__otherfish__,Opsanus tau,0.012,False,False
+56142764,__otherfish__,Sphyrna tiburo,0.3743,False,False
+169907870,__otherfish__,Lutjanus griseus,0.5327,False,False
+7674912,__otherfish__,Haemulon plumierii,0.4882,False,False
+158290317,__otherfish__,Haemulon plumierii,0.2957,False,False
+26917822,__otherfish__,Notemigonus crysoleucas,0.2319,False,False
+198781775,__otherfish__,Chaetodipterus faber,0.0218,False,False
+154562060,__otherfish__,Coryphaena hippurus,0.1546,False,False
+30689923,__otherfish__,Centropristis striata,0.0002,False,False
+11424875,__otherfish__,Thunnus albacares,0.2688,False,False
+4202919,__otherfish__,Lepomis miniatus,0.0112,False,False
+139636204,__otherfish__,Anguilla rostrata,0.0338,False,False
+191348706,__otherfish__,Centropristis striata,0.0692,False,False
+133025458,__otherfish__,Perca flavescens,0.4419,False,False
+130807627,__otherfish__,Oreochromis aureus,0.6918,False,False
+160705693,__otherfish__,Lobotes surinamensis,0.0011,False,False
+151507863,__otherfish__,Oreochromis aureus,0.1351,False,False
+129009986,__otherfish__,Carcharodon carcharias,0.0396,False,False
+175217875,__otherfish__,Notemigonus crysoleucas,0.0033,False,False
+13731917,__otherfish__,Minytrema melanops,0.5444,False,False
+21007,__otherfish__,Anguilla rostrata,0.8366,False,False
+44495544,__otherfish__,Cyprinus carpio,0.7788,False,False
+187530674,__otherfish__,Sander vitreus,0.3745,False,False
+206713519,__otherfish__,Ameiurus nebulosus,0.155,False,False
+91142606,__otherfish__,Alosa sapidissima,0.2868,False,False
+29399076,__otherfish__,Opsanus tau,0.9489,False,False
+139630701,__otherfish__,Brevoortia tyrannus,0.89,False,False
+126788114,__otherfish__,Archosargus probatocephalus,0.3499,False,False
+5435594,__otherfish__,Carassius auratus,0.0517,False,False
+188560382,__otherfish__,Semotilus atromaculatus,0.2157,False,False
+59627819,__otherfish__,Minytrema melanops,0.6192,False,False
+190953591,__otherfish__,Opsanus tau,0.0043,False,False
+107232781,__otherfish__,Centropristis striata,0.0001,False,False
+56543803,__otherfish__,Haemulon plumierii,0.4282,False,False
+72295966,__otherfish__,Lutjanus griseus,0.1509,False,False
+138144473,__otherfish__,Esox americanus,0.2973,False,False
+91904828,__otherfish__,Anguilla rostrata,0.233,False,False
+124657315,__otherfish__,Lepomis cyanellus,0.7092,False,False
+2872691,__otherfish__,Oreochromis niloticus,0.3181,False,False
+115192291,__otherfish__,Minytrema melanops,0.1804,False,False
+32630371,__otherfish__,Salvelinus fontinalis,0.4263,False,False
+203496808,__otherfish__,Salvelinus fontinalis,0.3878,False,False
+111840993,__otherfish__,Haemulon plumierii,0.1728,False,False
+185880611,__otherfish__,Sander canadensis,0.0008,False,False
+172999862,__otherfish__,Balistes capriscus,0.0158,False,False
+113617264,__otherfish__,Perca flavescens,0.0012,False,False
+150261377,__otherfish__,Salvelinus fontinalis,0.7621,False,False
+66434177,__otherfish__,Pylodictis olivaris,0.4482,False,False
+164916427,__otherfish__,Lepomis gibbosus,0.0706,False,False
+114135191,__otherfish__,Carcharodon carcharias,0.0015,False,False
+171573966,__otherfish__,Lutjanus synagris,0.0185,False,False
+139602719,__otherfish__,Notemigonus crysoleucas,0.0679,False,False
+21315691,__otherfish__,Balistes capriscus,0.705,False,False
+140704651,__otherfish__,Ambloplites rupestris,0.0828,False,False
+153149569,__otherfish__,Notemigonus crysoleucas,0.8186,False,False
+165451435,__otherfish__,Ameiurus nebulosus,0.1061,False,False
+197653341,__otherfish__,Esox niger,0.1622,False,False
+173513665,__otherfish__,Caranx hippos,0.0087,False,False
+6272730,__otherfish__,Ctenopharyngodon idella,0.1577,False,False
+60909870,__otherfish__,Lepomis gulosus,0.1822,False,False
+163950784,__otherfish__,Centropristis striata,0.0028,False,False
+184775219,__otherfish__,Carassius auratus,0.9876,False,False
+113795916,__otherfish__,Notemigonus crysoleucas,0.0052,False,False
+21615560,__otherfish__,Perca flavescens,0.149,False,False
+137465625,__otherfish__,Centropristis striata,0.3983,False,False
+40634339,__otherfish__,Lutjanus synagris,0.5917,False,False
+56077136,__otherfish__,Mugil curema,0.0255,False,False
+20867355,__otherfish__,Notemigonus crysoleucas,0.3323,False,False
+198447031,__otherfish__,Oreochromis niloticus,0.9881,False,False
+176942009,__otherfish__,Balistes capriscus,0.0766,False,False
+139280970,__otherfish__,Oreochromis aureus,0.5244,False,False
+139636274,__otherfish__,Paralichthys albigutta,0.0,False,False
+32106493,__otherfish__,Salvelinus fontinalis,0.3247,False,False
+4549824,__otherfish__,Carassius auratus,0.2146,False,False
+69690,__otherfish__,Carassius auratus,0.0174,False,False
+25944260,__otherfish__,Caranx crysos,0.3154,False,False
+172791393,__otherfish__,Synodus foetens,0.201,False,False
+176933353,__otherfish__,Coryphaena hippurus,0.0363,False,False
+162069964,__otherfish__,Notemigonus crysoleucas,0.0985,False,False
+66605881,__otherfish__,Lepomis gulosus,0.2338,False,False
+208904887,__otherfish__,Semotilus atromaculatus,0.258,False,False
+32112284,__otherfish__,Elops saurus,0.281,False,False
+8718749,__otherfish__,Sciaenops ocellatus,0.0412,False,False
+161535073,__otherfish__,Strongylura marina,0.0743,False,False
+176973910,__otherfish__,Sphoeroides maculatus,0.0004,False,False
+168246319,__otherfish__,Synodus foetens,0.0322,False,False
+194558173,__otherfish__,Coryphaena hippurus,0.0491,False,False
+160673333,__otherfish__,Synodus foetens,0.164,False,False
+214174706,__otherfish__,Haemulon plumierii,0.1643,False,False
+39762659,__otherfish__,Salvelinus fontinalis,0.2358,False,False
+106098425,__otherfish__,Carassius auratus,0.2017,False,False
+159885831,__otherfish__,Coryphaena hippurus,0.0008,False,False
+112084996,__otherfish__,Opsanus tau,0.0015,False,False
+155076521,__otherfish__,Semotilus atromaculatus,0.1102,False,False
+70521276,__otherfish__,Hypanus sabinus,0.0363,False,False
+57239058,__otherfish__,Lutjanus griseus,0.5568,False,False
+158290662,__otherfish__,Haemulon plumierii,0.26,False,False
+205216750,__otherfish__,Synodus foetens,0.0802,False,False
+116217143,__otherfish__,Ginglymostoma cirratum,0.3399,False,False
+173515433,__otherfish__,Synodus foetens,0.7787,False,False
+22805767,__otherfish__,Ctenopharyngodon idella,0.7097,False,False
+173000173,__otherfish__,Coryphaena hippurus,0.0197,False,False
+161906042,__otherfish__,Synodus foetens,0.1214,False,False
+137466802,__otherfish__,Balistes capriscus,0.4934,False,False
+170041056,__otherfish__,Oncorhynchus mykiss,0.4348,False,False
+57092283,__otherfish__,Salvelinus fontinalis,0.7307,False,False
+4549818,__otherfish__,Pomatomus saltatrix,0.0049,False,False
+173630365,__otherfish__,Esox americanus,0.0018,False,False
+173114311,__otherfish__,Centropristis striata,0.0214,False,False
+209829731,__otherfish__,Leiostomus xanthurus,0.2478,False,False
+61182174,__otherfish__,Salvelinus fontinalis,0.0178,False,False
+150577145,__otherfish__,Pogonias cromis,0.6507,False,False
+131606731,__otherfish__,Salvelinus fontinalis,0.4318,False,False
+151559194,__otherfish__,Paralichthys lethostigma,0.5991,False,False
+172019177,__otherfish__,Haemulon plumierii,0.0273,False,False
+113939485,__otherfish__,Notemigonus crysoleucas,0.8123,False,False
+2063443,__otherfish__,Carcharias taurus,0.0307,False,False
+30678529,__otherfish__,Hypanus americanus,0.4269,False,False
+172949077,__otherfish__,Hypanus sabinus,0.0991,False,False
+173508769,__otherfish__,Lutjanus synagris,0.0074,False,False
+4287489,__otherfish__,Salmo trutta,0.0325,False,False
+108655835,__otherfish__,Sander vitreus,0.6656,False,False
+8544952,__otherfish__,Opsanus tau,0.2605,False,False
+90180125,__otherfish__,Lutjanus griseus,0.2497,False,False
+46287848,__otherfish__,Lepomis gulosus,0.005,False,False
+36109060,__otherfish__,Semotilus atromaculatus,0.0592,False,False
+102910054,__otherfish__,Pagrus pagrus,0.013,False,False
+213625758,__otherfish__,Amia calva,0.2203,False,False
+215866514,__otherfish__,Haemulon plumierii,0.4221,False,False
+164122654,__otherfish__,Synodus foetens,0.7205,False,False
+183027407,__otherfish__,Lepomis macrochirus,0.0436,False,False
+9869604,__otherfish__,Leiostomus xanthurus,0.1536,False,False
+209340161,__otherfish__,Oreochromis niloticus,0.2839,False,False
+113689604,__otherfish__,Trachinotus falcatus,0.3266,False,False
+13447849,__otherfish__,Oreochromis aureus,0.49,False,False
+42307982,__otherfish__,Lutjanus griseus,0.4311,False,False
+163192871,__otherfish__,Anguilla rostrata,0.019,False,False
+138442918,__otherfish__,Notemigonus crysoleucas,0.0038,False,False
+153427744,__otherfish__,Coryphaena hippurus,0.0699,False,False
+180917569,__otherfish__,Esox lucius,0.7098,False,False
+7828874,__otherfish__,Haemulon plumierii,0.4554,False,False
+133279266,__otherfish__,Centropristis striata,0.0707,False,False
+39762786,__otherfish__,Semotilus atromaculatus,0.5768,False,False
+134219790,__otherfish__,Esox americanus,0.0021,False,False
+161079872,__otherfish__,Balistes capriscus,0.0456,False,False
+206728316,__otherfish__,Anguilla rostrata,0.0023,False,False
+172619004,__otherfish__,Strongylura marina,0.1377,False,False
+127308214,__otherfish__,Trichiurus lepturus,0.1868,False,False
+155235182,__otherfish__,Lutjanus griseus,0.9511,False,False
+91006755,__otherfish__,Esox americanus,0.1539,False,False
+140688710,__otherfish__,Notemigonus crysoleucas,0.9436,False,False
+25617476,__otherfish__,Seriola dumerili,0.116,False,False
+168576112,__otherfish__,Mugil curema,0.0163,False,False
+92446393,__otherfish__,Lepomis marginatus,0.34,False,False
+56546872,__otherfish__,Lutjanus griseus,0.006,False,False
+134175162,__otherfish__,Salmo trutta,0.1084,False,False
+206948837,__otherfish__,Chaetodipterus faber,0.1082,False,False
+3660014,__otherfish__,Lobotes surinamensis,0.7216,False,False
+164425855,__otherfish__,Sphoeroides maculatus,0.0533,False,False
+3503704,__otherfish__,Menticirrhus saxatilis,0.1887,False,False
+161724894,__otherfish__,Selene vomer,0.0028,False,False
+210840123,__otherfish__,Lobotes surinamensis,0.0981,False,False
+181685409,__otherfish__,Synodus foetens,0.0007,False,False
+4455703,__otherfish__,Galeocerdo cuvier,0.071,False,False
+138163597,__otherfish__,Salvelinus fontinalis,0.682,False,False
+182807693,__otherfish__,Anguilla rostrata,0.5926,False,False
+189896524,__otherfish__,Perca flavescens,0.0202,False,False
+150579378,__otherfish__,Semotilus atromaculatus,0.4087,False,False
+174663226,__otherfish__,Sander vitreus,0.5443,False,False
+56542618,__otherfish__,Balistes capriscus,0.0209,False,False
+130559753,__otherfish__,Opsanus tau,0.2202,False,False
+16996626,__otherfish__,Ameiurus melas,0.2067,False,False
+7767284,__otherfish__,Coryphaena hippurus,0.0352,False,False
+120313335,__otherfish__,Pylodictis olivaris,0.1245,False,False
+177893162,__otherfish__,Esox lucius,0.0779,False,False
+91287160,__otherfish__,Strongylura marina,0.9021,False,False
+151559604,__otherfish__,Centropristis striata,0.659,False,False
+786232,__otherfish__,Carcharias taurus,0.5603,False,False
+216589348,__otherfish__,Semotilus atromaculatus,0.0018,False,False
+158446346,__otherfish__,Pagrus pagrus,0.043,False,False
+166206607,__otherfish__,Lutjanus griseus,0.1956,False,False
+20619528,__otherfish__,Dorosoma petenense,0.8998,False,False
+67211109,__otherfish__,Lepomis marginatus,0.0556,False,False
+9789828,__otherfish__,Pomatomus saltatrix,0.8861,False,False
+19302294,__otherfish__,Dorosoma cepedianum,0.5322,False,False
+30934549,__otherfish__,Notemigonus crysoleucas,0.4505,False,False
+8545000,__otherfish__,Trichiurus lepturus,0.1235,False,False
+5893754,__otherfish__,Lutjanus synagris,0.2698,False,False
+106696767,__otherfish__,Strongylura marina,0.8456,False,False
+139283052,__otherfish__,Notemigonus crysoleucas,0.0224,False,False
+174037632,__otherfish__,Channa argus,0.2026,False,False
+125611694,__otherfish__,Ameiurus melas,0.0243,False,False
+108527142,__otherfish__,Lepomis punctatus,0.2052,False,False
+57359422,__otherfish__,Notemigonus crysoleucas,0.0755,False,False
+61405180,__otherfish__,Echeneis naucrates,0.2068,False,False
+116220448,__otherfish__,Lutjanus synagris,0.5496,False,False
+194747967,__otherfish__,Caranx crysos,0.6822,False,False
+55383593,__otherfish__,Paralichthys dentatus,0.0673,False,False
+162277719,__otherfish__,Synodus foetens,0.0987,False,False
+44953168,__otherfish__,Notemigonus crysoleucas,0.4628,False,False
+210131836,__otherfish__,Anguilla rostrata,0.8559,False,False
+214129943,__otherfish__,Caranx crysos,0.6831,False,False
+6908886,__otherfish__,Hypanus sabinus,0.6419,False,False
+151872430,__otherfish__,Semotilus atromaculatus,0.9582,False,False
+61337324,__otherfish__,Sphoeroides maculatus,0.0701,False,False
+6141883,__otherfish__,Esox masquinongy,0.4214,False,False
+203675257,__otherfish__,Brevoortia tyrannus,0.7519,False,False
+309938,__otherfish__,Anguilla rostrata,0.075,False,False
+61728757,__otherfish__,Cynoscion nebulosus,0.7179,False,False
+79947453,__otherfish__,Lutjanus griseus,0.7655,False,False
+57201912,__otherfish__,Ginglymostoma cirratum,0.0058,False,False
+96233735,__otherfish__,Negaprion brevirostris,0.4522,False,False
+166052780,__otherfish__,Salmo trutta,0.188,False,False
+21614735,__otherfish__,Alosa sapidissima,0.3752,False,False
+143769793,__otherfish__,Archosargus probatocephalus,0.1878,False,False
+8223773,__otherfish__,Archosargus probatocephalus,0.1158,False,False
+167963303,__otherfish__,Sphoeroides maculatus,0.5786,False,False
+148550559,__otherfish__,Balistes capriscus,0.0472,False,False
+65028717,__otherfish__,Coryphaena hippurus,0.0051,False,False
+2299809,__otherfish__,Synodus foetens,0.7973,False,False
+200549265,__otherfish__,Oreochromis aureus,0.0452,False,False
+109713640,__otherfish__,Trichiurus lepturus,0.0022,False,False
+20563,__otherfish__,Anguilla rostrata,0.0192,False,False
+34379889,__otherfish__,Semotilus atromaculatus,0.7539,False,False
+69791196,__otherfish__,Perca flavescens,0.849,False,False
+165590425,__otherfish__,Oncorhynchus mykiss,0.2593,False,False
+8477236,__otherfish__,Esox americanus,0.007,False,False
+44959032,__otherfish__,Thunnus albacares,0.505,False,False
+46310621,__otherfish__,Menticirrhus americanus,0.6062,False,False
+4265736,__otherfish__,Semotilus atromaculatus,0.0241,False,False
+27257269,__otherfish__,Centropristis striata,0.0097,False,False
+205179141,__otherfish__,Salvelinus fontinalis,0.7899,False,False
+158260023,__otherfish__,Pogonias cromis,0.2917,False,False
+173110874,__otherfish__,Opsanus tau,0.0015,False,False
+162213672,__otherfish__,Opsanus tau,0.0724,False,False
+15056347,__otherfish__,Perca flavescens,0.0288,False,False
+22178626,__otherfish__,Salvelinus fontinalis,0.1761,False,False
+138483206,__otherfish__,Minytrema melanops,0.6195,False,False
+165704492,__otherfish__,Semotilus atromaculatus,0.0199,False,False
+76844309,__otherfish__,Centropristis striata,0.3874,False,False
+10151093,__otherfish__,Coryphaena hippurus,0.0057,False,False
+176940645,__otherfish__,Chaetodipterus faber,0.0035,False,False
+121384261,__otherfish__,Minytrema melanops,0.107,False,False
+213527267,__otherfish__,Lutjanus synagris,0.3214,False,False
+160889160,__otherfish__,Opsanus tau,0.0209,False,False
+158290619,__otherfish__,Haemulon plumierii,0.1322,False,False
+8551006,__otherfish__,Lepisosteus osseus,0.2402,False,False
+108335426,__otherfish__,Opsanus tau,0.2789,False,False
+168242063,__otherfish__,Esox americanus,0.0014,False,False
+107480296,__otherfish__,Salvelinus fontinalis,0.1856,False,False
+208333097,__otherfish__,Perca flavescens,0.0763,False,False

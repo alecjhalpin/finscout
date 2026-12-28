@@ -1,0 +1,22 @@
+kind,ruleID,before,after,source
+corrected,ga-cw-other-sharks-season,Season not established: the cell looked blank,Open all year,Rule 391-2-4-.04(3)(r.2); the cell is merged with the rows around it
+corrected,ga-cw-hammerheads-limit,Season and limit unknown: the cells looked blank,"Removed. Replaced by ga-cw-hammerheads-season (all year) and four count rows (1 per person, 1 per boat, daily and possession)",Rule 391-2-4-.04(3)(r.2)-(r.4)
+corrected,ga-cw-shortfin-mako-season,"""The state limit cell is blank""","That sentence removed. Added four count rows: 1 per person, 1 per boat, daily and possession. The season still depends on the federal quota",Rule 391-2-4-.04(3)(r.2)-(r.4)
+added,ga-cw-sharks-shared-limit,,Unknown until a reviewer says whether the limit is shared,Rule 391-2-4-.04(3)(r.2)-(r.4)
+corrected,ga-fw-delayed-harvest-lure-* (5 rows),Applied to trout only,Applies to every fish; dates and possession added,Rule 391-4-3-.13(3)
+corrected,ga-fw-conasauga,"Applied to trout only, and said the restrictions change with the date",Applies to every fish. The daylight limit is all year; only the lure limit changes with the date,Rules 391-4-3-.13(1)(i) and .15(1)
+note,ga-fw-trout-special-streams,Said .15(1) was garbled,Reading completed from the official PDF,"Department 391 PDF, Rule 391-4-3-.15(1)"
+added,ga-fw-hours-lures-all-fish,Hours and lure limits were recorded for trout only,Unknown for every fish on these stretches,Rules 391-4-3-.13(1) and .15(1)
+corrected,ga-fw-pfa-poles,Asked only about the number of poles,Also asks that pole and line is the only gear,Rule 391-4-3-.09(5)
+corrected,ga-fw-nongame,Bait only,"Bait, or released where caught",Rule 391-4-3-.16(5)
+corrected,ga-fw-border-south-carolina,White bass limit missing; shad left out,White bass 10 added. Shad added because the 40-fish total covers all game fish,"Guide, Agreements with Bordering States"
+corrected,ga-cw-blue-crab,2 bushels per boat,2 bushels only when more than one person is aboard,CRD crab page
+corrected,fed-sa-red-snapper,Report within 24 hours,Within 24 hours of the departure time,CRD press release
+added,ga-fw-live-blueback-herring,Missing,Live blueback herring may not be used or possessed on most fresh water,Rule 391-4-3-.13(4)
+added,ga-fw-shad-two-poles,Missing,No more than two poles and lines for shad,Rule 391-2-4-.02(5)
+added,ga-cw-no-gig,Missing,A gig may be used only for flounder in salt water,Rule 391-2-4-.12(2)(a)
+note,ga-fw-trout-licence,,Also needed in designated trout waters whatever the fish,"Guide, License Requirements"
+corrected,park-chat-general,Did not mention the one-rod and live-bait limits,Both added,National Park Service fishing page
+note,ga-cw-red-drum-*-2027 (4 rows),Memo read without its strike-through,"Marked-up and clean copies both read by eye: 3 fish, 15 to 24 inches total length. Still to be confirmed on the Secretary of State site on or after 2027-01-01","Board memo pp. A-12, A-18"
+corrected,fed-sa-snapper-grouper,"Red snapper limit, gag vessel limit and grouper total missing",Added: red snapper 1; 2 gag or black grouper per vessel; 3 grouper and tilefish combined,50 CFR 622.187(b)
+corrected,refuge-ga-piedmont,Gear and bait limits missing,"Added: pole and line or rod and reel only, no fish as bait",50 CFR 32.29(g)(4)

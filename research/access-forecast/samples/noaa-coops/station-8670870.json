@@ -1,0 +1,158 @@
+{
+  "count": 1,
+  "units": null,
+  "stations": [
+    {
+      "tidal": true,
+      "greatlakes": false,
+      "shefcode": "FPKG1",
+      "details": {
+        "id": "8670870",
+        "established": "1935-07-01 00:00:00",
+        "removed": "",
+        "noaachart": "11513",
+        "timemeridian": -75,
+        "timezone": -5.0,
+        "origyear": "1990-05-14 00:00:00",
+        "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870/details.json"
+      },
+      "sensors": {
+        "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870/sensors.json"
+      },
+      "floodlevels": {
+        "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870/floodlevels.json"
+      },
+      "datums": {
+        "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870/datums.json"
+      },
+      "supersededdatums": {
+        "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870/supersededdatums.json"
+      },
+      "harmonicConstituents": {
+        "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870/harcon.json"
+      },
+      "benchmarks": {
+        "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870/benchmarks.json"
+      },
+      "tidePredOffsets": {
+        "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870/tidepredoffsets.json"
+      },
+      "ofsMapOffsets": {
+        "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870/ofsmapoffsets.json"
+      },
+      "state": "GA",
+      "timezone": "EST",
+      "timezonecorr": -5,
+      "observedst": true,
+      "stormsurge": false,
+      "nearby": {
+        "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870/nearby.json"
+      },
+      "forecast": false,
+      "outlook": true,
+      "HTFhistorical": true,
+      "HTFmonthly": true,
+      "nonNavigational": false,
+      "inundationdb": true,
+      "id": "8670870",
+      "name": "Fort Pulaski",
+      "lat": 32.034695,
+      "lng": -80.90303,
+      "affiliations": "NWLORTS",
+      "portscode": "sv",
+      "products": {
+        "products": [
+          {
+            "name": "Water Levels",
+            "value": "https://tidesandcurrents.noaa.gov/waterlevels.html?id=8670870"
+          },
+          {
+            "name": "Reports",
+            "value": "https://tidesandcurrents.noaa.gov/reports.html?id=8670870"
+          },
+          {
+            "name": "Tide Predictions",
+            "value": "https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=8670870"
+          },
+          {
+            "name": "Meteorological",
+            "value": "https://tidesandcurrents.noaa.gov/met.html?id=8670870"
+          },
+          {
+            "name": "PORTS",
+            "value": "https://tidesandcurrents.noaa.gov/ports/ports.html?id=8670870"
+          },
+          {
+            "name": "Benchmarks",
+            "value": "https://tidesandcurrents.noaa.gov/benchmarks.html?id=8670870"
+          },
+          {
+            "name": "Superseded  Benchmarks",
+            "value": "https://tidesandcurrents.noaa.gov/benchmarks.html?id=8670870&type=superseded"
+          },
+          {
+            "name": "Datums",
+            "value": "https://tidesandcurrents.noaa.gov/datums.html?id=8670870"
+          },
+          {
+            "name": "Superseded Datums",
+            "value": "https://tidesandcurrents.noaa.gov/datums.html?id=8670870&epoch=1"
+          },
+          {
+            "name": "Harmonic",
+            "value": "https://tidesandcurrents.noaa.gov/harcon.html?id=8670870"
+          },
+          {
+            "name": "Inundation Analysis",
+            "value": "https://tidesandcurrents.noaa.gov/inundationanalysis/analysisParams.html?station=8670870"
+          },
+          {
+            "name": "Sea Level Trends",
+            "value": "https://tidesandcurrents.noaa.gov/trends-and-extremes/main-product.html?mapTab=station&tab=trends&station-id=8670870&plot=relative-sea-level-change-ntde"
+          },
+          {
+            "name": "Extreme Water Levels",
+            "value": "https://tidesandcurrents.noaa.gov/trends-and-extremes/main-product.html?mapTab=station&tab=extremes&station-id=8670870&plot=extreme-water-levels"
+          },
+          {
+            "name": "Physical Oceanagraphy",
+            "value": "https://tidesandcurrents.noaa.gov/physocean.html?id=8670870"
+          },
+          {
+            "name": "Coastal Inundation Dashboard",
+            "value": "https://tidesandcurrents.noaa.gov/inundationdb/inundation.html?id=8670870"
+          },
+          {
+            "name": "Annual High Tide Flood Outlook",
+            "value": "https://tidesandcurrents.noaa.gov/high-tide-flooding/annual-outlook.html?station=8670870"
+          },
+          {
+            "name": "Monthly High Tide Flood Outlook",
+            "value": "https://tidesandcurrents.noaa.gov/high-tide-flooding/monthly-outlook.html?station=8670870"
+          },
+          {
+            "name": "PORT Code",
+            "value": "sv"
+          },
+          {
+            "name": "PORT Name",
+            "value": "Savannah PORTS"
+          }
+        ],
+        "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870/products.json"
+      },
+      "disclaimers": {
+        "disclaimers": [],
+        "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870/disclaimers.json"
+      },
+      "notices": {
+        "notices": [],
+        "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870/notices.json"
+      },
+      "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8670870.json",
+      "expand": "details,sensors,floodlevels,datums,harcon,tidepredoffsets,ofsmapoffsets,products,disclaimers,notices",
+      "tideType": "Mixed"
+    }
+  ],
+  "self": null
+}

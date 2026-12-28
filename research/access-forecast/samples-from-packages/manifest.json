@@ -1,0 +1,228 @@
+{
+ "warning": "Third-party recordings of real responses. Not Georgia data and not current: use for parser tests only, never in the app's production data.",
+ "samples": [
+  {
+   "file": "noaa-coops/predictions-hilo.json",
+   "sha256": "sha256:85bf80486a04f7e0802c9ea830969989ac3abca0bd63796ae967d272650a7be6",
+   "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20150101+00%3A00&end_date=20150103+00%3A00&station=9447130&product=predictions&application=noaa_coops&format=json&units=metric&time_zone=gmt&datum=MLLW&interval=hilo",
+   "status": 200,
+   "recordedAt": "Thu, 30 Jul 2026 18:54:24 GMT",
+   "fidelity": "unedited recording",
+   "package": "noaa-coops 1.0.1 (Apache-2.0)",
+   "headers": {
+    "Cache-Control": [
+     "no-cache, no-store, must-revalidate, max-age=0"
+    ],
+    "Content-Type": [
+     "application/json;charset=UTF-8"
+    ]
+   }
+  },
+  {
+   "file": "noaa-coops/water-level.json",
+   "sha256": "sha256:62f1b1294a818df9f1b1ebef55e317cfc3cb0a32c94d499b38c8df3e8c76255c",
+   "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20150101+00%3A00&end_date=20150102+00%3A00&station=9447130&product=water_level&application=noaa_coops&format=json&units=metric&time_zone=gmt&datum=MLLW",
+   "status": 200,
+   "recordedAt": "Thu, 30 Jul 2026 18:54:09 GMT",
+   "fidelity": "unedited recording",
+   "package": "noaa-coops 1.0.1 (Apache-2.0)",
+   "headers": {
+    "Cache-Control": [
+     "no-cache, no-store, must-revalidate, max-age=0"
+    ],
+    "Content-Type": [
+     "application/json;charset=UTF-8"
+    ]
+   }
+  },
+  {
+   "file": "noaa-coops/air-temperature.json",
+   "sha256": "sha256:087e5da7bac273ab7bc3d1054bdfcdd03f17377ddd0fd0379eb438d6758f56ed",
+   "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20150101+00%3A00&end_date=20150102+00%3A00&station=9447130&product=air_temperature&application=noaa_coops&format=json&units=metric&time_zone=gmt",
+   "status": 200,
+   "recordedAt": "Thu, 30 Jul 2026 18:54:14 GMT",
+   "fidelity": "unedited recording",
+   "package": "noaa-coops 1.0.1 (Apache-2.0)",
+   "headers": {
+    "Cache-Control": [
+     "no-cache, no-store, must-revalidate, max-age=0"
+    ],
+    "Content-Type": [
+     "application/json;charset=UTF-8"
+    ]
+   }
+  },
+  {
+   "file": "noaa-coops/wind.json",
+   "sha256": "sha256:a43341fcfea9b58ca587bffb8e3f121f82de05f02d2c9807f0fe22b3abc5b4a7",
+   "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20150101+00%3A00&end_date=20150102+00%3A00&station=9447130&product=wind&application=noaa_coops&format=json&units=metric&time_zone=gmt",
+   "status": 200,
+   "recordedAt": "Thu, 30 Jul 2026 18:54:18 GMT",
+   "fidelity": "unedited recording",
+   "package": "noaa-coops 1.0.1 (Apache-2.0)",
+   "headers": {
+    "Cache-Control": [
+     "no-cache, no-store, must-revalidate, max-age=0"
+    ],
+    "Content-Type": [
+     "application/json;charset=UTF-8"
+    ]
+   }
+  },
+  {
+   "file": "noaa-coops/currents.json",
+   "sha256": "sha256:89190cc1450f3d405410849d42835fb38252ab35dedfbb28f7e2dc3c7f377f41",
+   "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20260525+00%3A00&end_date=20260526+00%3A00&station=bh0101&product=currents&application=noaa_coops&format=json&units=metric&time_zone=gmt&bin=1",
+   "status": 200,
+   "recordedAt": "Thu, 30 Jul 2026 18:54:20 GMT",
+   "fidelity": "unedited recording",
+   "package": "noaa-coops 1.0.1 (Apache-2.0)",
+   "headers": {
+    "Cache-Control": [
+     "no-cache, no-store, must-revalidate, max-age=0"
+    ],
+    "Content-Type": [
+     "application/json;charset=UTF-8"
+    ]
+   }
+  },
+  {
+   "file": "noaa-coops/currents-predictions.json",
+   "sha256": "sha256:7eb3fda9f59ab0af21f57761d11ec3da7aeb57c1cb3a1ac84c18fdf58ab69148",
+   "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20240101+00%3A00&end_date=20240102+00%3A00&station=cb0102&product=currents_predictions&application=noaa_coops&format=json&units=metric&time_zone=gmt&bin=4",
+   "status": 200,
+   "recordedAt": "Thu, 30 Jul 2026 18:54:30 GMT",
+   "fidelity": "unedited recording",
+   "package": "noaa-coops 1.0.1 (Apache-2.0)",
+   "headers": {
+    "Content-Type": [
+     "application/json;charset=UTF-8"
+    ]
+   }
+  },
+  {
+   "file": "noaa-coops/stations-waterlevels.json",
+   "sha256": "sha256:314ee863cf2d6e25bfd3e1836e980ffde503cd7dadd8e716872f0275eb7e7844",
+   "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json",
+   "status": 200,
+   "recordedAt": "Fri, 31 Jul 2026 08:17:39 GMT",
+   "fidelity": "unedited recording",
+   "package": "noaa-coops 1.0.1 (Apache-2.0)",
+   "headers": {
+    "Content-Type": [
+     "application/json"
+    ]
+   }
+  },
+  {
+   "file": "noaa-coops/station-8720030-expanded.json",
+   "sha256": "sha256:4c690af6fb0ebad9adbefd158f0b12cbf701c6ff82f4964e54c6699d19c9ad12",
+   "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8720030.json?expand=details,sensors,products,disclaimers,notices,datums,harcon,tidepredoffsets,benchmarks,nearby,bins,deployments,currentpredictionoffsets,floodlevels,supersededdatums&units=metric",
+   "status": 200,
+   "recordedAt": "Fri, 31 Jul 2026 08:02:01 GMT",
+   "fidelity": "unedited recording",
+   "package": "noaa-coops 1.0.1 (Apache-2.0)",
+   "headers": {
+    "Content-Type": [
+     "application/json"
+    ]
+   }
+  },
+  {
+   "file": "usgs/latest-continuous.json",
+   "sha256": "sha256:002001940e4b05400e4ad0873de831266c6aea7f0cc8cabaf8d97bd600229b05",
+   "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/latest-continuous/items",
+   "recordedAt": "2026 (see last_modified in the rows)",
+   "fidelity": "real rows, but trimmed to two features, keys sorted, and top-level links/numberMatched/timeStamp removed",
+   "package": "dataretrieval 1.5.0, published by USGS (CC0-1.0)"
+  },
+  {
+   "file": "usgs/continuous.json",
+   "sha256": "sha256:818fbaca6073f5371043e057be447551a17f5ebb10e194a48d8d3d58132b69f8",
+   "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items",
+   "recordedAt": "2026 (see last_modified in the rows)",
+   "fidelity": "real rows, but trimmed to two features, keys sorted, and top-level links/numberMatched/timeStamp removed",
+   "package": "dataretrieval 1.5.0, published by USGS (CC0-1.0)"
+  },
+  {
+   "file": "usgs/daily.json",
+   "sha256": "sha256:1cfba897cb45394552c74474a8eaf32d8f618afde24117625468cede11dfd78e",
+   "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items",
+   "recordedAt": "2026 (see last_modified in the rows)",
+   "fidelity": "real rows, but trimmed to two features, keys sorted, and top-level links/numberMatched/timeStamp removed",
+   "package": "dataretrieval 1.5.0, published by USGS (CC0-1.0)"
+  },
+  {
+   "file": "usgs/monitoring-locations.json",
+   "sha256": "sha256:356e983995decd53712a9504366f3e3e970777b4fe500ca3273882a3cadef588",
+   "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/monitoring-locations/items",
+   "recordedAt": "2026 (see last_modified in the rows)",
+   "fidelity": "real rows, but trimmed to two features, keys sorted, and top-level links/numberMatched/timeStamp removed",
+   "package": "dataretrieval 1.5.0, published by USGS (CC0-1.0)"
+  },
+  {
+   "file": "usgs/time-series-metadata.json",
+   "sha256": "sha256:820332fcebcc64a6060c82192059297d53c90e8728caafd2badcc5102fba145d",
+   "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/time-series-metadata/items",
+   "recordedAt": "2026 (see last_modified in the rows)",
+   "fidelity": "real rows, but trimmed to two features, keys sorted, and top-level links/numberMatched/timeStamp removed",
+   "package": "dataretrieval 1.5.0, published by USGS (CC0-1.0)"
+  },
+  {
+   "file": "nws/points.json",
+   "sha256": "sha256:cb8103da5e067f2b56d5096a4681026dddf3ac8623e13644bc8317c60f968ab8",
+   "url": "https://api.weather.gov (exact request not recorded)",
+   "recordedAt": "2019 to 2022 (see timestamps inside)",
+   "fidelity": "test fixture; the package authors may have trimmed or edited it, and it predates later NWS changes",
+   "package": "pynws 2.1.0 (MIT, Matthew Flamm)"
+  },
+  {
+   "file": "nws/forecast.json",
+   "sha256": "sha256:714fa19de3df830c805f6414037414f5512f0f11f7ac469d27cb004691e54f1c",
+   "url": "https://api.weather.gov (exact request not recorded)",
+   "recordedAt": "2019 to 2022 (see timestamps inside)",
+   "fidelity": "test fixture; the package authors may have trimmed or edited it, and it predates later NWS changes",
+   "package": "pynws 2.1.0 (MIT, Matthew Flamm)"
+  },
+  {
+   "file": "nws/forecast-hourly.json",
+   "sha256": "sha256:3785b9ddbd829e41e9f3d8e861cd97e6a1e07b89fd834d54d47b6dd2aba97e81",
+   "url": "https://api.weather.gov (exact request not recorded)",
+   "recordedAt": "2019 to 2022 (see timestamps inside)",
+   "fidelity": "test fixture; the package authors may have trimmed or edited it, and it predates later NWS changes",
+   "package": "pynws 2.1.0 (MIT, Matthew Flamm)"
+  },
+  {
+   "file": "nws/grid.json",
+   "sha256": "sha256:24d4d03536eed93feb06a5065cb3eb9b3be71b24a37ab1123c1b952fbec1e540",
+   "url": "https://api.weather.gov (exact request not recorded)",
+   "recordedAt": "2019 to 2022 (see timestamps inside)",
+   "fidelity": "test fixture; the package authors may have trimmed or edited it, and it predates later NWS changes",
+   "package": "pynws 2.1.0 (MIT, Matthew Flamm)"
+  },
+  {
+   "file": "nws/stations.json",
+   "sha256": "sha256:2217ceae8b134a7b2c6c7babcc50f3df7a6106cf6cac6e2841b1fd7e32bed6c3",
+   "url": "https://api.weather.gov (exact request not recorded)",
+   "recordedAt": "2019 to 2022 (see timestamps inside)",
+   "fidelity": "test fixture; the package authors may have trimmed or edited it, and it predates later NWS changes",
+   "package": "pynws 2.1.0 (MIT, Matthew Flamm)"
+  },
+  {
+   "file": "nws/observation-latest.json",
+   "sha256": "sha256:e4be94f25821084a51b3476133329b7da7d05aaa9f69d1ee6d577677d53bff3a",
+   "url": "https://api.weather.gov (exact request not recorded)",
+   "recordedAt": "2019 to 2022 (see timestamps inside)",
+   "fidelity": "test fixture; the package authors may have trimmed or edited it, and it predates later NWS changes",
+   "package": "pynws 2.1.0 (MIT, Matthew Flamm)"
+  },
+  {
+   "file": "nws/alerts-active-zone.json",
+   "sha256": "sha256:540352186b874f80a18966f53804b5fcac744197cb5bc4718e6e7888c1b71618",
+   "url": "https://api.weather.gov (exact request not recorded)",
+   "recordedAt": "2019 to 2022 (see timestamps inside)",
+   "fidelity": "test fixture; the package authors may have trimmed or edited it, and it predates later NWS changes",
+   "package": "pynws 2.1.0 (MIT, Matthew Flamm)"
+  }
+ ]
+}

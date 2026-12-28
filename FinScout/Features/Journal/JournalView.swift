@@ -289,7 +289,7 @@ struct ExportView: View {
     var body: some View {
         NavigationStack {
             Form {
-                Section { Toggle("Include places and positions", isOn: $includesLocation) } footer: { Text(includesLocation ? "Anyone who gets this file can see where you fish." : "The file leaves out every place and position.") }
+                Section { Toggle("Include places and positions", isOn: $includesLocation) } footer: { Text(includesLocation ? "Anyone who gets this file can see where you fish." : "The file leaves out the place and position of each catch. It includes your notes, bait and technique as you wrote them, so check them for the name of a spot.") }
                 Section { if let file { ShareLink(item: file) { Label("Export \(model.journal.catches.count) catches as CSV", systemImage: "square.and.arrow.up") } } } footer: { Text("Opens in Numbers, Excel and other spreadsheets. Photos are not included.") }
             }
             .scrollContentBackground(.hidden).screenBackground()

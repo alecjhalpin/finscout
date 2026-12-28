@@ -32,7 +32,10 @@ struct WhereView: View {
                 Section {
                     Button { Task { await locate() } } label: { Label(model.location.isLocating ? "Finding your location" : "Suggest from my location", systemImage: "location.fill") }.disabled(model.location.isLocating)
                     if let note { Text(note).font(.footnote).foregroundStyle(Palette.muted) }
-                    if place.fix != nil { Toggle("Keep the exact position in my journal", isOn: $keepsPosition) }
+                    if let fix = place.fix {
+                        Toggle("Keep the exact position in my journal", isOn: $keepsPosition)
+                        if !draft.matchesCatch(fix) { PositionWarning(draft: draft, fix: fix) }
+                    }
                 } footer: { Text("The position stays on this iPhone. It is used to spot state lines and check your choice.") }
                 Section("State or area") {
                     Picker("Rules of", selection: Binding(get: { place.jurisdictionID }, set: { if $0 != place.jurisdictionID { place.jurisdictionID = $0; place.waterbodyID = nil } })) {
@@ -92,18 +95,30 @@ struct WhereView: View {
                 place = draft.place
                 if place.jurisdictionID == nil { place.jurisdictionID = model.preferences.homeJurisdictionID }
                 usesOwnName = place.waterbodyID == nil && place.name != nil
-                keepsPosition = draft.keepsPosition || model.preferences.attachesLocation
+                keepsPosition = draft.keepsPosition || (model.preferences.attachesLocation && place.fix.map(draft.matchesCatch) ?? true)
             }
         }
     }
 
     private func locate() async {
         guard let fix = await model.location.locate() else { note = model.location.problem?.message; return }
-        place.fix = fix
+        (place.fix, keepsPosition) = draft.position(after: fix, current: place.fix, keeps: keepsPosition, prefersPosition: model.preferences.attachesLocation)
         let s = model.data.resolver.suggest(fix: fix, caughtAt: draft.caughtAt, waterbodies: model.data.rules?.waterbodies ?? [])
         suggestion = s
         if let j = s.jurisdictionID, options.contains(where: { $0.id == j }), j != place.jurisdictionID { place.jurisdictionID = j; place.waterbodyID = nil }
         let others = s.ambiguities.subtracting([.notConfirmed]).map(\.message).sorted()
         note = (["Suggested \(model.data.jurisdictionName(s.jurisdictionID) ?? "no state"). Check it, then choose the water."] + others).joined(separator: " ")
+    }
+}
+
+/// Says why a position is not kept by itself: it was not read when the fish was caught.
+struct PositionWarning: View {
+    var draft: CatchDraft
+    var fix: LocationFix
+    var body: some View {
+        Text(draft.timeBasis == .undatedPhoto
+            ? "This photo has no date, so your location now may not be where the fish was caught. Set the catch time, or keep the position only if it is the right spot."
+            : "This position was read \(fix.takenAt.formatted(date: .abbreviated, time: .shortened)), not when the fish was caught. Keep it only if it is the right spot.")
+            .font(.footnote).foregroundStyle(Palette.attention)
     }
 }

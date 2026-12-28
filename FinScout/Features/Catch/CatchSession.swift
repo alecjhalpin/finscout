@@ -28,8 +28,7 @@ final class CatchSession: Identifiable {
     func add(_ photo: PhotoStore.Imported, fromLibrary: Bool, now: Date) {
         newPhotos.append(photo.jpeg)
         problems = photo.problems
-        // A library photo may be old. Its own date is a better first guess than now.
-        if fromLibrary, let t = photo.takenAt, t <= now { draft.setCaughtAt(t) }
+        if fromLibrary { draft.useLibraryPhotoDate(photo.takenAt, now: now) } else { draft.usedCamera() }
     }
     func removePhoto(at i: Int) { newPhotos.remove(at: i) }
 

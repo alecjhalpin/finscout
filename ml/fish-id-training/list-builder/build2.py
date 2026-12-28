@@ -20,7 +20,7 @@ Z=pd.concat([A[['pid','ext','label','set','observer','ga','lic','uuid']],T[['pid
 ids={o:i for i,o in enumerate(sorted(Z.observer.unique()))}; Z['g']=Z.observer.map(ids)
 tr=Z[Z.set=='train']; assert not set(zip(tr.label,tr.observer))&tp and not set(Z[Z.set=='train'].observer)&set(Z[Z.set=='val'].observer) and not set(Z[Z.set!='test'].uuid)&set(T.uuid)
 Z.assign(observer=Z.g).sort_values('pid')[['pid','ext','label','set','observer','ga']].to_csv('kit/photos.csv',index=False)
-Z['source']='https://www.inaturalist.org/photos/'+Z.pid.astype(str); Z[['pid','label','set','observer','lic','source']].rename(columns={'observer':'inaturalist_user_id'}).to_csv('credits.csv',index=False)
+Z['source']='https://www.inaturalist.org/photos/'+Z.pid.astype(str); Z.assign(observer=Z.observer.astype(str).where(Z.lic!='CC0',''))[['pid','label','set','observer','lic','source']].rename(columns={'observer':'inaturalist_user_id'}).to_csv('credits.csv',index=False)
 print(Z.groupby(['set',Z.label.where(Z.label.str.startswith('__'),'catalogue')]).size())
 k=Z[(Z.set=='train')&~Z.label.str.startswith('__')].groupby('label').size(); print('species',len(k),{n:int((k>=n).sum()) for n in(5,10,30,100,300,1000)}); print(k[k<30].sort_values().to_string()); L={l.split(';')[0] for l in open(M+'list.txt')}; print('none',sorted(L-set(k.index)))
 

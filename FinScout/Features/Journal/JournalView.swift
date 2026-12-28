@@ -285,20 +285,22 @@ struct ExportView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
     @State private var includesLocation = false
+    @State private var includesNotes = false
     @State private var file: URL?
     var body: some View {
         NavigationStack {
             Form {
-                Section { Toggle("Include places and positions", isOn: $includesLocation) } footer: { Text(includesLocation ? "Anyone who gets this file can see where you fish." : "The file leaves out the place and position of each catch. It includes your notes, bait and technique as you wrote them, so check them for the name of a spot.") }
+                Section { Toggle("Include places and positions", isOn: $includesLocation) } footer: { Text(includesLocation ? "Anyone who gets this file can see where you fish." : "The file leaves out the place and position of each catch.") }
+                Section { Toggle("Include notes", isOn: $includesNotes) } footer: { Text(includesNotes ? "Notes are included as you wrote them. Check them for the name of a spot." : "The file leaves out your notes, because they may name a spot. Bait and technique are included.") }
                 Section { if let file { ShareLink(item: file) { Label("Export \(model.journal.catches.count) catches as CSV", systemImage: "square.and.arrow.up") } } } footer: { Text("Opens in Numbers, Excel and other spreadsheets. Photos are not included.") }
             }
             .scrollContentBackground(.hidden).screenBackground()
             .navigationTitle("Export journal").navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
-            .task(id: includesLocation) {
+            .task(id: [includesLocation, includesNotes]) {
                 let u = FileManager.default.temporaryDirectory.appending(path: "FinScout-journal.csv")
                 file = nil
-                if (try? CSVExport(includesLocation: includesLocation).csv(model.journal.catches).write(to: u, atomically: true, encoding: .utf8)) != nil { file = u }
+                if (try? CSVExport(includesLocation: includesLocation, includesNotes: includesNotes).csv(model.journal.catches).write(to: u, atomically: true, encoding: .utf8)) != nil { file = u }
             }
             .onDisappear { if let file { try? FileManager.default.removeItem(at: file) } }
         }

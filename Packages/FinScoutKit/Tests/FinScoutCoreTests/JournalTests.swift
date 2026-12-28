@@ -159,7 +159,12 @@ private func temporaryFile() -> URL { FileManager.default.temporaryDirectory.app
         c.place.fix = LocationFix(coordinate: Coordinate(latitude: 33.12345, longitude: -84.5), horizontalAccuracy: 5, takenAt: S.now)
         let plain = CSVExport().csv([c])
         #expect(!plain.contains("33.12345") && !plain.contains("Demo Lake") && !plain.contains(S.state))
-        #expect(plain.contains("\"'=HYPERLINK(\"\"x\"\"), big \"\"one\"\"\""))
+        // A note can name a secret spot, so it needs its own yes.
+        #expect(!plain.contains("HYPERLINK") && !plain.contains("Notes"))
+        #expect(!CSVExport(includesLocation: true).csv([c]).contains("HYPERLINK"))
+        let noted = CSVExport(includesNotes: true).csv([c])
+        #expect(noted.contains("Technique,Notes\r\n") && !noted.contains("Demo Lake"))
+        #expect(noted.contains("\"'=HYPERLINK(\"\"x\"\"), big \"\"one\"\"\""))
         #expect(plain.contains("2026-06-15T10:00:00-04:00"))
         #expect(CSVExport(includesLocation: true).csv([c]).contains("33.12345,-84.5"))
     }

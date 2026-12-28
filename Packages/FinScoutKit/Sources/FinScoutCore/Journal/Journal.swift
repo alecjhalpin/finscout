@@ -133,7 +133,8 @@ public struct Journal: Codable, Hashable, Sendable {
     public mutating func add(_ c: CatchRecord) { catches.append(c) }
 
     /// Saves an edit and records what changed, so a corrected bag count can be explained later.
-    public mutating func update(_ new: CatchRecord, at date: Date) {
+    /// `check` is the rule check of the edited facts. `isRecheck` means the angler answered its questions again during this edit.
+    public mutating func update(_ new: CatchRecord, at date: Date, check: Evaluation? = nil, isRecheck: Bool = false) {
         guard let i = catches.firstIndex(where: { $0.id == new.id }) else { return }
         let old = catches[i]
         var changes: [String] = []
@@ -149,10 +150,12 @@ public struct Journal: Codable, Hashable, Sendable {
         saved.corrections = old.corrections
         if !changes.isEmpty {
             saved.corrections.append(.init(at: date, summary: "Changed " + changes.joined(separator: ", ")))
-            // The old check was about the old facts.
-            saved.lastVerdict = nil
-            saved.rulePackVersion = nil
         }
+        // The old check was about the old facts, so it goes when they change and the new one takes its place.
+        // Without a change it stays: the new check lacks the answers given the first time.
+        let keepsOld = changes.isEmpty && !isRecheck && old.lastVerdict != nil
+        saved.lastVerdict = keepsOld ? old.lastVerdict : check?.verdict
+        saved.rulePackVersion = keepsOld ? old.rulePackVersion : check?.rulePackVersion
         catches[i] = saved
     }
     /// Returns the removed record so the caller can offer undo and clean up photos afterwards.

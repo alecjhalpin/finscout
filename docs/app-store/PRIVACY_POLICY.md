@@ -8,6 +8,6 @@ FinScout has no account, and we do not collect your data.
 
 **Permissions.** Camera, to photograph a fish. Location, while you use the app, to show nearby places and suggest a state. Notifications, for license dates you enter. Each is optional.
 
-**Sharing.** Exports and catch cards leave out places and positions unless you choose to include them in an export.
+**Sharing.** Exports and catch cards leave out places, positions and notes unless you choose to include them in an export.
 
 **Contact.** [Owner to add an address.] **Effective date.** [Owner to add.]

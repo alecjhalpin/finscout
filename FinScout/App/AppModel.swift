@@ -127,7 +127,9 @@ final class AppModel {
     func save(_ draft: CatchDraft, evaluation: Evaluation?) {
         let record = draft.record(now: now(), evaluation: evaluation)
         edit { j in
-            if j.catches.contains(where: { $0.id == record.id }) { j.update(record, at: now()) } else { j.add(record) }
+            if j.catches.contains(where: { $0.id == record.id }) {
+                j.update(record, at: now(), check: evaluation, isRecheck: !draft.counts.isEmpty || !draft.answers.isEmpty)
+            } else { j.add(record) }
         }
     }
 

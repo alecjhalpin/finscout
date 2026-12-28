@@ -20,6 +20,10 @@ struct CatchFormView: View {
                 fact("Weight", session.draft.weight.map(Format.weight) ?? "Not weighed", .weight)
                 DatePicker("Caught", selection: Binding(get: { session.draft.caughtAt }, set: { session.draft.setCaughtAt($0) }), in: ...model.now())
                     .environment(\.timeZone, model.timeZone(of: session.draft))
+                if let fix = session.draft.unmatchedFix {
+                    Toggle("Keep the exact position in my journal", isOn: $session.draft.keepsPosition)
+                    PositionWarning(draft: session.draft, fix: fix)
+                }
             }
             Section {
                 Picker("Kept or released", selection: $session.draft.disposition) { ForEach(Disposition.allCases, id: \.self) { Text($0.title).tag($0) } }
@@ -73,7 +77,7 @@ struct CatchFormView: View {
         }
         .task(id: item) {
             guard let item, let d = try? await item.loadTransferable(type: Data.self) else { return }
-            if let p = try? PhotoStore.prepare(d) { session.add(p, fromLibrary: false, now: model.now()) } else { problem = "That photo could not be read." }
+            if let p = try? PhotoStore.prepare(d) { session.add(p, fromLibrary: true, now: model.now()) } else { problem = "That photo could not be read." }
             self.item = nil
         }
         .alert("Not saved", isPresented: Binding(get: { problem != nil }, set: { if !$0 { problem = nil } })) { Button("OK") {} } message: { Text(problem ?? "") }

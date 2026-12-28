@@ -10,6 +10,7 @@ import Testing
         let root = URL(fileURLWithPath: #filePath).deletingLastPathComponent().appendingPathComponent("../../../../data/live-access-us-ga.json").standardized
         var r = try FinScoutJSON.decoder().decode(LiveAccessRules.self, from: Data(contentsOf: root))
         r.minimumPlausibleRows = minimum
+        r.closures.comparedAt = Self.fetched   // The real date moves with every closures check; these tests need a fixed one.
         return r
     }
 

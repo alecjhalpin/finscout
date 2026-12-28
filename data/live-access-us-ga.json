@@ -1053,9 +1053,237 @@
  "closures": {
   "openValidDays": 8,
   "url": "https://georgiawildlife.com/closures",
-  "comparedAt": "2026-12-27T03:29:01Z",
+  "comparedAt": "2026-12-28T19:19:49Z",
   "comparedBy": "AI; not human reviewed",
   "items": [
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Appling",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Atkinson",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Ben Hill",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Berrien",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Brantley",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Bryan",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Bulloch",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Camden",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Charlton",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Chatham",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Clinch",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Coffee",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Cook",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Dodge",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Echols",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Effingham",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Emanuel",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Evans",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Glynn",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Jeff Davis",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Jenkins",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Lanier",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Laurens",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Liberty",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Long",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Lowndes",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "McIntosh",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Montgomery",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Pierce",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Screven",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Tattnall",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Telfair",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Toombs",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Treutlen",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Ware",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Wayne",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Wheeler",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
+   {
+    "match": "River|Creek|Swamp",
+    "county": "Wilcox",
+    "operation": "unknown",
+    "note": "Georgia DNR warns that some of its boat ramps, especially in Southeast Georgia, may be inaccessible or damaged after heavy rain and flooding. It names no ramps, so check before you go (posted 12/28/26)."
+   },
    {
     "match": "(?=.*Ogeechee)(?=.*(\\bSR ?4\\b|\\bUS ?(Hwy|Highway)? ?1\\b))",
     "county": "Jefferson",

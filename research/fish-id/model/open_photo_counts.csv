@@ -1,0 +1,205 @@
+species,common_name,water,inaturalist_cc0_ccby_records_with_photos,all_gbif_cc0_ccby_records_with_photos,name_match
+Lepomis macrochirus,Bluegill,freshwater,4753,7754,EXACT
+Cyprinus carpio,Common Carp,freshwater,3106,4869,EXACT
+Callinectes sapidus,Blue Crab,saltwater,2140,2579,EXACT
+Salmo trutta,Brown Trout,freshwater,1898,3935,EXACT
+Lepomis gibbosus,Pumpkinseed,freshwater,1799,2717,EXACT
+Oncorhynchus mykiss,Rainbow Trout,freshwater,1662,2645,EXACT
+Esox lucius,Northern Pike,freshwater,1570,3121,EXACT
+Lepomis cyanellus,Green Sunfish,freshwater,1484,4537,EXACT
+Micropterus dolomieu,Smallmouth Bass,freshwater,1333,1405,EXACT
+Semotilus atromaculatus,Creek Chub,freshwater,1261,1525,EXACT
+Lepomis auritus,Redbreast Sunfish,freshwater,958,1186,EXACT
+Sphyraena barracuda,Great Barracuda,saltwater,898,1022,EXACT
+Ictalurus punctatus,Channel Catfish,freshwater,872,1278,EXACT
+Salvelinus fontinalis,Brook Trout,freshwater,818,1095,EXACT
+Perca flavescens,Yellow Perch,freshwater,818,1531,EXACT
+Mugil cephalus,Striped Mullet,freshwater+saltwater,716,1013,EXACT
+Ambloplites rupestris,Rock Bass,freshwater,688,789,EXACT
+Lutjanus griseus,Gray Snapper,saltwater,656,692,EXACT
+Carassius auratus,Goldfish,freshwater,561,1095,EXACT
+Lepisosteus platyrhincus,Florida Gar,freshwater,512,529,EXACT
+Dorosoma cepedianum,Gizzard Shad,freshwater,509,1443,EXACT
+Notemigonus crysoleucas,Golden Shiner,freshwater,481,607,EXACT
+Lepomis gulosus,Warmouth,freshwater,470,962,EXACT
+Hypanus americanus,Southern Stingray,saltwater,453,472,EXACT
+Pomoxis nigromaculatus,Black Crappie,freshwater,442,665,EXACT
+Oreochromis niloticus,Nile Tilapia,freshwater,431,1515,EXACT
+Aplodinotus grunniens,Freshwater Drum,freshwater,413,445,EXACT
+Lepisosteus osseus,Longnose Gar,freshwater+saltwater,409,811,EXACT
+Lagodon rhomboides,Pinfish,saltwater,401,454,EXACT
+Ginglymostoma cirratum,Nurse Shark,saltwater,387,429,EXACT
+Brevoortia tyrannus,Atlantic Menhaden,saltwater,377,420,EXACT
+Ameiurus nebulosus,Brown Bullhead,freshwater,370,511,EXACT
+Ameiurus melas,Black Bullhead,freshwater,359,559,EXACT
+Morone saxatilis,Striped Bass,freshwater+saltwater,354,409,EXACT
+Micropterus salmoides,Largemouth Bass,freshwater,351,634,EXACT
+Lepomis microlophus,Redear Sunfish,freshwater,343,499,EXACT
+Sander vitreus,Walleye,freshwater,343,434,EXACT
+Megalops atlanticus,Tarpon,saltwater,343,380,EXACT
+Lepomis punctatus,Spotted Sunfish,freshwater,337,389,EXACT
+Anguilla rostrata,American Eel,freshwater+saltwater,331,505,EXACT
+Haemulon plumierii,White Grunt,saltwater,307,336,EXACT
+Ameiurus natalis,Yellow Bullhead,freshwater,293,404,EXACT
+Ariopsis felis,Hardhead Catfish,saltwater,282,333,EXACT
+Echeneis naucrates,Sharksucker,saltwater,277,563,EXACT
+Ctenopharyngodon idella,Grass Carp,freshwater,264,346,EXACT
+Caranx crysos,Blue Runner,saltwater,260,319,EXACT
+Lepisosteus oculatus,Spotted Gar,freshwater,259,499,EXACT
+Lepomis megalotis,Longear Sunfish,freshwater,251,1920,EXACT
+Archosargus probatocephalus,Sheepshead,saltwater,251,280,EXACT
+Balistes capriscus,Gray Triggerfish,saltwater,220,337,EXACT
+Esox americanus,Redfin Pickerel,freshwater,219,1144,EXACT
+Esox americanus americanus,Redfin Pickerel (subspecies),freshwater,219,1144,EXACT
+Esox americanus vermiculatus,Grass Pickerel (subspecies),freshwater,219,1144,EXACT
+Esox niger,Chain Pickerel,freshwater,194,278,EXACT
+Chaetodipterus faber,Atlantic Spadefish,saltwater,192,272,EXACT
+Pomatomus saltatrix,Bluefish,saltwater,190,321,EXACT
+Oreochromis aureus,Blue Tilapia,freshwater,181,227,EXACT
+Amia calva,Bowfin,freshwater,171,269,EXACT
+Morone americana,White Perch,freshwater+saltwater,170,262,EXACT
+Carcharhinus limbatus,Blacktip Shark,saltwater,169,262,EXACT
+Trachinotus falcatus,Permit,saltwater,166,196,EXACT
+Strongylura marina,Atlantic Needlefish,saltwater,166,193,EXACT
+Carcharhinus perezi,Caribbean Reef Shark,saltwater,166,185,FUZZY
+Seriola dumerili,Greater Amberjack,saltwater,164,11758,EXACT
+Lutjanus synagris,Lane Snapper,saltwater,160,209,EXACT
+Sciaenops ocellatus,Red Drum,saltwater,155,173,EXACT
+Micropogonias undulatus,Atlantic Croaker,saltwater,148,203,EXACT
+Hypanus sabinus,Atlantic Stingray,saltwater,148,165,EXACT
+Pylodictis olivaris,Flathead Catfish,freshwater,144,185,EXACT
+Bagre marinus,Gafftopsail Catfish,saltwater,143,251,EXACT
+Morone chrysops,White Bass,freshwater,142,570,EXACT
+Pogonias cromis,Black Drum,saltwater,141,163,EXACT
+Cynoscion nebulosus,Spotted Seatrout,saltwater,141,158,EXACT
+Caranx hippos,Crevalle Jack,saltwater,139,337,EXACT
+Orthopristis chrysoptera,Pigfish,saltwater,138,159,EXACT
+Centropristis striata,Black Sea Bass,saltwater,137,175,EXACT
+Rhincodon typus,Whale Shark,saltwater,133,175,EXACT
+Leiostomus xanthurus,Spot,saltwater,130,173,EXACT
+Carcharhinus leucas,Bull Shark,saltwater,129,190,EXACT
+Lepomis miniatus,Redspotted Sunfish,freshwater,125,267,EXACT
+Pomoxis annularis,White Crappie,freshwater,123,466,EXACT
+Centropomus undecimalis,Common Snook,saltwater,116,162,EXACT
+Mugil curema,White Mullet,saltwater,111,269,EXACT
+Prionace glauca,Blue Shark,saltwater,109,215,EXACT
+Mycteroperca bonaci,Black Grouper,saltwater,106,114,EXACT
+Coryphaena hippurus,Dolphinfish,saltwater,105,247,EXACT
+Paralichthys dentatus,Summer Flounder,saltwater,105,166,EXACT
+Trachinotus carolinus,Florida Pompano,saltwater,105,132,EXACT
+Elops saurus,Ladyfish,saltwater,99,176,EXACT
+Opsanus tau,Oyster Toadfish,saltwater,94,118,EXACT
+Bairdiella chrysoura,Silver Perch,saltwater,90,109,EXACT
+Synodus foetens,Inshore Lizardfish,saltwater,90,194,EXACT
+Channa argus,Northern Snakehead,freshwater,89,120,EXACT
+Ictalurus furcatus,Blue Catfish,freshwater,89,253,EXACT
+Sphyrna lewini,Scalloped Hammerhead,saltwater,89,179,EXACT
+Lepomis marginatus,Dollar Sunfish,freshwater,88,155,EXACT
+Pagrus pagrus,Red Porgy,saltwater,85,176,EXACT
+Mustelus canis,Smooth Dogfish,saltwater,85,126,EXACT
+Esox masquinongy,Muskellunge,freshwater,81,131,EXACT
+Squalus acanthias,Spiny Dogfish,saltwater,80,317,EXACT
+Menticirrhus americanus,Southern Kingfish,saltwater,76,133,EXACT
+Negaprion brevirostris,Lemon Shark,saltwater,76,105,EXACT
+Micropterus punctulatus,Spotted Bass,freshwater,72,134,EXACT
+Dorosoma petenense,Threadfin Shad,freshwater,70,503,EXACT
+Hypophthalmichthys molitrix,Silver Carp,freshwater,65,102,EXACT
+Carcharias taurus,Sand Tiger,saltwater,63,108,EXACT
+Sphyrna tiburo,Bonnethead,saltwater,62,121,EXACT
+Ictiobus bubalus,Smallmouth Buffalo,freshwater,61,130,EXACT
+Seriola rivoliana,Almaco Jack,saltwater,61,198,EXACT
+Sphoeroides maculatus,Northern Puffer,saltwater,61,81,EXACT
+Menticirrhus littoralis,Gulf Kingfish,saltwater,58,71,EXACT
+Selene vomer,Lookdown,saltwater,57,89,EXACT
+Carcharodon carcharias,White Shark,saltwater,57,138,EXACT
+Euthynnus alletteratus,Little Tunny,saltwater,55,93,EXACT
+Cetorhinus maximus,Basking Shark,saltwater,55,177,EXACT
+Ameiurus catus,White Catfish,freshwater,52,99,EXACT
+Monopterus albus,Asian Swamp Eel,freshwater,52,169,EXACT
+Rhizoprionodon terraenovae,Atlantic Sharpnose Shark,saltwater,52,170,EXACT
+Isurus oxyrinchus,Shortfin Mako,saltwater,51,127,EXACT
+Centrarchus macropterus,Flier,freshwater,50,84,EXACT
+Minytrema melanops,Spotted Sucker,freshwater,49,95,EXACT
+Scomberomorus regalis,Cero,saltwater,48,80,EXACT
+Scomberomorus maculatus,Spanish Mackerel,saltwater,47,112,EXACT
+Thunnus albacares,Yellowfin Tuna,saltwater,47,141,EXACT
+Rhinoptera bonasus,Cownose Ray,saltwater,47,58,EXACT
+Morone mississippiensis,Yellow Bass,freshwater,45,205,EXACT
+Alosa sapidissima,American Shad,freshwater+saltwater,45,92,EXACT
+Trichiurus lepturus,Atlantic Cutlassfish,saltwater,45,194,EXACT
+Acanthocybium solandri,Wahoo,saltwater,44,75,EXACT
+Sander canadensis,Sauger,freshwater,43,71,EXACT
+Rachycentron canadum,Cobia,saltwater,43,126,EXACT
+Menticirrhus saxatilis,Northern Kingfish,saltwater,42,54,EXACT
+Sphyrna zygaena,Smooth Hammerhead,saltwater,42,127,EXACT
+Epinephelus itajara,Atlantic Goliath Grouper,saltwater,41,56,EXACT
+Carcharhinus plumbeus,Sandbar Shark,saltwater,41,103,EXACT
+Micropterus henshalli,Alabama Bass,freshwater,40,43,EXACT
+Lobotes surinamensis,Tripletail,saltwater,40,104,EXACT
+Hexanchus griseus,Bluntnose Sixgill Shark,saltwater,40,100,EXACT
+Acipenser fulvescens,Lake Sturgeon,freshwater,39,58,EXACT
+Albula vulpes,Bonefish,saltwater,39,140,EXACT
+Acantharchus pomotis,Mud Sunfish,freshwater,38,42,EXACT
+Mobula birostris,Giant Manta Ray,saltwater,38,57,EXACT
+Galeocerdo cuvier,Tiger Shark,saltwater,37,123,EXACT
+Istiophorus platypterus,Sailfish,saltwater,35,291,EXACT
+Paralichthys lethostigma,Southern Flounder,saltwater,35,59,EXACT
+Carcharhinus galapagensis,Galapagos Shark,saltwater,34,105,EXACT
+Carpiodes cyprinus,Quillback,freshwater,31,81,EXACT
+Alopias vulpinus,Common Thresher Shark,saltwater,29,62,EXACT
+Micropterus coosae,Redeye Bass,freshwater,25,26,EXACT
+Hypophthalmichthys nobilis,Bighead Carp,freshwater,21,66,EXACT
+Epinephelus morio,Red Grouper,saltwater,21,41,EXACT
+Cynoscion regalis,Weakfish,saltwater,21,47,EXACT
+Carcharhinus brachyurus,Narrowtooth Shark,saltwater,20,77,EXACT
+Acipenser oxyrinchus,Atlantic Sturgeon,freshwater+saltwater,19,57,EXACT
+Paralichthys albigutta,Gulf Flounder,saltwater,19,39,EXACT
+Carcharhinus longimanus,Oceanic Whitetip Shark,saltwater,18,69,EXACT
+Sphyrna mokarran,Great Hammerhead,saltwater,17,31,EXACT
+Makaira nigricans,Blue Marlin,saltwater,15,39,EXACT
+Lutjanus campechanus,Red Snapper,saltwater,15,60,EXACT
+Carcharhinus falciformis,Silky Shark,saltwater,14,112,EXACT
+Carcharhinus acronotus,Blacknose Shark,saltwater,14,55,EXACT
+Scomberomorus cavalla,King Mackerel,saltwater,12,79,EXACT
+Pristis pectinata,Smalltooth Sawfish,saltwater,12,72,EXACT
+Carcharhinus brevipinna,Spinner Shark,saltwater,11,65,EXACT
+Alosa aestivalis,Blueback Herring,freshwater+saltwater,9,36,EXACT
+Mycteroperca phenax,Scamp,saltwater,9,27,EXACT
+Carcharhinus obscurus,Dusky Shark,saltwater,9,87,EXACT
+Carcharhinus isodon,Finetooth Shark,saltwater,9,19,EXACT
+Ambloplites ariommus,Shadow Bass,freshwater,8,15,EXACT
+Mycteroperca microlepis,Gag,saltwater,8,27,EXACT
+Rhomboplites aurorubens,Vermilion Snapper,saltwater,8,341,EXACT
+Micropterus notius,Suwannee Bass,freshwater,7,8,EXACT
+Ameiurus brunneus,Snail Bullhead,freshwater,7,11,EXACT
+Micropterus tallapoosae,Tallapoosa Bass,freshwater,6,6,EXACT
+Moxostoma collapsum,Notchlip Redhorse,freshwater,6,6,EXACT
+Ameiurus platycephalus,Flat Bullhead,freshwater,5,17,EXACT
+Thunnus atlanticus,Blackfin Tuna,saltwater,5,10,EXACT
+Alopias superciliosus,Bigeye Thresher,saltwater,5,17,EXACT
+Acipenser brevirostrum,Shortnose Sturgeon,freshwater+saltwater,4,14,EXACT
+Seriola zonata,Banded Rudderfish,saltwater,4,19,EXACT
+Alosa mediocris,Hickory Shad,freshwater+saltwater,3,33,EXACT
+Squatina dumeril,Atlantic Angel Shark,saltwater,3,14,EXACT
+Micropterus cataractae,Shoal Bass,freshwater,2,2,EXACT
+Moxostoma rupiscartes,Striped Jumprock,freshwater,2,9,EXACT
+Seriola fasciata,Lesser Amberjack,saltwater,2,17,EXACT
+Coryphaena equiselis,Pompano Dolphinfish,saltwater,2,92,EXACT
+Heptranchias perlo,Sharpnose Sevengill Shark,saltwater,2,40,EXACT
+Micropterus chattahoochae,Chattahoochee Bass,freshwater,1,1,EXACT
+Kajikia albida,White Marlin,saltwater,1,2,EXACT
+Carcharhinus porosus,Smalltail Shark,saltwater,1,56,EXACT
+Micropterus calliurus,Altamaha Bass,freshwater,,,HIGHERRANK
+Micropterus pucpuggy,Bartram's Bass,freshwater,,,HIGHERRANK
+Ameiurus serracanthus,Spotted Bullhead,freshwater,0,1,EXACT
+Moxostoma robustum,Robust Redhorse,freshwater,0,0,EXACT
+Cynoscion nothus,Silver Seatrout,saltwater,0,19,EXACT
+Rhizoprionodon porosus,Caribbean Sharpnose Shark,saltwater,0,84,EXACT
+Isurus paucus,Longfin Mako,saltwater,0,7,EXACT
+Odontaspis noronhai,Bigeye Sand Tiger,saltwater,0,0,EXACT
+Carcharhinus altimus,Bignose Shark,saltwater,0,14,EXACT
+Carcharhinus signatus,Night Shark,saltwater,0,18,EXACT
+Hexanchus nakamurai,Bigeye Sixgill Shark,saltwater,0,17,EXACT
+Hypanus say,Bluntnose Stingray,saltwater,,,HIGHERRANK
+Micropterus floridanus,Florida Bass,freshwater,0,0,EXACT
+Morone chrysops x saxatilis,Hybrid Striped Bass,freshwater,,,HIGHERRANK

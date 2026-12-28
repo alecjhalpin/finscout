@@ -1,0 +1,4404 @@
+{
+ "schemaVersion": 1,
+ "version": "0.1.0",
+ "dataClass": "production",
+ "jurisdictions": [
+  {
+   "id": "us-al",
+   "name": "Alabama",
+   "type": "state",
+   "authority": "Alabama Department of Conservation and Natural Resources",
+   "parentIDs": [],
+   "officialURL": "https://www.outdooralabama.com/fishing"
+  },
+  {
+   "id": "us-ak",
+   "name": "Alaska",
+   "type": "state",
+   "authority": "Alaska Department of Fish and Game",
+   "parentIDs": [],
+   "officialURL": "https://www.adfg.alaska.gov/index.cfm?adfg=fishregulations.main"
+  },
+  {
+   "id": "us-az",
+   "name": "Arizona",
+   "type": "state",
+   "authority": "Arizona Game and Fish Department",
+   "parentIDs": [],
+   "officialURL": "https://www.azgfd.com/fishing-2"
+  },
+  {
+   "id": "us-ar",
+   "name": "Arkansas",
+   "type": "state",
+   "authority": "Arkansas Game and Fish Commission",
+   "parentIDs": [],
+   "officialURL": "https://www.agfc.com/fishing"
+  },
+  {
+   "id": "us-ca",
+   "name": "California",
+   "type": "state",
+   "authority": "California Department of Fish and Wildlife",
+   "parentIDs": [],
+   "officialURL": "https://wildlife.ca.gov/regulations"
+  },
+  {
+   "id": "us-co",
+   "name": "Colorado",
+   "type": "state",
+   "authority": "Colorado Parks and Wildlife",
+   "parentIDs": [],
+   "officialURL": "https://cpw.state.co.us/fishing"
+  },
+  {
+   "id": "us-ct",
+   "name": "Connecticut",
+   "type": "state",
+   "authority": "Connecticut Department of Energy and Environmental Protection",
+   "parentIDs": [],
+   "officialURL": "https://portal.ct.gov/deep/fishing/ct-fishing"
+  },
+  {
+   "id": "us-de",
+   "name": "Delaware",
+   "type": "state",
+   "authority": "Delaware Division of Fish and Wildlife",
+   "parentIDs": [],
+   "officialURL": "https://dnrec.delaware.gov/fish-wildlife/fishing"
+  },
+  {
+   "id": "us-fl",
+   "name": "Florida",
+   "type": "state",
+   "authority": "Florida Fish and Wildlife Conservation Commission",
+   "parentIDs": [],
+   "officialURL": "https://myfwc.com/fishing"
+  },
+  {
+   "id": "us-hi",
+   "name": "Hawaii",
+   "type": "state",
+   "authority": "Hawaii Division of Aquatic Resources",
+   "parentIDs": [],
+   "officialURL": "https://dlnr.hawaii.gov/dar/fishing/fishing-regulations"
+  },
+  {
+   "id": "us-id",
+   "name": "Idaho",
+   "type": "state",
+   "authority": "Idaho Department of Fish and Game",
+   "parentIDs": [],
+   "officialURL": "https://idfg.idaho.gov/rules/fish"
+  },
+  {
+   "id": "us-il",
+   "name": "Illinois",
+   "type": "state",
+   "authority": "Illinois Department of Natural Resources",
+   "parentIDs": [],
+   "officialURL": "https://ifishillinois.org"
+  },
+  {
+   "id": "us-in",
+   "name": "Indiana",
+   "type": "state",
+   "authority": "Indiana Department of Natural Resources",
+   "parentIDs": [],
+   "officialURL": "https://www.in.gov/dnr/fish-and-wildlife/fishing"
+  },
+  {
+   "id": "us-ia",
+   "name": "Iowa",
+   "type": "state",
+   "authority": "Iowa Department of Natural Resources",
+   "parentIDs": [],
+   "officialURL": "https://www.iowadnr.gov/things-do/fishing"
+  },
+  {
+   "id": "us-ks",
+   "name": "Kansas",
+   "type": "state",
+   "authority": "Kansas Department of Wildlife and Parks",
+   "parentIDs": [],
+   "officialURL": "https://www.ksoutdoors.gov"
+  },
+  {
+   "id": "us-ky",
+   "name": "Kentucky",
+   "type": "state",
+   "authority": "Kentucky Department of Fish and Wildlife Resources",
+   "parentIDs": [],
+   "officialURL": "https://fw.ky.gov/Fish/Pages/default.aspx"
+  },
+  {
+   "id": "us-la",
+   "name": "Louisiana",
+   "type": "state",
+   "authority": "Louisiana Department of Wildlife and Fisheries",
+   "parentIDs": [],
+   "officialURL": "https://www.wlf.louisiana.gov/page/recreational-fishing"
+  },
+  {
+   "id": "us-me",
+   "name": "Maine",
+   "type": "state",
+   "authority": "Maine Inland Fisheries and Wildlife; Maine Department of Marine Resources",
+   "parentIDs": [],
+   "officialURL": "https://www.maine.gov/ifw/fishing-boating/fishing/index.html"
+  },
+  {
+   "id": "us-md",
+   "name": "Maryland",
+   "type": "state",
+   "authority": "Maryland Department of Natural Resources",
+   "parentIDs": [],
+   "officialURL": "https://dnr.maryland.gov/fisheries/pages/regulations/index.aspx"
+  },
+  {
+   "id": "us-ma",
+   "name": "Massachusetts",
+   "type": "state",
+   "authority": "Massachusetts Division of Fisheries and Wildlife; Division of Marine Fisheries",
+   "parentIDs": [],
+   "officialURL": "https://www.mass.gov/orgs/division-of-fisheries-and-wildlife"
+  },
+  {
+   "id": "us-mi",
+   "name": "Michigan",
+   "type": "state",
+   "authority": "Michigan Department of Natural Resources",
+   "parentIDs": [],
+   "officialURL": "https://www.michigan.gov/dnr/things-to-do/fishing"
+  },
+  {
+   "id": "us-mn",
+   "name": "Minnesota",
+   "type": "state",
+   "authority": "Minnesota Department of Natural Resources",
+   "parentIDs": [],
+   "officialURL": "https://www.dnr.state.mn.us/fishing/index.html"
+  },
+  {
+   "id": "us-ms",
+   "name": "Mississippi",
+   "type": "state",
+   "authority": "Mississippi Department of Wildlife, Fisheries, and Parks; Department of Marine Resources",
+   "parentIDs": [],
+   "officialURL": "https://www.mdwfp.com/fishing-boating"
+  },
+  {
+   "id": "us-mo",
+   "name": "Missouri",
+   "type": "state",
+   "authority": "Missouri Department of Conservation",
+   "parentIDs": [],
+   "officialURL": "https://mdc.mo.gov/fishing"
+  },
+  {
+   "id": "us-mt",
+   "name": "Montana",
+   "type": "state",
+   "authority": "Montana Fish, Wildlife & Parks",
+   "parentIDs": [],
+   "officialURL": "https://fwp.mt.gov/fish/regulations"
+  },
+  {
+   "id": "us-ne",
+   "name": "Nebraska",
+   "type": "state",
+   "authority": "Nebraska Game and Parks Commission",
+   "parentIDs": [],
+   "officialURL": "https://outdoornebraska.gov/fish"
+  },
+  {
+   "id": "us-nv",
+   "name": "Nevada",
+   "type": "state",
+   "authority": "Nevada Department of Wildlife",
+   "parentIDs": [],
+   "officialURL": "https://www.ndow.org/fish"
+  },
+  {
+   "id": "us-nh",
+   "name": "New Hampshire",
+   "type": "state",
+   "authority": "New Hampshire Fish and Game Department",
+   "parentIDs": [],
+   "officialURL": "https://www.wildlife.nh.gov/fishing-new-hampshire"
+  },
+  {
+   "id": "us-nj",
+   "name": "New Jersey",
+   "type": "state",
+   "authority": "New Jersey Fish and Wildlife",
+   "parentIDs": [],
+   "officialURL": "https://dep.nj.gov/njfw/fishing"
+  },
+  {
+   "id": "us-nm",
+   "name": "New Mexico",
+   "type": "state",
+   "authority": "New Mexico Department of Wildlife",
+   "parentIDs": [],
+   "officialURL": "https://wildlife.dgf.nm.gov/fishing"
+  },
+  {
+   "id": "us-ny",
+   "name": "New York",
+   "type": "state",
+   "authority": "New York State Department of Environmental Conservation",
+   "parentIDs": [],
+   "officialURL": "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations"
+  },
+  {
+   "id": "us-nc",
+   "name": "North Carolina",
+   "type": "state",
+   "authority": "North Carolina Wildlife Resources Commission; Division of Marine Fisheries",
+   "parentIDs": [],
+   "officialURL": "https://www.ncwildlife.gov/fishing"
+  },
+  {
+   "id": "us-nd",
+   "name": "North Dakota",
+   "type": "state",
+   "authority": "North Dakota Game and Fish Department",
+   "parentIDs": [],
+   "officialURL": "https://gf.nd.gov/fishing"
+  },
+  {
+   "id": "us-oh",
+   "name": "Ohio",
+   "type": "state",
+   "authority": "Ohio Department of Natural Resources, Division of Wildlife",
+   "parentIDs": [],
+   "officialURL": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-regulations"
+  },
+  {
+   "id": "us-ok",
+   "name": "Oklahoma",
+   "type": "state",
+   "authority": "Oklahoma Department of Wildlife Conservation",
+   "parentIDs": [],
+   "officialURL": "https://www.wildlifedepartment.com/fishing"
+  },
+  {
+   "id": "us-or",
+   "name": "Oregon",
+   "type": "state",
+   "authority": "Oregon Department of Fish and Wildlife",
+   "parentIDs": [],
+   "officialURL": "https://myodfw.com/fishing"
+  },
+  {
+   "id": "us-pa",
+   "name": "Pennsylvania",
+   "type": "state",
+   "authority": "Pennsylvania Fish and Boat Commission",
+   "parentIDs": [],
+   "officialURL": "https://www.pa.gov/agencies/fishandboat"
+  },
+  {
+   "id": "us-ri",
+   "name": "Rhode Island",
+   "type": "state",
+   "authority": "Rhode Island Department of Environmental Management",
+   "parentIDs": [],
+   "officialURL": "https://dem.ri.gov/natural-resources-bureau/fish-wildlife"
+  },
+  {
+   "id": "us-sc",
+   "name": "South Carolina",
+   "type": "state",
+   "authority": "South Carolina Department of Natural Resources",
+   "parentIDs": [],
+   "officialURL": "https://www.dnr.sc.gov/fishing.html"
+  },
+  {
+   "id": "us-sd",
+   "name": "South Dakota",
+   "type": "state",
+   "authority": "South Dakota Game, Fish and Parks",
+   "parentIDs": [],
+   "officialURL": "https://gfp.sd.gov/fish"
+  },
+  {
+   "id": "us-tn",
+   "name": "Tennessee",
+   "type": "state",
+   "authority": "Tennessee Wildlife Resources Agency",
+   "parentIDs": [],
+   "officialURL": "https://www.tn.gov/twra/fishing.html"
+  },
+  {
+   "id": "us-tx",
+   "name": "Texas",
+   "type": "state",
+   "authority": "Texas Parks and Wildlife Department",
+   "parentIDs": [],
+   "officialURL": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing"
+  },
+  {
+   "id": "us-ut",
+   "name": "Utah",
+   "type": "state",
+   "authority": "Utah Division of Wildlife Resources",
+   "parentIDs": [],
+   "officialURL": "https://wildlife.utah.gov/fishing"
+  },
+  {
+   "id": "us-vt",
+   "name": "Vermont",
+   "type": "state",
+   "authority": "Vermont Fish and Wildlife Department",
+   "parentIDs": [],
+   "officialURL": "https://vtfishandwildlife.com/fish/fishing-regulations"
+  },
+  {
+   "id": "us-va",
+   "name": "Virginia",
+   "type": "state",
+   "authority": "Virginia Department of Wildlife Resources; Virginia Marine Resources Commission",
+   "parentIDs": [],
+   "officialURL": "https://dwr.virginia.gov/fishing/regulations"
+  },
+  {
+   "id": "us-wa",
+   "name": "Washington",
+   "type": "state",
+   "authority": "Washington Department of Fish and Wildlife",
+   "parentIDs": [],
+   "officialURL": "https://wdfw.wa.gov/fishing/regulations"
+  },
+  {
+   "id": "us-wv",
+   "name": "West Virginia",
+   "type": "state",
+   "authority": "West Virginia Division of Natural Resources",
+   "parentIDs": [],
+   "officialURL": "https://wvdnr.gov/fishing"
+  },
+  {
+   "id": "us-wi",
+   "name": "Wisconsin",
+   "type": "state",
+   "authority": "Wisconsin Department of Natural Resources",
+   "parentIDs": [],
+   "officialURL": "https://dnr.wisconsin.gov/topic/fishing/regulations"
+  },
+  {
+   "id": "us-wy",
+   "name": "Wyoming",
+   "type": "state",
+   "authority": "Wyoming Game and Fish Department",
+   "parentIDs": [],
+   "officialURL": "https://wgfd.wyo.gov/fishing-boating"
+  },
+  {
+   "id": "us-fed-noaa-fisheries",
+   "name": "NOAA Fisheries, recreational fishing",
+   "type": "federal",
+   "authority": "NOAA Fisheries",
+   "parentIDs": [],
+   "officialURL": "https://www.fisheries.noaa.gov/topic/resources-fishing"
+  },
+  {
+   "id": "us-fed-south-atlantic-council",
+   "name": "South Atlantic federal waters",
+   "type": "federal",
+   "authority": "South Atlantic Fishery Management Council",
+   "parentIDs": [],
+   "officialURL": "https://safmc.net/regulations"
+  },
+  {
+   "id": "us-fed-gulf-council",
+   "name": "Gulf federal waters",
+   "type": "federal",
+   "authority": "Gulf Fishery Management Council",
+   "parentIDs": [],
+   "officialURL": "https://www.gulfcouncil.org"
+  },
+  {
+   "id": "us-fed-mid-atlantic-council",
+   "name": "Mid-Atlantic federal waters",
+   "type": "federal",
+   "authority": "Mid-Atlantic Fishery Management Council",
+   "parentIDs": [],
+   "officialURL": "https://www.mafmc.org"
+  },
+  {
+   "id": "us-fed-new-england-council",
+   "name": "New England federal waters",
+   "type": "federal",
+   "authority": "New England Fishery Management Council",
+   "parentIDs": [],
+   "officialURL": "https://www.nefmc.org"
+  },
+  {
+   "id": "us-fed-pacific-council",
+   "name": "Pacific federal waters",
+   "type": "federal",
+   "authority": "Pacific Fishery Management Council",
+   "parentIDs": [],
+   "officialURL": "https://www.pcouncil.org"
+  },
+  {
+   "id": "us-fed-north-pacific-council",
+   "name": "North Pacific federal waters",
+   "type": "federal",
+   "authority": "North Pacific Fishery Management Council",
+   "parentIDs": [],
+   "officialURL": "https://www.npfmc.org"
+  },
+  {
+   "id": "us-fed-western-pacific-council",
+   "name": "Western Pacific federal waters",
+   "type": "federal",
+   "authority": "Western Pacific Regional Fishery Management Council",
+   "parentIDs": [],
+   "officialURL": "https://www.wpcouncil.org"
+  },
+  {
+   "id": "us-fed-asmfc",
+   "name": "Atlantic interstate fisheries",
+   "type": "interstate",
+   "authority": "Atlantic States Marine Fisheries Commission",
+   "parentIDs": [],
+   "officialURL": "https://asmfc.org"
+  },
+  {
+   "id": "us-fed-grays-reef",
+   "name": "Gray's Reef National Marine Sanctuary",
+   "type": "federal",
+   "authority": "NOAA Office of National Marine Sanctuaries",
+   "parentIDs": [],
+   "officialURL": "https://graysreef.noaa.gov"
+  },
+  {
+   "id": "us-refuge-national",
+   "name": "National wildlife refuges",
+   "type": "refuge",
+   "authority": "U.S. Fish and Wildlife Service",
+   "parentIDs": [],
+   "officialURL": "https://www.fws.gov/law/general-fishing-laws"
+  },
+  {
+   "id": "us-park-national",
+   "name": "National parks",
+   "type": "park",
+   "authority": "National Park Service",
+   "parentIDs": [],
+   "officialURL": "https://www.nps.gov/subjects/fishing/index.htm"
+  },
+  {
+   "id": "us-park-cumberland-island",
+   "name": "Cumberland Island National Seashore (Georgia)",
+   "type": "park",
+   "authority": "National Park Service",
+   "parentIDs": [],
+   "officialURL": "https://www.nps.gov/cuis/planyourvisit/fishing.htm"
+  },
+  {
+   "id": "us-tribal-directory",
+   "name": "Tribal leaders directory",
+   "type": "tribal",
+   "authority": "Bureau of Indian Affairs",
+   "parentIDs": [],
+   "officialURL": "https://www.bia.gov/service/tribal-leaders-directory"
+  },
+  {
+   "id": "us-tribal-nwifc",
+   "name": "Treaty tribes in western Washington",
+   "type": "tribal",
+   "authority": "Northwest Indian Fisheries Commission",
+   "parentIDs": [],
+   "officialURL": "https://nwifc.org"
+  },
+  {
+   "id": "us-tribal-glifwc",
+   "name": "Ojibwe treaty areas, Great Lakes",
+   "type": "tribal",
+   "authority": "Great Lakes Indian Fish & Wildlife Commission",
+   "parentIDs": [],
+   "officialURL": "https://glifwc.org"
+  },
+  {
+   "id": "us-tribal-critfc",
+   "name": "Columbia River treaty tribes",
+   "type": "tribal",
+   "authority": "Columbia River Inter-Tribal Fish Commission",
+   "parentIDs": [],
+   "officialURL": "https://critfc.org"
+  },
+  {
+   "id": "us-tribal-eastern-cherokee",
+   "name": "Eastern Band of Cherokee Indians waters",
+   "type": "tribal",
+   "authority": "Eastern Band of Cherokee Indians (visitor site)",
+   "parentIDs": [],
+   "officialURL": "https://visitcherokeenc.com/play/outdoor-adventure/fish-cherokee/fishing-rules"
+  }
+ ],
+ "waterbodies": [],
+ "taxonGroups": [],
+ "sources": [
+  {
+   "id": "us-al-official",
+   "jurisdictionID": "us-al",
+   "authority": "Alabama Department of Conservation and Natural Resources",
+   "officialURL": "https://www.outdooralabama.com/fishing",
+   "title": "Alabama: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:02Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ak-official",
+   "jurisdictionID": "us-ak",
+   "authority": "Alaska Department of Fish and Game",
+   "officialURL": "https://www.adfg.alaska.gov/index.cfm?adfg=fishregulations.main",
+   "title": "Alaska: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:02Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-az-official",
+   "jurisdictionID": "us-az",
+   "authority": "Arizona Game and Fish Department",
+   "officialURL": "https://www.azgfd.com/fishing-2",
+   "title": "Arizona: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:02Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ar-official",
+   "jurisdictionID": "us-ar",
+   "authority": "Arkansas Game and Fish Commission",
+   "officialURL": "https://www.agfc.com/fishing",
+   "title": "Arkansas: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:50Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ca-official",
+   "jurisdictionID": "us-ca",
+   "authority": "California Department of Fish and Wildlife",
+   "officialURL": "https://wildlife.ca.gov/regulations",
+   "title": "California: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:02Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-co-official",
+   "jurisdictionID": "us-co",
+   "authority": "Colorado Parks and Wildlife",
+   "officialURL": "https://cpw.state.co.us/fishing",
+   "title": "Colorado: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:02Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ct-official",
+   "jurisdictionID": "us-ct",
+   "authority": "Connecticut Department of Energy and Environmental Protection",
+   "officialURL": "https://portal.ct.gov/deep/fishing/ct-fishing",
+   "title": "Connecticut: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:02Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-de-official",
+   "jurisdictionID": "us-de",
+   "authority": "Delaware Division of Fish and Wildlife",
+   "officialURL": "https://dnrec.delaware.gov/fish-wildlife/fishing",
+   "title": "Delaware: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:02Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-fl-official",
+   "jurisdictionID": "us-fl",
+   "authority": "Florida Fish and Wildlife Conservation Commission",
+   "officialURL": "https://myfwc.com/fishing",
+   "title": "Florida: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:02Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-fl-official-2",
+   "jurisdictionID": "us-fl",
+   "authority": "Florida Fish and Wildlife Conservation Commission",
+   "officialURL": "https://myfwc.com/fishing/saltwater/recreational",
+   "title": "Florida: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:13Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-hi-official",
+   "jurisdictionID": "us-hi",
+   "authority": "Hawaii Division of Aquatic Resources",
+   "officialURL": "https://dlnr.hawaii.gov/dar/fishing/fishing-regulations",
+   "title": "Hawaii: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:02Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-id-official",
+   "jurisdictionID": "us-id",
+   "authority": "Idaho Department of Fish and Game",
+   "officialURL": "https://idfg.idaho.gov/rules/fish",
+   "title": "Idaho: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:02Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-il-official",
+   "jurisdictionID": "us-il",
+   "authority": "Illinois Department of Natural Resources",
+   "officialURL": "https://ifishillinois.org",
+   "title": "Illinois: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:58Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-in-official",
+   "jurisdictionID": "us-in",
+   "authority": "Indiana Department of Natural Resources",
+   "officialURL": "https://www.in.gov/dnr/fish-and-wildlife/fishing",
+   "title": "Indiana: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:58Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ia-official",
+   "jurisdictionID": "us-ia",
+   "authority": "Iowa Department of Natural Resources",
+   "officialURL": "https://www.iowadnr.gov/things-do/fishing",
+   "title": "Iowa: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:58Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ks-official",
+   "jurisdictionID": "us-ks",
+   "authority": "Kansas Department of Wildlife and Parks",
+   "officialURL": "https://www.ksoutdoors.gov",
+   "title": "Kansas: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:58Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ky-official",
+   "jurisdictionID": "us-ky",
+   "authority": "Kentucky Department of Fish and Wildlife Resources",
+   "officialURL": "https://fw.ky.gov/Fish/Pages/default.aspx",
+   "title": "Kentucky: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:58Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-la-official",
+   "jurisdictionID": "us-la",
+   "authority": "Louisiana Department of Wildlife and Fisheries",
+   "officialURL": "https://www.wlf.louisiana.gov/page/recreational-fishing",
+   "title": "Louisiana: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:04:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-me-official",
+   "jurisdictionID": "us-me",
+   "authority": "Maine Inland Fisheries and Wildlife",
+   "officialURL": "https://www.maine.gov/ifw/fishing-boating/fishing/index.html",
+   "title": "Maine: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:58Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-me-official-2",
+   "jurisdictionID": "us-me",
+   "authority": "Maine Department of Marine Resources",
+   "officialURL": "https://www.maine.gov/dmr/fisheries/recreational",
+   "title": "Maine: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:13Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-md-official",
+   "jurisdictionID": "us-md",
+   "authority": "Maryland Department of Natural Resources",
+   "officialURL": "https://dnr.maryland.gov/fisheries/pages/regulations/index.aspx",
+   "title": "Maryland: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:58Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ma-official",
+   "jurisdictionID": "us-ma",
+   "authority": "Massachusetts Division of Fisheries and Wildlife",
+   "officialURL": "https://www.mass.gov/orgs/division-of-fisheries-and-wildlife",
+   "title": "Massachusetts: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:04:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ma-official-2",
+   "jurisdictionID": "us-ma",
+   "authority": "Division of Marine Fisheries",
+   "officialURL": "https://www.mass.gov/orgs/division-of-marine-fisheries",
+   "title": "Massachusetts: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:04:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-mi-official",
+   "jurisdictionID": "us-mi",
+   "authority": "Michigan Department of Natural Resources",
+   "officialURL": "https://www.michigan.gov/dnr/things-to-do/fishing",
+   "title": "Michigan: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:58Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-mn-official",
+   "jurisdictionID": "us-mn",
+   "authority": "Minnesota Department of Natural Resources",
+   "officialURL": "https://www.dnr.state.mn.us/fishing/index.html",
+   "title": "Minnesota: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:58Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ms-official",
+   "jurisdictionID": "us-ms",
+   "authority": "Mississippi Department of Wildlife, Fisheries, and Parks",
+   "officialURL": "https://www.mdwfp.com/fishing-boating",
+   "title": "Mississippi: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:58Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ms-official-2",
+   "jurisdictionID": "us-ms",
+   "authority": "Department of Marine Resources",
+   "officialURL": "https://dmr.ms.gov/recreational-fishing",
+   "title": "Mississippi: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:13Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-mo-official",
+   "jurisdictionID": "us-mo",
+   "authority": "Missouri Department of Conservation",
+   "officialURL": "https://mdc.mo.gov/fishing",
+   "title": "Missouri: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:58Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-mt-official",
+   "jurisdictionID": "us-mt",
+   "authority": "Montana Fish, Wildlife & Parks",
+   "officialURL": "https://fwp.mt.gov/fish/regulations",
+   "title": "Montana: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:58Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ne-official",
+   "jurisdictionID": "us-ne",
+   "authority": "Nebraska Game and Parks Commission",
+   "officialURL": "https://outdoornebraska.gov/fish",
+   "title": "Nebraska: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:01:58Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-nv-official",
+   "jurisdictionID": "us-nv",
+   "authority": "Nevada Department of Wildlife",
+   "officialURL": "https://www.ndow.org/fish",
+   "title": "Nevada: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:26Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-nh-official",
+   "jurisdictionID": "us-nh",
+   "authority": "New Hampshire Fish and Game Department",
+   "officialURL": "https://www.wildlife.nh.gov/fishing-new-hampshire",
+   "title": "New Hampshire: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:26Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-nj-official",
+   "jurisdictionID": "us-nj",
+   "authority": "New Jersey Fish and Wildlife",
+   "officialURL": "https://dep.nj.gov/njfw/fishing",
+   "title": "New Jersey: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:26Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-nm-official",
+   "jurisdictionID": "us-nm",
+   "authority": "New Mexico Department of Wildlife",
+   "officialURL": "https://wildlife.dgf.nm.gov/fishing",
+   "title": "New Mexico: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:26Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ny-official",
+   "jurisdictionID": "us-ny",
+   "authority": "New York State Department of Environmental Conservation",
+   "officialURL": "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations",
+   "title": "New York: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:26Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ny-official-2",
+   "jurisdictionID": "us-ny",
+   "authority": "New York State Department of Environmental Conservation",
+   "officialURL": "https://dec.ny.gov/things-to-do/saltwater-fishing",
+   "title": "New York: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:04:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-nc-official",
+   "jurisdictionID": "us-nc",
+   "authority": "North Carolina Wildlife Resources Commission",
+   "officialURL": "https://www.ncwildlife.gov/fishing",
+   "title": "North Carolina: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:26Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-nc-official-2",
+   "jurisdictionID": "us-nc",
+   "authority": "Division of Marine Fisheries",
+   "officialURL": "https://www.deq.nc.gov/about/divisions/marine-fisheries",
+   "title": "North Carolina: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:13Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-nd-official",
+   "jurisdictionID": "us-nd",
+   "authority": "North Dakota Game and Fish Department",
+   "officialURL": "https://gf.nd.gov/fishing",
+   "title": "North Dakota: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:26Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-oh-official",
+   "jurisdictionID": "us-oh",
+   "authority": "Ohio Department of Natural Resources, Division of Wildlife",
+   "officialURL": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-regulations",
+   "title": "Ohio: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:26Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ok-official",
+   "jurisdictionID": "us-ok",
+   "authority": "Oklahoma Department of Wildlife Conservation",
+   "officialURL": "https://www.wildlifedepartment.com/fishing",
+   "title": "Oklahoma: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:26Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-or-official",
+   "jurisdictionID": "us-or",
+   "authority": "Oregon Department of Fish and Wildlife",
+   "officialURL": "https://myodfw.com/fishing",
+   "title": "Oregon: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:26Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-pa-official",
+   "jurisdictionID": "us-pa",
+   "authority": "Pennsylvania Fish and Boat Commission",
+   "officialURL": "https://www.pa.gov/agencies/fishandboat",
+   "title": "Pennsylvania: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:26Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ri-official",
+   "jurisdictionID": "us-ri",
+   "authority": "Rhode Island Department of Environmental Management",
+   "officialURL": "https://dem.ri.gov/natural-resources-bureau/fish-wildlife",
+   "title": "Rhode Island: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:26Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-sc-official",
+   "jurisdictionID": "us-sc",
+   "authority": "South Carolina Department of Natural Resources",
+   "officialURL": "https://www.dnr.sc.gov/fishing.html",
+   "title": "South Carolina: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:50Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-sd-official",
+   "jurisdictionID": "us-sd",
+   "authority": "South Dakota Game, Fish and Parks",
+   "officialURL": "https://gfp.sd.gov/fish",
+   "title": "South Dakota: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:04:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-tn-official",
+   "jurisdictionID": "us-tn",
+   "authority": "Tennessee Wildlife Resources Agency",
+   "officialURL": "https://www.tn.gov/twra/fishing.html",
+   "title": "Tennessee: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:50Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-tx-official",
+   "jurisdictionID": "us-tx",
+   "authority": "Texas Parks and Wildlife Department",
+   "officialURL": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing",
+   "title": "Texas: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:50Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-ut-official",
+   "jurisdictionID": "us-ut",
+   "authority": "Utah Division of Wildlife Resources",
+   "officialURL": "https://wildlife.utah.gov/fishing",
+   "title": "Utah: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:04:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-vt-official",
+   "jurisdictionID": "us-vt",
+   "authority": "Vermont Fish and Wildlife Department",
+   "officialURL": "https://vtfishandwildlife.com/fish/fishing-regulations",
+   "title": "Vermont: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:50Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-va-official",
+   "jurisdictionID": "us-va",
+   "authority": "Virginia Department of Wildlife Resources",
+   "officialURL": "https://dwr.virginia.gov/fishing/regulations",
+   "title": "Virginia: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:50Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-va-official-2",
+   "jurisdictionID": "us-va",
+   "authority": "Virginia Marine Resources Commission",
+   "officialURL": "https://www.mrc.virginia.gov/regulations/recfish&crabrules.shtm",
+   "title": "Virginia: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:13Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-wa-official",
+   "jurisdictionID": "us-wa",
+   "authority": "Washington Department of Fish and Wildlife",
+   "officialURL": "https://wdfw.wa.gov/fishing/regulations",
+   "title": "Washington: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:50Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-wa-official-2",
+   "jurisdictionID": "us-wa",
+   "authority": "Washington Department of Fish and Wildlife",
+   "officialURL": "https://wdfw.wa.gov/fishing/regulations/emergency-rules",
+   "title": "Washington: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:04:00Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-wv-official",
+   "jurisdictionID": "us-wv",
+   "authority": "West Virginia Division of Natural Resources",
+   "officialURL": "https://wvdnr.gov/fishing",
+   "title": "West Virginia: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:50Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-wi-official",
+   "jurisdictionID": "us-wi",
+   "authority": "Wisconsin Department of Natural Resources",
+   "officialURL": "https://dnr.wisconsin.gov/topic/fishing/regulations",
+   "title": "Wisconsin: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:50Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-wy-official",
+   "jurisdictionID": "us-wy",
+   "authority": "Wyoming Game and Fish Department",
+   "officialURL": "https://wgfd.wyo.gov/fishing-boating",
+   "title": "Wyoming: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:02:50Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-fed-noaa-fisheries-official",
+   "jurisdictionID": "us-fed-noaa-fisheries",
+   "authority": "NOAA Fisheries",
+   "officialURL": "https://www.fisheries.noaa.gov/topic/resources-fishing",
+   "title": "NOAA Fisheries, recreational fishing: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:30Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-fed-south-atlantic-council-official",
+   "jurisdictionID": "us-fed-south-atlantic-council",
+   "authority": "South Atlantic Fishery Management Council",
+   "officialURL": "https://safmc.net/regulations",
+   "title": "South Atlantic federal waters: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:00:32Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-fed-gulf-council-official",
+   "jurisdictionID": "us-fed-gulf-council",
+   "authority": "Gulf Fishery Management Council",
+   "officialURL": "https://www.gulfcouncil.org",
+   "title": "Gulf federal waters: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:30Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-fed-mid-atlantic-council-official",
+   "jurisdictionID": "us-fed-mid-atlantic-council",
+   "authority": "Mid-Atlantic Fishery Management Council",
+   "officialURL": "https://www.mafmc.org",
+   "title": "Mid-Atlantic federal waters: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:30Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-fed-new-england-council-official",
+   "jurisdictionID": "us-fed-new-england-council",
+   "authority": "New England Fishery Management Council",
+   "officialURL": "https://www.nefmc.org",
+   "title": "New England federal waters: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:30Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-fed-pacific-council-official",
+   "jurisdictionID": "us-fed-pacific-council",
+   "authority": "Pacific Fishery Management Council",
+   "officialURL": "https://www.pcouncil.org",
+   "title": "Pacific federal waters: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:30Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-fed-north-pacific-council-official",
+   "jurisdictionID": "us-fed-north-pacific-council",
+   "authority": "North Pacific Fishery Management Council",
+   "officialURL": "https://www.npfmc.org",
+   "title": "North Pacific federal waters: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:30Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-fed-western-pacific-council-official",
+   "jurisdictionID": "us-fed-western-pacific-council",
+   "authority": "Western Pacific Regional Fishery Management Council",
+   "officialURL": "https://www.wpcouncil.org",
+   "title": "Western Pacific federal waters: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:30Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-fed-asmfc-official",
+   "jurisdictionID": "us-fed-asmfc",
+   "authority": "Atlantic States Marine Fisheries Commission",
+   "officialURL": "https://asmfc.org",
+   "title": "Atlantic interstate fisheries: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:30Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-fed-grays-reef-official",
+   "jurisdictionID": "us-fed-grays-reef",
+   "authority": "NOAA Office of National Marine Sanctuaries",
+   "officialURL": "https://graysreef.noaa.gov",
+   "title": "Gray's Reef National Marine Sanctuary: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:30Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-refuge-national-official",
+   "jurisdictionID": "us-refuge-national",
+   "authority": "U.S. Fish and Wildlife Service",
+   "officialURL": "https://www.fws.gov/law/general-fishing-laws",
+   "title": "National wildlife refuges: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:13Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-park-national-official",
+   "jurisdictionID": "us-park-national",
+   "authority": "National Park Service",
+   "officialURL": "https://www.nps.gov/subjects/fishing/index.htm",
+   "title": "National parks: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:13Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-park-cumberland-island-official",
+   "jurisdictionID": "us-park-cumberland-island",
+   "authority": "National Park Service",
+   "officialURL": "https://www.nps.gov/cuis/planyourvisit/fishing.htm",
+   "title": "Cumberland Island National Seashore (Georgia): official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:30Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-tribal-directory-official",
+   "jurisdictionID": "us-tribal-directory",
+   "authority": "Bureau of Indian Affairs",
+   "officialURL": "https://www.bia.gov/service/tribal-leaders-directory",
+   "title": "Tribal leaders directory: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:13Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-tribal-nwifc-official",
+   "jurisdictionID": "us-tribal-nwifc",
+   "authority": "Northwest Indian Fisheries Commission",
+   "officialURL": "https://nwifc.org",
+   "title": "Treaty tribes in western Washington: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:13Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-tribal-glifwc-official",
+   "jurisdictionID": "us-tribal-glifwc",
+   "authority": "Great Lakes Indian Fish & Wildlife Commission",
+   "officialURL": "https://glifwc.org",
+   "title": "Ojibwe treaty areas, Great Lakes: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:13Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-tribal-critfc-official",
+   "jurisdictionID": "us-tribal-critfc",
+   "authority": "Columbia River Inter-Tribal Fish Commission",
+   "officialURL": "https://critfc.org",
+   "title": "Columbia River treaty tribes: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:13Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  },
+  {
+   "id": "us-tribal-eastern-cherokee-official",
+   "jurisdictionID": "us-tribal-eastern-cherokee",
+   "authority": "Eastern Band of Cherokee Indians (visitor site)",
+   "officialURL": "https://visitcherokeenc.com/play/outdoor-adventure/fish-cherokee/fishing-rules",
+   "title": "Eastern Band of Cherokee Indians waters: official fishing page",
+   "section": "landing page only",
+   "retrievedAt": "2026-12-27T03:03:13Z",
+   "lastReviewedAt": null,
+   "reviewer": null,
+   "refreshBy": "2027-01-26",
+   "updateIntervalDays": 30,
+   "ingestionMethod": "link check in a browser: page loaded with an agency title",
+   "rights": "Link only. No content copied and no reuse terms reviewed.",
+   "reviewStatus": "unreviewed"
+  }
+ ],
+ "ruleSets": [],
+ "coverage": [
+  {
+   "id": "cov-us-al-freshwater",
+   "jurisdictionID": "us-al",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-al-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-al-saltwater",
+   "jurisdictionID": "us-al",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-al-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-ak-freshwater",
+   "jurisdictionID": "us-ak",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ak-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ak-saltwater",
+   "jurisdictionID": "us-ak",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ak-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-az-freshwater",
+   "jurisdictionID": "us-az",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-az-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ar-freshwater",
+   "jurisdictionID": "us-ar",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ar-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ca-freshwater",
+   "jurisdictionID": "us-ca",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ca-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ca-saltwater",
+   "jurisdictionID": "us-ca",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ca-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-co-freshwater",
+   "jurisdictionID": "us-co",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-co-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ct-freshwater",
+   "jurisdictionID": "us-ct",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ct-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ct-saltwater",
+   "jurisdictionID": "us-ct",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ct-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-de-freshwater",
+   "jurisdictionID": "us-de",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-de-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-de-saltwater",
+   "jurisdictionID": "us-de",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-de-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-fl-freshwater",
+   "jurisdictionID": "us-fl",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-fl-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-fl-saltwater",
+   "jurisdictionID": "us-fl",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-fl-official-2"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-hi-freshwater",
+   "jurisdictionID": "us-hi",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-hi-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-hi-saltwater",
+   "jurisdictionID": "us-hi",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-hi-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-id-freshwater",
+   "jurisdictionID": "us-id",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-id-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-il-freshwater",
+   "jurisdictionID": "us-il",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-il-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-in-freshwater",
+   "jurisdictionID": "us-in",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-in-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ia-freshwater",
+   "jurisdictionID": "us-ia",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ia-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ks-freshwater",
+   "jurisdictionID": "us-ks",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ks-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ky-freshwater",
+   "jurisdictionID": "us-ky",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ky-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-la-freshwater",
+   "jurisdictionID": "us-la",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-la-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-la-saltwater",
+   "jurisdictionID": "us-la",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-la-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-me-freshwater",
+   "jurisdictionID": "us-me",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-me-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-me-saltwater",
+   "jurisdictionID": "us-me",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-me-official-2"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-md-freshwater",
+   "jurisdictionID": "us-md",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-md-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-md-saltwater",
+   "jurisdictionID": "us-md",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-md-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-ma-freshwater",
+   "jurisdictionID": "us-ma",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ma-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ma-saltwater",
+   "jurisdictionID": "us-ma",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ma-official-2"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-mi-freshwater",
+   "jurisdictionID": "us-mi",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-mi-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-mn-freshwater",
+   "jurisdictionID": "us-mn",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-mn-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ms-freshwater",
+   "jurisdictionID": "us-ms",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ms-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ms-saltwater",
+   "jurisdictionID": "us-ms",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ms-official-2"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-mo-freshwater",
+   "jurisdictionID": "us-mo",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-mo-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-mt-freshwater",
+   "jurisdictionID": "us-mt",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-mt-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ne-freshwater",
+   "jurisdictionID": "us-ne",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ne-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-nv-freshwater",
+   "jurisdictionID": "us-nv",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-nv-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-nh-freshwater",
+   "jurisdictionID": "us-nh",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-nh-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-nh-saltwater",
+   "jurisdictionID": "us-nh",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-nh-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-nj-freshwater",
+   "jurisdictionID": "us-nj",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-nj-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-nj-saltwater",
+   "jurisdictionID": "us-nj",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-nj-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-nm-freshwater",
+   "jurisdictionID": "us-nm",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-nm-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ny-freshwater",
+   "jurisdictionID": "us-ny",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ny-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ny-saltwater",
+   "jurisdictionID": "us-ny",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ny-official-2"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-nc-freshwater",
+   "jurisdictionID": "us-nc",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-nc-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-nc-saltwater",
+   "jurisdictionID": "us-nc",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-nc-official-2"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-nd-freshwater",
+   "jurisdictionID": "us-nd",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-nd-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-oh-freshwater",
+   "jurisdictionID": "us-oh",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-oh-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ok-freshwater",
+   "jurisdictionID": "us-ok",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ok-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-or-freshwater",
+   "jurisdictionID": "us-or",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-or-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-or-saltwater",
+   "jurisdictionID": "us-or",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-or-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-pa-freshwater",
+   "jurisdictionID": "us-pa",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-pa-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ri-freshwater",
+   "jurisdictionID": "us-ri",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ri-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-ri-saltwater",
+   "jurisdictionID": "us-ri",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ri-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-sc-freshwater",
+   "jurisdictionID": "us-sc",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-sc-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-sc-saltwater",
+   "jurisdictionID": "us-sc",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-sc-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-sd-freshwater",
+   "jurisdictionID": "us-sd",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-sd-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-tn-freshwater",
+   "jurisdictionID": "us-tn",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-tn-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-tx-freshwater",
+   "jurisdictionID": "us-tx",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-tx-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-tx-saltwater",
+   "jurisdictionID": "us-tx",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-tx-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-ut-freshwater",
+   "jurisdictionID": "us-ut",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-ut-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-vt-freshwater",
+   "jurisdictionID": "us-vt",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-vt-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-va-freshwater",
+   "jurisdictionID": "us-va",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-va-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-va-saltwater",
+   "jurisdictionID": "us-va",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-va-official-2"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-wa-freshwater",
+   "jurisdictionID": "us-wa",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-wa-official",
+    "us-wa-official-2"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-wa-saltwater",
+   "jurisdictionID": "us-wa",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "saltwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-wa-official",
+    "us-wa-official-2"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "No separate saltwater page was checked; the link is the agency's general fishing page."
+   ]
+  },
+  {
+   "id": "cov-us-wv-freshwater",
+   "jurisdictionID": "us-wv",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-wv-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-wi-freshwater",
+   "jurisdictionID": "us-wi",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-wi-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-wy-freshwater",
+   "jurisdictionID": "us-wy",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": [
+     "freshwater"
+    ]
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-wy-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-fed-noaa-fisheries-all",
+   "jurisdictionID": "us-fed-noaa-fisheries",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-fed-noaa-fisheries-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-fed-south-atlantic-council-all",
+   "jurisdictionID": "us-fed-south-atlantic-council",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-fed-south-atlantic-council-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-fed-gulf-council-all",
+   "jurisdictionID": "us-fed-gulf-council",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-fed-gulf-council-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-fed-mid-atlantic-council-all",
+   "jurisdictionID": "us-fed-mid-atlantic-council",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-fed-mid-atlantic-council-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-fed-new-england-council-all",
+   "jurisdictionID": "us-fed-new-england-council",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-fed-new-england-council-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-fed-pacific-council-all",
+   "jurisdictionID": "us-fed-pacific-council",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-fed-pacific-council-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-fed-north-pacific-council-all",
+   "jurisdictionID": "us-fed-north-pacific-council",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-fed-north-pacific-council-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-fed-western-pacific-council-all",
+   "jurisdictionID": "us-fed-western-pacific-council",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-fed-western-pacific-council-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-fed-asmfc-all",
+   "jurisdictionID": "us-fed-asmfc",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-fed-asmfc-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-fed-grays-reef-all",
+   "jurisdictionID": "us-fed-grays-reef",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-fed-grays-reef-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-refuge-national-all",
+   "jurisdictionID": "us-refuge-national",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-refuge-national-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-park-national-all",
+   "jurisdictionID": "us-park-national",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-park-national-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-park-cumberland-island-all",
+   "jurisdictionID": "us-park-cumberland-island",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-park-cumberland-island-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-tribal-directory-all",
+   "jurisdictionID": "us-tribal-directory",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-tribal-directory-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "Tribal fishing rules are set by each tribe and were not enumerated one by one."
+   ]
+  },
+  {
+   "id": "cov-us-tribal-nwifc-all",
+   "jurisdictionID": "us-tribal-nwifc",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-tribal-nwifc-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-tribal-glifwc-all",
+   "jurisdictionID": "us-tribal-glifwc",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-tribal-glifwc-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-tribal-critfc-all",
+   "jurisdictionID": "us-tribal-critfc",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-tribal-critfc-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown."
+   ]
+  },
+  {
+   "id": "cov-us-tribal-eastern-cherokee-all",
+   "jurisdictionID": "us-tribal-eastern-cherokee",
+   "waterScope": {
+    "waterbodyIDs": [],
+    "excludedWaterbodyIDs": [],
+    "waterClasses": []
+   },
+   "taxa": {
+    "taxonIDs": [],
+    "groupIDs": []
+   },
+   "ruleTypes": [
+    "season",
+    "length",
+    "weight",
+    "count",
+    "retentionProhibited",
+    "requirement"
+   ],
+   "status": "directoryOnly",
+   "sourceIDs": [
+    "us-tribal-eastern-cherokee-official"
+   ],
+   "gaps": [
+    "Rules not read. Seasons, limits, permits and closures are unknown.",
+    "Visitor site, not the tribal code."
+   ]
+  }
+ ],
+ "notices": []
+}

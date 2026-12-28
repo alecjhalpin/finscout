@@ -1,0 +1,482 @@
+pid,sp,k,ext,lic,observer,uuid,date,ga,w,h,pos,login,name
+440952028,Micropterus salmoides,0,jpeg,CC0,269952,19f96382-a43a-4941-bf25-55ec96d34937,2024-10-11,False,2048.0,1536.0,0,joshuagsmith,Joshua Smith
+193784925,Micropterus salmoides,1,jpg,CC0,770125,586411eb-6a26-49ff-8c2e-4d92d3de96a8,2022-04-30,False,2048.0,1536.0,0,nloveland,Nick Loveland
+399902171,Micropterus salmoides,2,jpeg,CC-BY,7067295,3d85c898-2278-46fb-adbe-ce55dfad2f57,2024-06-27,False,2048.0,1524.0,0,qfc79,Quinn
+729201452,Micropterus punctulatus,0,jpg,CC-BY,8353754,00f48653-09b6-45ae-ae10-b3f8de40f296,2026-09-05,False,2048.0,1346.0,0,ntho,Nigel Hoadley
+89903932,Micropterus punctulatus,1,jpg,CC0,770125,144e9563-9ea4-483f-a6ab-9b5c3397cffa,2020-08-11,False,2048.0,1536.0,0,nloveland,Nick Loveland
+621512996,Micropterus punctulatus,2,jpg,CC-BY,7623238,62cee11f-8cfb-4de8-a63b-801e3f87ac0f,2026-03-02,False,2048.0,1536.0,0,steven_wang15636,Steven Wang
+767681869,Micropterus henshalli,0,jpg,CC-BY,8225513,8cbb93b9-e702-45ff-89dc-c9792c72ed6a,2026-11-24,True,2048.0,1536.0,0,wiregrasser,
+62103448,Micropterus henshalli,1,jpg,CC-BY,1097584,194d8b6d-f927-4b8c-8db7-4aa67425d13b,2008-10-12,False,2048.0,1536.0,0,nmoorhatch,
+415104878,Micropterus henshalli,2,jpeg,CC0,4372708,9dd14a8b-16f6-4e98-a25d-1df43efe0a04,2024-08-03,False,1536.0,2048.0,0,niyan_shehan,Niyan Shehan
+152447657,Micropterus dolomieu,0,jpeg,CC-BY,439008,70fbfeef-bfdc-45a6-80c4-7f56535c1432,2021-07-02,False,2048.0,1536.0,0,noskcaj55,Patrick Jackson
+447338727,Micropterus dolomieu,1,jpeg,CC-BY,7067295,7d683d30-9138-41d9-9b76-e67fa9546991,2024-11-02,False,2048.0,999.0,0,qfc79,Quinn
+115656822,Micropterus dolomieu,2,jpg,CC-BY,510111,a1889403-c7e2-4066-a4cc-87717898cbde,2018-08-04,False,2048.0,1536.0,0,moxostoma,
+197067325,Micropterus coosae,0,jpeg,CC-BY,200521,b2b11d4b-867f-49b4-8adc-0a0264f8240c,2022-05-12,True,2048.0,1463.0,0,skitterbug,
+389836792,Micropterus coosae,1,jpg,CC-BY,4686373,3f962880-1156-4fe0-ac3a-d9b86d075f5d,2024-06-02,False,2048.0,1297.0,0,zakqaryroy,Zakqary Roy
+594457767,Micropterus coosae,2,jpg,CC-BY,7623238,7b8231fe-114d-4958-8072-ab3a3b6f3206,2025-11-22,False,2048.0,1536.0,0,steven_wang15636,Steven Wang
+744956912,Micropterus cataractae,0,jpg,CC-BY,580546,5e1a962d-6844-4e19-b032-98392675aeb3,2026-09-29,True,1536.0,2048.0,0,taytonalvis,Tayton Alvis
+379793993,Micropterus notius,0,jpg,CC-BY,2213434,412c7cd2-b778-49d1-b850-a65805115932,2024-05-06,False,2048.0,1500.0,0,jameslafo,James-LaFontaine
+764459507,Micropterus notius,1,jpg,CC0,7053442,ffad47f7-af25-4532-ac5a-ebdf58289faa,2026-11-16,True,1536.0,2048.0,0,iluvsinkholes,
+353899104,Micropterus tallapoosae,0,jpg,CC-BY,2841182,01fb238b-67a5-4c15-9d79-e1eff1dc709f,2016-06-16,True,2048.0,1152.0,0,zm77,
+499685473,Micropterus tallapoosae,1,jpg,CC-BY,2213434,e8a7dd48-5588-4bc1-a89f-47224768ff38,2025-05-02,True,1536.0,2048.0,0,jameslafo,James-LaFontaine
+598895554,Micropterus chattahoochae,0,jpg,CC-BY,2841182,c36f83cb-2c05-4915-b90d-ce5fbf7a05f1,2018-08-16,True,2048.0,1536.0,0,zm77,
+355362218,Micropterus calliurus,0,jpeg,CC-BY,2841182,6cf8b0a8-5fa7-4e06-93e0-3e11973a2b5f,2017-10-19,True,2048.0,1536.0,0,zm77,
+382675431,Micropterus pucpuggy,0,jpg,CC0,1334078,2cd4beb9-798e-41ff-b307-b1fd42364f69,2024-05-17,True,2048.0,1536.0,0,sgtbird08,James Hussey
+687576054,Micropterus pucpuggy,1,jpg,CC-BY,731016,0affc1b0-a5be-429e-86f6-6730ee1f0736,2026-06-27,True,1536.0,2048.0,0,charlieolson,charlie olson
+286362353,Morone chrysops,0,jpg,CC-BY,9570,34078567-c7d7-44ef-a029-f8679523ae49,2023-06-01,False,2048.0,1478.0,0,mduran,Mike Duran
+55169732,Morone chrysops,1,jpg,CC0,770125,7e521826-4ad3-402f-a478-d14ae221d0fe,2019-10-26,False,2048.0,1536.0,0,nloveland,Nick Loveland
+670763694,Morone chrysops,2,jpg,CC-BY,6698066,04033f7a-f8dd-4e2d-9e60-044133a77191,2026-05-30,False,2048.0,1542.0,0,tribal1,Toadkeeper
+320828460,Morone saxatilis,0,jpeg,CC-BY,1946743,c3b0cbde-3329-4607-9196-6537463fec83,2023-09-17,False,2048.0,773.0,0,connormac,Connor McInerney
+87049178,Morone saxatilis,1,jpg,CC-BY,881827,603fe013-a399-4664-a21a-982aef29f5d6,2020-07-28,False,1365.0,786.0,0,mythical_mold,Eli Talhouk
+502009624,Morone mississippiensis,0,png,CC0,7846596,f1c86f05-8b23-4826-a9d8-738586b2c2eb,2021-04-24,False,1080.0,810.0,0,meaningful_name,Brighton Lee
+215013787,Morone mississippiensis,1,jpg,CC-BY,38280,99d15731-0c70-484a-a788-c6e3cd2c049c,2022-07-16,False,2048.0,1536.0,0,dominic,Dominic
+633350899,Morone mississippiensis,2,jpg,CC-BY,8353754,e8a465d7-c9e2-4c63-8377-0b00e56158e4,2026-04-04,False,1536.0,2048.0,0,ntho,Nigel Hoadley
+406753742,Morone americana,0,jpeg,CC-BY,7067295,27c5ff90-4b2c-47e1-9b1d-ffdd12bdfbaf,2024-07-13,False,2048.0,1536.0,0,qfc79,Quinn
+114644894,Morone americana,1,jpeg,CC-BY,1514188,84de484b-9107-4456-bd05-7053835a8b1a,2009-08-08,False,2048.0,1024.0,0,zacpeterson,Zac Peterson
+29399767,Morone americana,2,jpg,CC-BY,510111,d7c455b4-4166-4478-98f3-378fb0cae4be,2017-06-20,False,2048.0,1514.0,0,moxostoma,
+19631879,Amia calva,0,jpg,CC-BY,747853,f5bae19a-8011-4f53-b4c8-965f30b27f5e,2018-06-12,False,2048.0,1036.0,0,toffner,Tia Offner
+339798757,Amia calva,1,jpeg,CC-BY,2907167,dec9ff26-e725-4348-af3d-1072281660df,2023-12-08,False,2048.0,1536.0,0,introspectivebeat,Lexie
+629121070,Amia calva,2,jpg,CC-BY,2213434,87bb514b-b68e-4fe9-8ab8-6960b1298e81,2025-02-15,False,2048.0,1536.0,0,jameslafo,James-LaFontaine
+284618248,Channa argus,0,jpeg,CC-BY,1946743,3d79db2a-4075-480c-9cc3-b4e82447c9b1,2016-05-25,False,2048.0,1152.0,0,connormac,Connor McInerney
+264695551,Channa argus,1,jpeg,CC-BY,4686373,a8533350-3d34-43a5-9874-bce4dc4bf14c,2023-04-02,False,2048.0,1536.0,0,zakqaryroy,Zakqary Roy
+686837716,Ameiurus melas,0,jpg,CC-BY,8353754,5f00f68c-bad9-4890-abcf-fb6536ac653f,2026-06-26,False,2048.0,1408.0,0,ntho,Nigel Hoadley
+523637843,Ameiurus melas,1,jpg,CC-BY,510111,3d9b2c36-04e5-4623-ae05-84c26ca6488e,2012-06-28,False,2048.0,939.0,0,moxostoma,
+194492012,Ameiurus nebulosus,0,jpeg,CC-BY,439008,415ee930-cce9-4686-9cdf-12d3ed018d48,2022-05-03,False,2048.0,1536.0,0,noskcaj55,Patrick Jackson
+46253819,Ameiurus nebulosus,1,jpeg,CC0,264097,6c4ad866-823f-4b6f-8711-fae64b3150e4,2019-07-26,False,2048.0,1536.0,0,allan7,Allan Harris
+605951191,Ameiurus nebulosus,2,jpg,CC-BY,2344060,6f6f765d-ab8c-4111-b63b-96c38428de45,2003-01-02,False,1600.0,1200.0,0,feralist,
+29399758,Ameiurus natalis,0,jpg,CC-BY,510111,4e437212-f9eb-41c5-9ddc-de66925403c2,2017-06-16,False,2048.0,992.0,0,moxostoma,
+694815081,Ameiurus natalis,1,jpg,CC-BY,8353754,b7e2d597-082f-4a5c-b06b-d3720cba4400,2026-07-09,False,2048.0,1432.0,0,ntho,Nigel Hoadley
+645918696,Ameiurus natalis,2,jpg,CC-BY,5332251,c3fa6a4a-d915-42ab-ac6c-2672f52cb13f,2026-04-25,False,2048.0,1367.0,0,jnemoebright,Joshua Ebright
+304419462,Ameiurus catus,0,jpg,CC0,637016,d558cd87-3810-4a6c-9d90-dbed576cce37,2023-07-26,True,2048.0,1486.0,0,feroxara,Raven Dandridge
+234542632,Ameiurus catus,1,jpg,CC-BY,5812473,7eb485a3-889c-45af-a64c-62614a82745c,2022-06-14,True,2048.0,1365.0,0,wildlife_lore,Hayes Valentine
+627700256,Ameiurus platycephalus,0,jpg,CC-BY,7623238,7c754f94-0440-4f46-8d7c-c58325a69368,2026-03-17,False,2048.0,1536.0,0,steven_wang15636,Steven Wang
+196374425,Ameiurus brunneus,0,jpeg,CC-BY,200521,f512a277-f755-4108-9a31-ce88f4aa24c0,2022-05-09,True,2048.0,1463.0,0,skitterbug,
+236409096,Ameiurus brunneus,1,jpeg,CC-BY,2841182,38c0737c-6097-4fb5-be32-d2c40cd0207c,2008-09-13,True,1600.0,1200.0,0,zm77,
+86217539,Ictalurus punctatus,0,jpg,CC0,637016,a98af3f0-9ad4-4915-b74c-8b8921219b5a,2020-07-24,True,2048.0,1536.0,0,feroxara,Raven Dandridge
+666977431,Ictalurus punctatus,1,jpg,CC-BY,8353754,694be837-c857-404c-b814-09c866b353f1,2026-05-25,False,2048.0,1032.0,0,ntho,Nigel Hoadley
+739140305,Ictalurus punctatus,2,jpg,CC-BY,363321,daa15975-f8ba-4447-b92c-a3f2a83cbb91,2026-09-22,False,2048.0,1362.0,0,pufferchung,Michelle W. （鍾偉瑋）
+158655697,Ictalurus furcatus,0,jpg,CC-BY,2850982,34bf8d05-bb44-47e9-b1bf-d8f07b2bda66,2021-07-13,False,2048.0,1365.0,0,tomfeild,Tom Field
+491975060,Ictalurus furcatus,1,jpg,CC-BY,312286,807af4f6-f566-47a2-aad1-1eb7ccecf6b0,2025-04-25,False,1549.0,1250.0,0,amberenergy,Amber M. King
+63184024,Ictalurus furcatus,2,jpg,CC0,770125,1a633910-0203-4ddd-bab3-d70203155b07,2020-03-09,False,2048.0,1537.0,0,nloveland,Nick Loveland
+527287974,Pylodictis olivaris,0,jpg,CC-BY,1980811,c47e40b5-ac3f-458b-85e9-33aa4f410923,2025-06-26,True,1989.0,1027.0,0,handycoordination,Lance Andrew
+525677870,Pylodictis olivaris,1,jpg,CC-BY,510111,27aa5336-ef88-40cb-904b-9f5abd29d2b7,2017-09-01,False,1428.0,640.0,0,moxostoma,
+61237340,Cyprinus carpio,0,jpg,CC-BY,277496,cb6707f3-ca02-4b84-9046-a06090bf3f5b,2020-02-10,False,2048.0,1536.0,0,codystricker,Cody Stricker
+540000172,Cyprinus carpio,1,jpg,CC-BY,7067295,a39c7a16-6013-480f-a9ab-1d0288de6d65,2025-07-14,False,1412.0,663.0,0,qfc79,Quinn
+595695581,Cyprinus carpio,2,jpg,CC-BY,7128271,52f3a9dd-d085-4adb-b181-73625ef4cac8,2025-11-28,False,2048.0,1536.0,0,mr_capgras,Evan
+194777649,Ctenopharyngodon idella,0,jpg,CC0,3934548,eabff7e4-501b-4d55-b7ea-68fabfcf91a1,2022-05-04,False,2048.0,1536.0,0,laneneely,
+113801705,Ctenopharyngodon idella,1,jpeg,CC-BY,28364,15a57960-83fa-423d-9a35-f6f8d19717e7,2006-07-26,False,2048.0,1362.0,0,dan_johnson,Dan Johnson
+605712687,Hypophthalmichthys molitrix,0,jpg,CC-BY,7351180,f136228c-dc4f-423c-ab55-e6233c831d83,2026-01-05,False,2048.0,1536.0,0,garyoak69,Adam Breneman
+688011571,Hypophthalmichthys molitrix,1,jpg,CC-BY,3547235,e59347b7-8926-4dcb-a62a-8064fb9efd0f,2026-06-28,False,1897.0,1428.0,0,sandercommander,Kevin Jones
+383997490,Hypophthalmichthys molitrix,2,jpg,CC-BY,591320,d97dad11-4e57-4934-8bd6-a5fbc0258547,2024-05-20,False,2048.0,1536.0,0,bobvirag,Bob Virag
+130386384,Hypophthalmichthys nobilis,0,jpeg,CC-BY,3746842,7c60a203-decf-44a9-96d1-ba04b933befe,2021-05-20,False,1039.0,877.0,0,danielbeev,Daniel Beevers
+217009125,Hypophthalmichthys nobilis,1,jpg,CC-BY,506512,0d580f3e-ee2d-4692-abed-d45ad16b5b7e,2022-03-15,False,2048.0,1187.0,0,rejoicegassah,Rejoice Gassah
+440068919,Carassius auratus,0,jpeg,CC-BY,2612084,5552a146-177a-4921-b4d2-f165af6ef1af,2024-10-09,False,2048.0,1536.0,0,cowturtle,Nick Tobler (Cowturtle)
+533562224,Carassius auratus,1,jpg,CC-BY,510111,f4d1fd98-e5e2-4402-84e6-03055787f0f3,2020-07-18,False,2048.0,1455.0,0,moxostoma,
+150907611,Pomoxis nigromaculatus,0,jpeg,CC-BY,473359,694db3ce-12d8-4c02-b63a-93b069f9794d,2021-08-15,False,2048.0,1320.0,0,hanly,Patrick Hanly
+533563076,Pomoxis nigromaculatus,1,jpg,CC-BY,510111,75de3702-83f6-496a-98fe-5cac0f37d878,2020-06-26,False,2048.0,1536.0,0,moxostoma,
+404700357,Pomoxis nigromaculatus,2,jpeg,CC-BY,7067295,068bb82f-44fa-442e-94b7-1edc1df11d47,2024-07-08,False,2048.0,1524.0,0,qfc79,Quinn
+575517704,Pomoxis annularis,0,jpg,CC-BY,2612084,010f0044-5e2d-4ba3-9dc3-50cf89bab80c,2025-10-03,False,2048.0,1536.0,0,cowturtle,Nick Tobler (Cowturtle)
+394691775,Pomoxis annularis,1,jpg,CC0,269952,159d5fe7-5edf-4558-9c7c-60544ee3c6b9,2024-06-14,False,2048.0,1365.0,0,joshuagsmith,Joshua Smith
+750645323,Pomoxis annularis,2,jpg,CC-BY,2384489,c552867b-80e9-400d-806f-0db0f7731b01,2026-10-14,False,2048.0,1536.0,0,andy10000,Andrea Romero
+185594930,Anguilla rostrata,0,jpeg,CC0,4014802,374ecd08-f4b1-492f-859b-73f331bec8e2,2022-03-31,True,2048.0,1536.0,0,nonbinary-naturalist,Nonbinary-Naturalist
+320159,Anguilla rostrata,1,jpg,CC-BY,3406,a55599cf-9def-4597-972f-0efaeff484d7,2013-05-06,False,2048.0,1365.0,0,briangratwicke,Brian Gratwicke
+128995928,Monopterus albus,0,jpg,CC-BY,796553,2531660a-0de9-4587-8972-31ec43e8fa5a,2014-05-25,False,2048.0,1536.0,0,ian_dugdale,Ian Dugdale
+404816254,Monopterus albus,1,jpeg,CC-BY,1438015,2ffbe879-ab69-4393-955d-a28abdc46091,2024-07-08,False,2048.0,1367.0,0,yunglunlin,Yung-Lun Lin
+523677203,Aplodinotus grunniens,0,jpg,CC-BY,510111,7a3c2bfa-3df0-4786-b488-44d2bb7af6fd,2015-06-08,False,1200.0,640.0,0,moxostoma,
+760238096,Aplodinotus grunniens,1,jpg,CC-BY,7067295,520cff28-1ff3-4bd8-b1d8-16658b652980,2026-09-26,False,2048.0,1536.0,0,qfc79,Quinn
+686879674,Aplodinotus grunniens,2,jpg,CC0,7846596,9f8c291d-5702-40ce-b572-33e3a07b56eb,2026-06-26,False,2025.0,1278.0,0,meaningful_name,Brighton Lee
+205878305,Lepisosteus osseus,0,jpeg,CC-BY,549841,f9f761bd-084c-4b29-b785-ef1370348e23,2022-06-13,False,2048.0,1536.0,0,bethofthewoods,Beth Ace
+87310607,Lepisosteus osseus,1,jpg,CC-BY,658956,5f953d58-c5b4-483d-a8a7-86623dabeff5,2016-05-19,False,1716.0,1287.0,0,brendanboyd,
+197408765,Lepisosteus osseus,2,jpg,CC-BY,1112366,29f72df5-9270-4984-b5e4-172f48202b63,2022-05-13,False,1811.0,1751.0,0,hillcraddock,Hill Craddock
+623100994,Lepisosteus oculatus,0,jpg,CC-BY,2907167,e074e3fc-d52f-4b62-951b-ece5181cf32b,2026-03-09,False,1443.0,642.0,0,introspectivebeat,Lexie
+26459586,Lepisosteus oculatus,1,jpeg,CC-BY,22589,0aa92741-9d1e-4eab-ac34-14bf3617fd4a,2018-10-10,False,2048.0,1536.0,0,sambiology,Sam Kieschnick
+294602997,Lepisosteus platyrhincus,0,png,CC0,4107968,aa9d6ef7-f985-4cf6-a5ff-9478479e9617,2023-06-20,False,1280.0,662.0,0,buriedanimal,buriedanimal
+736734874,Lepisosteus platyrhincus,1,jpg,CC-BY,832467,c85fd6a0-d69a-415d-b67d-fb782d0fa89e,2026-09-18,False,2048.0,1536.0,0,melissameadows,Melissa Meadows
+119548728,Esox niger,0,jpg,CC-BY,310151,75feb440-6abe-4393-9feb-daf27dcc917c,2021-04-07,False,2048.0,1365.0,0,ellendale,Elizabeth Green
+66225537,Esox niger,1,jpg,CC0,770125,92ac88cb-e659-41df-9687-9c7e34ed2f7d,2020-04-08,False,1271.0,1214.0,0,nloveland,Nick Loveland
+745530019,Esox niger,2,jpg,CC-BY,1805291,3172f02b-d1d4-48d9-bf3c-680e2c49232a,2026-10-02,False,2048.0,1536.0,0,geosesarma,
+416663566,Esox americanus,0,jpeg,CC-BY,7067295,2b9f1c65-9dfc-4f78-b195-68a853edddad,2024-08-07,False,2048.0,1536.0,0,qfc79,Quinn
+645920162,Esox americanus,1,jpg,CC-BY,1192276,80d0c364-dc9b-4505-bbfa-0cd7e5ce9ec4,2026-04-23,False,2048.0,1365.0,0,ossifrage94,Dean Hester
+97438696,Esox americanus,2,jpg,CC0,637016,95aaa3f3-0801-4690-ad35-c85f754c887b,2020-09-26,True,2048.0,1536.0,0,feroxara,Raven Dandridge
+587575475,Esox lucius,0,jpg,CC0,7454950,96068cba-c336-4dc2-8d1d-4396d639f629,2021-03-14,False,1124.0,476.0,0,exploreremmanuel,David Emmanuel
+4202882,Esox lucius,1,JPG,CC-BY,267179,54219214-548a-4f78-a4b5-35961fb6b1bf,2011-07-30,False,2048.0,1512.0,0,jokurtz,Joseph D Kurtz
+677225235,Esox masquinongy,0,jpg,CC-BY,7623238,87902ec3-6940-4e72-a8f9-1706f7a14509,2026-06-11,False,2048.0,1536.0,0,steven_wang15636,Steven Wang
+464166080,Esox masquinongy,1,jpg,CC-BY,600928,fd65d75a-38c5-4db2-b9c7-801c6f15cd68,2015-09-25,False,933.0,512.0,0,driley,Dan Riley
+335900496,Esox masquinongy,2,jpg,CC-BY,5973479,b98394d6-d03b-4955-b54a-d140c7f45c09,2023-11-18,False,2048.0,1536.0,0,bentleysmom78,Nancy Tulloch
+656189708,Alosa sapidissima,0,jpg,CC0,7846596,2556341c-4c64-4ec5-8fad-28509903d5bc,2026-05-08,False,2048.0,1152.0,0,meaningful_name,Brighton Lee
+470262859,Alosa sapidissima,1,jpg,CC-BY,2213434,9366e2bc-07ee-4784-aaf6-6de2db556fe4,2025-02-15,False,2048.0,1536.0,0,jameslafo,James-LaFontaine
+306195300,Alosa sapidissima,2,jpg,CC-BY,340222,d9747cdf-fafd-406a-aed5-281130d6629a,2023-08-01,False,2048.0,1536.0,0,rynaturalist,Ryan Donnelly
+627525635,Alosa mediocris,0,jpg,CC-BY,10217248,3d6a237a-1470-42a3-98cd-54bea420bd51,2025-03-30,False,1536.0,2048.0,0,reizobk,Reizo Knapp
+470262642,Alosa mediocris,1,jpg,CC-BY,2213434,67d9da55-9d83-4791-93f8-41c4cdef02f5,2025-02-15,False,1536.0,2048.0,0,jameslafo,James-LaFontaine
+322024248,Alosa aestivalis,0,jpeg,CC-BY,1805291,98cd8e9a-28d9-4cfe-94df-5eda8f51ff99,2023-09-22,False,2048.0,1536.0,0,geosesarma,
+200730649,Alosa aestivalis,1,jpg,CC0,637016,549f9aba-ffb8-46a5-80f3-885321a8cad2,2022-05-25,True,2048.0,1536.0,0,feroxara,Raven Dandridge
+442513397,Dorosoma cepedianum,0,jpeg,CC0,269952,90bbc3d4-009f-4843-9e7a-62243c38569f,2024-10-13,False,2048.0,1365.0,0,joshuagsmith,Joshua Smith
+62035109,Dorosoma cepedianum,1,jpg,CC-BY,277496,4c5148cb-3b75-47a0-8bf6-f9058b2537cc,2020-02-22,False,2048.0,1504.0,0,codystricker,Cody Stricker
+115255638,Dorosoma cepedianum,2,jpg,CC-BY,3908595,b1989a44-6b33-48de-bb81-2e11dfc16c6b,2021-03-08,False,2048.0,1152.0,0,rynxs,Ryan Sorrells
+2045353,Dorosoma petenense,0,JPG,CC-BY,22589,c2363e0c-144f-4e01-8228-4d1401178a70,2015-06-24,False,1600.0,1200.0,0,sambiology,Sam Kieschnick
+660408384,Dorosoma petenense,1,jpg,CC0,947744,53351dc7-1891-4a94-9146-90b053680b7b,2026-05-15,False,2048.0,1282.0,0,daniel_e,Daniel Estabrooks
+316788432,Dorosoma petenense,2,jpg,CC0,770125,2e87665c-a7a5-40b7-b967-62ed57de48a6,2023-09-04,False,2048.0,1745.0,0,nloveland,Nick Loveland
+54020182,Ictiobus bubalus,0,jpg,CC-BY,28364,ca4638f4-725c-4530-88fb-c01665dd77d8,2006-07-22,False,2048.0,1308.0,0,dan_johnson,Dan Johnson
+698194651,Ictiobus bubalus,1,jpg,CC0,6475140,073ebef6-7203-411b-9632-61a43d844080,2026-07-09,False,2048.0,1536.0,0,codyvwj,Cody Vue
+671781765,Ictiobus bubalus,2,jpg,CC-BY,3547235,e357df56-d029-4d9f-8797-f28fbac994a9,2026-06-02,False,2048.0,1541.0,0,sandercommander,Kevin Jones
+591127683,Carpiodes cyprinus,0,jpg,CC0,7454950,f3ffc001-6edd-4f88-9e1b-1b0b61717dc2,2021-05-08,False,1973.0,1061.0,0,exploreremmanuel,David Emmanuel
+523591332,Carpiodes cyprinus,1,jpg,CC-BY,510111,0e2de7e9-10c9-42bf-a3d9-d9b819e6a0eb,2010-04-11,False,2048.0,1311.0,0,moxostoma,
+575516522,Carpiodes cyprinus,2,jpg,CC-BY,2612084,7dbdb04d-b23c-4c9b-a9c6-a7db9728c925,2025-10-03,False,2048.0,1536.0,0,cowturtle,Nick Tobler (Cowturtle)
+236409127,Moxostoma collapsum,0,jpeg,CC-BY,2841182,4d3aaf14-4f7f-42bc-93c0-a5bca4f0868d,2008-09-13,True,1600.0,1200.0,0,zm77,
+448708952,Moxostoma collapsum,1,jpeg,CC-BY,5812473,622b2bd3-f772-4ac6-a18f-85af6de9450b,2024-11-07,True,1536.0,2048.0,0,wildlife_lore,Hayes Valentine
+98152523,Moxostoma rupiscartes,0,jpg,CC0,1334078,fc55a9db-7df6-440f-8412-0767cf49509f,2020-09-30,True,2048.0,1536.0,0,sgtbird08,James Hussey
+355361565,Moxostoma rupiscartes,1,jpeg,CC-BY,2841182,16f7f13e-fea0-4787-9332-9da3b8181283,2012-02-10,True,2048.0,1536.0,0,zm77,
+11346320,Minytrema melanops,0,jpg,CC-BY,176029,7435eea8-84de-41e2-9329-7e65502a65a6,2017-09-19,False,2048.0,1365.0,0,mlrosten,Marcus Rosten
+749402180,Minytrema melanops,1,jpg,CC-BY,8353754,f1005aaf-86c7-4f81-841d-78470e0b3476,2026-10-11,False,2048.0,850.0,0,ntho,Nigel Hoadley
+624800879,Minytrema melanops,2,jpg,CC-BY,3547235,a335f3ae-fd48-4431-8b0e-ed5fcf6f8a01,2026-02-26,False,2048.0,1535.0,0,sandercommander,Kevin Jones
+475450118,Lepomis macrochirus,0,jpeg,CC-BY,6749377,90defeb7-c96a-4f53-8aba-931b4612ebe1,2025-03-09,False,2048.0,1534.0,0,tecmonke,Toby
+202109264,Lepomis macrochirus,1,jpeg,CC-BY,25763,766ccaf5-9ae8-4963-a668-1df88d986823,2022-05-19,False,1471.0,819.0,0,leecain,Lee Cain
+504038083,Lepomis macrochirus,2,jpg,CC-BY,8787580,a2d40fbc-e2c8-46c8-a1dc-1004e0e5257e,2025-05-07,True,2048.0,1152.0,0,joshuajohnsonjr,Joshua Johnson
+511031461,Lepomis cyanellus,0,jpg,CC-BY,7128271,f2cb590a-a0cd-44d5-850f-949d66dfbc8d,2025-05-25,False,2048.0,1536.0,0,mr_capgras,Evan
+138446752,Lepomis cyanellus,1,jpg,CC0,770125,99ff6411-ac42-4d04-8504-b9aba16a5787,2021-06-23,False,2048.0,1602.0,0,nloveland,Nick Loveland
+21245910,Lepomis cyanellus,2,jpg,CC-BY,1,b35fa61d-5e13-4067-bbe2-31b617c9644d,2018-07-08,False,2048.0,1365.0,0,kueda,Ken-ichi Ueda
+479745205,Lepomis megalotis,0,jpeg,CC-BY,1192276,eccd2e46-a8b4-4263-b8b5-1652c68ecae4,2025-03-25,False,2048.0,1347.0,0,ossifrage94,Dean Hester
+694059520,Lepomis megalotis,1,jpg,CC-BY,8353754,32e4a34a-6a2a-4b26-8722-f8e4391705c6,2026-07-06,False,2048.0,1536.0,0,ntho,Nigel Hoadley
+408992946,Lepomis megalotis,2,jpeg,CC-BY,7067295,e8cbbad8-2221-404d-a27f-aeaf1e76f781,2024-07-19,False,2048.0,1536.0,0,qfc79,Quinn
+283973624,Lepomis microlophus,0,jpg,CC-BY,6653667,61e145b0-e714-4a44-99ea-39803976f8b0,2022-08-21,False,2048.0,1729.0,0,milaturov,Mila Turov
+416416640,Lepomis microlophus,1,jpeg,CC-BY,1565290,bff89a1e-166c-4874-a055-2ee96918177e,2024-08-06,False,2048.0,1199.0,0,fvl_multispecies,FVL_MULTISPECIES
+199827079,Lepomis microlophus,2,jpg,CC-BY,1558498,96e92bc6-e2c9-45b9-9e11-854337b47b1a,2022-05-22,False,1808.0,1356.0,0,asherhiggins91,Asher P Higgins
+87734476,Lepomis auritus,0,jpg,CC-BY,83313,92594857-56a1-4a5d-897d-96299ce83cf2,2020-07-26,False,2048.0,1365.0,0,kristofz,Kristof Zyskowski
+138471483,Lepomis auritus,1,jpg,CC0,770125,e5bfea9e-4398-4050-8cb1-e3f0e5496fce,2021-06-23,False,2048.0,1536.0,0,nloveland,Nick Loveland
+581487123,Lepomis auritus,2,jpg,CC-BY,8787580,17491544-7940-4406-9959-43ef3856ea76,2025-10-16,True,2048.0,1136.0,0,joshuajohnsonjr,Joshua Johnson
+541559121,Lepomis punctatus,0,jpg,CC-BY,1565290,fdecc1f2-a3a9-4315-a42e-f1185484d8c3,2025-07-23,False,2048.0,1213.0,0,fvl_multispecies,FVL_MULTISPECIES
+104523243,Lepomis punctatus,1,jpg,CC0,637016,e034fb32-4a83-497c-b145-4f28a7e4d8d7,2020-11-15,True,2048.0,1536.0,0,feroxara,Raven Dandridge
+339798819,Lepomis punctatus,2,jpeg,CC-BY,2907167,8630866b-8b81-4132-bc6c-29170232e35b,2023-12-08,False,1898.0,1772.0,0,introspectivebeat,Lexie
+120355549,Lepomis miniatus,0,jpeg,CC-BY,22589,2d3b5767-5f7d-4b21-ac86-83ed50de8736,2021-04-10,False,2048.0,1536.0,0,sambiology,Sam Kieschnick
+101524743,Lepomis miniatus,1,jpg,CC0,770125,4d0bf870-e0f4-4139-8fd9-a362e85c5088,2020-10-22,False,2048.0,1534.0,0,nloveland,Nick Loveland
+173289615,Lepomis miniatus,2,jpg,CC-BY,747853,18834ce5-3f00-4e62-b2ad-0d24e4684877,2021-12-22,False,2048.0,1109.0,0,toffner,Tia Offner
+62802317,Lepomis gulosus,0,jpg,CC0,770125,e74224a8-8652-49ad-9223-36baacad05af,2020-03-05,False,2048.0,1536.0,0,nloveland,Nick Loveland
+17034728,Lepomis gulosus,1,jpeg,CC-BY,31101,65c2e12d-0f5e-4695-a563-0f6519e90667,2018-04-29,False,2048.0,1536.0,0,ilouque,Irvin Louque
+520428503,Lepomis gulosus,2,jpg,CC-BY,7067295,cb2efe3e-6437-4723-b2b0-c7d192a5b5f9,2025-06-13,False,2048.0,1064.0,0,qfc79,Quinn
+115195195,Lepomis marginatus,0,jpeg,CC-BY,510111,442071e6-7dcf-433f-a3be-3696d0d52f52,2017-06-12,False,2048.0,1117.0,0,moxostoma,
+432878943,Lepomis marginatus,1,jpeg,CC-BY,3242626,bae840c7-71f5-4e12-a4df-5f6658017d71,2024-09-19,False,1049.0,644.0,0,drnancyjackson,
+90013527,Lepomis marginatus,2,jpg,CC0,637016,38092171-96f9-4c0a-bc72-f2b9f3ed5022,2020-08-14,True,2048.0,1536.0,0,feroxara,Raven Dandridge
+533562932,Lepomis gibbosus,0,jpg,CC-BY,510111,75321d2b-555b-44b1-ab8a-f120d0f76ab8,2020-07-05,False,2048.0,1738.0,0,moxostoma,
+487448661,Lepomis gibbosus,1,jpg,CC0,303154,9965e428-a769-4fe6-8378-631014116f67,2025-04-17,False,2048.0,1536.0,0,asavermeulen,Asa Vermeulen
+42049364,Lepomis gibbosus,2,jpg,CC-BY,1029721,4db8ca1a-cce7-4172-a76e-6debfb9e013e,2019-06-15,False,2048.0,1365.0,0,owenstrickland,Owen Strickland
+597329717,Centrarchus macropterus,0,jpg,CC-BY,2907167,fed26d20-576e-4f4e-96ce-0904ef485417,2025-12-04,False,1275.0,760.0,0,introspectivebeat,Lexie
+364439644,Centrarchus macropterus,1,jpeg,CC-BY,4686373,5e371678-980c-4a87-8ea7-04295a4cd9bf,2024-04-06,False,2048.0,1536.0,0,zakqaryroy,Zakqary Roy
+15570650,Centrarchus macropterus,2,jpeg,CC-BY,175009,bef67749-f690-41e3-9abb-c77ea5af0ba6,2018-04-13,False,1920.0,1440.0,0,jujurenoult,Julien Renoult
+331997443,Ambloplites rupestris,0,jpeg,CC-BY,7570815,6047bff3-a8bf-42db-a523-1845ee2f2beb,2023-09-10,False,1450.0,708.0,0,cheems_loaf,Seth
+417893267,Ambloplites rupestris,1,jpeg,CC-BY,7067295,710f4fa9-9e0d-44ca-9748-b56778405f77,2024-08-10,False,2048.0,1536.0,0,qfc79,Quinn
+385701693,Ambloplites rupestris,2,jpg,CC0,1334078,547c8807-e08b-407e-9d71-f9661deb7fa4,2024-05-23,True,2048.0,1536.0,0,sgtbird08,James Hussey
+594456182,Ambloplites ariommus,0,jpg,CC-BY,7623238,f3d594c0-2dda-481b-8fc3-0068edb32e67,2025-11-21,False,2048.0,1214.0,0,steven_wang15636,Steven Wang
+730945508,Ambloplites ariommus,1,jpg,CC-BY,5530701,61029bc7-8b8f-4283-bb4a-b2587a7a0370,2026-09-07,False,2048.0,1536.0,0,gojilynx,Gojilynx
+353901103,Ambloplites ariommus,2,jpeg,CC-BY,2841182,513c5d38-3f46-4d1a-9cf9-5c6aefabe601,2016-10-19,True,1920.0,1080.0,0,zm77,
+671125457,Acantharchus pomotis,0,jpg,CC-BY,2056536,75091484-e0a2-4721-85a6-4de1b6c2661f,2026-06-01,False,2048.0,1645.0,0,sean349,Sean D Sipple
+597323421,Acantharchus pomotis,1,jpg,CC-BY,2841182,87eb3017-6798-4494-a5a6-0e8609d9657f,2007-06-24,False,2048.0,1536.0,0,zm77,
+288692529,Acantharchus pomotis,2,jpeg,CC-BY,4686373,f044a562-62e7-4b1d-87fc-24346a67a124,2023-06-10,False,2048.0,1536.0,0,zakqaryroy,Zakqary Roy
+35693346,Salvelinus fontinalis,0,jpg,CC-BY,1352532,24a38369-d93e-4143-b828-fd1b960325b8,2016-04-24,False,1493.0,1205.0,0,kirk_gardner,kirk gardner
+547238850,Salvelinus fontinalis,1,jpg,CC-BY,3627723,079b9c73-161f-4ac7-854a-e095e19f9e08,2025-08-03,False,2048.0,1536.0,0,woodlandbrother,Logan Young
+281284326,Salvelinus fontinalis,2,jpeg,CC-BY,4686373,1604bec2-5465-4693-bf45-c3a34c7aa2bd,2023-05-19,False,2048.0,1536.0,0,zakqaryroy,Zakqary Roy
+261345928,Salmo trutta,0,jpeg,CC-BY,4686373,6d6a2b88-501e-482a-be4c-65c6f6807c27,2023-03-18,False,2048.0,1368.0,0,zakqaryroy,Zakqary Roy
+48930710,Salmo trutta,1,jpeg,CC-BY,1352532,c3f29c7e-8169-4de9-abcd-4a2af4df5162,2017-01-01,False,1000.0,561.0,0,kirk_gardner,kirk gardner
+666237768,Salmo trutta,2,jpg,CC0,770125,b7964e95-4301-4312-8fc7-cbf30948d4c5,2026-05-24,False,1536.0,2048.0,0,nloveland,Nick Loveland
+30447550,Oncorhynchus mykiss,0,jpeg,CC-BY,875456,03875110-21a7-4da5-a3e8-7baa9c5c63be,2016-09-03,False,1768.0,1246.0,0,mcferny,Lauren McLaurin
+460676115,Oncorhynchus mykiss,1,jpg,CC-BY,264009,167eccc0-a0a7-4860-b1a1-e3ebbc30d81e,2024-12-30,False,1742.0,1306.0,0,ck2az,CK2AZ
+59244966,Oncorhynchus mykiss,2,jpg,CC0,770125,057267fe-07e2-4609-bac5-e23c6cc95b92,2020-01-07,False,2048.0,1536.0,0,nloveland,Nick Loveland
+731593225,Sander vitreus,0,jpg,CC-BY,439008,e147bfb9-5a7a-499b-9e6f-3294b1b28a5c,2026-04-24,False,2048.0,1153.0,0,noskcaj55,Patrick Jackson
+363834921,Sander vitreus,1,jpeg,CC-BY,7067295,4e6cd8f5-e552-45a7-a9ff-1c0f55444276,2024-04-06,False,2048.0,1536.0,0,qfc79,Quinn
+19288148,Sander vitreus,2,jpeg,CC-BY,1006060,d0cd5a4f-7132-4225-b793-5edb4e24e46d,2018-06-06,False,2048.0,1536.0,0,benoitrenaud,Benoit Renaud
+575517221,Sander canadensis,0,jpg,CC-BY,2612084,40123c92-730c-4eed-9bc8-0ea7a22e0fa7,2025-10-03,False,2048.0,1536.0,0,cowturtle,Nick Tobler (Cowturtle)
+502014796,Sander canadensis,1,jpg,CC0,7846596,7cf5d89a-7856-4390-bdb3-87f3a0c916ea,2023-06-11,False,2048.0,1536.0,0,meaningful_name,Brighton Lee
+152044423,Sander canadensis,2,jpeg,CC-BY,824054,7b8c5e3e-bafa-4060-8acb-f85bee83dd2c,2021-08-10,False,2048.0,1536.0,0,eric-schmitty,Eric Schmidt
+531570932,Perca flavescens,0,jpg,CC-BY,8342014,6df80292-3362-4831-a33e-3461c5335534,2025-07-04,False,2048.0,646.0,0,johnny68996,Johnny C
+31732947,Perca flavescens,1,jpeg,CC0,264097,74cc5f86-5cae-4db1-8212-b18792e57ab1,2009-07-27,False,2048.0,1536.0,0,allan7,Allan Harris
+533177218,Perca flavescens,2,jpg,CC-BY,510111,bc4e55be-5a77-476f-a736-64444c940fca,2019-06-02,False,2048.0,894.0,0,moxostoma,
+18026160,Oreochromis niloticus,0,jpeg,CC-BY,86816,676b2542-98ea-40a7-87cd-8e7a08e9b085,2018-05-15,False,2048.0,1152.0,0,jschavez1,Juan Chavez
+695293608,Oreochromis niloticus,1,jpg,CC-BY,2610832,0a3f4c01-31c7-42bb-9fa9-eacafc15b80f,2026-06-20,False,2048.0,1069.0,0,sisor,
+403020792,Oreochromis niloticus,2,jpg,CC-BY,7630137,e16c4bc9-a41f-4e1b-8845-ba31dc93d8cf,2024-07-04,False,1536.0,2048.0,0,kaimurphy,Kai Murphy
+52692940,Oreochromis aureus,0,jpeg,CC-BY,733492,16c139b5-5e42-4390-9c8e-80946696d521,2017-03-02,False,2048.0,1346.0,0,kenwood_phil_and_margaret,Philip Schaeffer
+475005331,Oreochromis aureus,1,jpg,CC-BY,1587242,4519e6dc-7804-47d6-ac94-10377fe79509,2025-03-08,False,1536.0,2048.0,0,jodoodles,Josie Dowd
+223786222,Acipenser brevirostrum,0,jpeg,CC0,1550964,537f88bd-d0d6-4248-80ac-90713965e134,2022-08-19,False,2048.0,1485.0,0,jeffcherry,
+18881673,Acipenser brevirostrum,1,jpg,CC0,341653,86180fc2-a943-42f5-b3ec-98941a3ee8bd,2018-05-28,False,2048.0,1229.0,0,irag,Ira Gershenhorn
+365665046,Acipenser oxyrinchus,0,png,CC-BY,4686373,32f19d48-a343-41a6-9742-f91accc4bbb7,2024-04-09,False,2048.0,1536.0,0,zakqaryroy,Zakqary Roy
+56827832,Acipenser oxyrinchus,1,jpeg,CC-BY,2269559,ff367f9d-3419-403e-a216-f5afa199c32d,2019-11-23,False,2048.0,1152.0,0,inbetweenbays,
+31710037,Acipenser fulvescens,0,jpg,CC0,239969,2d3d8eaf-b795-4780-a081-d66b32ac19eb,2015-04-27,False,978.0,392.0,0,carterdorscht,Carter Dorscht
+22806098,Acipenser fulvescens,1,jpg,CC0,497196,740dbbd9-a71f-4b1d-b009-896ceb77e294,2017-09-29,False,2048.0,1536.0,0,jlallaman,Josh
+320032062,Mugil cephalus,0,jpeg,CC-BY,1805291,e91578a6-1537-475f-840e-514a10641350,2023-09-15,False,2048.0,1536.0,0,geosesarma,
+601790268,Mugil cephalus,1,jpg,CC-BY,269028,2b170793-8465-4af7-bb87-8a61b0391822,2025-12-22,False,2048.0,1394.0,0,ppluxo_joseuz,Jose Luis Leon de la Luz
+160765468,Mugil curema,0,jpeg,CC-BY,747853,651e0f2c-63d8-4792-86ae-f5740acf5d53,2021-09-27,False,2048.0,743.0,0,toffner,Tia Offner
+755760226,Mugil curema,1,jpg,CC-BY,832467,22d14e07-6934-45af-a036-388dfc7d28b3,2026-10-25,False,2048.0,1536.0,0,melissameadows,Melissa Meadows
+282847875,Mugil curema,2,jpeg,CC-BY,22589,227e6755-f4fe-44c7-b0d5-3b542e48a27f,2023-05-20,False,1600.0,1200.0,0,sambiology,Sam Kieschnick
+740661876,Notemigonus crysoleucas,0,jpg,CC-BY,8353754,775beb8c-506b-4d97-9a1b-d28e1bd63fbc,2026-09-25,False,2048.0,1536.0,0,ntho,Nigel Hoadley
+533561737,Notemigonus crysoleucas,1,jpg,CC-BY,510111,ef793338-9a94-457c-b692-4bf0d1b04b10,2020-06-20,False,1911.0,1059.0,0,moxostoma,
+181442124,Notemigonus crysoleucas,2,jpeg,CC0,264097,3e073cfb-2b75-445f-b2d6-70303c720844,2019-06-17,False,2048.0,1536.0,0,allan7,Allan Harris
+285897198,Semotilus atromaculatus,0,jpeg,CC-BY,4686373,c47838eb-5a1d-44ce-883a-898ad925f73c,2023-06-02,False,2048.0,1536.0,0,zakqaryroy,Zakqary Roy
+396167243,Semotilus atromaculatus,1,jpeg,CC-BY,6855620,a2b56433-460e-4ac1-b7b2-cce742a43ce0,2024-06-18,False,2048.0,1536.0,0,drevel,Kyle Eveleth
+282061432,Semotilus atromaculatus,2,jpeg,CC-BY,1014628,e9fe926b-2ebf-4419-9a03-fe01632d63d3,2023-05-16,False,2048.0,1462.0,0,slamonde,Steven Lamonde
+288356690,Seriola dumerili,0,jpeg,CC-BY,4633482,58ccdf1d-133d-4afc-9c23-989508fa8c06,2023-06-09,False,2048.0,1542.0,0,portulaca,
+470827850,Seriola dumerili,1,jpg,CC0,3550339,bfa12a66-1f45-4816-afce-047c6e9bf01d,2025-02-11,False,2048.0,1020.0,0,jeanpaulboerekamps,Jean-Paul Boerekamps
+428266720,Seriola dumerili,2,jpeg,CC-BY,772325,817250ea-f972-4b9f-a5ee-9fa8c7ed915b,2024-09-07,False,2048.0,1535.0,0,benjobson,Ben Jobson
+48146626,Seriola rivoliana,0,jpg,CC-BY,551818,6cb81d1a-3020-43ad-a27a-f6c05434103d,2019-08-12,False,2048.0,1541.0,0,tom_reed,Tom Reed
+215083333,Seriola rivoliana,1,jpeg,CC-BY,292007,15731c75-e14f-47f9-ad94-42afb2a691a2,2022-07-16,False,2048.0,1536.0,0,ryan84,Ryan Watson
+674215808,Seriola rivoliana,2,jpg,CC-BY,8353754,2950838f-35a0-487f-a3b2-c6a2a58da63b,2026-06-03,False,2048.0,1478.0,0,ntho,Nigel Hoadley
+613259466,Seriola fasciata,0,jpg,CC-BY,2213434,75505ea9-6d21-43ac-ab1f-6a1c6913356c,2026-02-04,False,1536.0,2048.0,0,jameslafo,James-LaFontaine
+223485505,Seriola zonata,0,jpeg,CC-BY,292007,0530f710-7cd8-4957-84b5-6e730e151738,2022-08-18,False,2048.0,1536.0,0,ryan84,Ryan Watson
+431442387,Seriola zonata,1,jpeg,CC-BY,2213434,a0227aaf-5f41-4624-9458-e666e6431919,2024-08-10,False,1536.0,2048.0,0,jameslafo,James-LaFontaine
+755537794,Micropogonias undulatus,0,jpg,CC-BY,8353754,512b92c8-dcd5-4c83-a720-7157cd80fa08,2026-10-24,False,2048.0,1538.0,0,ntho,Nigel Hoadley
+508250604,Micropogonias undulatus,1,jpg,CC0,637016,53c9276e-5d04-4043-b15b-075cd13a084d,2025-05-18,False,2048.0,1542.0,0,feroxara,Raven Dandridge
+312274524,Micropogonias undulatus,2,jpg,CC-BY,747853,fca43d55-0edc-4484-9b63-35360a292936,2023-08-19,False,2048.0,1830.0,0,toffner,Tia Offner
+335460464,Makaira nigricans,0,jpg,CC-BY,5334941,b3cb7178-1a34-49f2-b6d9-a81371ee4798,2023-11-10,False,1903.0,1814.0,0,quokka2,Debra Baker
+636451030,Kajikia albida,0,jpg,CC-BY,4946124,6455846c-175f-49c0-ac75-f9d2de3e4d98,2026-02-19,False,2014.0,1133.0,0,rjtizard,
+558724482,Istiophorus platypterus,0,jpg,CC-BY,2213434,1172354f-c9a0-46eb-a8da-28e132c23315,2025-08-27,False,2048.0,1536.0,0,jameslafo,James-LaFontaine
+459954919,Istiophorus platypterus,1,jpeg,CC-BY,3377371,c0db7dde-e48f-4794-8ec8-56546d2c929e,2024-12-21,False,2048.0,1536.0,0,navaneethsinigeorge,Navaneeth Sini George
+366174127,Pogonias cromis,0,jpeg,CC-BY,3547235,13cda52c-7406-4568-aae7-778dcc762999,2024-04-12,False,2048.0,1047.0,0,sandercommander,Kevin Jones
+602165717,Pogonias cromis,1,jpg,CC-BY,2213434,05174151-85a8-408c-b110-3665e9843331,2025-12-23,True,1875.0,2048.0,0,jameslafo,James-LaFontaine
+5865472,Pogonias cromis,2,jpg,CC0,315502,077a4e01-571d-417c-b72f-f47d2aa18e39,2016-12-22,False,2048.0,1536.0,0,ruggedbynature,John Fones
+711309870,Centropristis striata,0,jpg,CC-BY,251195,20c5308e-f2d7-40c2-9348-eedae085e347,2026-08-04,False,2048.0,906.0,0,bluecrab,
+461062908,Centropristis striata,1,jpeg,CC-BY,7067295,36a71667-fb3a-44b0-95a2-d58c911f43b8,2025-01-01,False,1341.0,847.0,0,qfc79,Quinn
+15366882,Centropristis striata,2,jpeg,CC-BY,292007,1de447ff-909d-43fc-aabc-0f5a8729a6e0,2018-04-14,False,2048.0,1536.0,0,ryan84,Ryan Watson
+317998615,Pomatomus saltatrix,0,jpeg,CC-BY,1805291,367993d7-8925-47e4-abb3-0b48f5778b5f,2023-09-08,False,2048.0,1536.0,0,geosesarma,
+391760481,Pomatomus saltatrix,1,jpeg,CC0,218014,2e4846ce-9403-4435-b492-f8d2790e04d8,2024-06-07,False,1605.0,2048.0,0,conhawn,Conway Hawn
+107021407,Rachycentron canadum,0,jpg,CC-BY,9570,a91fb5fb-e0aa-42fe-ada1-9e6693a076b8,2006-06-24,False,1280.0,960.0,0,mduran,Mike Duran
+610640829,Rachycentron canadum,1,jpg,CC-BY,7673406,5ec8f227-448f-4c02-add2-c659d155da88,2026-01-25,False,2048.0,993.0,0,jamesh111,James H
+378937044,Coryphaena hippurus,0,jpeg,CC-BY,793005,7752739b-f33e-4495-aca4-052448e62fff,2024-03-02,False,2048.0,1536.0,0,twan3253,Tim
+178653930,Coryphaena hippurus,1,jpg,CC0,1363705,e4dddeb1-916d-4f46-88ed-eeb968da123e,2020-07-15,False,2016.0,593.0,0,dominicalianelli,Dominic Alianelli
+198781215,Coryphaena hippurus,2,jpeg,CC-BY,292007,5133fdbc-194e-4081-8394-dd6d4aa578d2,2022-05-17,True,2048.0,1536.0,0,ryan84,Ryan Watson
+705766704,Coryphaena equiselis,0,jpg,CC-BY,7630137,e9419b76-ce7c-4f53-b627-dd5311f7bd1f,2026-07-26,False,1536.0,2048.0,0,kaimurphy,Kai Murphy
+2223650,Paralichthys lethostigma,0,jpg,CC-BY,32993,149cc405-a815-42b6-b145-9397d1def1a4,2015-08-03,False,2048.0,1536.0,0,c_h_hemphill,CH Hemphill
+627404987,Paralichthys lethostigma,1,jpg,CC-BY,10217248,d22c908d-fd1c-477e-9714-241fe25c949c,2020-06-10,False,2048.0,1428.0,0,reizobk,Reizo Knapp
+299909763,Paralichthys lethostigma,2,jpg,CC-BY,516268,69a58faf-71a8-4550-8df7-bb251005018f,2023-07-13,False,2048.0,1536.0,0,bobby23,Bobby McCabe
+551582824,Paralichthys dentatus,0,jpg,CC0,435115,7ac10fa3-009b-4296-83af-82b3ba191ce9,2025-08-12,False,1536.0,2048.0,0,cwyse,Chris Wyse
+391753531,Paralichthys dentatus,1,jpeg,CC0,218014,ff045dee-c0ce-42b2-9ba7-c6d6011f6fb9,2024-06-07,False,2048.0,1615.0,0,conhawn,Conway Hawn
+291033605,Paralichthys dentatus,2,jpeg,CC-BY,1139613,89ddb164-65bc-4c97-a6de-a8c7f5d0ae6c,2023-06-15,False,2048.0,1536.0,0,ecovore,
+699126986,Paralichthys albigutta,0,jpg,CC-BY,2610832,128c2dca-df61-48e2-8f4b-16b5168202db,2026-06-27,False,2048.0,994.0,0,sisor,
+346042906,Paralichthys albigutta,1,jpeg,CC-BY,7067295,27722f68-b259-4cfb-8586-42ceb8421084,2023-12-23,False,1024.0,762.0,0,qfc79,Quinn
+382437514,Paralichthys albigutta,2,jpg,CC-BY,4096085,b0101adc-398c-4e74-ba5e-1659ab8e4f88,2024-05-17,False,2048.0,1536.0,0,archerjones,Archer Jones
+457284207,Mycteroperca microlepis,0,jpg,CC-BY,7067295,cdfbdafa-05b4-4bb8-8da0-dc741a399186,2020-11-27,False,2048.0,1152.0,0,qfc79,Quinn
+130312224,Mycteroperca microlepis,1,jpg,CC-BY,188597,481effaf-78d6-4cbe-a147-d675afa42dc3,2014-01-03,False,2048.0,1536.0,0,gonodactylus,Rose Zappa
+130293914,Mycteroperca bonaci,0,jpg,CC-BY,188597,96f673e6-1523-4f94-9aec-73008d42b654,2014-01-03,False,2048.0,1536.0,0,gonodactylus,Rose Zappa
+602833581,Mycteroperca bonaci,1,jpg,CC-BY,683002,ddc833c5-433d-42f9-a96e-306ce28b15fb,2025-12-24,False,2048.0,1536.0,0,josh_noseworthy,Josh Noseworthy
+71786652,Mycteroperca bonaci,2,jpeg,CC0,311809,1d7b4643-0cd6-4420-b486-9846df1eb364,2008-10-20,False,2048.0,1536.0,0,henrya,TheMongrelKoi
+586136183,Mycteroperca phenax,0,jpg,CC-BY,2213434,5b6dc676-3c18-469a-9142-3775bda5a4ae,2025-10-29,False,1536.0,2048.0,0,jameslafo,James-LaFontaine
+409309789,Mycteroperca phenax,1,jpeg,CC-BY,4686373,472607c5-44b8-432c-a50e-8a26a96cc3df,2024-07-19,False,2048.0,1896.0,0,zakqaryroy,Zakqary Roy
+513656642,Epinephelus morio,0,jpg,CC-BY,3081415,5d2d0d3e-9863-445a-8132-6ba81ff2a416,2018-06-08,False,1804.0,1576.0,0,jeffdc,Jeff Clark
+346369266,Epinephelus morio,1,jpeg,CC-BY,7067295,513a93a8-019b-4b8f-8343-5978fa471688,2023-12-27,False,901.0,580.0,0,qfc79,Quinn
+438498908,Epinephelus itajara,0,jpeg,CC-BY,2213434,ccc21321-a4e0-4ede-ac93-d12ac407d119,2024-10-04,False,2048.0,1536.0,0,jameslafo,James-LaFontaine
+332006185,Epinephelus itajara,1,jpeg,CC-BY,5759209,834c17c5-c0f4-43f1-8928-1b82e13520ee,2014-10-12,False,2048.0,1365.0,0,rvasconcellos,R Vasconcellos
+465630335,Epinephelus itajara,2,jpeg,CC-BY,1850732,b12a96c7-df88-49e7-9d9b-efcfafc83ff6,2025-01-16,False,2048.0,1152.0,0,djscho,Dan Schofield
+386016792,Scomberomorus cavalla,0,jpeg,CC-BY,6509946,cc5f2632-3499-4ea3-93fb-c5b7a7889ff1,2024-05-25,False,2048.0,1153.0,0,shearwaters,Shearwaters
+586137079,Scomberomorus cavalla,1,jpg,CC-BY,2213434,1f46daeb-aa18-45cf-a0fd-225f5686a7d9,2025-10-29,False,1536.0,2048.0,0,jameslafo,James-LaFontaine
+57290246,Scomberomorus cavalla,2,jpg,CC-BY,83313,9565eac9-c583-463a-9466-656e2f755aca,2019-11-25,False,2048.0,1268.0,0,kristofz,Kristof Zyskowski
+309872316,Scomberomorus maculatus,0,jpg,CC-BY,347,c4d8db61-d566-4455-b917-d6d6164a3200,2023-08-11,False,1998.0,665.0,0,wingedwolfpsion,Donna Fernstrom
+369952308,Scomberomorus maculatus,1,jpeg,CC0,947744,77769d46-8908-4898-839a-aef831ec7033,2024-04-23,False,2048.0,1152.0,0,daniel_e,Daniel Estabrooks
+562021582,Scomberomorus maculatus,2,jpg,CC-BY,112499,f1fb741b-4097-4a4a-93a1-a34b848f2e7e,2025-09-03,False,2048.0,1082.0,0,bmac922,Brandon McCracken
+580392678,Scomberomorus regalis,0,jpg,CC0,2920959,7a6781de-8d34-4fa7-afbf-457f7afac71b,2025-10-13,False,2048.0,1536.0,0,jujuwild,Justin Philbois
+637896559,Scomberomorus regalis,1,jpg,CC-BY,1850732,a32cf058-c647-4d80-9b84-25191ae1d7b8,2026-04-05,False,2048.0,1536.0,0,djscho,Dan Schofield
+580289217,Scomberomorus regalis,2,jpg,CC-BY,1476120,4ff1eff2-47b1-43b6-97ff-5f8bccdb092e,2025-09-28,False,2048.0,1320.0,0,opisska,Jan Ebr &amp; Ivana Ebrová
+178263201,Acanthocybium solandri,0,jpeg,CC-BY,1418277,3ca30671-6bbb-40e5-b3ee-61c65741dfd2,2021-08-13,False,2048.0,1536.0,0,alinamartin,Alina Martin
+150764145,Acanthocybium solandri,1,jpg,CC-BY,264913,54bd20a3-031e-4125-8272-1c6250ebda1a,2021-08-14,False,2048.0,1756.0,0,ash2016,Ashwin Srinivasan
+263342862,Sciaenops ocellatus,0,jpeg,CC0,3325603,1ab221ac-e197-48b7-9292-386e4ea73d50,2023-03-27,True,2048.0,1537.0,0,efalquet,Etienne Falquet
+628754620,Sciaenops ocellatus,1,jpg,CC-BY,5789328,9d2b8029-985d-4a23-9a21-99226abc2165,2015-03-16,False,1126.0,660.0,0,smeckert,
+580740778,Sciaenops ocellatus,2,jpg,CC-BY,912605,37f7e1df-32af-4b1f-b495-6102e3489e43,2024-12-24,False,2048.0,2048.0,0,kodiakgarden,Dan Vickers
+666759015,Pagrus pagrus,0,jpg,CC-BY,169494,8a5aeb72-689c-4b5e-884d-ac1a658a05cf,2026-05-25,False,1600.0,899.0,0,franciscodocampo,franciscodocampo
+188241882,Pagrus pagrus,1,jpeg,CC-BY,170569,701fd1c2-ba5d-4c9e-94ea-40737b098899,2022-04-15,False,2048.0,1536.0,0,edorazzetti,Edoardo Razzetti
+593036448,Pagrus pagrus,2,jpg,CC-BY,2213434,4d01c3cb-4653-47ed-b6f0-bc34da7e16db,2025-11-19,False,1536.0,2048.0,0,jameslafo,James-LaFontaine
+202743126,Lutjanus campechanus,0,jpg,CC-BY,3003602,88197e2a-8f7b-4ca3-a23e-dc138cdeba19,2017-11-11,False,1554.0,1135.0,0,birdingtexan,Chet Burrier
+588648073,Lutjanus campechanus,1,jpg,CC-BY,2678210,3a4cc313-6285-43d9-8587-d9bdf10bb83c,2018-05-22,False,641.0,1139.0,0,angriestnaturalist,AngriestNaturalist
+234084298,Lutjanus campechanus,2,jpg,CC-BY,747853,5b1b4b74-7750-4ec2-b2e6-dc1d9538fcc5,2022-09-30,False,2048.0,999.0,0,toffner,Tia Offner
+658667030,Lutjanus griseus,0,jpg,CC-BY,2610832,c1a9fa82-62af-4e1e-94ca-ffcc87c0bff5,2026-04-19,False,2048.0,1074.0,0,sisor,
+453819019,Lutjanus griseus,1,jpeg,CC0,7454950,f3290d2b-dc19-47d1-a5ef-c3aa0224cc28,2024-11-27,False,2048.0,1536.0,0,exploreremmanuel,David Emmanuel
+462415233,Lutjanus griseus,2,jpg,CC0,7846596,8221288a-e833-49ed-b566-0438cd5c7b23,2025-01-05,False,2048.0,1542.0,0,meaningful_name,Brighton Lee
+739596351,Lutjanus synagris,0,jpg,CC-BY,8353754,3ce6ee6b-60e7-4b02-b9e9-ef678a613762,2026-09-23,False,2048.0,1538.0,0,ntho,Nigel Hoadley
+462574491,Lutjanus synagris,1,jpg,CC0,7846596,03769591-fd22-4dbe-8c1e-94f5e2fd7a29,2025-01-07,False,2048.0,1542.0,0,meaningful_name,Brighton Lee
+342736276,Lutjanus synagris,2,jpeg,CC-BY,7067295,aab290d4-8a99-48e8-8a6c-a7d4f685085f,2023-12-26,False,2048.0,1536.0,0,qfc79,Quinn
+148781319,Rhomboplites aurorubens,0,jpg,CC-BY,1698153,40da6eef-2d74-4fe1-9060-766c989a7c91,2021-06-23,False,2048.0,1536.0,0,eduzuniga,Jaime Eduardo García Zúñiga
+422288565,Rhomboplites aurorubens,1,jpeg,CC-BY,2213434,94b98650-3553-438e-84d8-87bbcc3368cb,2024-08-21,False,1536.0,2048.0,0,jameslafo,James-LaFontaine
+263174640,Archosargus probatocephalus,0,jpg,CC-BY,905925,876b7ee2-717c-4f2e-a45e-27b803b7a732,2023-03-23,False,2048.0,1151.0,0,freeasabird289,Laura Liedtke
+548093266,Archosargus probatocephalus,1,jpg,CC-BY,251195,9d3969e5-5807-493c-95da-a979b93e7cfc,2025-08-04,False,2048.0,1536.0,0,bluecrab,
+202743634,Archosargus probatocephalus,2,jpg,CC-BY,3003602,733fdd4c-22f7-4624-96a2-322d52c827e3,2017-11-11,False,1934.0,1462.0,0,birdingtexan,Chet Burrier
+219911893,Leiostomus xanthurus,0,jpg,CC-BY,2850982,a4f54cf8-349f-4c79-956b-5062ee729d3e,2022-06-04,False,1200.0,800.0,0,tomfeild,Tom Field
+670600748,Leiostomus xanthurus,1,jpg,CC-BY,7822046,866e9464-62eb-4031-a4f0-a9e0b7be772e,2026-05-31,False,1536.0,2048.0,0,vicwildlife,Victor Perez Jr
+96972848,Leiostomus xanthurus,2,jpg,CC-BY,356634,2969190c-7abd-47a9-ab29-3a8d6e235af6,2020-09-24,False,2048.0,1536.0,0,tkirk304,Tim
+745678756,Cynoscion nebulosus,0,jpg,CC-BY,3817102,f764d2a8-00d2-4cfc-bc9c-37f38993e78f,2026-10-04,True,2048.0,1542.0,0,adam_olsen,Adam Olsen
+715296853,Cynoscion nebulosus,1,jpg,CC-BY,2471523,b7ce6430-890e-495e-8071-5fc5fe049cf7,2026-08-04,False,2048.0,1024.0,0,matthewinabinett,Matthew Inabinett
+120803058,Cynoscion nebulosus,2,jpeg,CC-BY,747853,515968d3-afac-4b4d-bd17-efbb437d9a19,2021-04-11,False,2048.0,760.0,0,toffner,Tia Offner
+414046070,Cynoscion regalis,0,jpeg,CC-BY,251195,3d42abd3-af08-4e9c-9792-7c9d81ddceff,2024-07-31,False,1656.0,735.0,0,bluecrab,
+720968544,Cynoscion regalis,1,jpg,CC-BY,2056536,8fb16dbd-3650-40b6-9a3e-623d356d3845,2026-08-21,False,2048.0,1536.0,0,sean349,Sean D Sipple
+468941882,Megalops atlanticus,0,jpg,CC0,3550339,87174e74-ed22-4668-936c-b98cb2e6e1fd,2025-02-07,False,2048.0,699.0,0,jeanpaulboerekamps,Jean-Paul Boerekamps
+113338651,Megalops atlanticus,1,jpg,CC-BY,2850982,a21b7ba0-2964-418d-9b6c-61accac0a808,2021-02-07,False,2048.0,1365.0,0,tomfeild,Tom Field
+56277155,Lobotes surinamensis,0,jpg,CC-BY,541253,8557472f-adc2-4d21-b461-75b95422d0b7,2019-11-14,False,2000.0,1125.0,0,franzanth,Franz Anthony
+610160071,Lobotes surinamensis,1,jpg,CC-BY,1476120,29523a22-05c0-4a1c-bd1d-9d38787426a8,2025-12-26,False,2048.0,1623.0,0,opisska,Jan Ebr &amp; Ivana Ebrová
+573935494,Menticirrhus americanus,0,jpg,CC-BY,276815,cab4ce99-3e45-43c2-8086-e163b8a3fd96,2025-09-29,False,2048.0,1496.0,0,edwardrice,Edward Ricemeyer
+11695957,Menticirrhus americanus,1,jpeg,CC0,384718,2bbc7c16-7cfa-4c7a-8cb8-281d3ceb182a,2017-11-06,False,2048.0,1152.0,0,mmulqueen,Mike Mulqueen
+558288923,Menticirrhus americanus,2,jpg,CC-BY,8787580,397d1356-c4f7-44aa-9705-cebe0a80e299,2025-08-20,True,2048.0,1152.0,0,joshuajohnsonjr,Joshua Johnson
+461063701,Menticirrhus littoralis,0,jpeg,CC-BY,7067295,436dbe03-8268-4e25-82ec-0498b9a47512,2025-01-01,False,1483.0,854.0,0,qfc79,Quinn
+755549190,Menticirrhus littoralis,1,jpg,CC-BY,8353754,ffb6214b-c0dd-458e-b9bd-9ccfde1d5613,2026-10-23,False,2048.0,1538.0,0,ntho,Nigel Hoadley
+549698775,Menticirrhus littoralis,2,jpg,CC-BY,8225513,fae59247-65f4-47f8-a7c4-fbbd87629761,2025-08-08,False,2048.0,840.0,0,wiregrasser,
+383685942,Menticirrhus saxatilis,0,jpeg,CC-BY,4720989,8d29d673-2e3f-4030-8ee6-4125002a8d0c,2024-05-19,False,2048.0,1657.0,0,bonesigh,Jacob Weston
+720968725,Menticirrhus saxatilis,1,jpg,CC-BY,2056536,3080bb54-cc02-4e12-be3b-dbaeecd48d93,2026-08-21,False,2048.0,1536.0,0,sean349,Sean D Sipple
+728675226,Menticirrhus saxatilis,2,jpg,CC-BY,1733946,15366e39-baab-4eec-922d-be4b0b5bea06,2026-09-04,False,2048.0,1536.0,0,ryanfm,Ryan F. Mandelbaum
+18122669,Bairdiella chrysoura,0,jpg,CC-BY,513801,248fa99c-1c19-4e9e-b2a0-70ad8faebcb9,2017-11-07,False,1762.0,1179.0,0,rolandlawl,Roland Law
+429431804,Bairdiella chrysoura,1,jpeg,CC-BY,6934023,f4389b86-2074-4a24-9a58-78b96b3ff385,2024-09-10,False,2048.0,1536.0,0,dark_l0rd2,Matthew Lumsden
+458673772,Elops saurus,0,jpeg,CC-BY,7067295,3b5be34b-27c9-4035-aa94-de15d42a76c9,2024-12-22,False,2048.0,914.0,0,qfc79,Quinn
+641544964,Elops saurus,1,jpg,CC-BY,2471523,8189e686-4357-455f-ba4b-ca64dc5ed684,2026-04-13,False,2048.0,1360.0,0,matthewinabinett,Matthew Inabinett
+637248676,Elops saurus,2,jpg,CC-BY,2610832,e7ffa72a-0e41-40c4-b25b-0bc64c75ceb4,2026-04-01,False,2048.0,873.0,0,sisor,
+89617889,Albula vulpes,0,jpg,CC-BY,3429013,ecced1ee-850c-4a53-961f-22e9f972ef8c,2012-09-05,False,2048.0,1363.0,0,pedrosilva1,Pedro Silva
+701510842,Albula vulpes,1,jpg,CC0,695933,c57212bb-3335-4ac2-a80b-cd2a43df307e,2026-07-18,False,2048.0,1536.0,0,paulypod,Paul Manning
+611902729,Trachinotus carolinus,0,jpg,CC-BY,7630137,7147b44c-103e-4758-8935-79b7d2b8aae6,2022-09-29,False,1536.0,2048.0,0,kaimurphy,Kai Murphy
+439204288,Trachinotus carolinus,1,jpeg,CC-BY,4720989,6f96f247-2663-49a5-9e62-53ea4cfad198,2024-10-06,False,999.0,774.0,0,bonesigh,Jacob Weston
+552371728,Trachinotus carolinus,2,jpg,CC-BY,8225513,7e562352-f5f9-444c-ac14-73d0a2b6a081,2025-08-14,False,2048.0,1878.0,0,wiregrasser,
+755762577,Trachinotus falcatus,0,jpg,CC-BY,832467,725c3474-8976-43c2-b7a4-f2474af8aee4,2026-10-25,False,2048.0,1536.0,0,melissameadows,Melissa Meadows
+26723053,Trachinotus falcatus,1,jpg,CC-BY,1262239,96ce8afc-ec4a-4b2d-a0fb-9a618c4d7226,2018-10-13,False,2048.0,1365.0,0,marique,
+212168512,Trachinotus falcatus,2,jpg,CC-BY,747853,0ae550d7-c8fa-4a5a-abdf-e415727e05d7,2022-07-06,False,1357.0,1191.0,0,toffner,Tia Offner
+323669075,Caranx hippos,0,jpg,CC0,6791957,022f1102-f851-4608-8b2a-d695a8950bdb,2023-09-28,False,2048.0,1536.0,0,dianeclark6280,Diane Clark
+415904087,Caranx hippos,1,jpeg,CC-BY,4686373,b3b94723-2783-4840-844c-94ba21df4963,2024-08-04,False,2048.0,1536.0,0,zakqaryroy,Zakqary Roy
+462835018,Caranx hippos,2,jpg,CC0,7846596,b3ad36b0-9715-4b6c-b0e0-5066318633fe,2025-01-09,False,1047.0,789.0,0,meaningful_name,Brighton Lee
+557340868,Caranx crysos,0,jpg,CC-BY,1805291,f6e57a3d-8f29-444c-a938-c30a391c2c34,2025-08-24,False,2048.0,1536.0,0,geosesarma,
+424565500,Caranx crysos,1,png,CC-BY,4686373,4c0d3a52-e026-428d-871e-f0407e0f8390,2024-08-28,False,2048.0,928.0,0,zakqaryroy,Zakqary Roy
+572928662,Caranx crysos,2,jpg,CC0,9109840,c824f473-9f37-4f69-80a4-e0c2ebb3ea11,2025-09-27,False,2048.0,1266.0,0,schneepschnorp,
+482785906,Chaetodipterus faber,0,jpg,CC-BY,5020937,cde6cf90-fd9a-4950-b8ff-e63d1e4dbc2e,2024-11-20,False,960.0,720.0,0,coralreefdreams,Pauline Walsh Jacobson
+577429535,Chaetodipterus faber,1,jpg,CC0,8070526,27a5d0c3-89fe-407d-be20-1f4e06639581,2025-10-07,True,1536.0,2048.0,0,smokeybear33,
+32111976,Lagodon rhomboides,0,jpeg,CC-BY,22589,c2c0da89-d267-4ade-ac53-4426a8c54051,2019-02-25,False,2048.0,1536.0,0,sambiology,Sam Kieschnick
+201117897,Lagodon rhomboides,1,jpg,CC-BY,747853,eda174a7-63b5-4ec9-a359-a8081328e16a,2022-03-28,False,1753.0,1180.0,0,toffner,Tia Offner
+274820081,Lagodon rhomboides,2,jpeg,CC-BY,478188,d22e3432-7c45-478f-a6ea-8b48f2235ac2,2023-05-01,False,1646.0,1042.0,0,pirarucu,Ainsley
+663382657,Orthopristis chrysoptera,0,jpg,CC-BY,2610832,ccd75948-1312-414d-a127-e84fbaff255e,2026-05-09,False,2048.0,981.0,0,sisor,
+524622855,Orthopristis chrysoptera,1,jpg,CC-BY,510111,5c51830c-0308-4226-8145-69863959e3d0,2015-12-19,False,2048.0,1118.0,0,moxostoma,
+548686027,Orthopristis chrysoptera,2,jpg,CC-BY,2674116,e2a53997-220a-48d9-8643-3c26d57c1096,2025-07-26,False,2048.0,1536.0,0,tb_wildlife_photography,Troy B
+175296147,Haemulon plumierii,0,jpg,CC-BY,1153393,c6e3885a-d24a-4ed2-b9a0-05681bce0340,2008-07-06,False,2048.0,1360.0,0,tomkennedy,Tom Kennedy
+674215891,Haemulon plumierii,1,jpg,CC-BY,8353754,39056475-64e3-464f-88fc-b47f50775abb,2026-06-03,False,2048.0,1464.0,0,ntho,Nigel Hoadley
+462574431,Haemulon plumierii,2,jpg,CC0,7846596,5d72e4f6-1ecb-40b3-959b-15a9a78d0a9d,2025-01-06,False,2048.0,1542.0,0,meaningful_name,Brighton Lee
+198781937,Balistes capriscus,0,jpeg,CC-BY,292007,ade1cea2-5225-4dae-adfd-e8c2ff8da9ff,2022-05-18,True,2048.0,1536.0,0,ryan84,Ryan Watson
+207744575,Balistes capriscus,1,jpg,CC-BY,1722768,4ce24a84-7ade-4b91-b84d-d92c93a3180e,2022-06-20,False,2048.0,2048.0,0,thebirdnerd,Joseph McPhail
+755535554,Ariopsis felis,0,jpg,CC-BY,8353754,f5cc1c9d-a9f6-4f04-ae1b-3bedcda70f28,2026-10-24,False,2048.0,1432.0,0,ntho,Nigel Hoadley
+717560264,Ariopsis felis,1,jpg,CC-BY,2645618,06af3603-1f03-471e-adb0-30012275ce7b,2026-08-15,False,2048.0,1534.0,0,threeagoutdoors,Luke Padon
+736022102,Ariopsis felis,2,jpg,CC-BY,2610832,dbff1bcb-3b76-49a9-99dc-6a4cf0a635b1,2026-09-13,False,2048.0,828.0,0,sisor,
+294334342,Bagre marinus,0,jpg,CC-BY,516268,96846e72-4f4d-49b5-bf4d-6023103a2144,2023-06-27,True,2048.0,1536.0,0,bobby23,Bobby McCabe
+58523415,Bagre marinus,1,jpg,CC-BY,223914,56cfade8-9de6-496c-99b3-d4b17c8d547d,2019-12-26,False,2048.0,1536.0,0,as_is_the_sea,Morgan Freese
+564823734,Bagre marinus,2,jpg,CC-BY,2471523,7e5058d4-6818-4650-8716-dc1083f3f990,2025-09-09,False,2048.0,1536.0,0,matthewinabinett,Matthew Inabinett
+394309057,Opsanus tau,0,jpg,CC-BY,4686373,8a141cc0-7f7a-4881-9ffc-553e629e136d,2024-06-13,False,2048.0,1422.0,0,zakqaryroy,Zakqary Roy
+561548935,Opsanus tau,1,jpg,CC-BY,2645618,5b0f8bbe-b03e-4044-9f78-7aca53ab1371,2025-08-30,False,2048.0,1536.0,0,threeagoutdoors,Luke Padon
+18122660,Opsanus tau,2,jpg,CC-BY,513801,6aa4ceec-384a-4350-b5b7-8a841e80ff91,2017-11-07,False,2048.0,1371.0,0,rolandlawl,Roland Law
+232743859,Sphoeroides maculatus,0,jpeg,CC-BY,1139613,1b53e882-6bfb-4737-8a08-832c90d49bc6,2018-09-04,False,2048.0,1298.0,0,ecovore,
+47795790,Sphoeroides maculatus,1,jpg,CC0,547283,b4787719-347d-49e6-a99a-f7056a85a583,2019-08-10,False,2048.0,1536.0,0,sgalick,Samuel Paul Galick
+320030558,Sphoeroides maculatus,2,jpeg,CC-BY,1805291,9b1ff40d-1e53-4949-810e-40f44a45595b,2023-09-15,False,2048.0,1535.0,0,geosesarma,
+200851474,Euthynnus alletteratus,0,jpeg,CC-BY,292007,5d1d5cf7-673f-4f89-9637-1997e8288f14,2022-05-22,False,2048.0,1536.0,0,ryan84,Ryan Watson
+434918327,Euthynnus alletteratus,1,jpeg,CC0,2994623,5942b563-b13c-43cd-b607-8f6c894f2767,2024-09-24,False,2048.0,1536.0,0,ricardofdelima,Ricardo Lima
+215085116,Thunnus atlanticus,0,jpeg,CC-BY,292007,4200ba58-d8cb-4ec5-8ee6-f82ec504aa2d,2022-07-17,False,2048.0,1536.0,0,ryan84,Ryan Watson
+593037314,Thunnus atlanticus,1,jpg,CC-BY,2213434,643f4c96-322b-4fda-9232-30a0dcad4368,2025-11-19,False,1536.0,2048.0,0,jameslafo,James-LaFontaine
+575332674,Thunnus albacares,0,jpg,CC-BY,1514188,dce34dd5-ea78-4d82-9798-c733b83180ff,2025-09-29,False,2048.0,1152.0,0,zacpeterson,Zac Peterson
+726670804,Thunnus albacares,1,jpg,CC-BY,1733946,69911515-9c1d-4aa4-b07a-5a4e5196cb46,2026-08-31,False,2048.0,1536.0,0,ryanfm,Ryan F. Mandelbaum
+15530069,Thunnus albacares,2,jpg,CC-BY,715952,9f64f721-91bc-4e38-8fa5-18039f78be35,2014-10-04,False,2048.0,1365.0,0,cpvoget,Caroline Voget
+718073328,Sphyraena barracuda,0,jpg,CC-BY,7630137,321948ee-695e-4c98-8e70-113368751574,2026-08-16,False,1536.0,2048.0,0,kaimurphy,Kai Murphy
+468803130,Sphyraena barracuda,1,jpg,CC0,3550339,c4212e1a-8e68-43cc-8d39-50f84cc45541,2025-02-06,False,2048.0,806.0,0,jeanpaulboerekamps,Jean-Paul Boerekamps
+670758365,Echeneis naucrates,0,jpg,CC-BY,1850732,df239f17-bc9b-45c4-9b08-5285e49d4645,2026-05-16,False,2048.0,1536.0,0,djscho,Dan Schofield
+267399678,Echeneis naucrates,1,jpg,CC-BY,2612084,3d04933d-46a2-4f1e-9232-98aa6c443f56,2023-04-13,False,1170.0,884.0,0,cowturtle,Nick Tobler (Cowturtle)
+473407285,Echeneis naucrates,2,jpg,CC-BY,7630137,25eda4dc-144f-462f-b9b9-f473ef9635d7,2025-03-01,False,1536.0,2048.0,0,kaimurphy,Kai Murphy
+308431489,Brevoortia tyrannus,0,jpeg,CC-BY,2850982,22cee467-0efc-41cb-ac35-8fec8b50fe62,2023-07-24,False,2048.0,1542.0,0,tomfeild,Tom Field
+153496662,Brevoortia tyrannus,1,jpeg,CC-BY,1151163,073d4078-d6d9-4934-8a74-a04e2fc64b86,2021-08-27,False,1920.0,1440.0,0,t_tallhouse,Taro Ietaka
+9246679,Brevoortia tyrannus,2,jpeg,CC-BY,292007,603b341e-acab-42b9-a2dd-a9a5bffae80e,2017-07-23,False,2048.0,1152.0,0,ryan84,Ryan Watson
+169733840,Synodus foetens,0,jpg,CC-BY,747853,ed7cb27a-ed63-4f2c-acec-2de1e0d2dff2,2021-11-20,False,2048.0,673.0,0,toffner,Tia Offner
+644089377,Synodus foetens,1,jpg,CC-BY,2610832,0dc78213-07c2-48e3-b756-2ad657d0812d,2026-04-11,False,2048.0,784.0,0,sisor,
+458511749,Synodus foetens,2,jpeg,CC-BY,7067295,2f1be233-6e4f-4d8b-b499-d0e634367dd8,2024-12-21,False,2048.0,919.0,0,qfc79,Quinn
+169733885,Trichiurus lepturus,0,jpg,CC-BY,747853,6509240d-f9f5-40eb-879d-714aad23bb79,2021-11-20,False,2048.0,502.0,0,toffner,Tia Offner
+388794003,Trichiurus lepturus,1,jpg,CC0,1334078,66e4a2ad-ef88-4b2d-8049-51aae45a32d8,2024-05-30,True,2048.0,678.0,0,sgtbird08,James Hussey
+249426550,Strongylura marina,0,jpeg,CC-BY,2068493,1f615f9d-d7cf-4a9b-a0bb-1a0131c1c573,2022-12-27,False,2048.0,1536.0,0,kaden_slone04,Kaden Slone
+54544018,Strongylura marina,1,jpg,CC-BY,943813,a902a0eb-29ce-44f1-bf36-bd6511db261a,2019-10-11,False,1536.0,2048.0,0,reidhardin,Reid Hardin
+229675172,Strongylura marina,2,jpg,CC-BY,264009,0e0b2edf-eeec-47ef-a10a-3e01aeab0a33,2022-09-11,False,1573.0,1180.0,0,ck2az,CK2AZ
+352967337,Selene vomer,0,jpg,CC-BY,2840646,cf0ed822-0ee5-4814-8f98-86d4aba3cce1,2024-02-08,False,2048.0,1592.0,0,larry216,Larry Jensen
+54181369,Selene vomer,1,jpg,CC-BY,38280,8d2b4d9d-4305-4b18-bfa5-44c7f4841d1c,2019-10-13,False,2048.0,1536.0,0,dominic,Dominic
+607487316,Centropomus undecimalis,0,jpg,CC-BY,912605,55bd50bb-1c62-4c2e-a97f-a173a9735ad2,2018-11-03,False,2048.0,691.0,0,kodiakgarden,Dan Vickers
+738028910,Centropomus undecimalis,1,jpg,CC-BY,7630137,fced8d54-76f8-468f-9a9e-e7e2cc7ca451,2026-09-20,False,1536.0,2048.0,0,kaimurphy,Kai Murphy
+455561687,Rhizoprionodon terraenovae,0,jpg,CC-BY,2213434,65cc4cbf-5e3c-4351-a002-d113c91e0894,2024-12-06,False,2048.0,1321.0,0,jameslafo,James-LaFontaine
+115192242,Rhizoprionodon terraenovae,1,jpeg,CC-BY,510111,1462b6c4-e49d-4722-b660-dd5590038212,2017-01-03,False,2048.0,1039.0,0,moxostoma,
+745689559,Sphyrna tiburo,0,jpg,CC-BY,3817102,45e7d652-a559-4f45-b7cd-302f27381209,2026-10-04,True,1542.0,2048.0,0,adam_olsen,Adam Olsen
+76375696,Sphyrna tiburo,1,jpeg,CC-BY,2831185,292208db-0fee-462a-84b5-59ddaccddd53,2020-06-01,False,2048.0,1433.0,0,ceherzog,Claire Herzog
+29428647,Sphyrna lewini,0,jpeg,CC-BY,786692,dcf63ba9-35ff-498b-b8b5-7c401dc32ed3,2018-12-23,False,2048.0,1364.0,0,coenobita,
+576408181,Sphyrna lewini,1,jpg,CC-BY,5759209,25741396-cc1c-45e4-84cc-1e343ea0db97,2025-09-27,False,1248.0,832.0,0,rvasconcellos,R Vasconcellos
+670758360,Sphyrna mokarran,0,jpg,CC-BY,1850732,dc46604e-218b-44a5-bd7a-b69284509326,2026-05-16,False,1293.0,970.0,0,djscho,Dan Schofield
+690148980,Sphyrna mokarran,1,jpg,CC-BY,232439,adb8f37c-7bff-4eb3-833a-2b2ae00a7e53,2026-07-02,False,2048.0,1536.0,0,harrier,
+469679526,Sphyrna mokarran,2,jpg,CC0,3550339,e4dce150-0e0e-489e-bc97-2da7b5d087fc,2025-02-08,False,2048.0,1676.0,0,jeanpaulboerekamps,Jean-Paul Boerekamps
+762423806,Sphyrna zygaena,0,jpg,CC-BY,4328023,9d799f30-a393-4e51-8b05-379df45529f2,2026-10-20,False,2048.0,720.0,0,malte_kroemer,Malte Krömer
+344547033,Sphyrna zygaena,1,jpg,CC-BY,2484134,b419bee0-dcdc-4dca-88cf-82f09bae54d9,2024-01-05,False,2048.0,1536.0,0,cparminter,Chris Parminter
+102351331,Squalus acanthias,0,jpeg,CC-BY,20485,0e30885e-be36-4f0b-acb3-421200f4bb8f,2020-10-17,False,2048.0,1371.0,0,zihaowang,Zihao Wang
+343758968,Squalus acanthias,1,jpeg,CC-BY,310151,b8254150-ba3b-4787-85a8-90afa309963f,2023-12-31,False,2048.0,1366.0,0,ellendale,Elizabeth Green
+266982897,Squalus acanthias,2,jpeg,CC-BY,28651,39a27048-bf54-484a-a629-51ef1af73f86,2023-04-11,False,2048.0,1058.0,0,kbeza31979,Kathy Richardson
+549654694,Mustelus canis,0,jpg,CC-BY,1276353,87c9e25e-f909-4e50-80c5-ac4de4489263,2025-08-08,False,1648.0,1236.0,0,michaelpirrello,Michael Pirrello
+135503515,Mustelus canis,1,jpg,CC-BY,943813,fe45bb25-4141-4575-bcc5-2874961a2be1,2021-06-11,False,1100.0,825.0,0,reidhardin,Reid Hardin
+706902880,Mustelus canis,2,jpg,CC-BY,3199909,ba2dce75-7d31-48c4-a821-db72a10ddcc2,2026-07-28,False,2048.0,1536.0,0,lamagswag,David LaMagna
+74638241,Isurus oxyrinchus,0,jpg,CC-BY,8024,7db2ca33-a973-4139-aaa3-d1d27ae7285f,2020-03-02,False,1318.0,989.0,0,fabio_olmos,Fábio Olmos
+50840137,Isurus oxyrinchus,1,jpg,CC0,1249080,6d5d1ff8-09b0-483d-ac7e-01c31311dc74,2019-09-08,False,2048.0,1536.0,0,russnamitz,Russ Namitz
+12616854,Carcharias taurus,0,jpeg,CC-BY,739350,4e994b60-ccbc-47d7-9256-f56e559067cc,2017-09-16,False,2048.0,1152.0,0,christophermark,Christopher Mark
+387909688,Carcharias taurus,1,jpeg,CC0,488776,44789e7a-934b-4841-81d6-bfaef8293865,2024-05-29,False,2048.0,1155.0,0,andrawaag,Andra Waagmeester
+245830937,Carcharias taurus,2,jpeg,CC-BY,793005,8a0e6a54-d643-44df-8624-bb6f6baf03a4,2021-12-18,False,2048.0,1330.0,0,twan3253,Tim
+98896600,Carcharhinus plumbeus,0,jpeg,CC-BY,1139613,8d310410-aa53-4a0c-946e-7d7c25941570,2017-10-02,False,2048.0,1634.0,0,ecovore,
+424565557,Carcharhinus plumbeus,1,png,CC-BY,4686373,5fcf7246-c906-4a81-b21b-e0845a053785,2024-08-28,False,1627.0,662.0,0,zakqaryroy,Zakqary Roy
+606440062,Carcharhinus falciformis,0,jpg,CC-BY,9853423,09e59a07-cd4d-4202-b5c9-54599b67f373,2025-12-31,False,1206.0,651.0,0,ruir1963,Rui Ribeiro
+622457789,Carcharhinus falciformis,1,jpg,CC-BY,2168790,45c69859-44b3-4c74-9ff7-d264a1fc1ad1,2026-02-19,False,2048.0,1306.0,0,jimmoore,Jim Moore (Maryland)
+705672966,Carcharhinus falciformis,2,jpg,CC-BY,7630137,e69c2ea7-48a6-4f2c-8b52-14972bea8bee,2026-07-26,False,1536.0,2048.0,0,kaimurphy,Kai Murphy
+111088639,Carcharhinus obscurus,0,jpeg,CC-BY,793005,fc756e6b-1ae1-468b-97fc-4836e7379f46,2021-01-20,False,2048.0,969.0,0,twan3253,Tim
+621955261,Carcharhinus obscurus,1,jpg,CC-BY,2213434,789d8895-9c3c-487a-8eac-9a3c9750daf2,2024-01-13,False,1536.0,2048.0,0,jameslafo,James-LaFontaine
+610018151,Carcharhinus galapagensis,0,jpg,CC-BY,5759209,5c476de3-a597-4c6e-8b82-6cda7e48f942,2025-01-11,False,2048.0,1365.0,0,rvasconcellos,R Vasconcellos
+173349228,Carcharhinus galapagensis,1,jpeg,CC-BY,1192276,c2a48b23-cbb1-46b4-9ec4-db330e35cb24,2021-12-08,False,2048.0,1281.0,0,ossifrage94,Dean Hester
+464600352,Carcharhinus galapagensis,2,jpeg,CC-BY,1716350,318c1e47-7938-4bdb-836c-31e655d53fa1,2025-01-18,False,2048.0,1456.0,0,alboertoalcala,Alberto Alcalá
+332785205,Carcharhinus perezi,0,jpeg,CC-BY,5759209,f43b8ecb-9075-4e8d-bd79-dcfbffa09c8a,2014-10-13,False,2048.0,1365.0,0,rvasconcellos,R Vasconcellos
+621751606,Carcharhinus perezi,1,jpg,CC-BY,2168790,629d7ffe-cd03-47ad-8eb1-bb2e1936997c,2026-02-18,False,2048.0,1281.0,0,jimmoore,Jim Moore (Maryland)
+351253214,Carcharhinus perezi,2,jpg,CC-BY,5020937,ab15e3d1-9b09-4fb6-a2b8-fd28b8eccb59,2019-08-14,False,960.0,720.0,0,coralreefdreams,Pauline Walsh Jacobson
+589597466,Carcharhinus brachyurus,0,jpg,CC-BY,747853,6212dabf-131d-417b-b8a8-53299effe8dd,2025-08-06,False,1837.0,772.0,0,toffner,Tia Offner
+679691120,Carcharhinus brachyurus,1,jpg,CC-BY,112,43662e7e-4441-4656-9c68-b2dd84ef521e,2026-06-15,False,2048.0,1542.0,0,biogeek,
+448318437,Carcharhinus longimanus,0,jpg,CC-BY,3297756,e468d549-44ca-40c8-bd5f-0196d012d356,2024-10-14,False,2048.0,1365.0,0,bencostamagna,Ben Costamagna
+334402814,Carcharhinus longimanus,1,jpg,CC-BY,1766821,06386258-f6f3-4b41-bfad-a862433af31d,2023-11-04,False,2048.0,1365.0,0,benake,Daniel Benák
+584956233,Carcharhinus leucas,0,jpg,CC-BY,2792500,5de9f38c-5fd2-4ad9-86dd-06b24fd13d93,2025-03-05,False,1800.0,1200.0,0,jbrasher,Jay Brasher
+438498979,Carcharhinus leucas,1,jpeg,CC-BY,2213434,87a0f211-bb76-4ea4-ab4e-40239de15e53,2024-10-04,False,2048.0,711.0,0,jameslafo,James-LaFontaine
+108400263,Carcharhinus leucas,2,jpeg,CC-BY,3533960,1691b7c3-1b69-4a0e-9c32-41cf9571b448,2007-02-20,False,2048.0,1365.0,0,lucykeith-diagne,Lucy Keith-Diagne
+767042390,Carcharhinus limbatus,0,jpg,CC-BY,22589,0e504c78-8955-4853-a6db-21a03d8a2f9d,2026-11-22,False,2048.0,1536.0,0,sambiology,Sam Kieschnick
+125248901,Carcharhinus limbatus,1,jpeg,CC-BY,875456,c9de8f52-7a04-47e3-b348-3b92659c1b72,2021-04-29,False,2048.0,1365.0,0,mcferny,Lauren McLaurin
+9361152,Carcharhinus limbatus,2,jpeg,CC-BY,542724,8f845619-4fe5-43a3-8bf0-a2aaaec96cfa,2016-06-20,True,2048.0,1536.0,0,maryspilman,Mary Spilman
+460416053,Carcharhinus brevipinna,0,jpg,CC-BY,1772294,9d284635-372d-4ddb-93ff-80f27ebe3324,2024-12-28,False,1613.0,1210.0,0,johnwitton,John Witton
+238075022,Carcharhinus brevipinna,1,jpeg,CC-BY,875456,1ab02aa3-3f64-4cc4-b935-d793887d6f08,2022-10-17,False,2048.0,1365.0,0,mcferny,Lauren McLaurin
+624178912,Carcharhinus acronotus,0,jpg,CC-BY,2645618,62af0a00-b49e-4264-a35e-d2c28a272d52,2026-03-13,False,1071.0,690.0,0,threeagoutdoors,Luke Padon
+4798383,Carcharhinus acronotus,1,jpeg,CC-BY,28651,75ccd1b1-133f-45ad-bd36-d5a1f0fd79f4,2016-09-04,False,1694.0,1161.0,0,kbeza31979,Kathy Richardson
+640128763,Carcharhinus acronotus,2,jpg,CC-BY,8225513,6320ed56-e7f8-4b5f-bee1-ed26aaf89f1b,2026-04-18,False,2048.0,986.0,0,wiregrasser,
+755509478,Carcharhinus isodon,0,jpg,CC-BY,8353754,2dcbef2f-363e-4f27-a77a-db5cd2edae03,2026-10-24,False,2048.0,1536.0,0,ntho,Nigel Hoadley
+234187415,Carcharhinus isodon,1,jpg,CC-BY,747853,c19b53e0-261c-4e75-80d8-9c49bcd68af7,2022-09-30,False,2048.0,887.0,0,toffner,Tia Offner
+100422605,Carcharhinus isodon,2,jpg,CC-BY,2605532,85a5d5f8-9349-4797-bebc-75e5372c82cd,2020-10-13,False,2048.0,1536.0,0,rebecaleininger,Rebeca Leininger
+347172796,Rhincodon typus,0,jpeg,CC-BY,37566,6e68a790-abde-46b5-ab9a-3447eb1f014a,2016-02-16,False,2048.0,1152.0,0,suecar,Sue Carnahan
+6786043,Rhincodon typus,1,jpg,CC-BY,8945,4e79a07b-9b2b-4b0b-8cc6-7e3b681c9250,2016-11-19,False,2048.0,1152.0,0,michael_bear,Michael Bear
+594606397,Rhincodon typus,2,jpg,CC-BY,1678940,f5c0618e-3f6d-41e5-b5c2-0c578930698f,2018-02-17,False,2000.0,1500.0,0,rachelleaf,Rachel Lee Harper
+204425017,Cetorhinus maximus,0,jpg,CC-BY,712253,0f8ce725-5a4e-4db4-b115-f9a0917348c6,2022-06-04,False,2048.0,2020.0,0,sandykeller,Sandra Keller
+106690863,Cetorhinus maximus,1,jpeg,CC-BY,439575,8815d697-fe75-49e6-9b29-4a1bf4f77039,2014-09-28,False,1600.0,1200.0,0,eamonccorbett,Eamon Corbett
+451580189,Carcharodon carcharias,0,jpeg,CC-BY,658956,178d2c52-3bb6-4a55-aa8d-d09ef874481c,2014-06-05,False,2048.0,1536.0,0,brendanboyd,
+28385536,Carcharodon carcharias,1,jpg,CC0,1106349,f7ef4e29-dae9-44d2-83c7-2cf573be2887,2004-06-02,False,1280.0,960.0,0,amzamz,Andreas Manz
+48266952,Squatina dumeril,0,jpeg,CC-BY,1698153,dcd5531e-19be-4dff-9479-013588e82edb,2018-06-04,False,2048.0,1151.0,0,eduzuniga,Jaime Eduardo García Zúñiga
+30345336,Alopias superciliosus,0,jpg,CC-BY,1413960,ad0f583b-c076-477f-940f-7846086d7cbf,2017-10-30,False,720.0,960.0,0,biodiversitygr,
+242252421,Alopias vulpinus,0,jpg,CC-BY,114138,9f77dee1-3fa4-411a-a94c-45c90b45e920,2022-11-06,False,964.0,1317.0,0,jollygoodyellow,alicia penney
+305233483,Alopias vulpinus,1,jpg,CC-BY,516268,e659014c-b0da-4c5c-90a6-b7f33fd51faf,2023-07-29,False,1536.0,2048.0,0,bobby23,Bobby McCabe
+55826508,Heptranchias perlo,0,jpg,CC-BY,1413960,38e35be6-59af-41f6-aa80-2911a4fc8e7b,2019-07-24,False,960.0,720.0,0,biodiversitygr,
+687049321,Hexanchus griseus,0,jpg,CC-BY,7545046,21661787-85e1-434e-b234-a7d6cdf074e0,2016-01-03,False,1600.0,1200.0,0,treln7,Mehmet
+693852490,Hexanchus griseus,1,jpg,CC-BY,990223,d6079063-0472-4f10-881f-9e9c60cb90ac,2010-04-11,False,2048.0,1365.0,0,andreas46,Andreas Rimoldi
+590598573,Galeocerdo cuvier,0,jpg,CC-BY,2792500,6acdce38-1a88-467d-9500-e99291715faf,2025-03-05,False,1800.0,1349.0,0,jbrasher,Jay Brasher
+702369884,Galeocerdo cuvier,1,jpg,CC-BY,6026558,438bb0ce-eb87-4ec3-8f0d-5c9bec9ae3fd,2026-07-13,False,2048.0,1365.0,0,celllo,cello caruso-turiello
+281667116,Negaprion brevirostris,0,jpeg,CC-BY,3919300,ee8dbb91-a71b-475a-a357-e4271e3a0e97,2021-11-29,False,2048.0,1365.0,0,suheic,Suhei Castro
+655000993,Negaprion brevirostris,1,jpg,CC-BY,1476120,ebeb3a58-8bca-4346-8aae-b5618771519c,2026-05-01,False,2048.0,1443.0,0,opisska,Jan Ebr &amp; Ivana Ebrová
+637381840,Negaprion brevirostris,2,jpg,CC-BY,1879003,e8e3d2b1-494a-40f1-84c5-1dd519d0a923,2026-04-09,False,1182.0,665.0,0,nicolacrockford,Nicola Crockford
+213526029,Ginglymostoma cirratum,0,jpg,CC-BY,1153393,f632fdf5-0053-42e1-a262-d995bd958937,2001-05-15,False,2048.0,1324.0,0,tomkennedy,Tom Kennedy
+320187806,Ginglymostoma cirratum,1,jpg,CC-BY,2213434,8a2dbb7c-eabd-4e80-9d5a-f945de522536,2023-09-13,False,1536.0,2048.0,0,jameslafo,James-LaFontaine
+621043171,Ginglymostoma cirratum,2,jpg,CC-BY,861881,05958c3b-c610-471d-8ff8-0843b974930a,2026-02-21,False,2048.0,1536.0,0,chilipossum,Cricket Raspet
+635030366,Prionace glauca,0,jpg,CC-BY,861881,84f5d93c-7a24-4aa3-a551-59ecee1d733a,2026-04-04,False,2048.0,1338.0,0,chilipossum,Cricket Raspet
+545724520,Prionace glauca,1,jpg,CC0,64578,6a849de6-0101-4fe6-bf54-ee3f083b193f,2012-08-01,False,1024.0,768.0,0,durhambirder,Jason Thompson
+56683919,Prionace glauca,2,jpg,CC-BY,2452506,db8628ff-18ff-4cc6-a8c2-48c76af04ba5,2019-08-24,False,2048.0,1536.0,0,fvaux,Felix Zareie-Vaux
+143524795,Hypanus americanus,0,jpg,CC0,1152258,402543ea-a5b0-4b31-9f28-6eaaa58b0b29,2021-07-14,False,1536.0,2048.0,0,umamimomma,Karen McCabe
+619157801,Hypanus americanus,1,jpg,CC-BY,8371967,77acfa78-4ece-43d7-89d8-922692dede4e,2018-08-15,False,2048.0,1360.0,0,hare-brained,Mary
+384217169,Hypanus americanus,2,jpeg,CC-BY,223914,51801ffb-8153-4240-8446-0730154ba8d4,2024-05-13,False,2048.0,1536.0,0,as_is_the_sea,Morgan Freese
+234075954,Hypanus sabinus,0,jpg,CC-BY,747853,aa144c49-b977-4719-9f37-486854e6d113,2022-09-30,False,1536.0,2048.0,0,toffner,Tia Offner
+102303309,Hypanus sabinus,1,jpeg,CC0,2457228,ef44682d-5744-4aa6-ae1c-6cb8a36fcd8a,2019-12-07,False,2048.0,995.0,0,alekzandr27,Alexander Williams
+45236769,Hypanus sabinus,2,jpeg,CC-BY,451214,9546cb48-18bb-4f76-8484-d8e3be65226c,2019-07-17,False,2048.0,1536.0,0,honeymushroom,Morgan Hay
+551995066,Hypanus say,0,jpg,CC-BY,1276353,260eed73-67a8-406a-abd4-ceecaa745145,2025-08-13,False,1727.0,1727.0,0,michaelpirrello,Michael Pirrello
+622912972,Hypanus say,1,jpg,CC-BY,958475,391a38f5-dcbf-4cb1-9a69-ee474a4015b9,2026-03-09,False,2048.0,1536.0,0,peterq,Peter Quakenbush
+202742199,Hypanus say,2,jpg,CC-BY,3003602,9db56658-7668-4da2-a6da-2749c052061e,2022-03-16,False,2033.0,2048.0,0,birdingtexan,Chet Burrier
+706910011,Rhinoptera bonasus,0,jpg,CC-BY,3199909,54817ab1-a24d-4c44-a594-204ae4c369ba,2026-07-28,False,1536.0,2048.0,0,lamagswag,David LaMagna
+149279434,Rhinoptera bonasus,1,jpg,CC0,547283,bd2cd597-2689-4e62-b3a2-4a1287d32b48,2021-08-07,False,2048.0,1536.0,0,sgalick,Samuel Paul Galick
+218261537,Rhinoptera bonasus,2,jpeg,CC-BY,4689550,edd3b7f1-4749-46d2-b4a7-4af604145e23,2022-07-29,False,575.0,959.0,0,deltatone,Ryan Lehning
+180008568,Mobula birostris,0,jpg,CC-BY,1139613,2279cf58-29a6-4993-ba9d-3fd83ddcd1df,2002-01-21,False,2048.0,1304.0,0,ecovore,
+459064507,Mobula birostris,1,jpeg,CC-BY,7705600,39beae13-a04d-4e8e-92dc-89dd97570c62,2024-12-19,False,2048.0,1745.0,0,aliciachristman,Alicia Christman
+594917798,Mobula birostris,2,jpg,CC-BY,1368344,9ccdb957-04cb-4082-9f5b-5803737eb0be,2025-08-25,False,2048.0,1152.0,0,vechocho,Victor E. Chocho
+575847909,Pristis pectinata,0,jpg,CC0,730893,a4b73f66-b47d-4305-813e-3c357a9cffe9,2025-03-14,False,1536.0,2048.0,0,kimberlymehler,Kimberly Mehler
+559658979,Pristis pectinata,1,jpg,CC-BY,2213434,1b3f630c-b560-4fd6-a077-2852a32b6abf,2025-08-29,False,1536.0,2048.0,0,jameslafo,James-LaFontaine

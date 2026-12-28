@@ -1,0 +1,199 @@
+Micropterus salmoides;Largemouth Bass;f
+Micropterus punctulatus;Spotted Bass;f
+Micropterus henshalli;Alabama Bass;f
+Micropterus dolomieu;Smallmouth Bass;f
+Micropterus coosae;Redeye Bass;f
+Micropterus cataractae;Shoal Bass;f
+Micropterus notius;Suwannee Bass;f
+Micropterus tallapoosae;Tallapoosa Bass;f
+Micropterus chattahoochae;Chattahoochee Bass;f
+Micropterus calliurus;Altamaha Bass;f
+Micropterus pucpuggy;Bartram's Bass;f
+Morone chrysops;White Bass;f
+Morone saxatilis;Striped Bass;fs
+Morone mississippiensis;Yellow Bass;f
+Morone americana;White Perch;fs
+Amia calva;Bowfin;f
+Channa argus;Northern Snakehead;f
+Ameiurus melas;Black Bullhead;f
+Ameiurus nebulosus;Brown Bullhead;f
+Ameiurus natalis;Yellow Bullhead;f
+Ameiurus catus;White Catfish;f
+Ameiurus platycephalus;Flat Bullhead;f
+Ameiurus brunneus;Snail Bullhead;f
+Ameiurus serracanthus;Spotted Bullhead;f
+Ictalurus punctatus;Channel Catfish;f
+Ictalurus furcatus;Blue Catfish;f
+Pylodictis olivaris;Flathead Catfish;f
+Cyprinus carpio;Common Carp;f
+Ctenopharyngodon idella;Grass Carp;f
+Hypophthalmichthys molitrix;Silver Carp;f
+Hypophthalmichthys nobilis;Bighead Carp;f
+Carassius auratus;Goldfish;f
+Pomoxis nigromaculatus;Black Crappie;f
+Pomoxis annularis;White Crappie;f
+Anguilla rostrata;American Eel;fs
+Monopterus albus;Asian Swamp Eel;f
+Aplodinotus grunniens;Freshwater Drum;f
+Lepisosteus osseus;Longnose Gar;fs
+Lepisosteus oculatus;Spotted Gar;f
+Lepisosteus platyrhincus;Florida Gar;f
+Esox niger;Chain Pickerel;f
+Esox americanus;Redfin Pickerel;f
+Esox lucius;Northern Pike;f
+Esox masquinongy;Muskellunge;f
+Alosa sapidissima;American Shad;fs
+Alosa mediocris;Hickory Shad;fs
+Alosa aestivalis;Blueback Herring;fs
+Dorosoma cepedianum;Gizzard Shad;f
+Dorosoma petenense;Threadfin Shad;f
+Ictiobus bubalus;Smallmouth Buffalo;f
+Carpiodes cyprinus;Quillback;f
+Moxostoma robustum;Robust Redhorse;f
+Moxostoma collapsum;Notchlip Redhorse;f
+Moxostoma rupiscartes;Striped Jumprock;f
+Minytrema melanops;Spotted Sucker;f
+Lepomis macrochirus;Bluegill;f
+Lepomis cyanellus;Green Sunfish;f
+Lepomis megalotis;Longear Sunfish;f
+Lepomis microlophus;Redear Sunfish;f
+Lepomis auritus;Redbreast Sunfish;f
+Lepomis punctatus;Spotted Sunfish;f
+Lepomis miniatus;Redspotted Sunfish;f
+Lepomis gulosus;Warmouth;f
+Lepomis marginatus;Dollar Sunfish;f
+Lepomis gibbosus;Pumpkinseed;f
+Centrarchus macropterus;Flier;f
+Ambloplites rupestris;Rock Bass;f
+Ambloplites ariommus;Shadow Bass;f
+Acantharchus pomotis;Mud Sunfish;f
+Salvelinus fontinalis;Brook Trout;f
+Salmo trutta;Brown Trout;f
+Oncorhynchus mykiss;Rainbow Trout;f
+Sander vitreus;Walleye;f
+Sander canadensis;Sauger;f
+Perca flavescens;Yellow Perch;f
+Oreochromis niloticus;Nile Tilapia;f
+Oreochromis aureus;Blue Tilapia;f
+Acipenser brevirostrum;Shortnose Sturgeon;fs
+Acipenser oxyrinchus;Atlantic Sturgeon;fs
+Acipenser fulvescens;Lake Sturgeon;f
+Mugil cephalus;Striped Mullet;fs
+Mugil curema;White Mullet;s
+Notemigonus crysoleucas;Golden Shiner;f
+Semotilus atromaculatus;Creek Chub;f
+Seriola dumerili;Greater Amberjack;s
+Seriola rivoliana;Almaco Jack;s
+Seriola fasciata;Lesser Amberjack;s
+Seriola zonata;Banded Rudderfish;s
+Micropogonias undulatus;Atlantic Croaker;s
+Makaira nigricans;Blue Marlin;s
+Kajikia albida;White Marlin;s
+Istiophorus platypterus;Sailfish;s
+Pogonias cromis;Black Drum;s
+Centropristis striata;Black Sea Bass;s
+Pomatomus saltatrix;Bluefish;s
+Rachycentron canadum;Cobia;s
+Coryphaena hippurus;Dolphinfish;s
+Coryphaena equiselis;Pompano Dolphinfish;s
+Paralichthys lethostigma;Southern Flounder;s
+Paralichthys dentatus;Summer Flounder;s
+Paralichthys albigutta;Gulf Flounder;s
+Mycteroperca microlepis;Gag;s
+Mycteroperca bonaci;Black Grouper;s
+Mycteroperca phenax;Scamp;s
+Epinephelus morio;Red Grouper;s
+Epinephelus itajara;Atlantic Goliath Grouper;s
+Scomberomorus cavalla;King Mackerel;s
+Scomberomorus maculatus;Spanish Mackerel;s
+Scomberomorus regalis;Cero;s
+Acanthocybium solandri;Wahoo;s
+Sciaenops ocellatus;Red Drum;s
+Pagrus pagrus;Red Porgy;s
+Lutjanus campechanus;Red Snapper;s
+Lutjanus griseus;Gray Snapper;s
+Lutjanus synagris;Lane Snapper;s
+Rhomboplites aurorubens;Vermilion Snapper;s
+Archosargus probatocephalus;Sheepshead;s
+Leiostomus xanthurus;Spot;s
+Cynoscion nebulosus;Spotted Seatrout;s
+Cynoscion regalis;Weakfish;s
+Cynoscion nothus;Silver Seatrout;s
+Megalops atlanticus;Tarpon;s
+Lobotes surinamensis;Tripletail;s
+Menticirrhus americanus;Southern Kingfish;s
+Menticirrhus littoralis;Gulf Kingfish;s
+Menticirrhus saxatilis;Northern Kingfish;s
+Bairdiella chrysoura;Silver Perch;s
+Elops saurus;Ladyfish;s
+Albula vulpes;Bonefish;s
+Trachinotus carolinus;Florida Pompano;s
+Trachinotus falcatus;Permit;s
+Caranx hippos;Crevalle Jack;s
+Caranx crysos;Blue Runner;s
+Chaetodipterus faber;Atlantic Spadefish;s
+Lagodon rhomboides;Pinfish;s
+Orthopristis chrysoptera;Pigfish;s
+Haemulon plumierii;White Grunt;s
+Balistes capriscus;Gray Triggerfish;s
+Ariopsis felis;Hardhead Catfish;s
+Bagre marinus;Gafftopsail Catfish;s
+Opsanus tau;Oyster Toadfish;s
+Sphoeroides maculatus;Northern Puffer;s
+Euthynnus alletteratus;Little Tunny;s
+Thunnus atlanticus;Blackfin Tuna;s
+Thunnus albacares;Yellowfin Tuna;s
+Sphyraena barracuda;Great Barracuda;s
+Echeneis naucrates;Sharksucker;s
+Brevoortia tyrannus;Atlantic Menhaden;s
+Synodus foetens;Inshore Lizardfish;s
+Trichiurus lepturus;Atlantic Cutlassfish;s
+Strongylura marina;Atlantic Needlefish;s
+Selene vomer;Lookdown;s
+Centropomus undecimalis;Common Snook;s
+Rhizoprionodon terraenovae;Atlantic Sharpnose Shark;s
+Rhizoprionodon porosus;Caribbean Sharpnose Shark;s
+Sphyrna tiburo;Bonnethead;s
+Sphyrna lewini;Scalloped Hammerhead;s
+Sphyrna mokarran;Great Hammerhead;s
+Sphyrna zygaena;Smooth Hammerhead;s
+Squalus acanthias;Spiny Dogfish;s
+Mustelus canis;Smooth Dogfish;s
+Isurus oxyrinchus;Shortfin Mako;s
+Isurus paucus;Longfin Mako;s
+Carcharias taurus;Sand Tiger;s
+Odontaspis noronhai;Bigeye Sand Tiger;s
+Carcharhinus plumbeus;Sandbar Shark;s
+Carcharhinus falciformis;Silky Shark;s
+Carcharhinus obscurus;Dusky Shark;s
+Carcharhinus altimus;Bignose Shark;s
+Carcharhinus galapagensis;Galapagos Shark;s
+Carcharhinus signatus;Night Shark;s
+Carcharhinus perezi;Caribbean Reef Shark;s
+Carcharhinus brachyurus;Narrowtooth Shark;s
+Carcharhinus porosus;Smalltail Shark;s
+Carcharhinus longimanus;Oceanic Whitetip Shark;s
+Carcharhinus leucas;Bull Shark;s
+Carcharhinus limbatus;Blacktip Shark;s
+Carcharhinus brevipinna;Spinner Shark;s
+Carcharhinus acronotus;Blacknose Shark;s
+Carcharhinus isodon;Finetooth Shark;s
+Rhincodon typus;Whale Shark;s
+Cetorhinus maximus;Basking Shark;s
+Carcharodon carcharias;White Shark;s
+Squatina dumeril;Atlantic Angel Shark;s
+Alopias superciliosus;Bigeye Thresher;s
+Alopias vulpinus;Common Thresher Shark;s
+Heptranchias perlo;Sharpnose Sevengill Shark;s
+Hexanchus griseus;Bluntnose Sixgill Shark;s
+Hexanchus nakamurai;Bigeye Sixgill Shark;s
+Galeocerdo cuvier;Tiger Shark;s
+Negaprion brevirostris;Lemon Shark;s
+Ginglymostoma cirratum;Nurse Shark;s
+Prionace glauca;Blue Shark;s
+Hypanus americanus;Southern Stingray;s
+Hypanus sabinus;Atlantic Stingray;s
+Hypanus say;Bluntnose Stingray;s
+Rhinoptera bonasus;Cownose Ray;s
+Mobula birostris;Giant Manta Ray;s
+Pristis pectinata;Smalltooth Sawfish;s

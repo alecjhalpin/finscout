@@ -1,0 +1,112 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "s": "https://schema.org/",
+            "geo": "http://www.opengis.net/ont/geosparql#",
+            "unit": "http://codes.wmo.int/common/unit/",
+            "@vocab": "https://api.weather.gov/ontology#",
+            "geometry": {
+                "@id": "s:GeoCoordinates",
+                "@type": "geo:wktLiteral"
+            },
+            "city": "s:addressLocality",
+            "state": "s:addressRegion",
+            "distance": {
+                "@id": "s:Distance",
+                "@type": "s:QuantitativeValue"
+            },
+            "bearing": {
+                "@type": "s:QuantitativeValue"
+            },
+            "value": {
+                "@id": "s:value"
+            },
+            "unitCode": {
+                "@id": "s:unitCode",
+                "@type": "@id"
+            },
+            "forecastOffice": {
+                "@type": "@id"
+            },
+            "forecastGridData": {
+                "@type": "@id"
+            },
+            "publicZone": {
+                "@type": "@id"
+            },
+            "county": {
+                "@type": "@id"
+            }
+        }
+    ],
+    "id": "https://api.weather.gov/points/34.2,-83.95",
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -83.95,
+            34.2
+        ]
+    },
+    "properties": {
+        "@id": "https://api.weather.gov/points/34.2,-83.95",
+        "@type": "wx:Point",
+        "cwa": "FFC",
+        "type": "land",
+        "forecastOffice": "https://api.weather.gov/offices/FFC",
+        "gridId": "FFC",
+        "gridX": 65,
+        "gridY": 108,
+        "forecast": "https://api.weather.gov/gridpoints/FFC/65,108/forecast",
+        "forecastHourly": "https://api.weather.gov/gridpoints/FFC/65,108/forecast/hourly",
+        "forecastGridData": "https://api.weather.gov/gridpoints/FFC/65,108",
+        "observationStations": "https://api.weather.gov/gridpoints/FFC/65,108/stations",
+        "relativeLocation": {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -83.9187463,
+                    34.1713033
+                ]
+            },
+            "properties": {
+                "city": "Flowery Branch",
+                "state": "GA",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 1669.4468189132
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 317
+                }
+            }
+        },
+        "forecastZone": "https://api.weather.gov/zones/forecast/GAZ023",
+        "county": "https://api.weather.gov/zones/county/GAC139",
+        "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ023",
+        "timeZone": "America/New_York",
+        "radarStation": "KFFC",
+        "astronomicalData": {
+            "sunrise": "2026-12-26T07:39:59-05:00",
+            "sunset": "2026-12-26T17:32:56-05:00",
+            "transit": "2026-12-26T12:36:27-05:00",
+            "civilTwilightBegin": "2026-12-26T07:12:16-05:00",
+            "civilTwilightEnd": "2026-12-26T18:00:38-05:00",
+            "nauticalTwilightBegin": "2026-12-26T06:40:55-05:00",
+            "nauticalTwilightEnd": "2026-12-26T18:31:59-05:00",
+            "astronomicalTwilightBegin": "2026-12-26T06:10:21-05:00",
+            "astronomicalTwilightEnd": "2026-12-26T19:02:33-05:00"
+        },
+        "nwr": {
+            "transmitter": "WXJ53",
+            "sameCode": "013139",
+            "areaBroadcast": "https://api.weather.gov/radio/WXJ53/broadcast",
+            "pointBroadcast": "https://api.weather.gov/points/34.2,-83.95/radio"
+        }
+    }
+}

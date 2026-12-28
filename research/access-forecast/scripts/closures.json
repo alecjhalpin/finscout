@@ -1,0 +1,39 @@
+{
+ "url": "https://georgiawildlife.com/closures",
+ "reviewedPageHash": "sha256:34b2d7e17dd93efaa2e346bec87af77a3aff8ee97d948790ae714023750b3b0b",
+ "comment": "Rows compared by an AI with the live page as updated 2026-12-26 6:28 pm; no person has reviewed them. When the notices change, the hash stops matching and nothing is shown as open until the rows are compared again.",
+ "items": [
+  {
+   "match": "(?=.*Ogeechee)(?=.*(\\bSR ?4\\b|\\bUS ?(Hwy|Highway)? ?1\\b))",
+   "county": "Jefferson",
+   "operation": "closed",
+   "note": "Closed for bridge replacement; no reopening date (page item updated 8/10/23)."
+  },
+  {
+   "match": "(SR|Hwy\\.?|Highway) ?83\\b",
+   "county": "Jasper",
+   "operation": "open",
+   "note": "Open with caution: bridge demolition and construction traffic (page item updated 10/8/25)."
+  },
+  {
+   "match": "Lake Margery",
+   "county": null,
+   "operation": "closed",
+   "note": "Marben PFA: Lake Margery closed to all access (page item updated 10/16/23)."
+  },
+  {
+   "match": "Lake (Bobben|Paradise)",
+   "county": "Berrien",
+   "operation": "closed",
+   "note": "Paradise PFA: roads to Lake Bobben and Lake Paradise closed (posted 12/24/26, updated 12/26/26)."
+  },
+  {
+   "match": "Grand Bay WMA",
+   "county": "Lowndes",
+   "operation": "unknown",
+   "note": "The Highway 221 tract closes to the public periodically for military training (page item updated 7/9/21)."
+  }
+ ],
+ "comparedAt": "2026-12-27T03:29:01Z",
+ "comparedBy": "AI; not human reviewed"
+}

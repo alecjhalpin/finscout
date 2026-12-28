@@ -1,0 +1,1120 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "s": "https://schema.org/",
+            "geo": "http://www.opengis.net/ont/geosparql#",
+            "unit": "http://codes.wmo.int/common/unit/",
+            "@vocab": "https://api.weather.gov/ontology#",
+            "geometry": {
+                "@id": "s:GeoCoordinates",
+                "@type": "geo:wktLiteral"
+            },
+            "city": "s:addressLocality",
+            "state": "s:addressRegion",
+            "distance": {
+                "@id": "s:Distance",
+                "@type": "s:QuantitativeValue"
+            },
+            "bearing": {
+                "@type": "s:QuantitativeValue"
+            },
+            "value": {
+                "@id": "s:value"
+            },
+            "unitCode": {
+                "@id": "s:unitCode",
+                "@type": "@id"
+            },
+            "forecastOffice": {
+                "@type": "@id"
+            },
+            "forecastGridData": {
+                "@type": "@id"
+            },
+            "publicZone": {
+                "@type": "@id"
+            },
+            "county": {
+                "@type": "@id"
+            },
+            "observationStations": {
+                "@container": "@list",
+                "@type": "@id"
+            }
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/stations/KSVN",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -81.15,
+                    32.01667
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KSVN",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 13.1064
+                },
+                "stationIdentifier": "KSVN",
+                "name": "Hunter U. S. Army Airfield",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 22491.181948768
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 265
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ218",
+                "county": "https://api.weather.gov/zones/county/GAC051",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ218"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KHXD",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -80.7,
+                    32.21667
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KHXD",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 6.096
+                },
+                "stationIdentifier": "KHXD",
+                "name": "Hilton Head Island, Hilton Head Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 28463.256464843
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 44
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/SCZ148",
+                "county": "https://api.weather.gov/zones/county/SCC013",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/SCZ148"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KSAV",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -81.20226,
+                    32.13137
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KSAV",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 9.144
+                },
+                "stationIdentifier": "KSAV",
+                "name": "Savannah-Hilton Head International Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS",
+                    "ASOS-HFM"
+                ],
+                "provider": "ASOS",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 29359.832878903
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 291
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ218",
+                "county": "https://api.weather.gov/zones/county/GAC051",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ218"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KNBC",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -80.70306,
+                    32.49361
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KNBC",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 10.9728
+                },
+                "stationIdentifier": "KNBC",
+                "name": "Beaufort, Marine Corps Air Station",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS"
+                ],
+                "provider": "ASOS",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 54711.161937278
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 21
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/SCZ148",
+                "county": "https://api.weather.gov/zones/county/SCC013",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/SCZ148"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KLHW",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -81.56244,
+                    31.88724
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KLHW",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 14.0208
+                },
+                "stationIdentifier": "KLHW",
+                "name": "Wright Army Airfield (Fort Stewart)/Midcoast Regional Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR",
+                    "NonFedAWOS",
+                    "NonFedAWOS:TG"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 63477.076427121
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 255
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ238",
+                "county": "https://api.weather.gov/zones/county/GAC179",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ238"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KCWV",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -81.8696,
+                    32.1951
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KCWV",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 33.8328
+                },
+                "stationIdentifier": "KCWV",
+                "name": "Claxton Evans County Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 91905.024670604
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 281
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ115",
+                "county": "https://api.weather.gov/zones/county/GAC109",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ115"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KTBR",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -81.73722,
+                    32.48306
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KTBR",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 56.9976
+                },
+                "stationIdentifier": "KTBR",
+                "name": "Statesboro, Statesboro-Bulloch County Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 92215.317704755
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 302
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ100",
+                "county": "https://api.weather.gov/zones/county/GAC031",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ100"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KBQK",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -81.46667,
+                    31.25
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KBQK",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 7.9248
+                },
+                "stationIdentifier": "KBQK",
+                "name": "Brunswick / Glynco",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 101799.77760336
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 211
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ154",
+                "county": "https://api.weather.gov/zones/county/GAC127",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ154"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KRBW",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -80.641,
+                    32.921
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KRBW",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 31.0896
+                },
+                "stationIdentifier": "KRBW",
+                "name": "Walterboro Lowcountry Regional Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 101806.42405291
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 14
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/SCZ043",
+                "county": "https://api.weather.gov/zones/county/SCC029",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/SCZ043"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KSSI",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -81.39139,
+                    31.15167
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KSSI",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 6.096
+                },
+                "stationIdentifier": "KSSI",
+                "name": "Brunswick, Malcolm McKinnon Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS"
+                ],
+                "provider": "ASOS",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 108145.2912443
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 204
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ154",
+                "county": "https://api.weather.gov/zones/county/GAC127",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ154"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KJZI",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -80.003,
+                    32.701
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KJZI",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 4.8768
+                },
+                "stationIdentifier": "KJZI",
+                "name": "Charleston Executive Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 113075.88414977
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 48
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/SCZ150",
+                "county": "https://api.weather.gov/zones/county/SCC019",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/SCZ150"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KMHP",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -82.08144,
+                    32.37397
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KMHP",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 60.0456
+                },
+                "stationIdentifier": "KMHP",
+                "name": "Metter Municipal Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "NonFedAWOS",
+                    "NonFedAWOS:TG"
+                ],
+                "provider": "NonFedAWOS",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 116292.51275932
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 289
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ099",
+                "county": "https://api.weather.gov/zones/county/GAC043",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ099"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KRVJ",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -82.15358,
+                    32.05949
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KRVJ",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 59.7408
+                },
+                "stationIdentifier": "KRVJ",
+                "name": "Swinton Smith Field at Reidsville Municipal Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "NonFedAWOS",
+                    "NonFedAWOS:TG"
+                ],
+                "provider": "NonFedAWOS",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 117018.4279121
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 271
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ114",
+                "county": "https://api.weather.gov/zones/county/GAC267",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ114"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KCHS",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -80.04056,
+                    32.89889
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KCHS",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 14.0208
+                },
+                "stationIdentifier": "KCHS",
+                "name": "Charleston, Charleston Air Force Base",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS-HFM",
+                    "ASOS"
+                ],
+                "provider": "ASOS-HFM",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 126202.08236182
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 40
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/SCZ150",
+                "county": "https://api.weather.gov/zones/county/SCC019",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/SCZ150"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KDYB",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -80.279,
+                    33.063
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KDYB",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 17.0688
+                },
+                "stationIdentifier": "KDYB",
+                "name": "Summerville Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 128851.70095859
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 27
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/SCZ044",
+                "county": "https://api.weather.gov/zones/county/SCC035",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/SCZ044"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KVDI",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -82.37194,
+                    32.1925
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KVDI",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 84.1248
+                },
+                "stationIdentifier": "KVDI",
+                "name": "Vidalia, Vidalia Municipal Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 138583.41279456
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 277
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ113",
+                "county": "https://api.weather.gov/zones/county/GAC279",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ113"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KLRO",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.783,
+                    32.898
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KLRO",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 3.9624
+                },
+                "stationIdentifier": "KLRO",
+                "name": "Mount Pleasant Regional-Faison Field",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 142983.12606357
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 47
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/SCZ150",
+                "county": "https://api.weather.gov/zones/county/SCC019",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/SCZ150"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KSBO",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -82.3699,
+                    32.6091
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KSBO",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 99.9744
+                },
+                "stationIdentifier": "KSBO",
+                "name": "Swainsboro Emanuel County Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 151127.77066682
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 295
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ086",
+                "county": "https://api.weather.gov/zones/county/GAC107",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ086"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KMKS",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -80.0362,
+                    33.1855
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KMKS",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 21.9456
+                },
+                "stationIdentifier": "KMKS",
+                "name": "Moncks Corner Berkeley County",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 152033.66396122
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 32
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/SCZ045",
+                "county": "https://api.weather.gov/zones/county/SCC015",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/SCZ045"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KOGB",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -80.85361,
+                    33.46389
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KOGB",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 60.0456
+                },
+                "stationIdentifier": "KOGB",
+                "name": "Orangeburg, Orangeburg Municipal Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS",
+                    "ASOS-HFM"
+                ],
+                "provider": "ASOS",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 159034.75561209
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 1
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/SCZ136",
+                "county": "https://api.weather.gov/zones/county/SCC075",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/SCZ136"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KAYS",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -82.4,
+                    31.25
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KAYS",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 46.0248
+                },
+                "stationIdentifier": "KAYS",
+                "name": "Waycross / Ware County, Ga",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 165654.0108579
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 238
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ250",
+                "county": "https://api.weather.gov/zones/county/GAC299",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ250"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KAGS",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -81.96333,
+                    33.36444
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KAGS",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 43.8912
+                },
+                "stationIdentifier": "KAGS",
+                "name": "Augusta, Bush Field",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS",
+                    "ASOS-HFM"
+                ],
+                "provider": "ASOS",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 177592.55735081
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 326
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ065",
+                "county": "https://api.weather.gov/zones/county/GAC245",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ065"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KDNL",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -82.03836,
+                    33.4669
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KDNL",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 125.2728
+                },
+                "stationIdentifier": "KDNL",
+                "name": "Augusta Daniel Field",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS",
+                    "ASOS-HFM"
+                ],
+                "provider": "ASOS",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 190933.56152884
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 326
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ065",
+                "county": "https://api.weather.gov/zones/county/GAC245",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ065"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KDQH",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -82.86028,
+                    31.47667
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KDQH",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 78.0288
+                },
+                "stationIdentifier": "KDQH",
+                "name": "Douglas, Douglas Municipal Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 194336.28626741
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 251
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ132",
+                "county": "https://api.weather.gov/zones/county/GAC069",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ132"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KHQU",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -82.51639,
+                    33.52944
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KHQU",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 152.0952
+                },
+                "stationIdentifier": "KHQU",
+                "name": "Thomson, Thomson-McDuffie County Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 223863.98710596
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 318
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ063",
+                "county": "https://api.weather.gov/zones/county/GAC189",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ063"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KMYR",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -78.92833,
+                    33.67975
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KMYR",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 7.62
+                },
+                "stationIdentifier": "KMYR",
+                "name": "Myrtle Beach International Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS-HFM",
+                    "OTHER-MTR"
+                ],
+                "provider": "ASOS-HFM",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 260395.0073798
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 44
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/SCZ054",
+                "county": "https://api.weather.gov/zones/county/SCC051",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/SCZ054"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/stations/KIIY",
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -82.81639,
+                    33.77972
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/stations/KIIY",
+                "@type": "wx:ObservationStation",
+                "elevation": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 196.9008
+                },
+                "stationIdentifier": "KIIY",
+                "name": "Washington, Washington-Wilkes County Airport",
+                "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 263148.80313732
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 318
+                },
+                "forecast": "https://api.weather.gov/zones/forecast/GAZ039",
+                "county": "https://api.weather.gov/zones/county/GAC317",
+                "fireWeatherZone": "https://api.weather.gov/zones/fire/GAZ039"
+            }
+        }
+    ],
+    "observationStations": [
+        "https://api.weather.gov/stations/KSVN",
+        "https://api.weather.gov/stations/KHXD",
+        "https://api.weather.gov/stations/KSAV",
+        "https://api.weather.gov/stations/KNBC",
+        "https://api.weather.gov/stations/KLHW",
+        "https://api.weather.gov/stations/KCWV",
+        "https://api.weather.gov/stations/KTBR",
+        "https://api.weather.gov/stations/KBQK",
+        "https://api.weather.gov/stations/KRBW",
+        "https://api.weather.gov/stations/KSSI",
+        "https://api.weather.gov/stations/KJZI",
+        "https://api.weather.gov/stations/KMHP",
+        "https://api.weather.gov/stations/KRVJ",
+        "https://api.weather.gov/stations/KCHS",
+        "https://api.weather.gov/stations/KDYB",
+        "https://api.weather.gov/stations/KVDI",
+        "https://api.weather.gov/stations/KLRO",
+        "https://api.weather.gov/stations/KSBO",
+        "https://api.weather.gov/stations/KMKS",
+        "https://api.weather.gov/stations/KOGB",
+        "https://api.weather.gov/stations/KAYS",
+        "https://api.weather.gov/stations/KAGS",
+        "https://api.weather.gov/stations/KDNL",
+        "https://api.weather.gov/stations/KDQH",
+        "https://api.weather.gov/stations/KHQU",
+        "https://api.weather.gov/stations/KMYR",
+        "https://api.weather.gov/stations/KIIY"
+    ],
+    "pagination": {
+        "next": "https://api.weather.gov/stations?id%5B0%5D=K2J5&id%5B1%5D=KAGS&id%5B2%5D=KAMG&id%5B3%5D=KAYS&id%5B4%5D=KBQK&id%5B5%5D=KCHS&id%5B6%5D=KCWV&id%5B7%5D=KDNL&id%5B8%5D=KDQH&id%5B9%5D=KDYB&id%5B10%5D=KHQU&id%5B11%5D=KHXD&id%5B12%5D=KIIY&id%5B13%5D=KJYL&id%5B14%5D=KJZI&id%5B15%5D=KLHW&id%5B16%5D=KLRO&id%5B17%5D=KMHP&id%5B18%5D=KMKS&id%5B19%5D=KMYR&id%5B20%5D=KNBC&id%5B21%5D=KOGB&id%5B22%5D=KRBW&id%5B23%5D=KRVJ&id%5B24%5D=KSAV&id%5B25%5D=KSBO&id%5B26%5D=KSSI&id%5B27%5D=KSVN&id%5B28%5D=KTBR&id%5B29%5D=KVDI&cursor=eyJzIjo1MDB9"
+    }
+}

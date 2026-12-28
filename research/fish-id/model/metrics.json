@@ -1,0 +1,264 @@
+{
+ "fishial_crop_all866_supported_species": {
+  "n": 1563,
+  "species": 160,
+  "top1": 0.543,
+  "top1_ci": [
+   0.511,
+   0.575
+  ],
+  "top3": 0.654,
+  "top3_ci": [
+   0.621,
+   0.683
+  ],
+  "mean_species_top1": 0.563
+ },
+ "fishial_crop_georgia_list_supported_species": {
+  "n": 1563,
+  "species": 160,
+  "top1": 0.61,
+  "top1_ci": [
+   0.578,
+   0.639
+  ],
+  "top3": 0.722,
+  "top3_ci": [
+   0.695,
+   0.75
+  ],
+  "mean_species_top1": 0.616
+ },
+ "fishial_crop_georgia_list_all_species": {
+  "n": 1586,
+  "species": 170,
+  "top1": 0.601,
+  "top1_ci": [
+   0.569,
+   0.631
+  ],
+  "top3": 0.712,
+  "top3_ci": [
+   0.682,
+   0.738
+  ],
+  "mean_species_top1": 0.579
+ },
+ "fishial_crop_georgia_photos_only": {
+  "n": 53,
+  "species": 39,
+  "top1": 0.755,
+  "top1_ci": [
+   0.64,
+   0.875
+  ],
+  "top3": 0.83,
+  "top3_ci": [
+   0.745,
+   0.932
+  ],
+  "mean_species_top1": 0.739
+ },
+ "fishial_crop_us_photos_only": {
+  "n": 1178,
+  "species": 141,
+  "top1": 0.602,
+  "top1_ci": [
+   0.563,
+   0.641
+  ],
+  "top3": 0.716,
+  "top3_ci": [
+   0.684,
+   0.748
+  ],
+  "mean_species_top1": 0.62
+ },
+ "fishial_whole_all866_supported_species": {
+  "n": 1563,
+  "species": 160,
+  "top1": 0.308,
+  "top1_ci": [
+   0.276,
+   0.344
+  ],
+  "top3": 0.395,
+  "top3_ci": [
+   0.36,
+   0.429
+  ],
+  "mean_species_top1": 0.346
+ },
+ "fishial_whole_georgia_list_supported_species": {
+  "n": 1563,
+  "species": 160,
+  "top1": 0.36,
+  "top1_ci": [
+   0.323,
+   0.396
+  ],
+  "top3": 0.469,
+  "top3_ci": [
+   0.433,
+   0.505
+  ],
+  "mean_species_top1": 0.385
+ },
+ "fishial_whole_georgia_list_all_species": {
+  "n": 1586,
+  "species": 170,
+  "top1": 0.354,
+  "top1_ci": [
+   0.32,
+   0.388
+  ],
+  "top3": 0.462,
+  "top3_ci": [
+   0.427,
+   0.497
+  ],
+  "mean_species_top1": 0.363
+ },
+ "head_C": 0.3,
+ "head_cv_top1": 0.642,
+ "temperature": 1.049,
+ "thresholds": {
+  "0.8": 0.35,
+  "0.9": 0.6,
+  "0.95": 0.78
+ },
+ "head_crop_species_seen_in_training": {
+  "n": 1583,
+  "species": 167,
+  "top1": 0.629,
+  "top1_ci": [
+   0.599,
+   0.66
+  ],
+  "top3": 0.762,
+  "top3_ci": [
+   0.735,
+   0.788
+  ],
+  "mean_species_top1": 0.584
+ },
+ "head_crop_all_species": {
+  "n": 1586,
+  "species": 170,
+  "top1": 0.627,
+  "top1_ci": [
+   0.597,
+   0.658
+  ],
+  "top3": 0.761,
+  "top3_ci": [
+   0.736,
+   0.786
+  ],
+  "mean_species_top1": 0.574
+ },
+ "head_crop_ece": 0.045,
+ "head_crop_auroc_vs___nonfish__": 0.946,
+ "head_crop_auroc_vs___otherfish__": 0.888,
+ "head_crop_at_0.8": {
+  "threshold": 0.35,
+  "answered_share": 0.655,
+  "correct_when_answered_supported_fish": 0.82,
+  "correct_when_answered_all_photos": 0.781,
+  "nonfish_wrongly_named": 0.043,
+  "other_fish_wrongly_named": 0.117
+ },
+ "head_crop_at_0.9": {
+  "threshold": 0.6,
+  "answered_share": 0.516,
+  "correct_when_answered_supported_fish": 0.9,
+  "correct_when_answered_all_photos": 0.884,
+  "nonfish_wrongly_named": 0.008,
+  "other_fish_wrongly_named": 0.04
+ },
+ "head_crop_at_0.95": {
+  "threshold": 0.78,
+  "answered_share": 0.41,
+  "correct_when_answered_supported_fish": 0.939,
+  "correct_when_answered_all_photos": 0.933,
+  "nonfish_wrongly_named": 0.0,
+  "other_fish_wrongly_named": 0.013
+ },
+ "head_whole_species_seen_in_training": {
+  "n": 1583,
+  "species": 167,
+  "top1": 0.377,
+  "top1_ci": [
+   0.341,
+   0.411
+  ],
+  "top3": 0.514,
+  "top3_ci": [
+   0.481,
+   0.548
+  ],
+  "mean_species_top1": 0.36
+ },
+ "head_whole_all_species": {
+  "n": 1586,
+  "species": 170,
+  "top1": 0.376,
+  "top1_ci": [
+   0.341,
+   0.411
+  ],
+  "top3": 0.513,
+  "top3_ci": [
+   0.478,
+   0.547
+  ],
+  "mean_species_top1": 0.353
+ },
+ "head_whole_ece": 0.032,
+ "head_whole_auroc_vs___nonfish__": 0.92,
+ "head_whole_auroc_vs___otherfish__": 0.818,
+ "head_whole_at_0.8": {
+  "threshold": 0.35,
+  "answered_share": 0.415,
+  "correct_when_answered_supported_fish": 0.691,
+  "correct_when_answered_all_photos": 0.658,
+  "nonfish_wrongly_named": 0.028,
+  "other_fish_wrongly_named": 0.073
+ },
+ "head_whole_at_0.9": {
+  "threshold": 0.6,
+  "answered_share": 0.265,
+  "correct_when_answered_supported_fish": 0.848,
+  "correct_when_answered_all_photos": 0.832,
+  "nonfish_wrongly_named": 0.008,
+  "other_fish_wrongly_named": 0.017
+ },
+ "head_whole_at_0.95": {
+  "threshold": 0.78,
+  "answered_share": 0.203,
+  "correct_when_answered_supported_fish": 0.904,
+  "correct_when_answered_all_photos": 0.89,
+  "nonfish_wrongly_named": 0.005,
+  "other_fish_wrongly_named": 0.01
+ },
+ "fishial_auroc_vs___nonfish__": 0.785,
+ "fishial_auroc_vs___otherfish__": 0.887,
+ "fishial_ece_georgia_list": 0.197,
+ "detector_finds_fish": {
+  "__nonfish__": 0.619,
+  "__otherfish__": 0.973,
+  "catalogue_fish": 0.966
+ },
+ "reject_test_counts": {
+  "__nonfish__": 399,
+  "__otherfish__": 300
+ },
+ "counts": {
+  "train_catalogue": 4210,
+  "train_reject": 1299,
+  "test_catalogue": 1586,
+  "fishial_labels": 866,
+  "catalogue_species_supported_by_fishial": 169,
+  "head_classes": 185
+ }
+}

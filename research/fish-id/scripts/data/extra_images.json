@@ -1,0 +1,143 @@
+{
+ "Moxostoma robustum": [
+  {
+   "file": "images/moxostoma-robustum-fws.jpg",
+   "caption": "Robust Redhorse",
+   "creator": "Brian Gratwicke",
+   "licence": "CC-BY-2.0",
+   "licenceURL": "https://creativecommons.org/licenses/by/2.0/",
+   "sourceURL": "https://www.fws.gov/media/robust-redhorse-0",
+   "modifications": "Resized and re-encoded; embedded metadata removed",
+   "isPrimary": false,
+   "_src": "fws-robust"
+  }
+ ],
+ "Kajikia albida": [
+  {
+   "file": "images/kajikia-albida-commons.jpg",
+   "caption": "White Marlin off North Carolina",
+   "creator": "Dominic Sherony",
+   "licence": "CC-BY-SA-2.0",
+   "licenceURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "sourceURL": "https://commons.wikimedia.org/wiki/File:White_Marlin_in_North_Carolina_1394318584.jpg",
+   "modifications": "Resized and re-encoded; embedded metadata removed",
+   "isPrimary": false,
+   "_src": "commons"
+  }
+ ],
+ "Isurus paucus": [
+  {
+   "file": "images/isurus-paucus-noaa.jpg",
+   "caption": "Longfin Mako",
+   "creator": "NOAA Fisheries",
+   "licence": "Public domain",
+   "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceURL": "https://www.fisheries.noaa.gov/new-england-mid-atlantic/atlantic-highly-migratory-species/shark-identification-cooperative-shark-2",
+   "modifications": "Resized and re-encoded; embedded metadata removed",
+   "isPrimary": false,
+   "_src": "noaa-cstp-cp"
+  }
+ ],
+ "Carcharhinus altimus": [
+  {
+   "file": "images/carcharhinus-altimus-noaa.jpg",
+   "caption": "Bignose Shark",
+   "creator": "NOAA Fisheries, Apex Predators Program",
+   "licence": "Public domain",
+   "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceURL": "https://www.fisheries.noaa.gov/new-england-mid-atlantic/atlantic-highly-migratory-species/shark-identification-cooperative-shark",
+   "modifications": "Resized and re-encoded; embedded metadata removed",
+   "isPrimary": false,
+   "_src": "noaa-cstp-ab"
+  }
+ ],
+ "Carcharhinus signatus": [
+  {
+   "file": "images/carcharhinus-signatus-noaa.jpg",
+   "caption": "Night Shark, head",
+   "creator": "NOAA Fisheries",
+   "licence": "Public domain",
+   "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceURL": "https://www.fisheries.noaa.gov/new-england-mid-atlantic/atlantic-highly-migratory-species/shark-identification-cooperative-shark-2",
+   "modifications": "Resized and re-encoded; embedded metadata removed",
+   "isPrimary": false,
+   "_src": "noaa-cstp-cp"
+  }
+ ],
+ "Alopias superciliosus": [
+  {
+   "file": "images/alopias-superciliosus-noaa.jpg",
+   "caption": "Bigeye Thresher, head",
+   "creator": "NOAA Fisheries",
+   "licence": "Public domain",
+   "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceURL": "https://www.fisheries.noaa.gov/new-england-mid-atlantic/atlantic-highly-migratory-species/shark-identification-cooperative-shark",
+   "modifications": "Resized and re-encoded; embedded metadata removed",
+   "isPrimary": false,
+   "_src": "noaa-cstp-ab"
+  },
+  {
+   "file": "images/alopias-superciliosus-noaa-top.jpg",
+   "caption": "Bigeye Thresher, head from above",
+   "creator": "NOAA Fisheries",
+   "licence": "Public domain",
+   "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceURL": "https://www.fisheries.noaa.gov/new-england-mid-atlantic/atlantic-highly-migratory-species/shark-identification-cooperative-shark",
+   "modifications": "Resized and re-encoded; embedded metadata removed",
+   "isPrimary": false,
+   "_src": "noaa-cstp-ab"
+  }
+ ],
+ "Odontaspis noronhai": [
+  {
+   "file": "images/odontaspis-noronhai-noaa.jpg",
+   "caption": "Bigeye Sand Tiger caught off Hawaii",
+   "creator": "NOAA Pacific Islands Regional Office Observer Program",
+   "licence": "Public domain",
+   "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceURL": "https://commons.wikimedia.org/wiki/File:Odontaspis_noronhai.jpg",
+   "modifications": "Resized and re-encoded; embedded metadata removed",
+   "isPrimary": false,
+   "_src": "commons"
+  }
+ ],
+ "Cynoscion nothus": [
+  {
+   "file": "images/cynoscion-nothus-ku.jpg",
+   "caption": "Silver Seatrout, preserved museum specimen",
+   "creator": "University of Kansas Biodiversity Institute",
+   "licence": "CC-BY-4.0",
+   "licenceURL": "https://creativecommons.org/licenses/by/4.0/",
+   "sourceURL": "https://www.gbif.org/occurrence/656962539",
+   "modifications": "Resized and re-encoded; embedded metadata removed",
+   "isPrimary": false,
+   "_src": "ku-fish"
+  }
+ ],
+ "Rhizoprionodon porosus": [
+  {
+   "file": "images/rhizoprionodon-porosus-noaa-drawing.jpg",
+   "caption": "Caribbean Sharpnose Shark, drawing",
+   "creator": "Mark Grace, NOAA Technical Report NMFS 153 (2001)",
+   "licence": "Public domain",
+   "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceURL": "https://spo.nmfs.noaa.gov/sites/default/files/legacy-pdfs/tr153.pdf",
+   "modifications": "Extracted from the report and re-encoded",
+   "isPrimary": false,
+   "_src": "noaa-grace"
+  }
+ ],
+ "Carcharhinus porosus": [
+  {
+   "file": "images/carcharhinus-porosus-noaa-drawing.jpg",
+   "caption": "Smalltail Shark, drawing",
+   "creator": "Mark Grace, NOAA Technical Report NMFS 153 (2001)",
+   "licence": "Public domain",
+   "licenceURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceURL": "https://spo.nmfs.noaa.gov/sites/default/files/legacy-pdfs/tr153.pdf",
+   "modifications": "Extracted from the report and re-encoded",
+   "isPrimary": false,
+   "_src": "noaa-grace"
+  }
+ ]
+}

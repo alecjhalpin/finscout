@@ -36,6 +36,8 @@ scripts/ci_simulator.sh large                                              # app
 | `remote/` | The small closures file the app refreshes between releases |
 | `scripts/make_project.py` | Generates `FinScout.xcodeproj`. New Swift files are picked up without it |
 | `docs/` | Decisions, status, data, privacy, App Store material |
+| `ml/fish-id-training/` | Scripts and photo list that train the fish identification model on a Windows PC |
+| `research/` | Source research, model tests, scenery originals and screenshots behind the app. See its README for what is left out |
 
 ## Limits to know
 - Rules: Georgia only, drafted by software, awaiting human review. Other states have links to the agency.

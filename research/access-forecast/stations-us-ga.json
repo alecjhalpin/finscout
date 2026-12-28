@@ -1,0 +1,6917 @@
+{
+ "schemaVersion": 1,
+ "version": "2026-12-27",
+ "dataClass": "production",
+ "sources": [
+  {
+   "id": "noaa-coops-mdapi",
+   "jurisdictionID": "us-ga",
+   "authority": "NOAA CO-OPS",
+   "officialURL": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json",
+   "title": "CO-OPS station metadata",
+   "retrievedAt": "2026-12-27T03:14:23Z",
+   "updateIntervalDays": 30,
+   "refreshBy": "2027-01-26",
+   "ingestionMethod": "build_stations.py",
+   "rights": "Public domain unless annotated otherwise. NOS asks for attribution.",
+   "contentHash": "sha256:fe5078b854fbc0d6618e73ae87ddf4c4c2f59048be691a0f4b53e1f44a28439e",
+   "reviewStatus": "unreviewed",
+   "notes": null
+  },
+  {
+   "id": "usgs-water-data",
+   "jurisdictionID": "us-ga",
+   "authority": "U.S. Geological Survey",
+   "officialURL": "https://api.waterdata.usgs.gov/ogcapi/v1/collections",
+   "title": "Water Data OGC API",
+   "retrievedAt": "2026-12-27T03:14:30Z",
+   "updateIntervalDays": 30,
+   "refreshBy": "2027-01-26",
+   "ingestionMethod": "build_stations.py",
+   "rights": "Public domain. Credit: U.S. Geological Survey.",
+   "contentHash": "sha256:5b8ad832be6e84d0cda5932fb04d6c2bae3dfb231ecbe152a1eed11745a7b768",
+   "reviewStatus": "unreviewed",
+   "notes": null
+  }
+ ],
+ "stations": [
+  {
+   "id": "noaa-8670073",
+   "provider": "noaaTides",
+   "name": "S.C.L. RR. bridge",
+   "latitude": 32.2317,
+   "longitude": -81.145,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8670073"
+  },
+  {
+   "id": "noaa-8670424",
+   "provider": "noaaTides",
+   "name": "Port Wentworth",
+   "latitude": 32.14330555555556,
+   "longitude": -81.14169444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8670424"
+  },
+  {
+   "id": "noaa-8670678",
+   "provider": "noaaTides",
+   "name": "Fort Jackson",
+   "latitude": 32.0817,
+   "longitude": -81.0367,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8670678"
+  },
+  {
+   "id": "noaa-8670681",
+   "provider": "noaaTides",
+   "name": "SAVANNAH",
+   "latitude": 32.0817,
+   "longitude": -81.0917,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8670681"
+  },
+  {
+   "id": "noaa-8670870",
+   "provider": "noaaTides",
+   "name": "Fort Pulaski",
+   "latitude": 32.034695,
+   "longitude": -80.90303,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterLevel",
+    "tidePrediction",
+    "waterTemperature",
+    "wind"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8670870"
+  },
+  {
+   "id": "noaa-8670892",
+   "provider": "noaaTides",
+   "name": "Tybee Light",
+   "latitude": 32.0283,
+   "longitude": -80.855,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8670892"
+  },
+  {
+   "id": "noaa-8671086",
+   "provider": "noaaTides",
+   "name": "Skidaway Institute, Skidaway River",
+   "latitude": 31.99,
+   "longitude": -81.0233,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8671086"
+  },
+  {
+   "id": "noaa-8671314",
+   "provider": "noaaTides",
+   "name": "Halfmoon Reef, Halfmoon River",
+   "latitude": 31.963300704956055,
+   "longitude": -80.94329833984375,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8671314"
+  },
+  {
+   "id": "noaa-8671315",
+   "provider": "noaaTides",
+   "name": "Priest Landing, Wilmington River",
+   "latitude": 31.963300704956055,
+   "longitude": -81.01170349121094,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8671315"
+  },
+  {
+   "id": "noaa-8671489",
+   "provider": "noaaTides",
+   "name": "Richmond Hill, Ogeechee River",
+   "latitude": 31.94300079345703,
+   "longitude": -81.28980255126953,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8671489"
+  },
+  {
+   "id": "noaa-8671642",
+   "provider": "noaaTides",
+   "name": "Vernon View, Burnside River",
+   "latitude": 31.9267,
+   "longitude": -81.0983,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8671642"
+  },
+  {
+   "id": "noaa-8671946",
+   "provider": "noaaTides",
+   "name": "Little Wassaw Island, Green Island Sound",
+   "latitude": 31.889699935913086,
+   "longitude": -81.06169891357422,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8671946"
+  },
+  {
+   "id": "noaa-8672219",
+   "provider": "noaaTides",
+   "name": "Florida Passage, Ogeechee River",
+   "latitude": 31.8533,
+   "longitude": -81.1467,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8672219"
+  },
+  {
+   "id": "noaa-8672455",
+   "provider": "noaaTides",
+   "name": "Bradley Point, Bradley River",
+   "latitude": 31.8217,
+   "longitude": -81.05,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8672455"
+  },
+  {
+   "id": "noaa-8672462",
+   "provider": "noaaTides",
+   "name": "Belfast, Belfast River",
+   "latitude": 31.8217,
+   "longitude": -81.2983,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8672462"
+  },
+  {
+   "id": "noaa-8672667",
+   "provider": "noaaTides",
+   "name": "Bear River, (Range 'A' Light)",
+   "latitude": 31.7933,
+   "longitude": -81.1817,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8672667"
+  },
+  {
+   "id": "noaa-8672696",
+   "provider": "noaaTides",
+   "name": "Kilkenny Club, Kilkenny Creek",
+   "latitude": 31.7883,
+   "longitude": -81.2033,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8672696"
+  },
+  {
+   "id": "noaa-8672875",
+   "provider": "noaaTides",
+   "name": "Sunbury, Medway River",
+   "latitude": 31.7667,
+   "longitude": -81.2783,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8672875"
+  },
+  {
+   "id": "noaa-8673171",
+   "provider": "noaaTides",
+   "name": "Bear River Entrance",
+   "latitude": 31.72302777777778,
+   "longitude": -81.1417,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8673171"
+  },
+  {
+   "id": "noaa-8673381",
+   "provider": "noaaTides",
+   "name": "Halfmoon, Timmons River",
+   "latitude": 31.695,
+   "longitude": -81.2717,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8673381"
+  },
+  {
+   "id": "noaa-8673437",
+   "provider": "noaaTides",
+   "name": "Walburg Creek entrance",
+   "latitude": 31.69,
+   "longitude": -81.155,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8673437"
+  },
+  {
+   "id": "noaa-8673499",
+   "provider": "noaaTides",
+   "name": "North Newport River (Daymark 119)",
+   "latitude": 31.6817,
+   "longitude": -81.1917,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8673499"
+  },
+  {
+   "id": "noaa-8673812",
+   "provider": "noaaTides",
+   "name": "Thomas Landing, S. Newport River",
+   "latitude": 31.6433,
+   "longitude": -81.2567,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8673812"
+  },
+  {
+   "id": "noaa-8673875",
+   "provider": "noaaTides",
+   "name": "Eagle Neck, South Newport River",
+   "latitude": 31.65,
+   "longitude": -81.305,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8673875"
+  },
+  {
+   "id": "noaa-8673962",
+   "provider": "noaaTides",
+   "name": "Harris Neck, Barbour Island River",
+   "latitude": 31.6233,
+   "longitude": -81.2633,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8673962"
+  },
+  {
+   "id": "noaa-8674251",
+   "provider": "noaaTides",
+   "name": "Barbour Island, Barbour Island River",
+   "latitude": 31.5783,
+   "longitude": -81.24,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8674251"
+  },
+  {
+   "id": "noaa-8674301",
+   "provider": "noaaTides",
+   "name": "South Newport River (Daymark 135)",
+   "latitude": 31.575,
+   "longitude": -81.19,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8674301"
+  },
+  {
+   "id": "noaa-8674512",
+   "provider": "noaaTides",
+   "name": "Pine Harbor, Sapelo River",
+   "latitude": 31.5483,
+   "longitude": -81.3717,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8674512"
+  },
+  {
+   "id": "noaa-8674623",
+   "provider": "noaaTides",
+   "name": "Dog Hammock, Sapelo River",
+   "latitude": 31.5317,
+   "longitude": -81.27,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8674623"
+  },
+  {
+   "id": "noaa-8674638",
+   "provider": "noaaTides",
+   "name": "Bellville Point, Sapelo River",
+   "latitude": 31.5317,
+   "longitude": -81.36,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8674638"
+  },
+  {
+   "id": "noaa-8674801",
+   "provider": "noaaTides",
+   "name": "Eagle Creek, Mud River",
+   "latitude": 31.51,
+   "longitude": -81.2783,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8674801"
+  },
+  {
+   "id": "noaa-8674875",
+   "provider": "noaaTides",
+   "name": "Creighton Narrows Entrance, Crescent River",
+   "latitude": 31.4983,
+   "longitude": -81.325,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8674875"
+  },
+  {
+   "id": "noaa-8674962",
+   "provider": "noaaTides",
+   "name": "Blackbeard Creek, Blackbeard Island",
+   "latitude": 31.4883,
+   "longitude": -81.21,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8674962"
+  },
+  {
+   "id": "noaa-8674975",
+   "provider": "noaaTides",
+   "name": "Daymark #156, Head of Mud River",
+   "latitude": 31.4867,
+   "longitude": -81.32,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8674975"
+  },
+  {
+   "id": "noaa-8675245",
+   "provider": "noaaTides",
+   "name": "Hudson Creek entrance",
+   "latitude": 31.4467,
+   "longitude": -81.3433,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8675245"
+  },
+  {
+   "id": "noaa-8675365",
+   "provider": "noaaTides",
+   "name": "Old Tea Kettle Creek (Daymark 173)",
+   "latitude": 31.4317,
+   "longitude": -81.3067,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8675365"
+  },
+  {
+   "id": "noaa-8675622",
+   "provider": "noaaTides",
+   "name": "Old Tower, Sapelo Island",
+   "latitude": 31.39,
+   "longitude": -81.2883,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8675622"
+  },
+  {
+   "id": "noaa-8675761",
+   "provider": "noaaTides",
+   "name": "Rockdedundy River (Daymark 185)",
+   "latitude": 31.37386111111111,
+   "longitude": -81.33394444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8675761"
+  },
+  {
+   "id": "noaa-8675779",
+   "provider": "noaaTides",
+   "name": "Darien, Darien River",
+   "latitude": 31.3683,
+   "longitude": -81.435,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8675779"
+  },
+  {
+   "id": "noaa-8675843",
+   "provider": "noaaTides",
+   "name": "Threemile Cut entrance, Darien River",
+   "latitude": 31.3567,
+   "longitude": -81.3767,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8675843"
+  },
+  {
+   "id": "noaa-8676012",
+   "provider": "noaaTides",
+   "name": "Champney Island, South Altamaha River",
+   "latitude": 31.3317,
+   "longitude": -81.46,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8676012"
+  },
+  {
+   "id": "noaa-8676329",
+   "provider": "noaaTides",
+   "name": "Mackay River (ICWW), Buttermilk Sound",
+   "latitude": 31.285,
+   "longitude": -81.385,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8676329"
+  },
+  {
+   "id": "noaa-8676722",
+   "provider": "noaaTides",
+   "name": "Dillard Creek",
+   "latitude": 31.225,
+   "longitude": -81.5717,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8676722"
+  },
+  {
+   "id": "noaa-8676743",
+   "provider": "noaaTides",
+   "name": "Frederica River",
+   "latitude": 31.2217,
+   "longitude": -81.3933,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8676743"
+  },
+  {
+   "id": "noaa-8676766",
+   "provider": "noaaTides",
+   "name": "Mackay River (Daymark 239)",
+   "latitude": 31.21,
+   "longitude": -81.425,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8676766"
+  },
+  {
+   "id": "noaa-8676787",
+   "provider": "noaaTides",
+   "name": "Buffalo River entrance",
+   "latitude": 31.215,
+   "longitude": -81.5833,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8676787"
+  },
+  {
+   "id": "noaa-8676808",
+   "provider": "noaaTides",
+   "name": "Crispen Island",
+   "latitude": 31.213300704956055,
+   "longitude": -81.55000305175781,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8676808"
+  },
+  {
+   "id": "noaa-8677045",
+   "provider": "noaaTides",
+   "name": "Frederica River Bridge",
+   "latitude": 31.1683,
+   "longitude": -81.4133,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8677045"
+  },
+  {
+   "id": "noaa-8677344",
+   "provider": "noaaTides",
+   "name": "St. Simons Light",
+   "latitude": 31.1317,
+   "longitude": -81.3967,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8677344"
+  },
+  {
+   "id": "noaa-8677406",
+   "provider": "noaaTides",
+   "name": "Howe Street Pier, Brunswick",
+   "latitude": 31.14455555555556,
+   "longitude": -81.49680555555555,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8677406"
+  },
+  {
+   "id": "noaa-8677566",
+   "provider": "noaaTides",
+   "name": "8 miles above mouth",
+   "latitude": 31.0983,
+   "longitude": -81.5733,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8677566"
+  },
+  {
+   "id": "noaa-8677576",
+   "provider": "noaaTides",
+   "name": "Jointer Island, Jointer Creek",
+   "latitude": 31.095,
+   "longitude": -81.505,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8677576"
+  },
+  {
+   "id": "noaa-8677832",
+   "provider": "noaaTides",
+   "name": "Jekyll Island Marina, Jekyll Creek",
+   "latitude": 31.0567,
+   "longitude": -81.4233,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8677832"
+  },
+  {
+   "id": "noaa-8677833",
+   "provider": "noaaTides",
+   "name": "2.5 miles above mouth",
+   "latitude": 31.0583,
+   "longitude": -81.4933,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8677833"
+  },
+  {
+   "id": "noaa-8678111",
+   "provider": "noaaTides",
+   "name": "Dover Bluff, Dover Creek",
+   "latitude": 31.0167,
+   "longitude": -81.5283,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8678111"
+  },
+  {
+   "id": "noaa-8678124",
+   "provider": "noaaTides",
+   "name": "Raccoon Key Spit",
+   "latitude": 31.01480555555555,
+   "longitude": -81.45597222222223,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8678124"
+  },
+  {
+   "id": "noaa-8678322",
+   "provider": "noaaTides",
+   "name": "Bailey Cut, 0.8 mile west of",
+   "latitude": 30.985,
+   "longitude": -81.5917,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8678322"
+  },
+  {
+   "id": "noaa-8678412",
+   "provider": "noaaTides",
+   "name": "Todd Creek entrance",
+   "latitude": 30.9717,
+   "longitude": -81.52,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8678412"
+  },
+  {
+   "id": "noaa-8678466",
+   "provider": "noaaTides",
+   "name": "Ceylon",
+   "latitude": 30.9633,
+   "longitude": -81.655,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8678466"
+  },
+  {
+   "id": "noaa-8678642",
+   "provider": "noaaTides",
+   "name": "Floyd Creek, 2.8 miles above entrance",
+   "latitude": 30.9367,
+   "longitude": -81.5067,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8678642"
+  },
+  {
+   "id": "noaa-8678688",
+   "provider": "noaaTides",
+   "name": "Cumberland Wharf, Cumberland River",
+   "latitude": 30.93,
+   "longitude": -81.4467,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8678688"
+  },
+  {
+   "id": "noaa-8679083",
+   "provider": "noaaTides",
+   "name": "Harrietts Bluff, Crooked River",
+   "latitude": 30.87,
+   "longitude": -81.585,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8679083"
+  },
+  {
+   "id": "noaa-8679242",
+   "provider": "noaaTides",
+   "name": "Crooked River, Cumberland Dividings",
+   "latitude": 30.8433,
+   "longitude": -81.4867,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8679242"
+  },
+  {
+   "id": "noaa-8679511",
+   "provider": "noaaTides",
+   "name": "Kings Bay, Navy Base",
+   "latitude": 30.7967,
+   "longitude": -81.515,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8679511"
+  },
+  {
+   "id": "noaa-8679598",
+   "provider": "noaaTides",
+   "name": "Kings Bay MSF Pier",
+   "latitude": 30.7781,
+   "longitude": -81.4914,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterLevel",
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8679598"
+  },
+  {
+   "id": "noaa-8679758",
+   "provider": "noaaTides",
+   "name": "Seacamp Dock, Cumberland Island",
+   "latitude": 30.7633,
+   "longitude": -81.4717,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8679758"
+  },
+  {
+   "id": "noaa-8679945",
+   "provider": "noaaTides",
+   "name": "Beach Creek ent., Cumberland Island",
+   "latitude": 30.7267,
+   "longitude": -81.4767,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8679945"
+  },
+  {
+   "id": "noaa-8679964",
+   "provider": "noaaTides",
+   "name": "St. Marys",
+   "latitude": 30.72,
+   "longitude": -81.5483,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8679964"
+  },
+  {
+   "id": "noaa-8679997",
+   "provider": "noaaTides",
+   "name": "St. Marys Entrance, North Jetty",
+   "latitude": 30.72,
+   "longitude": -81.445,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "tidePrediction"
+   ],
+   "officialURL": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8679997"
+  },
+  {
+   "id": "usgs-02176930",
+   "provider": "usgs",
+   "name": "CHATTOOGA RIVER AT BURRELLS FORD, NR PINE MTN, GA",
+   "latitude": 34.9745277777778,
+   "longitude": -83.1161666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02176930/"
+  },
+  {
+   "id": "usgs-02178400",
+   "provider": "usgs",
+   "name": "TALLULAH RIVER NEAR CLAYTON, GA",
+   "latitude": 34.8899722222222,
+   "longitude": -83.5306388888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02178400/"
+  },
+  {
+   "id": "usgs-02180400",
+   "provider": "usgs",
+   "name": "TIGER CREEK NEAR LAKEMONT, GA",
+   "latitude": 34.7861388888889,
+   "longitude": -83.4155833333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02180400/"
+  },
+  {
+   "id": "usgs-02181350",
+   "provider": "usgs",
+   "name": "TALLULAH R AT TERRORA PWRHSE, NR TALLULAH FALLS,GA",
+   "latitude": 34.7502777777778,
+   "longitude": -83.405,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02181350/"
+  },
+  {
+   "id": "usgs-02181580",
+   "provider": "usgs",
+   "name": "TALLULAH RIVER AB POWERHOUSE, NR TALLULAH FALLS,GA",
+   "latitude": 34.7319166666667,
+   "longitude": -83.3754166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02181580/"
+  },
+  {
+   "id": "usgs-02188600",
+   "provider": "usgs",
+   "name": "BEAVERDAM CREEK ABOVE ELBERTON, GA",
+   "latitude": 34.1686111111111,
+   "longitude": -82.8966111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02188600/"
+  },
+  {
+   "id": "usgs-02191227",
+   "provider": "usgs",
+   "name": "GROVE CREEK AT US 441 AND GA 15 NEAR COMMERCE, GA",
+   "latitude": 34.2689444444444,
+   "longitude": -83.4680833333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02191227/"
+  },
+  {
+   "id": "usgs-02191300",
+   "provider": "usgs",
+   "name": "BROAD RIVER ABOVE CARLTON, GA",
+   "latitude": 34.0742222222222,
+   "longitude": -83.0039444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02191300/"
+  },
+  {
+   "id": "usgs-02192000",
+   "provider": "usgs",
+   "name": "BROAD RIVER NEAR BELL, GA",
+   "latitude": 33.9726388888889,
+   "longitude": -82.7708611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02192000/"
+  },
+  {
+   "id": "usgs-02193340",
+   "provider": "usgs",
+   "name": "KETTLE CREEK NEAR WASHINGTON, GA",
+   "latitude": 33.6826666666667,
+   "longitude": -82.8585,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02193340/"
+  },
+  {
+   "id": "usgs-02193500",
+   "provider": "usgs",
+   "name": "LITTLE RIVER NEAR WASHINGTON, GA",
+   "latitude": 33.6127777777778,
+   "longitude": -82.7425,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02193500/"
+  },
+  {
+   "id": "usgs-02195320",
+   "provider": "usgs",
+   "name": "KIOKEE CREEK AT GA 104, NEAR EVANS, GA",
+   "latitude": 33.6011111111111,
+   "longitude": -82.2326111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02195320/"
+  },
+  {
+   "id": "usgs-02195470",
+   "provider": "usgs",
+   "name": "UCHEE CREEK AT GA 104, NEAR EVANS, GA",
+   "latitude": 33.5673611111111,
+   "longitude": -82.1833888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02195470/"
+  },
+  {
+   "id": "usgs-02195520",
+   "provider": "usgs",
+   "name": "SAVANNAH RIVER NEAR EVANS, GA",
+   "latitude": 33.5928611111111,
+   "longitude": -82.1232222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02195520/"
+  },
+  {
+   "id": "usgs-02196485",
+   "provider": "usgs",
+   "name": "AUGUSTA CANAL UPPER NR AUGUSTA, GA",
+   "latitude": 33.5491666666667,
+   "longitude": -82.0371388888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02196485/"
+  },
+  {
+   "id": "usgs-02196487",
+   "provider": "usgs",
+   "name": "REED CREEK AT BLUE RIDGE DRIVE NEAR MARTINEZ, GA",
+   "latitude": 33.53448888888889,
+   "longitude": -82.1044611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02196487/"
+  },
+  {
+   "id": "usgs-02196670",
+   "provider": "usgs",
+   "name": "SAVANNAH RIVER JEFFERSON DAVIS BR, AT AUGUSTA, GA",
+   "latitude": 33.4793333333333,
+   "longitude": -81.9633888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02196670/"
+  },
+  {
+   "id": "usgs-02196835",
+   "provider": "usgs",
+   "name": "BUTLER CREEK BELOW 7TH AVENUE, AT FT. GORDON, GA",
+   "latitude": 33.4386111111111,
+   "longitude": -82.1161111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02196835/"
+  },
+  {
+   "id": "usgs-021968385",
+   "provider": "usgs",
+   "name": "BUTLER CR BELOW BUTLER CR RSVR AT FORT GORDON, GA",
+   "latitude": 33.4250916666667,
+   "longitude": -82.0987388888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-021968385/"
+  },
+  {
+   "id": "usgs-02196999",
+   "provider": "usgs",
+   "name": "SAVANNAH RV ABOVE NEW SAV. LOCK AND DAM",
+   "latitude": 33.3724444444444,
+   "longitude": -81.9398055555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02196999/"
+  },
+  {
+   "id": "usgs-02197000",
+   "provider": "usgs",
+   "name": "SAVANNAH RIVER AT AUGUSTA, GA",
+   "latitude": 33.3725277777778,
+   "longitude": -81.9420833333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02197000/"
+  },
+  {
+   "id": "usgs-02197020",
+   "provider": "usgs",
+   "name": "SPIRIT CREEK AT US 1, NEAR AUGUSTA, GA",
+   "latitude": 33.3736666666667,
+   "longitude": -82.1391944444445,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02197020/"
+  },
+  {
+   "id": "usgs-021973269",
+   "provider": "usgs",
+   "name": "SAVANNAH RIVER NEAR WAYNESBORO, GA",
+   "latitude": 33.1503611111111,
+   "longitude": -81.7540833333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-021973269/"
+  },
+  {
+   "id": "usgs-02197500",
+   "provider": "usgs",
+   "name": "SAVANNAH R AT BURTONS FERRY BR NR MILLHAVEN, GA",
+   "latitude": 32.9364444444444,
+   "longitude": -81.5025277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02197500/"
+  },
+  {
+   "id": "usgs-02197598",
+   "provider": "usgs",
+   "name": "BRUSHY CREEK AT CAMPGROUND ROAD, NEAR WRENS, GA",
+   "latitude": 33.1805555555556,
+   "longitude": -82.3340833333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02197598/"
+  },
+  {
+   "id": "usgs-02197830",
+   "provider": "usgs",
+   "name": "BRIER CREEK NEAR WAYNESBORO, GA",
+   "latitude": 33.1183055555556,
+   "longitude": -81.9636111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02197830/"
+  },
+  {
+   "id": "usgs-02198000",
+   "provider": "usgs",
+   "name": "BRIER CREEK AT MILLHAVEN, GA",
+   "latitude": 32.9333333333333,
+   "longitude": -81.6506666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02198000/"
+  },
+  {
+   "id": "usgs-02198100",
+   "provider": "usgs",
+   "name": "BEAVERDAM CREEK NEAR SARDIS, GA",
+   "latitude": 32.9375,
+   "longitude": -81.8153333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02198100/"
+  },
+  {
+   "id": "usgs-02198500",
+   "provider": "usgs",
+   "name": "SAVANNAH RIVER NEAR CLYO, GA",
+   "latitude": 32.5285555555556,
+   "longitude": -81.2683333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02198500/"
+  },
+  {
+   "id": "usgs-02198690",
+   "provider": "usgs",
+   "name": "EBENEZER CREEK AT SPRINGFIELD, GA",
+   "latitude": 32.36577777777778,
+   "longitude": -81.29708333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02198690/"
+  },
+  {
+   "id": "usgs-02198750",
+   "provider": "usgs",
+   "name": "SAVANNAH RIVER US MILL CREEK, NEAR RINCON, GA",
+   "latitude": 32.3485833333333,
+   "longitude": -81.1604444444445,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02198750/"
+  },
+  {
+   "id": "usgs-02198810",
+   "provider": "usgs",
+   "name": "ABERCORN CREEK NEAR SAVANNAH,GA",
+   "latitude": 32.2560277777778,
+   "longitude": -81.1780277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02198810/"
+  },
+  {
+   "id": "usgs-02198820",
+   "provider": "usgs",
+   "name": "ABERCORN CREEK AT MOUTH NEAR SAVANNAH, GA",
+   "latitude": 32.2491666666667,
+   "longitude": -81.1536111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02198820/"
+  },
+  {
+   "id": "usgs-02198920",
+   "provider": "usgs",
+   "name": "SAVANNAH RIVER AT GA 25, AT PORT WENTWORTH, GA",
+   "latitude": 32.1653333333333,
+   "longitude": -81.1549166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02198920/"
+  },
+  {
+   "id": "usgs-02198950",
+   "provider": "usgs",
+   "name": "MIDDLE RIVER AT GA 25 AT PORT WENTWORTH, GA",
+   "latitude": 32.1657222222222,
+   "longitude": -81.1379722222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02198950/"
+  },
+  {
+   "id": "usgs-02198955",
+   "provider": "usgs",
+   "name": "MIDDLE RIVER AT FISH HOLE AT PORT WENTWORTH, GA",
+   "latitude": 32.1427777777778,
+   "longitude": -81.1352777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02198955/"
+  },
+  {
+   "id": "usgs-021989715",
+   "provider": "usgs",
+   "name": "SAVANNAH RIVER AT GARDEN CITY, GA",
+   "latitude": 32.1160833333333,
+   "longitude": -81.1283333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-021989715/"
+  },
+  {
+   "id": "usgs-021989773",
+   "provider": "usgs",
+   "name": "SAVANNAH RIVER AT USACE DOCK, AT SAVANNAH, GA",
+   "latitude": 32.0804166666667,
+   "longitude": -81.0813611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-021989773/"
+  },
+  {
+   "id": "usgs-021989792",
+   "provider": "usgs",
+   "name": "LITTLE BACK RIVER AT GA 25 AT PORT WENTWORTH, GA",
+   "latitude": 32.1658333333333,
+   "longitude": -81.13,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-021989792/"
+  },
+  {
+   "id": "usgs-021989793",
+   "provider": "usgs",
+   "name": "LITTLE BACK RIVER AT HOG ISLAND, NEAR SAVANNAH, GA",
+   "latitude": 32.1366666666667,
+   "longitude": -81.1219444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterTemperature"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-021989793/"
+  },
+  {
+   "id": "usgs-02198980",
+   "provider": "usgs",
+   "name": "SAVANNAH RIVER AT FORT PULASKI, GA",
+   "latitude": 32.0358055555556,
+   "longitude": -80.9060555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02198980/"
+  },
+  {
+   "id": "usgs-02200120",
+   "provider": "usgs",
+   "name": "OGEECHEE RIVER AT GA 88, NEAR GRANGE, GA",
+   "latitude": 33.044583,
+   "longitude": -82.603667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02200120/"
+  },
+  {
+   "id": "usgs-02201000",
+   "provider": "usgs",
+   "name": "WILLIAMSON SWAMP CREEK AT DAVISBORO, GA",
+   "latitude": 32.9756666666667,
+   "longitude": -82.6098055555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02201000/"
+  },
+  {
+   "id": "usgs-02201230",
+   "provider": "usgs",
+   "name": "OGEECHEE RIVER AT MIDVILLE, GA",
+   "latitude": 32.8146944444444,
+   "longitude": -82.235,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02201230/"
+  },
+  {
+   "id": "usgs-02202040",
+   "provider": "usgs",
+   "name": "OGEECHEE RIVER AT ROCKY FORD RD, NR ROCKY FORD, GA",
+   "latitude": 32.6492777777778,
+   "longitude": -81.8407777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02202040/"
+  },
+  {
+   "id": "usgs-02202190",
+   "provider": "usgs",
+   "name": "OGEECHEE RIVER AT GA 24, NEAR OLIVER, GA",
+   "latitude": 32.494806,
+   "longitude": -81.5555,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02202190/"
+  },
+  {
+   "id": "usgs-02202500",
+   "provider": "usgs",
+   "name": "OGEECHEE RIVER NEAR EDEN, GA",
+   "latitude": 32.1901111111111,
+   "longitude": -81.4158611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02202500/"
+  },
+  {
+   "id": "usgs-02202600",
+   "provider": "usgs",
+   "name": "BLACK CREEK NEAR BLITCHTON, GA",
+   "latitude": 32.1675555555556,
+   "longitude": -81.48775,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02202600/"
+  },
+  {
+   "id": "usgs-02202680",
+   "provider": "usgs",
+   "name": "OGEECHEE RIVER AT GA 204, NEAR ELLABELL, GA",
+   "latitude": 32.0795,
+   "longitude": -81.38475,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02202680/"
+  },
+  {
+   "id": "usgs-02203000",
+   "provider": "usgs",
+   "name": "CANOOCHEE RIVER NEAR CLAXTON, GA",
+   "latitude": 32.1843611111111,
+   "longitude": -81.8892222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02203000/"
+  },
+  {
+   "id": "usgs-02203518",
+   "provider": "usgs",
+   "name": "CANOOCHEE RIVER AT BRIDGE 38, AT FORT STEWART, GA",
+   "latitude": 31.969,
+   "longitude": -81.4586944444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02203518/"
+  },
+  {
+   "id": "usgs-02203536",
+   "provider": "usgs",
+   "name": "OGEECHEE RIVER AT US 17, NEAR RICHMOND HILL, GA",
+   "latitude": 31.976972,
+   "longitude": -81.287861,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02203536/"
+  },
+  {
+   "id": "usgs-022035975",
+   "provider": "usgs",
+   "name": "HUDSON CREEK AT MERIDIAN LANDING, NEAR MERIDIAN,GA",
+   "latitude": 31.453333,
+   "longitude": -81.362778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-022035975/"
+  },
+  {
+   "id": "usgs-02203603",
+   "provider": "usgs",
+   "name": "SOUTH RIVER AT SPRINGDALE ROAD, AT ATLANTA, GA",
+   "latitude": 33.6838888888889,
+   "longitude": -84.4152777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02203603/"
+  },
+  {
+   "id": "usgs-02203655",
+   "provider": "usgs",
+   "name": "SOUTH RIVER AT FORREST PARK ROAD, AT ATLANTA, GA",
+   "latitude": 33.6789166666667,
+   "longitude": -84.3581388888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02203655/"
+  },
+  {
+   "id": "usgs-02203800",
+   "provider": "usgs",
+   "name": "SOUTH RIVER AT BOULDERCREST ROAD AT ATLANTA, GA",
+   "latitude": 33.67961111111111,
+   "longitude": -84.30794444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02203800/"
+  },
+  {
+   "id": "usgs-02203831",
+   "provider": "usgs",
+   "name": "DOOLITTLE CREEK AT FLAT SHOALS RD, NR DECATUR, GA",
+   "latitude": 33.7056944444444,
+   "longitude": -84.2921944444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02203831/"
+  },
+  {
+   "id": "usgs-02203863",
+   "provider": "usgs",
+   "name": "SHOAL CREEK AT COLUMBIA DRIVE NEAR ATLANTA, GA",
+   "latitude": 33.6931944444444,
+   "longitude": -84.2538888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02203863/"
+  },
+  {
+   "id": "usgs-02203873",
+   "provider": "usgs",
+   "name": "COBBS CREEK AT RAINBOW DR, NEAR DECATUR, GA",
+   "latitude": 33.7094166666667,
+   "longitude": -84.2391666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02203873/"
+  },
+  {
+   "id": "usgs-02203900",
+   "provider": "usgs",
+   "name": "SOUTH RIVER AT FLAKES MILL ROAD NR ATLANTA, GA",
+   "latitude": 33.6657777777778,
+   "longitude": -84.224,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02203900/"
+  },
+  {
+   "id": "usgs-02203950",
+   "provider": "usgs",
+   "name": "SNAPFINGER CREEK NEAR DECATUR, GA",
+   "latitude": 33.7632222222222,
+   "longitude": -84.2203611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02203950/"
+  },
+  {
+   "id": "usgs-02203960",
+   "provider": "usgs",
+   "name": "SNAPFINGER CR AT THOMPSON MILL RD NR LITHONIA, GA",
+   "latitude": 33.6966666666667,
+   "longitude": -84.1986111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02203960/"
+  },
+  {
+   "id": "usgs-02204037",
+   "provider": "usgs",
+   "name": "POLE BRIDGE CR AT EVANS MILL RD NEAR LITHONIA, GA",
+   "latitude": 33.6681944444444,
+   "longitude": -84.1511666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02204037/"
+  },
+  {
+   "id": "usgs-02204070",
+   "provider": "usgs",
+   "name": "SOUTH RIVER AT KLONDIKE ROAD, NEAR LITHONIA, GA",
+   "latitude": 33.6301111111111,
+   "longitude": -84.1284722222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02204070/"
+  },
+  {
+   "id": "usgs-02204130",
+   "provider": "usgs",
+   "name": "HONEY CREEK AT GA 212, NEAR CONYERS, GA",
+   "latitude": 33.57975,
+   "longitude": -84.06425,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02204130/"
+  },
+  {
+   "id": "usgs-02204285",
+   "provider": "usgs",
+   "name": "PATES CREEK NEAR FLIPPEN, GA",
+   "latitude": 33.4928055555556,
+   "longitude": -84.2450555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02204285/"
+  },
+  {
+   "id": "usgs-02204520",
+   "provider": "usgs",
+   "name": "SOUTH RIVER AT GA 81, AT SNAPPING SHOALS, GA",
+   "latitude": 33.4845833333333,
+   "longitude": -83.9579722222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02204520/"
+  },
+  {
+   "id": "usgs-02205000",
+   "provider": "usgs",
+   "name": "WILDCAT CREEK NEAR LAWRENCEVILLE, GA",
+   "latitude": 34.0019444444444,
+   "longitude": -84.005,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02205000/"
+  },
+  {
+   "id": "usgs-02205230",
+   "provider": "usgs",
+   "name": "WOLF CREEK TRIBUTARY AT DEAN ROAD, NR SUWANEE, GA",
+   "latitude": 34.0013611111111,
+   "longitude": -84.0489722222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02205230/"
+  },
+  {
+   "id": "usgs-02205522",
+   "provider": "usgs",
+   "name": "PEW CREEK AT PATTERSON RD, NEAR LAWRENCEVILLE, GA",
+   "latitude": 33.9258888888889,
+   "longitude": -84.0378055555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02205522/"
+  },
+  {
+   "id": "usgs-02205596",
+   "provider": "usgs",
+   "name": "YELLOW R TRIB AT PLANTATION RD,NR LAWRENCEVILLE,GA",
+   "latitude": 33.9126388888889,
+   "longitude": -84.0460277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02205596/"
+  },
+  {
+   "id": "usgs-02205865",
+   "provider": "usgs",
+   "name": "SWEETWATER CREEK AT CLUB DRIVE NEAR LILBURN, GA",
+   "latitude": 33.9411111111111,
+   "longitude": -84.1077777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02205865/"
+  },
+  {
+   "id": "usgs-02205900",
+   "provider": "usgs",
+   "name": "BEAVER RUIN CREEK AT MITCHELL RD, NR NORCROSS, GA",
+   "latitude": 33.9255555555556,
+   "longitude": -84.1936111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02205900/"
+  },
+  {
+   "id": "usgs-02206020",
+   "provider": "usgs",
+   "name": "TRIB TO BROMOLOW CRK AT POND RD, NR NORCROSS, GA",
+   "latitude": 33.9417687004647,
+   "longitude": -84.169083963977,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02206020/"
+  },
+  {
+   "id": "usgs-02206100",
+   "provider": "usgs",
+   "name": "SWEETWATER CREEK AT US 29, NEAR LUXOMNI, GA",
+   "latitude": 33.9141666666667,
+   "longitude": -84.0983333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02206100/"
+  },
+  {
+   "id": "usgs-02206105",
+   "provider": "usgs",
+   "name": "JACKSON CREEK AT ANGELS LANE, NEAR LILBURN, GA",
+   "latitude": 33.8865833333333,
+   "longitude": -84.2112777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02206105/"
+  },
+  {
+   "id": "usgs-02206136",
+   "provider": "usgs",
+   "name": "JACKSON CREEK TRIB 1 AT WILLIAMS RD, NR LILBURN,GA",
+   "latitude": 33.8884166666667,
+   "longitude": -84.1828055555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02206136/"
+  },
+  {
+   "id": "usgs-02206400",
+   "provider": "usgs",
+   "name": "YELLOW RIVER NEAR LUXOMNI, GA",
+   "latitude": 33.8905833333333,
+   "longitude": -84.0843888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02206400/"
+  },
+  {
+   "id": "usgs-02206465",
+   "provider": "usgs",
+   "name": "WATSON CREEK TRIB 2, TANGLEWOOD DR, SNELLVILLE, GA",
+   "latitude": 33.8630277777778,
+   "longitude": -84.0354166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02206465/"
+  },
+  {
+   "id": "usgs-02206500",
+   "provider": "usgs",
+   "name": "YELLOW RIVER NEAR SNELLVILLE, GA",
+   "latitude": 33.8530555555556,
+   "longitude": -84.0783333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02206500/"
+  },
+  {
+   "id": "usgs-02207000",
+   "provider": "usgs",
+   "name": "GARNER CREEK NEAR SNELLVILLE, GA",
+   "latitude": 33.8618888888889,
+   "longitude": -84.0973611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207000/"
+  },
+  {
+   "id": "usgs-02207055",
+   "provider": "usgs",
+   "name": "JACKS CREEK AT BRANNAN ROAD, NEAR SNELLVILLE, GA",
+   "latitude": 33.82527777777778,
+   "longitude": -84.05888888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207055/"
+  },
+  {
+   "id": "usgs-02207120",
+   "provider": "usgs",
+   "name": "YELLOW RIVER AT GA 124, NEAR LITHONIA, GA",
+   "latitude": 33.7725,
+   "longitude": -84.0581944444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207120/"
+  },
+  {
+   "id": "usgs-02207130",
+   "provider": "usgs",
+   "name": "STONE MTN CR AT SILVER HILL RD, NEAR STONE MTN, GA",
+   "latitude": 33.8261111111111,
+   "longitude": -84.1650555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207130/"
+  },
+  {
+   "id": "usgs-02207135",
+   "provider": "usgs",
+   "name": "LITTLE STONE MTN CR NEAR STONE MOUNTAIN, GA",
+   "latitude": 33.8304166666667,
+   "longitude": -84.1393333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207135/"
+  },
+  {
+   "id": "usgs-02207160",
+   "provider": "usgs",
+   "name": "STONE MOUNTAIN CREEK AT GA 124, NEAR LITHONIA, GA",
+   "latitude": 33.7732777777778,
+   "longitude": -84.0771666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207160/"
+  },
+  {
+   "id": "usgs-02207185",
+   "provider": "usgs",
+   "name": "NO BUSINESS CREEK AT LEE ROAD, BELOW SNELLVILLE,GA",
+   "latitude": 33.7775,
+   "longitude": -84.0377777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207185/"
+  },
+  {
+   "id": "usgs-02207200",
+   "provider": "usgs",
+   "name": "SWIFT CREEK NEAR LITHONIA, GA",
+   "latitude": 33.7488611111111,
+   "longitude": -84.0844166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207200/"
+  },
+  {
+   "id": "usgs-02207220",
+   "provider": "usgs",
+   "name": "YELLOW RIVER AT PLEASANT HILL ROAD, NR LITHONIA,GA",
+   "latitude": 33.7335833333333,
+   "longitude": -84.0615555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207220/"
+  },
+  {
+   "id": "usgs-02207300",
+   "provider": "usgs",
+   "name": "YELLOW RIVER AT MILSTEAD, GA",
+   "latitude": 33.6925,
+   "longitude": -83.9966666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207300/"
+  },
+  {
+   "id": "usgs-02207335",
+   "provider": "usgs",
+   "name": "YELLOW RIVER AT GEES MILL ROAD, NEAR MILSTEAD, GA",
+   "latitude": 33.6669444444444,
+   "longitude": -83.9380555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207335/"
+  },
+  {
+   "id": "usgs-02207385",
+   "provider": "usgs",
+   "name": "BIG HAYNES CREEK AT LENORA ROAD, NR SNELLVILLE, GA",
+   "latitude": 33.8152777777778,
+   "longitude": -83.9901388888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207385/"
+  },
+  {
+   "id": "usgs-02207400",
+   "provider": "usgs",
+   "name": "BRUSHY FORK CREEK AT BEAVER ROAD, NR LOGANVILLE,GA",
+   "latitude": 33.8213888888889,
+   "longitude": -83.9425,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207400/"
+  },
+  {
+   "id": "usgs-02207418",
+   "provider": "usgs",
+   "name": "BIG HAYNES CREEK AT JACK TURNER DAM,NR MILSTEAD GA",
+   "latitude": 33.7293888888889,
+   "longitude": -83.9363055555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207418/"
+  },
+  {
+   "id": "usgs-02207435",
+   "provider": "usgs",
+   "name": "LITTLE HAYNES CREEK AT DIAL MILL RD NR MILSTEAD GA",
+   "latitude": 33.7111111111111,
+   "longitude": -83.9144444444445,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207435/"
+  },
+  {
+   "id": "usgs-02207448",
+   "provider": "usgs",
+   "name": "BIG HAYNES CREEK AT BALD ROCK ROAD, NR MILSTEAD GA",
+   "latitude": 33.6616388888889,
+   "longitude": -83.9280833333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02207448/"
+  },
+  {
+   "id": "usgs-02208000",
+   "provider": "usgs",
+   "name": "YELLOW RIVER ROCKY PLAINS RD NR ROCKY PLAINS, GA",
+   "latitude": 33.4998611111111,
+   "longitude": -83.8841666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02208000/"
+  },
+  {
+   "id": "usgs-02208050",
+   "provider": "usgs",
+   "name": "ALCOVY RIVER NEAR LAWRENCEVILLE, GA",
+   "latitude": 33.9785555555556,
+   "longitude": -83.9391666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02208050/"
+  },
+  {
+   "id": "usgs-02208130",
+   "provider": "usgs",
+   "name": "SHOAL CREEK AT PAPER MILL RD, NR LAWRENCEVILLE, GA",
+   "latitude": 33.9497222222222,
+   "longitude": -83.9483333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02208130/"
+  },
+  {
+   "id": "usgs-02208150",
+   "provider": "usgs",
+   "name": "ALCOVY RIVER AT NEW HOPE ROAD, NEAR GRAYSON, GA",
+   "latitude": 33.9169444444444,
+   "longitude": -83.8880555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02208150/"
+  },
+  {
+   "id": "usgs-02208450",
+   "provider": "usgs",
+   "name": "ALCOVY RIVER ABOVE COVINGTON, GA",
+   "latitude": 33.6393888888889,
+   "longitude": -83.7784166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02208450/"
+  },
+  {
+   "id": "usgs-02208485",
+   "provider": "usgs",
+   "name": "CORNISH CREEK AT LOWER JERSEY RD, NR COVINGTON, GA",
+   "latitude": 33.7108333333333,
+   "longitude": -83.8111111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02208485/"
+  },
+  {
+   "id": "usgs-02208487",
+   "provider": "usgs",
+   "name": "LITTLE CORNISH CR COUNTY ROAD 95 NR OXFORD, GA",
+   "latitude": 33.6794444444444,
+   "longitude": -83.8297222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02208487/"
+  },
+  {
+   "id": "usgs-02208493",
+   "provider": "usgs",
+   "name": "CORNISH CREEK AT HAZELBRAND RD NR COVINGTON, GA",
+   "latitude": 33.6285,
+   "longitude": -83.7988611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02208493/"
+  },
+  {
+   "id": "usgs-02209000",
+   "provider": "usgs",
+   "name": "ALCOVY RIVER BELOW COVINGTON, GA",
+   "latitude": 33.50725,
+   "longitude": -83.8243888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02209000/"
+  },
+  {
+   "id": "usgs-02209360",
+   "provider": "usgs",
+   "name": "EAST BEAR CREEK AT POPLAR ROAD, NR MANSFIELD, GA",
+   "latitude": 33.50725,
+   "longitude": -83.77025,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02209360/"
+  },
+  {
+   "id": "usgs-02210500",
+   "provider": "usgs",
+   "name": "OCMULGEE RIVER NEAR JACKSON, GA",
+   "latitude": 33.3126111111111,
+   "longitude": -83.8373611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02210500/"
+  },
+  {
+   "id": "usgs-02211375",
+   "provider": "usgs",
+   "name": "CABIN CREEK AT NORTH SECOND STREET, NR GRIFFIN, GA",
+   "latitude": 33.2716666666667,
+   "longitude": -84.2363888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02211375/"
+  },
+  {
+   "id": "usgs-02211800",
+   "provider": "usgs",
+   "name": "TOWALIGA RIVER AT GA 83 NEAR JULIETTE, GA",
+   "latitude": 33.115,
+   "longitude": -83.8702222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02211800/"
+  },
+  {
+   "id": "usgs-02212600",
+   "provider": "usgs",
+   "name": "FALLING CREEK NEAR JULIETTE, GA",
+   "latitude": 33.1003055555556,
+   "longitude": -83.7231666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02212600/"
+  },
+  {
+   "id": "usgs-02212735",
+   "provider": "usgs",
+   "name": "OCMULGEE RIVER AT GA 18, AT DAMES FERRY, GA",
+   "latitude": 33.0168611111111,
+   "longitude": -83.7271944444445,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02212735/"
+  },
+  {
+   "id": "usgs-02213000",
+   "provider": "usgs",
+   "name": "OCMULGEE RIVER AT MACON, GA",
+   "latitude": 32.8386111111111,
+   "longitude": -83.6205555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02213000/"
+  },
+  {
+   "id": "usgs-02213500",
+   "provider": "usgs",
+   "name": "TOBESOFKEE CREEK NEAR MACON, GA",
+   "latitude": 32.8088888888889,
+   "longitude": -83.7583333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02213500/"
+  },
+  {
+   "id": "usgs-02214075",
+   "provider": "usgs",
+   "name": "ECHECONNEE CREEK AT HOUSTON RD, NEAR BYRON, GA",
+   "latitude": 32.691878,
+   "longitude": -83.700972,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02214075/"
+  },
+  {
+   "id": "usgs-02214265",
+   "provider": "usgs",
+   "name": "OCMULGEE RIVER AT GA 96, NEAR BONAIRE, GA",
+   "latitude": 32.54261111111111,
+   "longitude": -83.53658333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02214265/"
+  },
+  {
+   "id": "usgs-02214590",
+   "provider": "usgs",
+   "name": "BIG INDIAN CREEK AT US 341, NEAR CLINCHFIELD, GA",
+   "latitude": 32.426694,
+   "longitude": -83.644306,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02214590/"
+  },
+  {
+   "id": "usgs-02215000",
+   "provider": "usgs",
+   "name": "OCMULGEE RIVER AT US 341, AT HAWKINSVILLE, GA",
+   "latitude": 32.283,
+   "longitude": -83.462306,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02215000/"
+  },
+  {
+   "id": "usgs-02215100",
+   "provider": "usgs",
+   "name": "TUCSAWHATCHEE CREEK NEAR HAWKINSVILLE, GA",
+   "latitude": 32.2401111111111,
+   "longitude": -83.5018333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02215100/"
+  },
+  {
+   "id": "usgs-02215260",
+   "provider": "usgs",
+   "name": "OCMULGEE RIVER AT ABBEVILLE, GA",
+   "latitude": 31.9966666666667,
+   "longitude": -83.2790277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02215260/"
+  },
+  {
+   "id": "usgs-02215500",
+   "provider": "usgs",
+   "name": "OCMULGEE RIVER AT LUMBER CITY, GA",
+   "latitude": 31.919917,
+   "longitude": -82.674056,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02215500/"
+  },
+  {
+   "id": "usgs-02215900",
+   "provider": "usgs",
+   "name": "LITTLE OCMULGEE RIVER AT GA 149, AT SCOTLAND, GA",
+   "latitude": 32.052361,
+   "longitude": -82.815611,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02215900/"
+  },
+  {
+   "id": "usgs-02216180",
+   "provider": "usgs",
+   "name": "TURNPIKE CREEK NEAR MCRAE, GA",
+   "latitude": 31.9913888888889,
+   "longitude": -82.9219444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02216180/"
+  },
+  {
+   "id": "usgs-02217274",
+   "provider": "usgs",
+   "name": "WHEELER CREEK AT BILL CHEEK ROAD, NEAR AUBURN, GA",
+   "latitude": 34.0822222222222,
+   "longitude": -83.8544444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02217274/"
+  },
+  {
+   "id": "usgs-02217278",
+   "provider": "usgs",
+   "name": "MULBERRY RIVER AT PEACHTREE RD, AT HOSCHTON, GA",
+   "latitude": 34.078439,
+   "longitude": -83.776561,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02217278/"
+  },
+  {
+   "id": "usgs-02217290",
+   "provider": "usgs",
+   "name": "ROCK CREEK AT PARKS MILL RD, NEAR AUBURN, GA",
+   "latitude": 34.03102777777778,
+   "longitude": -83.82663888888888,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02217290/"
+  },
+  {
+   "id": "usgs-02217293",
+   "provider": "usgs",
+   "name": "L MULBERRY R AT OLD THOMPSON MILL, NR HOSCHTON, GA",
+   "latitude": 34.062053,
+   "longitude": -83.785453,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02217293/"
+  },
+  {
+   "id": "usgs-02217297",
+   "provider": "usgs",
+   "name": "MULBERRY CREEK NEAR WINDER, GA",
+   "latitude": 34.0459722222222,
+   "longitude": -83.7113611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02217297/"
+  },
+  {
+   "id": "usgs-02217475",
+   "provider": "usgs",
+   "name": "MIDDLE OCONEE RIVER NEAR ARCADE, GA",
+   "latitude": 34.0318055555556,
+   "longitude": -83.5630833333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02217475/"
+  },
+  {
+   "id": "usgs-02217500",
+   "provider": "usgs",
+   "name": "MIDDLE OCONEE RIVER NEAR ATHENS, GA",
+   "latitude": 33.9466666666667,
+   "longitude": -83.4227777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02217500/"
+  },
+  {
+   "id": "usgs-02217615",
+   "provider": "usgs",
+   "name": "NORTH OCONEE R AT WOODBRIDGE RD, NEAR COMMERCE, GA",
+   "latitude": 34.2002777777778,
+   "longitude": -83.5158333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02217615/"
+  },
+  {
+   "id": "usgs-02217643",
+   "provider": "usgs",
+   "name": "PARKS CREEK AT LYLE FIELD RD NR JEFFERSON, GA",
+   "latitude": 34.1620583333333,
+   "longitude": -83.5250944444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02217643/"
+  },
+  {
+   "id": "usgs-02217770",
+   "provider": "usgs",
+   "name": "NORTH OCONEE RIVER AT COLLEGE ST, AT ATHENS, GA",
+   "latitude": 33.9697222222222,
+   "longitude": -83.3775833333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02217770/"
+  },
+  {
+   "id": "usgs-02218300",
+   "provider": "usgs",
+   "name": "OCONEE RIVER NEAR PENFIELD, GA",
+   "latitude": 33.7206944444444,
+   "longitude": -83.2956111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02218300/"
+  },
+  {
+   "id": "usgs-02218565",
+   "provider": "usgs",
+   "name": "APALACHEE RIVER AT FENCE ROAD, NEAR DACULA, GA",
+   "latitude": 34.0102777777778,
+   "longitude": -83.8941666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02218565/"
+  },
+  {
+   "id": "usgs-02218900",
+   "provider": "usgs",
+   "name": "APALACHEE RIVER AT SNOWS MILL RD, NR BISHOP, GA",
+   "latitude": 33.8406388888889,
+   "longitude": -83.5582888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02218900/"
+  },
+  {
+   "id": "usgs-02219000",
+   "provider": "usgs",
+   "name": "APALACHEE RIVER NEAR BOSTWICK, GA",
+   "latitude": 33.7878611111111,
+   "longitude": -83.47425,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02219000/"
+  },
+  {
+   "id": "usgs-02220788",
+   "provider": "usgs",
+   "name": "LITTLE RIVER AT NEWBORN RD NEAR NEWBORN, GA",
+   "latitude": 33.5563611111111,
+   "longitude": -83.6665277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02220788/"
+  },
+  {
+   "id": "usgs-02220900",
+   "provider": "usgs",
+   "name": "LITTLE RIVER NEAR EATONTON, GA",
+   "latitude": 33.3141388888889,
+   "longitude": -83.4371111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02220900/"
+  },
+  {
+   "id": "usgs-02221525",
+   "provider": "usgs",
+   "name": "MURDER CREEK BELOW EATONTON, GA",
+   "latitude": 33.25275,
+   "longitude": -83.4826111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02221525/"
+  },
+  {
+   "id": "usgs-02223000",
+   "provider": "usgs",
+   "name": "OCONEE RIVER AT MILLEDGEVILLE, GA",
+   "latitude": 33.0901666666667,
+   "longitude": -83.2147777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02223000/"
+  },
+  {
+   "id": "usgs-02223056",
+   "provider": "usgs",
+   "name": "OCONEE RIVER AT AVANT MINE, NEAR OCONEE, GA",
+   "latitude": 32.9393333333333,
+   "longitude": -83.0669722222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02223056/"
+  },
+  {
+   "id": "usgs-02223110",
+   "provider": "usgs",
+   "name": "BUFFALO CREEK AT GA 272, NEAR OCONEE, GA",
+   "latitude": 32.8916666666667,
+   "longitude": -82.9615277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02223110/"
+  },
+  {
+   "id": "usgs-02223190",
+   "provider": "usgs",
+   "name": "COMMISSIONER CREEK AT US 441, AT MCINTYRE, GA",
+   "latitude": 32.8499444444444,
+   "longitude": -83.1930555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02223190/"
+  },
+  {
+   "id": "usgs-02223248",
+   "provider": "usgs",
+   "name": "OCONEE RIVER NEAR OCONEE, GA",
+   "latitude": 32.7877222222222,
+   "longitude": -82.9569166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02223248/"
+  },
+  {
+   "id": "usgs-02223360",
+   "provider": "usgs",
+   "name": "BIG SANDY CREEK AT US 441, NEAR IRWINTON, GA",
+   "latitude": 32.7665277777778,
+   "longitude": -83.1672777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02223360/"
+  },
+  {
+   "id": "usgs-02223500",
+   "provider": "usgs",
+   "name": "OCONEE RIVER AT DUBLIN, GA",
+   "latitude": 32.5439444444444,
+   "longitude": -82.8929722222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02223500/"
+  },
+  {
+   "id": "usgs-02224500",
+   "provider": "usgs",
+   "name": "OCONEE RIVER NEAR MOUNT VERNON, GA",
+   "latitude": 32.1909166666667,
+   "longitude": -82.6310277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02224500/"
+  },
+  {
+   "id": "usgs-02224940",
+   "provider": "usgs",
+   "name": "ALTAMAHA RIVER AT US 221, NR CHARLOTTEVILLE, GA",
+   "latitude": 31.9578611111111,
+   "longitude": -82.5170277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02224940/"
+  },
+  {
+   "id": "usgs-02225000",
+   "provider": "usgs",
+   "name": "ALTAMAHA RIVER NEAR BAXLEY, GA",
+   "latitude": 31.9395,
+   "longitude": -82.3533888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02225000/"
+  },
+  {
+   "id": "usgs-02225270",
+   "provider": "usgs",
+   "name": "OHOOPEE RIVER AT GA 297, NEAR SWAINSBORO, GA",
+   "latitude": 32.440611,
+   "longitude": -82.381889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02225270/"
+  },
+  {
+   "id": "usgs-02225500",
+   "provider": "usgs",
+   "name": "OHOOPEE RIVER NEAR REIDSVILLE, GA",
+   "latitude": 32.077139,
+   "longitude": -82.1765,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02225500/"
+  },
+  {
+   "id": "usgs-02226000",
+   "provider": "usgs",
+   "name": "ALTAMAHA RIVER AT DOCTORTOWN, GA",
+   "latitude": 31.6546666666667,
+   "longitude": -81.8275,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02226000/"
+  },
+  {
+   "id": "usgs-02226160",
+   "provider": "usgs",
+   "name": "ALTAMAHA RIVER NEAR EVERETT CITY, GA",
+   "latitude": 31.4268611111111,
+   "longitude": -81.6051111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02226160/"
+  },
+  {
+   "id": "usgs-02226180",
+   "provider": "usgs",
+   "name": "BRUNSWICK RIVER AT ST. SIMONS ISLAND, GA",
+   "latitude": 31.12675,
+   "longitude": -81.402139,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02226180/"
+  },
+  {
+   "id": "usgs-02226362",
+   "provider": "usgs",
+   "name": "SATILLA RIVER AT GA 158, NEAR WAYCROSS, GA",
+   "latitude": 31.30275,
+   "longitude": -82.561111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02226362/"
+  },
+  {
+   "id": "usgs-02226500",
+   "provider": "usgs",
+   "name": "SATILLA RIVER NEAR WAYCROSS, GA",
+   "latitude": 31.238444,
+   "longitude": -82.322833,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02226500/"
+  },
+  {
+   "id": "usgs-02227270",
+   "provider": "usgs",
+   "name": "ALABAHA RIVER AT GA 203, NEAR BLACKSHEAR, GA",
+   "latitude": 31.375583,
+   "longitude": -82.288639,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02227270/"
+  },
+  {
+   "id": "usgs-02227500",
+   "provider": "usgs",
+   "name": "LITTLE SATILLA RIVER NEAR OFFERMAN, GA",
+   "latitude": 31.45213888888889,
+   "longitude": -82.05433333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02227500/"
+  },
+  {
+   "id": "usgs-02228000",
+   "provider": "usgs",
+   "name": "SATILLA RIVER AT ATKINSON, GA",
+   "latitude": 31.219583333333333,
+   "longitude": -81.86644444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02228000/"
+  },
+  {
+   "id": "usgs-02228070",
+   "provider": "usgs",
+   "name": "SATILLA RIVER AT US 17, AT WOODBINE, GA",
+   "latitude": 30.9748888888889,
+   "longitude": -81.7268611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02228070/"
+  },
+  {
+   "id": "usgs-02228295",
+   "provider": "usgs",
+   "name": "CUMBERLAND SOUND AT SEA CAMP DOCK, NR ST MARYS, GA",
+   "latitude": 30.7643333333333,
+   "longitude": -81.4713611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "saltwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02228295/"
+  },
+  {
+   "id": "usgs-02231175",
+   "provider": "usgs",
+   "name": "ST MARYS RIVER AT FERRY LANDING NEAR FOLKSTON, GA",
+   "latitude": 30.7830555555556,
+   "longitude": -82.0241666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02231175/"
+  },
+  {
+   "id": "usgs-02231254",
+   "provider": "usgs",
+   "name": "ST MARY'S RIVER AT I-95, NEAR KINGSLAND, GA",
+   "latitude": 30.744278,
+   "longitude": -81.654,
+   "waterbodyName": null,
+   "waterClasses": [
+    "tidal"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02231254/"
+  },
+  {
+   "id": "usgs-02314495",
+   "provider": "usgs",
+   "name": "SUWANNEE RIVER ABOVE FARGO, GA",
+   "latitude": 30.7075,
+   "longitude": -82.5391666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02314495/"
+  },
+  {
+   "id": "usgs-02314500",
+   "provider": "usgs",
+   "name": "SUWANNEE RIVER AT US 441, AT FARGO, GA",
+   "latitude": 30.6810277777778,
+   "longitude": -82.5601388888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02314500/"
+  },
+  {
+   "id": "usgs-02315920",
+   "provider": "usgs",
+   "name": "ALAPAHA RIVER AT GA 125/32 NEAR IRWINVILLE, GA",
+   "latitude": 31.631083,
+   "longitude": -83.417833,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02315920/"
+  },
+  {
+   "id": "usgs-02316000",
+   "provider": "usgs",
+   "name": "ALAPAHA RIVER NEAR ALAPAHA, GA",
+   "latitude": 31.3852777777778,
+   "longitude": -83.1935,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02316000/"
+  },
+  {
+   "id": "usgs-02317500",
+   "provider": "usgs",
+   "name": "ALAPAHA RIVER AT STATENVILLE, GA",
+   "latitude": 30.7038333333333,
+   "longitude": -83.0326666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02317500/"
+  },
+  {
+   "id": "usgs-023177483",
+   "provider": "usgs",
+   "name": "WITHLACOOCHEE R AT SKIPPER BRIDGE RD,NR BEMISS, GA",
+   "latitude": 30.9490833333333,
+   "longitude": -83.2718333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-023177483/"
+  },
+  {
+   "id": "usgs-02317755",
+   "provider": "usgs",
+   "name": "WITHLACOOCHEE RIVER AT US 41 NEAR VALDOSTA, GA",
+   "latitude": 30.8926111111111,
+   "longitude": -83.3188611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02317755/"
+  },
+  {
+   "id": "usgs-02318000",
+   "provider": "usgs",
+   "name": "LITTLE RIVER NEAR ADEL, GA",
+   "latitude": 31.1555555555556,
+   "longitude": -83.5436111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02318000/"
+  },
+  {
+   "id": "usgs-02318380",
+   "provider": "usgs",
+   "name": "LITTLE RIVER AT GA 122, NEAR HAHIRA, GA",
+   "latitude": 31.0004722222222,
+   "longitude": -83.4567777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02318380/"
+  },
+  {
+   "id": "usgs-02318500",
+   "provider": "usgs",
+   "name": "WITHLACOOCHEE RIVER AT US 84, NEAR QUITMAN, GA",
+   "latitude": 30.7933055555556,
+   "longitude": -83.4534444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02318500/"
+  },
+  {
+   "id": "usgs-02327355",
+   "provider": "usgs",
+   "name": "OCHLOCKONEE RIVER AT GA 188, NEAR COOLIDGE, GA",
+   "latitude": 31.002417,
+   "longitude": -83.939028,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02327355/"
+  },
+  {
+   "id": "usgs-02327500",
+   "provider": "usgs",
+   "name": "OCHLOCKONEE RIVER NEAR THOMASVILLE, GA",
+   "latitude": 30.8758333333333,
+   "longitude": -84.0467777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02327500/"
+  },
+  {
+   "id": "usgs-02329342",
+   "provider": "usgs",
+   "name": "LITTLE ATTAPULGUS CREEK AT ATTAPULGUS, GA",
+   "latitude": 30.7355555555556,
+   "longitude": -84.4969444444445,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02329342/"
+  },
+  {
+   "id": "usgs-02330450",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER AT HELEN, GA",
+   "latitude": 34.7009722222222,
+   "longitude": -83.72925,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02330450/"
+  },
+  {
+   "id": "usgs-02331000",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER NEAR LEAF, GA",
+   "latitude": 34.5770833333333,
+   "longitude": -83.6360277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02331000/"
+  },
+  {
+   "id": "usgs-023312495",
+   "provider": "usgs",
+   "name": "SOQUE RIVER AT GA 197, NEAR CLARKESVILLE, GA",
+   "latitude": 34.6186111111111,
+   "longitude": -83.5288888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-023312495/"
+  },
+  {
+   "id": "usgs-02331600",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER NEAR CORNELIA, GA",
+   "latitude": 34.5407222222222,
+   "longitude": -83.622775,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02331600/"
+  },
+  {
+   "id": "usgs-02333500",
+   "provider": "usgs",
+   "name": "CHESTATEE RIVER NEAR DAHLONEGA, GA",
+   "latitude": 34.5282777777778,
+   "longitude": -83.9402222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02333500/"
+  },
+  {
+   "id": "usgs-02334401",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER BUFORD DAM NR BUFORD, GA",
+   "latitude": 34.1615833333333,
+   "longitude": -84.0761111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02334401/"
+  },
+  {
+   "id": "usgs-02334430",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER AT BUFORD DAM, NEAR BUFORD, GA",
+   "latitude": 34.156667,
+   "longitude": -84.078417,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02334430/"
+  },
+  {
+   "id": "usgs-02334480",
+   "provider": "usgs",
+   "name": "RICHLAND CREEK AT SUWANEE DAM ROAD, NEAR BUFORD,GA",
+   "latitude": 34.1325,
+   "longitude": -84.07,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02334480/"
+  },
+  {
+   "id": "usgs-02334500",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER NEAR BUFORD, GA",
+   "latitude": 34.126111111111115,
+   "longitude": -84.09338888888888,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02334500/"
+  },
+  {
+   "id": "usgs-02334578",
+   "provider": "usgs",
+   "name": "LEVEL CREEK AT SUWANEE DAM ROAD, NEAR SUWANEE, GA",
+   "latitude": 34.0963888888889,
+   "longitude": -84.0780555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02334578/"
+  },
+  {
+   "id": "usgs-02334620",
+   "provider": "usgs",
+   "name": "DICK CREEK AT OLD ATLANTA RD, NEAR SUWANEE, GA",
+   "latitude": 34.0716388888889,
+   "longitude": -84.1304166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02334620/"
+  },
+  {
+   "id": "usgs-02334652",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE R 0.96 MI US MCGINNIS FY SUWANEE GA",
+   "latitude": 34.05883333333333,
+   "longitude": -84.11069444444443,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02334652/"
+  },
+  {
+   "id": "usgs-02334653",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE R 0.76 MI US MCGINNIS FY SUWANEE GA",
+   "latitude": 34.056722,
+   "longitude": -84.108333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02334653/"
+  },
+  {
+   "id": "usgs-02334654",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE R 0.5 MI US MCGINNIS FY SUWANEE, GA",
+   "latitude": 34.053888888888885,
+   "longitude": -84.10527777777777,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02334654/"
+  },
+  {
+   "id": "usgs-02334770",
+   "provider": "usgs",
+   "name": "IVY CREEK AT THOMPSON MILL ROAD, NEAR BUFORD, GA",
+   "latitude": 34.11083333333333,
+   "longitude": -83.95055555555555,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02334770/"
+  },
+  {
+   "id": "usgs-02334885",
+   "provider": "usgs",
+   "name": "SUWANEE CREEK AT SUWANEE, GA",
+   "latitude": 34.0325,
+   "longitude": -84.0888888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02334885/"
+  },
+  {
+   "id": "usgs-02335000",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER NEAR NORCROSS, GA",
+   "latitude": 33.9972222222222,
+   "longitude": -84.2019444444445,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335000/"
+  },
+  {
+   "id": "usgs-02335350",
+   "provider": "usgs",
+   "name": "CROOKED CREEK NEAR NORCROSS, GA",
+   "latitude": 33.965,
+   "longitude": -84.2647222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335350/"
+  },
+  {
+   "id": "usgs-02335353",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE R 0.09 MI DS GA140, ALPHARETTA, GA",
+   "latitude": 33.973222222222226,
+   "longitude": -84.26425,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335353/"
+  },
+  {
+   "id": "usgs-02335400",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE R 0.39 MI DS GA140, ALPHARETTA, GA",
+   "latitude": 33.973055555555554,
+   "longitude": -84.26888888888888,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335400/"
+  },
+  {
+   "id": "usgs-02335405",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE R 0.47 MI DS GA140, ALPHARETTA, GA",
+   "latitude": 33.973333333333336,
+   "longitude": -84.27,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335405/"
+  },
+  {
+   "id": "usgs-02335450",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER ABOVE ROSWELL, GA",
+   "latitude": 33.9858055555556,
+   "longitude": -84.3156944444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335450/"
+  },
+  {
+   "id": "usgs-02335580",
+   "provider": "usgs",
+   "name": "BIG CREEK AT GA 9, NEAR CUMMING, GA",
+   "latitude": 34.1559166666667,
+   "longitude": -84.2187222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335580/"
+  },
+  {
+   "id": "usgs-02335700",
+   "provider": "usgs",
+   "name": "BIG CREEK NEAR ALPHARETTA, GA",
+   "latitude": 34.0505555555556,
+   "longitude": -84.2694444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335700/"
+  },
+  {
+   "id": "usgs-02335757",
+   "provider": "usgs",
+   "name": "BIG CREEK BELOW HOG WALLOW CREEK AT ROSWELL, GA",
+   "latitude": 34.0175,
+   "longitude": -84.3533333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335757/"
+  },
+  {
+   "id": "usgs-02335777",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE R 0.27 MI US WILLEO CR, ROSWELL, GA",
+   "latitude": 33.9966666666667,
+   "longitude": -84.3844444444445,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335777/"
+  },
+  {
+   "id": "usgs-02335778",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE R 0.25 MI US WILLEO CR, ROSWELL, GA",
+   "latitude": 33.9963888888889,
+   "longitude": -84.3844444444445,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335778/"
+  },
+  {
+   "id": "usgs-02335779",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE R .18 MI US WILLEO CR, ROSWELL, GA",
+   "latitude": 33.9952777777778,
+   "longitude": -84.3844444444445,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335779/"
+  },
+  {
+   "id": "usgs-02335790",
+   "provider": "usgs",
+   "name": "WILLEO CREEK AT GA 120, NEAR ROSWELL, GA",
+   "latitude": 34.0026666666667,
+   "longitude": -84.3941666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335790/"
+  },
+  {
+   "id": "usgs-02335815",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER BELOW MORGAN FALLS DAM, GA",
+   "latitude": 33.96775,
+   "longitude": -84.3836666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335815/"
+  },
+  {
+   "id": "usgs-023358685",
+   "provider": "usgs",
+   "name": "SEWELL MILL CREEK AT GA 120, NEAR MARIETTA, GA",
+   "latitude": 33.9790277777778,
+   "longitude": -84.4520277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-023358685/"
+  },
+  {
+   "id": "usgs-02335870",
+   "provider": "usgs",
+   "name": "SOPE CREEK NEAR MARIETTA, GA",
+   "latitude": 33.9538888888889,
+   "longitude": -84.4433333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335870/"
+  },
+  {
+   "id": "usgs-02335880",
+   "provider": "usgs",
+   "name": "CHATT R AT POWERS FY AND I-285 NR ATLANTA, GA",
+   "latitude": 33.9019722222222,
+   "longitude": -84.4430277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335880/"
+  },
+  {
+   "id": "usgs-02335910",
+   "provider": "usgs",
+   "name": "ROTTENWOOD CR AT INTERSTATE N PKWY, NR SMYRNA, GA",
+   "latitude": 33.8940277777778,
+   "longitude": -84.4578888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335910/"
+  },
+  {
+   "id": "usgs-02335990",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER AT US 41, AT ATLANTA, GA",
+   "latitude": 33.8676666666667,
+   "longitude": -84.4541111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02335990/"
+  },
+  {
+   "id": "usgs-02336000",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER AT ATLANTA, GA",
+   "latitude": 33.8591666666667,
+   "longitude": -84.4544444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336000/"
+  },
+  {
+   "id": "usgs-02336030",
+   "provider": "usgs",
+   "name": "N.F. PEACHTREE CREEK AT GRAVES RD, NR DORAVILLE,GA",
+   "latitude": 33.9058333333333,
+   "longitude": -84.225,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336030/"
+  },
+  {
+   "id": "usgs-02336106",
+   "provider": "usgs",
+   "name": "N FK PEACHTREE CR AT BRIARWOOD RD, NR ATLANTA, GA",
+   "latitude": 33.8416666666667,
+   "longitude": -84.3219444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336106/"
+  },
+  {
+   "id": "usgs-02336120",
+   "provider": "usgs",
+   "name": "N.F. PEACHTREE CREEK, BUFORD HWY, NEAR ATLANTA, GA",
+   "latitude": 33.8315555555556,
+   "longitude": -84.3427777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336120/"
+  },
+  {
+   "id": "usgs-02336152",
+   "provider": "usgs",
+   "name": "SOUTH FORK PEACHTREE AT CASA DR, NR CLARKSTON, GA",
+   "latitude": 33.8104444444444,
+   "longitude": -84.2479722222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336152/"
+  },
+  {
+   "id": "usgs-023362075",
+   "provider": "usgs",
+   "name": "BURNT FORK CREEK AT MONTREAL RD, NEAR TUCKER, GA",
+   "latitude": 33.8352777777778,
+   "longitude": -84.2569444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-023362075/"
+  },
+  {
+   "id": "usgs-023362095",
+   "provider": "usgs",
+   "name": "BURNT FORK CR AT MILLWOOD WAY NEAR CLARKSTON, GA",
+   "latitude": 33.8213888888889,
+   "longitude": -84.2747222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-023362095/"
+  },
+  {
+   "id": "usgs-02336240",
+   "provider": "usgs",
+   "name": "S.F. PEACHTREE CREEK JOHNSON RD, NEAR ATLANTA, GA",
+   "latitude": 33.8030833333333,
+   "longitude": -84.3406944444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336240/"
+  },
+  {
+   "id": "usgs-02336300",
+   "provider": "usgs",
+   "name": "PEACHTREE CREEK AT ATLANTA, GA",
+   "latitude": 33.8203055555556,
+   "longitude": -84.4076388888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336300/"
+  },
+  {
+   "id": "usgs-02336313",
+   "provider": "usgs",
+   "name": "WOODALL CREEK AT DEFOORS FERRY RD, AT ATLANTA, GA",
+   "latitude": 33.8216388888889,
+   "longitude": -84.4386388888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336313/"
+  },
+  {
+   "id": "usgs-02336340",
+   "provider": "usgs",
+   "name": "NANCY CREEK AT JOHNSON FERRY RD, AT CHAMBLEE, GA",
+   "latitude": 33.89775,
+   "longitude": -84.34525,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336340/"
+  },
+  {
+   "id": "usgs-02336360",
+   "provider": "usgs",
+   "name": "NANCY CREEK AT RICKENBACKER DRIVE, AT ATLANTA, GA",
+   "latitude": 33.8691666666667,
+   "longitude": -84.3788888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336360/"
+  },
+  {
+   "id": "usgs-02336410",
+   "provider": "usgs",
+   "name": "NANCY CREEK AT WEST WESLEY ROAD, AT ATLANTA, GA",
+   "latitude": 33.8382222222222,
+   "longitude": -84.4392777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336410/"
+  },
+  {
+   "id": "usgs-02336490",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER AT GA 280, NEAR ATLANTA, GA",
+   "latitude": 33.8174166666667,
+   "longitude": -84.4803333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336490/"
+  },
+  {
+   "id": "usgs-02336526",
+   "provider": "usgs",
+   "name": "PROCTOR CREEK AT JACKSON PARKWAY, AT ATLANTA, GA",
+   "latitude": 33.7944722222222,
+   "longitude": -84.4741944444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336526/"
+  },
+  {
+   "id": "usgs-02336635",
+   "provider": "usgs",
+   "name": "NICKAJACK CREEK AT US 78/278, NEAR MABLETON, GA",
+   "latitude": 33.8033333333333,
+   "longitude": -84.5213888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336635/"
+  },
+  {
+   "id": "usgs-02336728",
+   "provider": "usgs",
+   "name": "UTOY CREEK AT GREAT SOUTHWEST PKWY NR ATLANTA, GA",
+   "latitude": 33.7435277777778,
+   "longitude": -84.5681666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336728/"
+  },
+  {
+   "id": "usgs-02336840",
+   "provider": "usgs",
+   "name": "SWEETWATER CREEK,BROWNSVILLE RD,POWDER SPRINGS,GA",
+   "latitude": 33.8272222222222,
+   "longitude": -84.7198611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336840/"
+  },
+  {
+   "id": "usgs-02336870",
+   "provider": "usgs",
+   "name": "POWDER SPRINGS CREEK NEAR POWDER SPRINGS, GA",
+   "latitude": 33.8591666666667,
+   "longitude": -84.6883611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336870/"
+  },
+  {
+   "id": "usgs-02336910",
+   "provider": "usgs",
+   "name": "SWEETWATER CR 0.05 MI US RR BRIDGE AT AUSTELL, GA",
+   "latitude": 33.8177777777778,
+   "longitude": -84.65,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336910/"
+  },
+  {
+   "id": "usgs-02336968",
+   "provider": "usgs",
+   "name": "NOSES CREEK AT POWDER SPRINGS RD,POWDER SPRINGS,GA",
+   "latitude": 33.85925,
+   "longitude": -84.65275,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336968/"
+  },
+  {
+   "id": "usgs-02336986",
+   "provider": "usgs",
+   "name": "OLLEY CREEK AT CLAY ROAD, NEAR AUSTELL, GA",
+   "latitude": 33.8361666666667,
+   "longitude": -84.6314444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02336986/"
+  },
+  {
+   "id": "usgs-02337000",
+   "provider": "usgs",
+   "name": "SWEETWATER CREEK NEAR AUSTELL, GA",
+   "latitude": 33.7767777777778,
+   "longitude": -84.6155,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02337000/"
+  },
+  {
+   "id": "usgs-02337040",
+   "provider": "usgs",
+   "name": "SWEETWATER CREEK BELOW AUSTELL, GA",
+   "latitude": 33.7210555555556,
+   "longitude": -84.6149166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02337040/"
+  },
+  {
+   "id": "usgs-02337170",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER NEAR FAIRBURN, GA",
+   "latitude": 33.6566666666667,
+   "longitude": -84.6736111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02337170/"
+  },
+  {
+   "id": "usgs-02337260",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER ABOVE BEAR CR, NEAR RICO, GA",
+   "latitude": 33.6171666666667,
+   "longitude": -84.7605,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02337260/"
+  },
+  {
+   "id": "usgs-02337410",
+   "provider": "usgs",
+   "name": "DOG RIVER AT GA 5, NEAR FAIRPLAY, GA",
+   "latitude": 33.6538055555556,
+   "longitude": -84.8210277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02337410/"
+  },
+  {
+   "id": "usgs-02337498",
+   "provider": "usgs",
+   "name": "SNAKE CRK DS SNAKE CRK RESERVIOR NR WHITESBURG, GA",
+   "latitude": 33.5263888888889,
+   "longitude": -84.9367222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02337498/"
+  },
+  {
+   "id": "usgs-02337500",
+   "provider": "usgs",
+   "name": "SNAKE CREEK NEAR WHITESBURG, GA",
+   "latitude": 33.5293055555556,
+   "longitude": -84.9287222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02337500/"
+  },
+  {
+   "id": "usgs-02338000",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER NEAR WHITESBURG, GA",
+   "latitude": 33.4765277777778,
+   "longitude": -84.9011944444445,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02338000/"
+  },
+  {
+   "id": "usgs-02338500",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER AT GA 100, AT FRANKLIN, GA",
+   "latitude": 33.2779722222222,
+   "longitude": -85.1009166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02338500/"
+  },
+  {
+   "id": "usgs-02338523",
+   "provider": "usgs",
+   "name": "HILLABAHATCHEE CREEK AT THAXTON RD, NR FRANKLIN,GA",
+   "latitude": 33.3407222222222,
+   "longitude": -85.2267222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02338523/"
+  },
+  {
+   "id": "usgs-02338660",
+   "provider": "usgs",
+   "name": "NEW RIVER AT GA 100, NEAR CORINTH, GA",
+   "latitude": 33.2357222222222,
+   "longitude": -84.9875555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02338660/"
+  },
+  {
+   "id": "usgs-02338840",
+   "provider": "usgs",
+   "name": "YELLOWJACKET CREEK-HAMMETT RD, BLW HOGANSVILLE, GA",
+   "latitude": 33.1398055555556,
+   "longitude": -84.9753888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02338840/"
+  },
+  {
+   "id": "usgs-02339402",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER BELOW WEST POINT DAM, GA",
+   "latitude": 32.9181944444444,
+   "longitude": -85.1878611111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02339402/"
+  },
+  {
+   "id": "usgs-02339500",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER AT WEST POINT, GA",
+   "latitude": 32.8866388888889,
+   "longitude": -85.1815833333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02339500/"
+  },
+  {
+   "id": "usgs-02341460",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER AT 14TH ST, AT COLUMBUS, GA",
+   "latitude": 32.4727777777778,
+   "longitude": -84.9966666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02341460/"
+  },
+  {
+   "id": "usgs-02341800",
+   "provider": "usgs",
+   "name": "UPATOI CREEK NEAR COLUMBUS, GA",
+   "latitude": 32.413,
+   "longitude": -84.82,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02341800/"
+  },
+  {
+   "id": "usgs-02342850",
+   "provider": "usgs",
+   "name": "HANNAHATCHEE CREEK AT UNION ROAD, AT UNION, GA",
+   "latitude": 32.152722,
+   "longitude": -84.905917,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02342850/"
+  },
+  {
+   "id": "usgs-02342881",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER AT SPUR 39, NEAR OMAHA, GA",
+   "latitude": 32.1406666666667,
+   "longitude": -85.0493888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02342881/"
+  },
+  {
+   "id": "usgs-02343225",
+   "provider": "usgs",
+   "name": "PATAULA CREEK NEAR GEORGETOWN, GA",
+   "latitude": 31.818222,
+   "longitude": -84.973889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02343225/"
+  },
+  {
+   "id": "usgs-02343241",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE R BELOW WFG DAM AB FT. GAINES, GA",
+   "latitude": 31.6251111111111,
+   "longitude": -85.0641944444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02343241/"
+  },
+  {
+   "id": "usgs-02343801",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER NEAR COLUMBIA, AL",
+   "latitude": 31.25925,
+   "longitude": -85.1110555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02343801/"
+  },
+  {
+   "id": "usgs-02343805",
+   "provider": "usgs",
+   "name": "CHATTAHOOCHEE RIVER AT MILE 46 NEAR COLUMBIA, ALA",
+   "latitude": 31.2490833333333,
+   "longitude": -85.1066111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02343805/"
+  },
+  {
+   "id": "usgs-02343940",
+   "provider": "usgs",
+   "name": "SAWHATCHEE CREEK AT CEDAR SPRINGS, GA",
+   "latitude": 31.180833,
+   "longitude": -85.043611,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02343940/"
+  },
+  {
+   "id": "usgs-02344143",
+   "provider": "usgs",
+   "name": "FLINT RIVER AT GA 85, NEAR FOREST PARK, GA",
+   "latitude": 33.6054722222222,
+   "longitude": -84.4045,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344143/"
+  },
+  {
+   "id": "usgs-02344350",
+   "provider": "usgs",
+   "name": "FLINT RIVER NEAR LOVEJOY, GA",
+   "latitude": 33.4155555555556,
+   "longitude": -84.3847222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344350/"
+  },
+  {
+   "id": "usgs-02344396",
+   "provider": "usgs",
+   "name": "FLINT RIVER AT WOOLSEY ROAD, NEAR WOOLSEY, GA",
+   "latitude": 33.3597222222222,
+   "longitude": -84.3944444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344396/"
+  },
+  {
+   "id": "usgs-02344424",
+   "provider": "usgs",
+   "name": "LAKE HORTON TAILRACE NEAR FAYETTEVILLE, GA",
+   "latitude": 33.3186111111111,
+   "longitude": -84.4186111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344424/"
+  },
+  {
+   "id": "usgs-02344478",
+   "provider": "usgs",
+   "name": "SHOAL CREEK AT SHOAL CREEK ROAD, NEAR GRIFFIN, GA",
+   "latitude": 33.2568611111111,
+   "longitude": -84.3627222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344478/"
+  },
+  {
+   "id": "usgs-02344500",
+   "provider": "usgs",
+   "name": "FLINT RIVER NEAR GRIFFIN, GA",
+   "latitude": 33.2441666666667,
+   "longitude": -84.4291666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344500/"
+  },
+  {
+   "id": "usgs-02344605",
+   "provider": "usgs",
+   "name": "LINE CREEK BELOW GA 54, NEAR PEACHTREE CITY, GA",
+   "latitude": 33.3955555555556,
+   "longitude": -84.6069444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344605/"
+  },
+  {
+   "id": "usgs-02344620",
+   "provider": "usgs",
+   "name": "SHOAL CREEK AT GA54, NEAR SHARPSBURG, GA",
+   "latitude": 33.3891666666667,
+   "longitude": -84.6247222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344620/"
+  },
+  {
+   "id": "usgs-02344630",
+   "provider": "usgs",
+   "name": "LINE CREEK BLW LAKE MCINTOSH, NR PEACHTREE CITY,GA",
+   "latitude": 33.3572777777778,
+   "longitude": -84.5826111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344630/"
+  },
+  {
+   "id": "usgs-02344655",
+   "provider": "usgs",
+   "name": "FLAT CR DS OF LAKE KEDRON, NR PEACHTREE CITY, GA",
+   "latitude": 33.4216666666667,
+   "longitude": -84.5783333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344655/"
+  },
+  {
+   "id": "usgs-02344671",
+   "provider": "usgs",
+   "name": "LAKE PEACHTREE HEADWATER AT PEACHTREE CITY, GA",
+   "latitude": 33.3844444444444,
+   "longitude": -84.5736111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344671/"
+  },
+  {
+   "id": "usgs-02344673",
+   "provider": "usgs",
+   "name": "FLAT CREEK DS OF LAKE AT PEACHTREE CITY, GA",
+   "latitude": 33.3831666666667,
+   "longitude": -84.5727222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344673/"
+  },
+  {
+   "id": "usgs-02344700",
+   "provider": "usgs",
+   "name": "LINE CREEK NEAR SENOIA, GA",
+   "latitude": 33.3191666666667,
+   "longitude": -84.5222222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344700/"
+  },
+  {
+   "id": "usgs-02344872",
+   "provider": "usgs",
+   "name": "FLINT RIVER BELOW BIG BRANCH, NEAR MOLENA, GA",
+   "latitude": 33.0476944444444,
+   "longitude": -84.5266388888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02344872/"
+  },
+  {
+   "id": "usgs-02346180",
+   "provider": "usgs",
+   "name": "FLINT RIVER NEAR THOMASTON, GA",
+   "latitude": 32.8385,
+   "longitude": -84.42425,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02346180/"
+  },
+  {
+   "id": "usgs-02346310",
+   "provider": "usgs",
+   "name": "POTATO CREEK AT COUNTY LINE RD, NR ORCHARD HILL,GA",
+   "latitude": 33.1874166666667,
+   "longitude": -84.2266388888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02346310/"
+  },
+  {
+   "id": "usgs-02347500",
+   "provider": "usgs",
+   "name": "FLINT RIVER AT US 19, NEAR CARSONVILLE, GA",
+   "latitude": 32.7221944444444,
+   "longitude": -84.2324166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02347500/"
+  },
+  {
+   "id": "usgs-02349605",
+   "provider": "usgs",
+   "name": "FLINT RIVER AT GA 26, NEAR MONTEZUMA, GA",
+   "latitude": 32.2930555555556,
+   "longitude": -84.0436111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02349605/"
+  },
+  {
+   "id": "usgs-02349900",
+   "provider": "usgs",
+   "name": "TURKEY CREEK AT BYROMVILLE, GA",
+   "latitude": 32.1955555555556,
+   "longitude": -83.9022222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02349900/"
+  },
+  {
+   "id": "usgs-02350470",
+   "provider": "usgs",
+   "name": "CHOKEE CREEK AT NEW YORK ROAD, NEAR LEESBURG, GA",
+   "latitude": 31.878611111111113,
+   "longitude": -83.99277777777777,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02350470/"
+  },
+  {
+   "id": "usgs-02350512",
+   "provider": "usgs",
+   "name": "FLINT RIVER AT GA 32, NEAR OAKFIELD, GA",
+   "latitude": 31.724999999999998,
+   "longitude": -84.01861111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02350512/"
+  },
+  {
+   "id": "usgs-02350600",
+   "provider": "usgs",
+   "name": "KINCHAFOONEE CREEK AT PRESTON, GA",
+   "latitude": 32.0525,
+   "longitude": -84.5483333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02350600/"
+  },
+  {
+   "id": "usgs-02350900",
+   "provider": "usgs",
+   "name": "KINCHAFOONEE CREEK AT PINEWOOD ROAD, NR DAWSON, GA",
+   "latitude": 31.7645833333333,
+   "longitude": -84.2531111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02350900/"
+  },
+  {
+   "id": "usgs-02351100",
+   "provider": "usgs",
+   "name": "KINCHAFOONEE CREEK AT CENTURY RD,NEAR LEESBURG,GA",
+   "latitude": 31.6766111111111,
+   "longitude": -84.1796388888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02351100/"
+  },
+  {
+   "id": "usgs-02351500",
+   "provider": "usgs",
+   "name": "MUCKALEE CREEK NEAR AMERICUS, GA",
+   "latitude": 32.083611,
+   "longitude": -84.258806,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02351500/"
+  },
+  {
+   "id": "usgs-02351890",
+   "provider": "usgs",
+   "name": "MUCKALEE CREEK AT GA 195, NEAR LEESBURG, GA",
+   "latitude": 31.7762777777778,
+   "longitude": -84.1390833333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02351890/"
+  },
+  {
+   "id": "usgs-02351925",
+   "provider": "usgs",
+   "name": "MUCKALEE CREEK AT FORRESTER PKWY NEAR LEESBURG, GA",
+   "latitude": 31.657916666666665,
+   "longitude": -84.10580555555555,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02351925/"
+  },
+  {
+   "id": "usgs-02352500",
+   "provider": "usgs",
+   "name": "FLINT RIVER AT ALBANY, GA",
+   "latitude": 31.594166666666666,
+   "longitude": -84.14416666666668,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02352500/"
+  },
+  {
+   "id": "usgs-02353000",
+   "provider": "usgs",
+   "name": "FLINT RIVER AT NEWTON, GA",
+   "latitude": 31.3069444444444,
+   "longitude": -84.3388888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02353000/"
+  },
+  {
+   "id": "usgs-02353265",
+   "provider": "usgs",
+   "name": "ICHAWAYNOCHAWAY CREEK AT GA 37, NEAR MORGAN, GA",
+   "latitude": 31.526944,
+   "longitude": -84.582778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02353265/"
+  },
+  {
+   "id": "usgs-02353400",
+   "provider": "usgs",
+   "name": "PACHITLA CREEK NEAR EDISON, GA",
+   "latitude": 31.555139,
+   "longitude": -84.680778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02353400/"
+  },
+  {
+   "id": "usgs-02353500",
+   "provider": "usgs",
+   "name": "ICHAWAYNOCHAWAY CREEK AT MILFORD, GA",
+   "latitude": 31.3827777777778,
+   "longitude": -84.5463888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02353500/"
+  },
+  {
+   "id": "usgs-02354350",
+   "provider": "usgs",
+   "name": "CHICKASAWHATCHEE CREEK NEAR ALBANY, GA",
+   "latitude": 31.593583,
+   "longitude": -84.453028,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02354350/"
+  },
+  {
+   "id": "usgs-02354475",
+   "provider": "usgs",
+   "name": "SPRING CREEK NEAR LEARY, GA",
+   "latitude": 31.4655555555556,
+   "longitude": -84.4494444444445,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02354475/"
+  },
+  {
+   "id": "usgs-02354500",
+   "provider": "usgs",
+   "name": "CHICKASAWHATCHEE CREEK AT ELMODEL, GA",
+   "latitude": 31.350555555555555,
+   "longitude": -84.4825,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02354500/"
+  },
+  {
+   "id": "usgs-02354800",
+   "provider": "usgs",
+   "name": "ICHAWAYNOCHAWAY CREEK NEAR ELMODEL, GA",
+   "latitude": 31.2936666666667,
+   "longitude": -84.4885555555555,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02354800/"
+  },
+  {
+   "id": "usgs-02355350",
+   "provider": "usgs",
+   "name": "ICHAWAYNOCHAWAY CREEK BELOW NEWTON, GA",
+   "latitude": 31.216806,
+   "longitude": -84.470167,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02355350/"
+  },
+  {
+   "id": "usgs-02355662",
+   "provider": "usgs",
+   "name": "FLINT RIVER AT RIVERVIEW PLANTATION, NR HOPEFUL,GA",
+   "latitude": 31.140556,
+   "longitude": -84.480972,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02355662/"
+  },
+  {
+   "id": "usgs-02356000",
+   "provider": "usgs",
+   "name": "FLINT RIVER AT BAINBRIDGE, GA",
+   "latitude": 30.9103055555556,
+   "longitude": -84.5805,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02356000/"
+  },
+  {
+   "id": "usgs-02356638",
+   "provider": "usgs",
+   "name": "SPRING CREEK APPROX .25 MI US US27 NR COLQUITT, GA",
+   "latitude": 31.173296944444445,
+   "longitude": -84.74444083333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02356638/"
+  },
+  {
+   "id": "usgs-02357000",
+   "provider": "usgs",
+   "name": "SPRING CREEK NEAR IRON CITY, GA",
+   "latitude": 31.0400833333333,
+   "longitude": -84.7393055555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02357000/"
+  },
+  {
+   "id": "usgs-02357150",
+   "provider": "usgs",
+   "name": "SPRING CREEK NEAR REYNOLDSVILLE, GA",
+   "latitude": 30.903,
+   "longitude": -84.7495,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02357150/"
+  },
+  {
+   "id": "usgs-02379500",
+   "provider": "usgs",
+   "name": "CARTECAY RIVER NEAR ELLIJAY, GA",
+   "latitude": 34.6841388888889,
+   "longitude": -84.4588055555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02379500/"
+  },
+  {
+   "id": "usgs-02380500",
+   "provider": "usgs",
+   "name": "COOSAWATTEE RIVER NEAR ELLIJAY, GA",
+   "latitude": 34.6758611111111,
+   "longitude": -84.5068333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02380500/"
+  },
+  {
+   "id": "usgs-02381090",
+   "provider": "usgs",
+   "name": "MOUNTAINTOWN CREEK AT GA 282, NEAR ELLIJAY, GA",
+   "latitude": 34.7033888888889,
+   "longitude": -84.5395277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02381090/"
+  },
+  {
+   "id": "usgs-02381401",
+   "provider": "usgs",
+   "name": "CARTERS LAKE TAILRACE NEAR CARTERS, GA",
+   "latitude": 34.6141666666667,
+   "longitude": -84.6747222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02381401/"
+  },
+  {
+   "id": "usgs-02381600",
+   "provider": "usgs",
+   "name": "FAUSETT CREEK NEAR TALKING ROCK, GA",
+   "latitude": 34.5704444444444,
+   "longitude": -84.4688888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02381600/"
+  },
+  {
+   "id": "usgs-02382200",
+   "provider": "usgs",
+   "name": "TALKING ROCK CREEK NEAR HINTON, GA",
+   "latitude": 34.52325,
+   "longitude": -84.6110277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02382200/"
+  },
+  {
+   "id": "usgs-02382240",
+   "provider": "usgs",
+   "name": "TALKING ROCK CREEK NEAR OAKMAN, GA",
+   "latitude": 34.56033055555555,
+   "longitude": -84.63143888888888,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02382240/"
+  },
+  {
+   "id": "usgs-02382500",
+   "provider": "usgs",
+   "name": "COOSAWATTEE RIVER AT CARTERS, GA",
+   "latitude": 34.6038055555556,
+   "longitude": -84.6957777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02382500/"
+  },
+  {
+   "id": "usgs-02383500",
+   "provider": "usgs",
+   "name": "COOSAWATTEE RIVER NEAR PINE CHAPEL, GA",
+   "latitude": 34.5641666666667,
+   "longitude": -84.8330555555555,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02383500/"
+  },
+  {
+   "id": "usgs-02383520",
+   "provider": "usgs",
+   "name": "COOSAWATTEE RIVER AT PINE CHAPEL, GA",
+   "latitude": 34.57625,
+   "longitude": -84.8603055555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02383520/"
+  },
+  {
+   "id": "usgs-02384500",
+   "provider": "usgs",
+   "name": "CONASAUGA RIVER AT GA 286, NEAR ETON, GA",
+   "latitude": 34.8275,
+   "longitude": -84.8509722222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02384500/"
+  },
+  {
+   "id": "usgs-02384540",
+   "provider": "usgs",
+   "name": "MILL CREEK NEAR CRANDALL, GA",
+   "latitude": 34.8719444444444,
+   "longitude": -84.7212777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02384540/"
+  },
+  {
+   "id": "usgs-02385170",
+   "provider": "usgs",
+   "name": "COAHULLA CREEK AT KEITHS MILL ROAD, NEAR DALTON,GA",
+   "latitude": 34.7433333333333,
+   "longitude": -84.8805277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02385170/"
+  },
+  {
+   "id": "usgs-02385500",
+   "provider": "usgs",
+   "name": "MILL CREEK AT DALTON, GA",
+   "latitude": 34.7884444444444,
+   "longitude": -84.9750277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02385500/"
+  },
+  {
+   "id": "usgs-02385800",
+   "provider": "usgs",
+   "name": "HOLLY CREEK NEAR CHATSWORTH, GA",
+   "latitude": 34.71675,
+   "longitude": -84.77025,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02385800/"
+  },
+  {
+   "id": "usgs-02387000",
+   "provider": "usgs",
+   "name": "CONASAUGA RIVER AT TILTON, GA",
+   "latitude": 34.6669166666667,
+   "longitude": -84.9279166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02387000/"
+  },
+  {
+   "id": "usgs-02387010",
+   "provider": "usgs",
+   "name": "CONASAUGA RIVER AT SLOAN BRIDGE, BELOW DALTON, GA",
+   "latitude": 34.62925,
+   "longitude": -84.9171944444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02387010/"
+  },
+  {
+   "id": "usgs-02387500",
+   "provider": "usgs",
+   "name": "OOSTANAULA RIVER AT RESACA, GA",
+   "latitude": 34.5775,
+   "longitude": -84.9419166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02387500/"
+  },
+  {
+   "id": "usgs-02387520",
+   "provider": "usgs",
+   "name": "OOSTANAULA RIVER AT CALHOUN, GA",
+   "latitude": 34.5188888888889,
+   "longitude": -84.9544444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02387520/"
+  },
+  {
+   "id": "usgs-02387600",
+   "provider": "usgs",
+   "name": "OOTHKALOOGA CREEK AT GA 53 SPUR, AT CALHOUN, GA",
+   "latitude": 34.4948611111111,
+   "longitude": -84.9654166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02387600/"
+  },
+  {
+   "id": "usgs-02388320",
+   "provider": "usgs",
+   "name": "HEATH CREEK NEAR ARMUCHEE, GA",
+   "latitude": 34.3716666666667,
+   "longitude": -85.2638888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02388320/"
+  },
+  {
+   "id": "usgs-02388350",
+   "provider": "usgs",
+   "name": "ARMUCHEE CREEK AT OLD DALTON ROAD, NEAR ROME, GA",
+   "latitude": 34.3608333333333,
+   "longitude": -85.1401666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02388350/"
+  },
+  {
+   "id": "usgs-02388500",
+   "provider": "usgs",
+   "name": "OOSTANAULA RIVER NEAR ROME, GA",
+   "latitude": 34.2989722222222,
+   "longitude": -85.138,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02388500/"
+  },
+  {
+   "id": "usgs-02388525",
+   "provider": "usgs",
+   "name": "OOSTANAULA RIVER AT US 27, AT ROME, GA",
+   "latitude": 34.2605277777778,
+   "longitude": -85.1708888888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02388525/"
+  },
+  {
+   "id": "usgs-02388975",
+   "provider": "usgs",
+   "name": "ETOWAH RIVER AT GA 136, NEAR LANDDRUM, GA",
+   "latitude": 34.4090833333333,
+   "longitude": -84.0198055555555,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02388975/"
+  },
+  {
+   "id": "usgs-02388985",
+   "provider": "usgs",
+   "name": "RUSSELL CRK 0.3 MI DS HEAD LAKE NR DAWSONVILLE, GA",
+   "latitude": 34.3986111111111,
+   "longitude": -84.0566666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02388985/"
+  },
+  {
+   "id": "usgs-02389050",
+   "provider": "usgs",
+   "name": "ETOWAH RIVER 0.2 MI DS GA 53, NR DAWSONVILLE, GA",
+   "latitude": 34.3794444444444,
+   "longitude": -84.0647222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02389050/"
+  },
+  {
+   "id": "usgs-02389150",
+   "provider": "usgs",
+   "name": "ETOWAH RIVER AT GA 9, NEAR DAWSONVILLE, GA",
+   "latitude": 34.3575833333333,
+   "longitude": -84.1135833333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02389150/"
+  },
+  {
+   "id": "usgs-02390000",
+   "provider": "usgs",
+   "name": "AMICALOLA CREEK NEAR DAWSONVILLE, GA.",
+   "latitude": 34.4262777777778,
+   "longitude": -84.2125277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02390000/"
+  },
+  {
+   "id": "usgs-02390050",
+   "provider": "usgs",
+   "name": "ETOWAH RIVER AT KELLY BRIDGE ROAD, NEAR MATT, GA",
+   "latitude": 34.3525555555556,
+   "longitude": -84.2062222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02390050/"
+  },
+  {
+   "id": "usgs-02390140",
+   "provider": "usgs",
+   "name": "SETTINGDOWN CREEK NEAR BALL GROUND, GA",
+   "latitude": 34.2931666666667,
+   "longitude": -84.2635555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02390140/"
+  },
+  {
+   "id": "usgs-02391540",
+   "provider": "usgs",
+   "name": "SHARP MTN CREEK AT OLD GA 5, BELOW BALL GROUND, GA",
+   "latitude": 34.3108888888889,
+   "longitude": -84.4034722222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02391540/"
+  },
+  {
+   "id": "usgs-02391840",
+   "provider": "usgs",
+   "name": "HICKORY LOG CREEK NEAR CANTON, GA",
+   "latitude": 34.2650555555556,
+   "longitude": -84.4735,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02391840/"
+  },
+  {
+   "id": "usgs-02391860",
+   "provider": "usgs",
+   "name": "ETOWAH RIVER DOWNSTREAM OF I-575, AT CANTON, GA",
+   "latitude": 34.2508333333333,
+   "longitude": -84.4691666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02391860/"
+  },
+  {
+   "id": "usgs-02392000",
+   "provider": "usgs",
+   "name": "ETOWAH RIVER AT CANTON, GA",
+   "latitude": 34.2401944444444,
+   "longitude": -84.4945277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02392000/"
+  },
+  {
+   "id": "usgs-02392360",
+   "provider": "usgs",
+   "name": "SHOAL CREEK AT GA 108, NEAR WALESKA, GA",
+   "latitude": 34.2633333333333,
+   "longitude": -84.5954444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02392360/"
+  },
+  {
+   "id": "usgs-02392780",
+   "provider": "usgs",
+   "name": "LITTLE RIVER AT GA 5, NEAR WOODSTOCK, GA",
+   "latitude": 34.1225,
+   "longitude": -84.5045833333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02392780/"
+  },
+  {
+   "id": "usgs-02392920",
+   "provider": "usgs",
+   "name": "NOONDAY CR US CHASTAIN MEADOWS PKWY, MARIETTA, GA",
+   "latitude": 34.0218611111111,
+   "longitude": -84.5529444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02392920/"
+  },
+  {
+   "id": "usgs-02392950",
+   "provider": "usgs",
+   "name": "NOONDAY CREEK AT HAWKINS STORE RD, NR WOODSTOCK,GA",
+   "latitude": 34.0565833333333,
+   "longitude": -84.5362777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02392950/"
+  },
+  {
+   "id": "usgs-02392975",
+   "provider": "usgs",
+   "name": "NOONDAY CREEK AT SHALLOWFORD ROAD, NR WOODSTOCK,GA",
+   "latitude": 34.0683333333333,
+   "longitude": -84.5355555555555,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02392975/"
+  },
+  {
+   "id": "usgs-02393377",
+   "provider": "usgs",
+   "name": "BUTLER CREEK AT MACK DOBBS ROAD, NR KENNESAW, GA",
+   "latitude": 34.0173055555556,
+   "longitude": -84.6431111111111,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02393377/"
+  },
+  {
+   "id": "usgs-02393419",
+   "provider": "usgs",
+   "name": "ALLATOONA CREEK AT STILESBORO RD, NEAR ACWORTH, GA",
+   "latitude": 33.9952777777778,
+   "longitude": -84.6930555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02393419/"
+  },
+  {
+   "id": "usgs-02393501",
+   "provider": "usgs",
+   "name": "ETOWAH RIVER ALLATOONA DAM TW, ABV CARTERSVILLE,GA",
+   "latitude": 34.1636111111111,
+   "longitude": -84.7281944444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02393501/"
+  },
+  {
+   "id": "usgs-02394000",
+   "provider": "usgs",
+   "name": "ETOWAH RIVER AT ALLATOONA DAM, ABV CARTERSVILLE,GA",
+   "latitude": 34.1629722222222,
+   "longitude": -84.7410833333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02394000/"
+  },
+  {
+   "id": "usgs-02394670",
+   "provider": "usgs",
+   "name": "ETOWAH RIVER AT GA 61, NEAR CARTERSVILLE, GA",
+   "latitude": 34.1427222222222,
+   "longitude": -84.839,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02394670/"
+  },
+  {
+   "id": "usgs-02394682",
+   "provider": "usgs",
+   "name": "RICHLAND CREEK AT OLD DALLAS RD, NEAR DALLAS, GA",
+   "latitude": 34.0789722222222,
+   "longitude": -84.8544444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02394682/"
+  },
+  {
+   "id": "usgs-02394820",
+   "provider": "usgs",
+   "name": "EUHARLEE CREEK AT US 278, AT ROCKMART, GA",
+   "latitude": 33.9974722222222,
+   "longitude": -85.0536944444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02394820/"
+  },
+  {
+   "id": "usgs-02395000",
+   "provider": "usgs",
+   "name": "ETOWAH RIVER NEAR KINGSTON,GA",
+   "latitude": 34.2093055555556,
+   "longitude": -84.97875,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02395000/"
+  },
+  {
+   "id": "usgs-02395120",
+   "provider": "usgs",
+   "name": "TWO RUN CREEK NEAR KINGSTON, GA",
+   "latitude": 34.2427777777778,
+   "longitude": -84.8897222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02395120/"
+  },
+  {
+   "id": "usgs-02395980",
+   "provider": "usgs",
+   "name": "ETOWAH RIVER AT GA 1 LOOP, NEAR ROME, GA",
+   "latitude": 34.2321111111111,
+   "longitude": -85.1169444444444,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02395980/"
+  },
+  {
+   "id": "usgs-02395996",
+   "provider": "usgs",
+   "name": "ETOWAH RIVER AT COOSA VALLEY F.G., AT ROME, GA",
+   "latitude": 34.2562222222222,
+   "longitude": -85.1509166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02395996/"
+  },
+  {
+   "id": "usgs-02397000",
+   "provider": "usgs",
+   "name": "COOSA RIVER MAYOS BAR NEAR ROME, GA",
+   "latitude": 34.200500000000005,
+   "longitude": -85.25641666666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02397000/"
+  },
+  {
+   "id": "usgs-02397410",
+   "provider": "usgs",
+   "name": "CEDAR CREEK AT GA AVE, AT CEDARTOWN, GA",
+   "latitude": 33.9969444444444,
+   "longitude": -85.2660555555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02397410/"
+  },
+  {
+   "id": "usgs-02398000",
+   "provider": "usgs",
+   "name": "CHATTOOGA RIVER AT SUMMERVILLE, GA",
+   "latitude": 34.4678055555556,
+   "longitude": -85.3348333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02398000/"
+  },
+  {
+   "id": "usgs-02411930",
+   "provider": "usgs",
+   "name": "TALLAPOOSA RIVER AT US 78, NEAR TALLAPOOSA, GA",
+   "latitude": 33.7413888888889,
+   "longitude": -85.3361388888889,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02411930/"
+  },
+  {
+   "id": "usgs-02413000",
+   "provider": "usgs",
+   "name": "LITTLE TALLAPOOSA RIVER AT US 27, AT CARROLLTON,GA",
+   "latitude": 33.5968055555556,
+   "longitude": -85.0794166666667,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02413000/"
+  },
+  {
+   "id": "usgs-02413205",
+   "provider": "usgs",
+   "name": "LITTLE TALLAPOOSA R AT REAVESVILLE RD NR BOWDON,GA",
+   "latitude": 33.50083333333333,
+   "longitude": -85.2525,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02413205/"
+  },
+  {
+   "id": "usgs-02413210",
+   "provider": "usgs",
+   "name": "LITTLE TALLAPOOSA R AT GA 100, NEAR BOWDON, GA",
+   "latitude": 33.4926944444444,
+   "longitude": -85.2793055555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02413210/"
+  },
+  {
+   "id": "usgs-02413215",
+   "provider": "usgs",
+   "name": "INDIAN CREEK UPSTREAM OF TEAGUE RD, NR BOWDON, GA",
+   "latitude": 33.61277777777778,
+   "longitude": -85.28444444444445,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "waterTemperature",
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-02413215/"
+  },
+  {
+   "id": "usgs-03544970",
+   "provider": "usgs",
+   "name": "HIWASSEE RIVER AT RIVERSIDE DR, NR HIAWASSEE, GA",
+   "latitude": 34.8836111111111,
+   "longitude": -83.7223055555556,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-03544970/"
+  },
+  {
+   "id": "usgs-03550500",
+   "provider": "usgs",
+   "name": "NOTTELY RIVER NEAR BLAIRSVILLE, GA",
+   "latitude": 34.8419444444444,
+   "longitude": -83.9358333333333,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-03550500/"
+  },
+  {
+   "id": "usgs-03558000",
+   "provider": "usgs",
+   "name": "TOCCOA RIVER NEAR DIAL, GA",
+   "latitude": 34.79,
+   "longitude": -84.24,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-03558000/"
+  },
+  {
+   "id": "usgs-03566700",
+   "provider": "usgs",
+   "name": "SOUTH CHICKAMAUGA CREEK AT RINGGOLD, GA",
+   "latitude": 34.9189444444444,
+   "longitude": -85.1257222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-03566700/"
+  },
+  {
+   "id": "usgs-03567340",
+   "provider": "usgs",
+   "name": "WEST CHICKAMAUGA CR AT GA 146, NEAR LAKEVIEW, GA",
+   "latitude": 34.9575555555556,
+   "longitude": -85.2052777777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-03567340/"
+  },
+  {
+   "id": "usgs-03568400",
+   "provider": "usgs",
+   "name": "CHATTANOOGA CREEK AT GA193, NEAR FLINTSTONE, GA",
+   "latitude": 34.9573888888889,
+   "longitude": -85.3347222222222,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-03568400/"
+  },
+  {
+   "id": "usgs-03568933",
+   "provider": "usgs",
+   "name": "LOOKOUT CREEK NEAR NEW ENGLAND, GA",
+   "latitude": 34.8968611111111,
+   "longitude": -85.4635277777778,
+   "waterbodyName": null,
+   "waterClasses": [
+    "freshwater"
+   ],
+   "parameters": [
+    "flow",
+    "gageHeight"
+   ],
+   "officialURL": "https://waterdata.usgs.gov/monitoring-location/USGS-03568933/"
+  }
+ ]
+}

@@ -1,0 +1,1091 @@
+{
+ "schemaVersion": 1,
+ "version": "2026-12-27",
+ "source": {
+  "id": "wrd",
+  "authority": "Georgia DNR, Wildlife Resources Division",
+  "title": "WRD Water Access Points",
+  "officialURL": "https://georgiawildlife.com/boating/boater-resources",
+  "rights": "No licence stated by DNR. Loaded live; not bundled or redistributed."
+ },
+ "layerURL": "https://services6.arcgis.com/9QlSLDqa0P1cHLhu/arcgis/rest/services/WRD_Water_Access_Points/FeatureServer/0",
+ "query": {
+  "where": "Draw='Public'",
+  "outFields": "GlobalID_2,Name,Draw,Waterbody,WaterType,County,Operator,Status,YearRound,MoreInfo,Link1,Fee,Marina,Ramp,CanoeAcc,PierFish,BankFish,Dock,Parking,Restroom,ADA_Park,ADA_RR,ADA_Dock,Largemouth,Smallmouth,ShoalBass,SpotBass,SuwBass,RedeyeBass,ChattBass,Tallapoosa,WhiteBass,StripBass,ChannelCat,Flathead,BlueCat,WhiteCat,YellowBull,BrownBull,WhiteCrap,BlackCrap,Flier,Bluegill,Redbreast,RedearSun,SpottedSun,RockBass,ShadowBass,Warmouth,BrownTrout,RbwTrout,BrookTrout,AmerShad,HickShad,Walleye,Yell_Perch,YellowBass,ChainPick,RedfinPick,FreshDrum,CommonCarp,SM_Buffalo,LN_Gar,Redfish,Sheepshead",
+  "outSR": 4326,
+  "geometryPrecision": 6,
+  "orderByFields": "FID",
+  "resultOffset": 0,
+  "resultRecordCount": 1000,
+  "f": "json"
+ },
+ "queryURL": "https://services6.arcgis.com/9QlSLDqa0P1cHLhu/arcgis/rest/services/WRD_Water_Access_Points/FeatureServer/0/query?where=Draw%3D%27Public%27&outFields=GlobalID_2%2CName%2CDraw%2CWaterbody%2CWaterType%2CCounty%2COperator%2CStatus%2CYearRound%2CMoreInfo%2CLink1%2CFee%2CMarina%2CRamp%2CCanoeAcc%2CPierFish%2CBankFish%2CDock%2CParking%2CRestroom%2CADA_Park%2CADA_RR%2CADA_Dock%2CLargemouth%2CSmallmouth%2CShoalBass%2CSpotBass%2CSuwBass%2CRedeyeBass%2CChattBass%2CTallapoosa%2CWhiteBass%2CStripBass%2CChannelCat%2CFlathead%2CBlueCat%2CWhiteCat%2CYellowBull%2CBrownBull%2CWhiteCrap%2CBlackCrap%2CFlier%2CBluegill%2CRedbreast%2CRedearSun%2CSpottedSun%2CRockBass%2CShadowBass%2CWarmouth%2CBrownTrout%2CRbwTrout%2CBrookTrout%2CAmerShad%2CHickShad%2CWalleye%2CYell_Perch%2CYellowBass%2CChainPick%2CRedfinPick%2CFreshDrum%2CCommonCarp%2CSM_Buffalo%2CLN_Gar%2CRedfish%2CSheepshead&outSR=4326&geometryPrecision=6&orderByFields=FID&resultOffset=0&resultRecordCount=1000&f=json",
+ "requiredFields": [
+  "GlobalID_2",
+  "Name",
+  "Draw",
+  "Waterbody",
+  "WaterType",
+  "County",
+  "Operator",
+  "Status",
+  "YearRound",
+  "MoreInfo",
+  "Link1",
+  "Fee",
+  "Marina",
+  "Ramp",
+  "CanoeAcc",
+  "PierFish",
+  "BankFish",
+  "Dock",
+  "Parking",
+  "Restroom",
+  "ADA_Park",
+  "ADA_RR",
+  "ADA_Dock"
+ ],
+ "minimumPlausibleRows": 600,
+ "bounds": {
+  "minLat": 30.3,
+  "maxLat": 35.002,
+  "minLon": -85.7,
+  "maxLon": -80.7
+ },
+ "restrictedText": "private property|restrict|member|campers|guests",
+ "fields": {
+  "id": "GlobalID_2",
+  "name": "Name",
+  "kindText": [],
+  "waterbodyName": "Waterbody",
+  "county": "County",
+  "managingAgency": "Operator",
+  "parking": "Parking",
+  "restrooms": "Restroom",
+  "fee": "Fee",
+  "operationText": "Status",
+  "accessText": "MoreInfo",
+  "officialURL": "Link1"
+ },
+ "kindFlags": {
+  "Ramp": "boatRamp",
+  "CanoeAcc": "carryInLaunch",
+  "PierFish": "pier",
+  "BankFish": "bank",
+  "Dock": "dock"
+ },
+ "dropIf": [
+  {
+   "if": {
+    "!Draw": "^Public$"
+   },
+   "why": "not shown on DNR's public map"
+  },
+  {
+   "if": {
+    "County": "^(Abbeville|McCormick)$"
+   },
+   "why": "South Carolina"
+  },
+  {
+   "if": {
+    "Marina": "^Y",
+    "Operator": "private"
+   },
+   "why": "marina (business)"
+  },
+  {
+   "if": {
+    "Operator": "private",
+    "Name": "marina|yacht club"
+   },
+   "why": "marina (business)"
+  }
+ ],
+ "publicIf": [
+  {
+   "Operator": "^DNR[- ](WRD|CRD|PRHS)$",
+   "Ramp": "^Y",
+   "!Name": "marina(?! SP)|^(John Tanner|Bobby Brown) SP"
+  },
+  {
+   "Operator": "^DNR",
+   "Name": "\\bPFA\\b"
+  },
+  {
+   "Operator": "^DNR",
+   "Name": "\\bWMA\\b",
+   "Ramp": "^Y"
+  },
+  {
+   "Operator": "^NPS$",
+   "Name": "^(McGinnis Ferry|Abbott?s Bridge|Medlock Bridge|Jones Bridge|Island Ford|Johnson Ferry|Paces Mill|Settles Bridge)$"
+  },
+  {
+   "Operator": "^(GA )?DNR",
+   "Name": "^(A\\.?H\\.? Stephens SP|Black Rock Mountain SP|Fort Mountain SP|Franklin D\\. Roosevelt SP|General Coffee SP|Hard Labor Creek SP|High Falls SP|Gordonia Alatamaha SP|James H Floyd SP|Panola Mountain SP|Sweetwater Creek$|Victoria Bryant SP|Vogel SP|Watson Mill SP)"
+  },
+  {
+   "Operator": "^(GA )?DNR",
+   "Name": "^(Altama Plantation WMA|B\\.F\\. Grant WMA|Blanton Creek WMA|Broad River WMA|Chickasawhatchee WMA|Doerun Pitcher Plant Bog WMA|Elmodel WMA|Flint River WMA|Germany Creek WMA|Griffin Ridge WMA|J\\.L\\. Lester WMA|Keg Creek WMA|Lake Russell WMA|Lower Broad River WMA|McGraw Ford WMA|Oconee WMA|Paulding Forest WMA|Phinizy Swamp WMA|Townsend WMA|Tuckahoe WMA|West Point WMA)"
+  },
+  {
+   "Operator": "^(Unknown|DNR)",
+   "Name": "^(Big Hammock WMA|Horse Creek WMA)$",
+   "Ramp": "^Y"
+  },
+  {
+   "Operator": "^USFWS$",
+   "Name": "^(Okefenokee NWR|Kingfisher Landing - Okefenokee NWR|Barbour River Landing)$"
+  }
+ ],
+ "openIf": {
+  "Operator": "^DNR"
+ },
+ "seasonalIf": {
+  "YearRound": "^N"
+ },
+ "waterClassIf": [
+  {
+   "if": {
+    "WaterType": "Major Reservoir|Small Impoundment|Trout Stream"
+   },
+   "classes": [
+    "freshwater"
+   ]
+  },
+  {
+   "if": {
+    "WaterType": "Coastal"
+   },
+   "classes": [
+    "tidal"
+   ]
+  },
+  {
+   "if": {
+    "WaterType": "^River$",
+    "!County": "^(Chatham|Bryan|Liberty|McIntosh|Glynn|Camden|Effingham|Long|Wayne|Brantley|Charlton)$"
+   },
+   "classes": [
+    "freshwater"
+   ]
+  }
+ ],
+ "agencyNames": {
+  "DNR-WRD": "Georgia DNR, Wildlife Resources Division",
+  "DNR WRD": "Georgia DNR, Wildlife Resources Division",
+  "DNR-CRD": "Georgia DNR, Coastal Resources Division",
+  "DNR-PRHS": "Georgia DNR, State Parks and Historic Sites",
+  "DNR": "Georgia DNR",
+  "COE": "US Army Corps of Engineers",
+  "USFS": "USDA Forest Service",
+  "NPS": "National Park Service",
+  "USFWS": "US Fish and Wildlife Service",
+  "TVA": "Tennessee Valley Authority",
+  "GA-DOT": "Georgia DOT",
+  "Unknown": null
+ },
+ "officialHosts": "(\\.gov|(^|\\.)georgiawildlife\\.com|(^|\\.)coastalgadnr\\.org|(^|\\.)gadnr\\.org|(^|\\.)gastateparks\\.org|\\.army\\.mil)$",
+ "notes": [
+  {
+   "field": "MoreInfo",
+   "prefix": "DNR note: ",
+   "skip": "@|https?://|^\\s*$"
+  },
+  {
+   "field": "ADA_Park",
+   "match": "^y",
+   "prefix": "DNR lists accessible parking (",
+   "suffix": ")."
+  },
+  {
+   "field": "ADA_RR",
+   "match": "^y",
+   "prefix": "DNR lists an accessible restroom (",
+   "suffix": ")."
+  },
+  {
+   "field": "ADA_Dock",
+   "match": "^y",
+   "prefix": "DNR lists an accessible dock (",
+   "suffix": ")."
+  }
+ ],
+ "permitIf": [
+  {
+   "if": {
+    "Name": "^Marben PFA - Dove$"
+   },
+   "required": "yes",
+   "description": "Children only: DNR allows fishing in Dove Pond only for anglers under 16. For property access, DNR requires one of: a hunting license, a fishing license or a Lands Pass. A fishing license is required to fish.",
+   "source": "https://georgiawildlife.com/marben-pfa, read 2026-12-27"
+  },
+  {
+   "if": {
+    "Name": "^Arrowhead WMA"
+   },
+   "required": "yes",
+   "description": "Youth fishing: any adult must be with a child aged 17 or under to fish here, with at most two adults per child. Fishing is from sunrise to sunset. For property access, DNR requires one of: a hunting license, a fishing license or a Lands Pass. A fishing license is required to fish.",
+   "source": "https://georgiawildlife.com/arrowhead-wma, read 2026-12-27"
+  },
+  {
+   "if": {
+    "Name": "^Buck Shoals WMA"
+   },
+   "required": "yes",
+   "description": "DNR says this property offers only youth hunting and fishing events. For property access, DNR requires one of: a hunting license, a fishing license or a Lands Pass. A fishing license is required to fish.",
+   "source": "https://georgiawildlife.com/buck-shoals-wma, read 2026-12-27"
+  },
+  {
+   "if": {
+    "Name": "^Smithgall Woods SP"
+   },
+   "required": "yes",
+   "description": "A reservation is required. Trout fishing is allowed only on Wednesdays, Saturdays and Sundays from October to May; overnight cottage guests may fish any day. Catch and release.",
+   "source": "https://gastateparks.org/SmithgallWoods, read 2026-12-27"
+  },
+  {
+   "if": {
+    "Name": "Rocky Mountain PFA"
+   },
+   "required": "yes",
+   "description": "Every vehicle needs a Rocky Mountain PFA parking pass: $5 a day or $30 a year. ParkPass and Lands Pass are not accepted. A fishing license is required to fish.",
+   "source": "https://georgiawildlife.com/rocky-mountain-pfa, read 2026-12-27"
+  },
+  {
+   "if": {
+    "Operator": "^DNR",
+    "Name": "\\bPFA\\b"
+   },
+   "required": "yes",
+   "description": "For property access, DNR requires one of: a hunting license, a fishing license or a Lands Pass. A fishing license is required to fish.",
+   "source": "The Public Fishing Area pages on georgiawildlife.com for the ten areas other than Rocky Mountain, read 2026-12-27"
+  },
+  {
+   "if": {
+    "Name": "\\b(Allatoona|Berry College|Blue Ridge|Cedar Creek|Chattahoochee(?! Fall Line)|Chestatee|Cohutta|Coopers? Creek|Di-?Lane|Elbert County|Fishing Creek|Germany Creek|Johns Mountain|Keg Creek|Lake Russell|Lake Seminole|Lake Walter F\\. George|Lower Broad River|Lula Bridge|Redlands|Rich Mountain|Soap Creek|Swallow Creek|Warwoman|West Point)\\b.*\\bWMA\\b",
+    "!Name": "Big Lazer|Coosawattee"
+   },
+   "required": "no",
+   "description": "No pass is needed to enter this wildlife management area. A fishing license is required to fish.",
+   "source": "The area's page on georgiawildlife.com: 'No fee to access land. License required to hunt or fish', read 2026-12-27"
+  },
+  {
+   "if": {
+    "Name": "\\bWMA\\b",
+    "!Name": "Coosawattee|Ossabaw|Sapelo"
+   },
+   "required": "yes",
+   "description": "For property access, DNR requires one of: a hunting license, a fishing license or a Lands Pass. A fishing license is required to fish.",
+   "source": "The area's page on georgiawildlife.com: 'Land Access: Hunting License, Fishing License, or Lands Pass', read 2026-12-27"
+  }
+ ],
+ "factsIf": [
+  {
+   "if": {
+    "Operator": "^NPS$",
+    "Name": "^(McGinnis Ferry|Abbott?s Bridge|Medlock Bridge|Jones Bridge|Island Ford|Johnson Ferry|Paces Mill|Settles Bridge)$"
+   },
+   "set": {
+    "officialURL": "https://www.nps.gov/chat/planyourvisit/boating.htm",
+    "hours": "30 minutes before sunrise to 30 minutes after sunset (National Park Service rule for boating and fishing on this river)"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^A\\.?H\\.? Stephens"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/AHStephens",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Black Rock Mountain SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/BlackRockMountain",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Chatt\\w+ Bend SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/ChattahoocheeBend",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Crooked River State Park"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/CrookedRiver",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Don Carter SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/DonCarter",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Elijah Clark SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/ElijahClark",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Franklin D\\. Roosevelt SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/FDRoosevelt",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Florence Marina SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/FlorenceMarina",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Fort Mountain SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/FortMountain",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Fort Yargo SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/FortYargo",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^General Coffee SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/GeneralCoffee",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^George L\\. Smith SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/GeorgeLSmith",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^George T\\. Bagby SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/GeorgeTBagby",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Hamburg SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/Hamburg",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Hard Labor Creek SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/HardLaborCreek",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Hart SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/Hart",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^High Falls SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/HighFalls",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Indian Springs SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/IndianSprings",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Gordonia Alatamaha SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/JackHill",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^James H Floyd SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/JamesHFloyd",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Kolomoki Mounds SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/KolomokiMounds",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Laura S Walker SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/LauraSWalker",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Magnolia Springs SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/MagnoliaSprings",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Mistletoe SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/Mistletoe",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Stephen C\\. Foster SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/StephenCFoster",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Panola Mountain SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/PanolaMountain",
+    "hours": "Park open 7 a.m. to sunset"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Red Top Mountain SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/RedTopMountain",
+    "hours": "Park open 7 a.m. to dark"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Reed Bingham SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/ReedBingham",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Richard B\\. Russell SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/RichardBRussell",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Seminole SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/Seminole",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Sweetwater Creek"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/SweetwaterCreek",
+    "hours": "Park open 7 a.m. to dark"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Tallulah Gorge SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/TallulahGorge",
+    "hours": "Park open 8 a.m. to dark"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Tugalo (SP|State Park)"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/Tugaloo",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Victoria Bryant SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/VictoriaBryant",
+    "hours": "Park open 7 a.m. to dark"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Vogel SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/Vogel",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Watson Mill SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/WatsonMillBridge",
+    "hours": "Park open 7 a.m. to 10 p.m."
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Smithgall Woods SP"
+   },
+   "set": {
+    "officialURL": "https://gastateparks.org/SmithgallWoods",
+    "hours": "Park open 7 a.m. to dark"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Altama Plantation WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/altama-plantation-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^B\\.F\\. Grant WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/bf-grant-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Blanton Creek WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/blanton-creek-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Broad River WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/broad-river-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Chickasawhatchee WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/chickasawhatchee-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Doerun Pitcher Plant Bog WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/doerun-pitcherplant-bog-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Elmodel WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/elmodel-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Flint River WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/flint-river-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Germany Creek WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/germany-creek-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Griffin Ridge WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/griffin-ridge-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^J\\.L\\. Lester WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/jl-lester-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Keg Creek WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/keg-creek-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Lake Russell WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/lake-russell-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Lower Broad River WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/lower-broad-river-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^McGraw Ford WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/mcgraw-ford-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Oconee WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/oconee-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Paulding Forest WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/paulding-forest-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Phinizy Swamp WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/phinizy-swamp-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Townsend WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/townsend-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Tuckahoe WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/tuckahoe-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^West Point WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/west-point-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Big Hammock WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/big-hammock-wma"
+   }
+  },
+  {
+   "if": {
+    "Name": "^Horse Creek WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/horse-creek-wma"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Dodge County PFA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/dodge-county-pfa",
+    "hours": "Area open year-round, 24 hours a day"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Evans County PFA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/evans-county-pfa",
+    "hours": "Area open year-round, 24 hours a day"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Flat Creek PFA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/flat-creek-pfa",
+    "hours": "Area open year-round, 24 hours a day"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Hugh M\\. Gillis PFA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/hugh-m-gillis-pfa",
+    "hours": "Area open year-round, 24 hours a day"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Marben PFA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/marben-pfa",
+    "hours": "Area open year-round, 24 hours a day"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^McDuffie PFA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/mcduffie-pfa",
+    "hours": "Area open year-round, 24 hours a day"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Ocmulgee PFA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/ocmulgee-pfa",
+    "hours": "Area open year-round, 24 hours a day"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Paradise PFA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/paradise-pfa",
+    "hours": "Area open year-round, 24 hours a day"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Silver Lake WMA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/silver-lake-pfa",
+    "hours": "Area open year-round, 24 hours a day"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Big Lazer PFA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/big-lazer-creek-pfa",
+    "hours": "Open to fishing year-round, sunrise to sunset"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Rocky Mountain PFA"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/rocky-mountain-pfa",
+    "hours": "Daily, sunrise to sunset"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "^Rocky Mountain PFA - Heath"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/rocky-mountain-pfa",
+    "hours": "Heath Lake opens only on the 1st to 10th of each month, sunrise to sunset"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "Panic Pond"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/silver-lake-pfa",
+    "hours": "Panic Pond opens to fishing Saturday to Monday only, and is closed to fishing in July and August"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^(GA )?DNR",
+    "Name": "House Pond"
+   },
+   "set": {
+    "officialURL": "https://georgiawildlife.com/silver-lake-pfa",
+    "hours": "House Pond opens only from sunrise on Thursday to sunset on Saturday"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^USFWS$",
+    "Name": "^(Okefenokee NWR|Kingfisher Landing - Okefenokee NWR)$"
+   },
+   "set": {
+    "officialURL": "https://www.fws.gov/refuge/okefenokee/visit-us/activities/fishing"
+   }
+  },
+  {
+   "if": {
+    "Operator": "^USFWS$",
+    "Name": "^Barbour River Landing$"
+   },
+   "set": {
+    "officialURL": "https://www.fws.gov/refuge/harris-neck/visit-us/activities/fishing",
+    "hours": "Open 24 hours, with a 72-hour limit"
+   }
+  }
+ ],
+ "taxonFlags": {
+  "Largemouth": "itis-168160",
+  "Smallmouth": "itis-550562",
+  "ShoalBass": "itis-564610",
+  "SpotBass": "itis-168161",
+  "SuwBass": "itis-168164",
+  "RedeyeBass": "itis-168163",
+  "ChattBass": "itis-1159341",
+  "Tallapoosa": "itis-1159356",
+  "WhiteBass": "itis-167682",
+  "StripBass": "itis-167680",
+  "ChannelCat": "itis-163998",
+  "Flathead": "itis-164029",
+  "BlueCat": "itis-163997",
+  "WhiteCat": "itis-164037",
+  "YellowBull": "itis-164041",
+  "BrownBull": "itis-164043",
+  "WhiteCrap": "itis-168166",
+  "BlackCrap": "itis-168167",
+  "Flier": "itis-168102",
+  "Bluegill": "itis-168141",
+  "Redbreast": "itis-168131",
+  "RedearSun": "itis-168154",
+  "SpottedSun": "itis-168155",
+  "RockBass": "itis-168097",
+  "ShadowBass": "itis-168099",
+  "Warmouth": "itis-168138",
+  "BrownTrout": "itis-161997",
+  "RbwTrout": "itis-161989",
+  "BrookTrout": "itis-162003",
+  "AmerShad": "itis-161702",
+  "HickShad": "itis-161704",
+  "Walleye": "itis-650173",
+  "Yell_Perch": "itis-168469",
+  "YellowBass": "itis-167683",
+  "ChainPick": "itis-162143",
+  "RedfinPick": "itis-162140",
+  "FreshDrum": "itis-169364",
+  "CommonCarp": "itis-163344",
+  "SM_Buffalo": "itis-163955",
+  "LN_Gar": "itis-161094",
+  "Redfish": "itis-169290",
+  "Sheepshead": "itis-169189"
+ },
+ "closures": {
+  "openValidDays": 8,
+  "url": "https://georgiawildlife.com/closures",
+  "comparedAt": "2026-12-27T03:29:01Z",
+  "comparedBy": "AI; not human reviewed",
+  "items": [
+   {
+    "match": "(?=.*Ogeechee)(?=.*(\\bSR ?4\\b|\\bUS ?(Hwy|Highway)? ?1\\b))",
+    "county": "Jefferson",
+    "operation": "closed",
+    "note": "Closed for bridge replacement; no reopening date (page item updated 8/10/23)."
+   },
+   {
+    "match": "(SR|Hwy\\.?|Highway) ?83\\b",
+    "county": "Jasper",
+    "operation": "open",
+    "note": "Open with caution: bridge demolition and construction traffic (page item updated 10/8/25)."
+   },
+   {
+    "match": "Lake Margery",
+    "county": null,
+    "operation": "closed",
+    "note": "Marben PFA: Lake Margery closed to all access (page item updated 10/16/23)."
+   },
+   {
+    "match": "Lake (Bobben|Paradise)",
+    "county": "Berrien",
+    "operation": "closed",
+    "note": "Paradise PFA: roads to Lake Bobben and Lake Paradise closed (posted 12/24/26, updated 12/26/26)."
+   },
+   {
+    "match": "Grand Bay WMA",
+    "county": "Lowndes",
+    "operation": "unknown",
+    "note": "The Highway 221 tract closes to the public periodically for military training (page item updated 7/9/21)."
+   }
+  ]
+ }
+}

@@ -107,4 +107,14 @@ import Testing
         let parsed = try LiveAccessUpdate.parse(Data(contentsOf: u), replacing: rules().closures, now: Date())
         #expect(!parsed.closures.items.isEmpty)
     }
+    /// The app refuses a bundled file that does not match the manifest. If this fails, run scripts/build_data.py.
+    @Test func bundledFilesMatchTheManifest() throws {
+        let dir = URL(fileURLWithPath: #filePath).deletingLastPathComponent().appendingPathComponent("../../../../FinScout/Data").standardized
+        let store = PackStore(directory: dir)
+        let manifest = try #require(store.manifest)
+        for entry in manifest.files {
+            #expect(entry.sha256 == SHA256Digest.hex(try Data(contentsOf: dir.appendingPathComponent(entry.file))), "\(entry.file) does not match")
+        }
+        _ = try store.load(LiveAccessRules.self, "live-access-us-ga.json")
+    }
 }

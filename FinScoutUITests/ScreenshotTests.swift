@@ -27,6 +27,12 @@ final class ScreenshotTests: XCTestCase {
         e.tap()
     }
 
+    /// On a slow machine a tap can land while the sheet is still opening, and typing before the field has focus fails the test.
+    private func hasFocus(_ e: XCUIElement) -> Bool {
+        let focused = XCTNSPredicateExpectation(predicate: NSPredicate(format: "hasKeyboardFocus == true"), object: e)
+        return XCTWaiter().wait(for: [focused], timeout: 10) == .completed
+    }
+
     private func tour(_ app: XCUIApplication, prefix: String) {
         tab(app, "Explore"); sleep(5); shot(app, "\(prefix)-01-explore-map")
         tap(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Demo Pier Park'")).firstMatch, "a place")
@@ -74,6 +80,8 @@ final class ScreenshotTests: XCTestCase {
         tap(app.buttons["fact-length"], "length row")
         let field = app.textFields["lengthField"]
         tap(field, "length field")
+        if !hasFocus(field) { field.tap() }
+        XCTAssertTrue(hasFocus(field), "the length field did not take the keyboard")
         field.typeText("9.5")
         shot(app, "\(prefix)-04-length")
         app.navigationBars.buttons["Use"].tap()
